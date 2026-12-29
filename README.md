@@ -50,7 +50,7 @@ There is **no backend, database or login**.
 | `/my-trip` | Combine destination picks and saved City Explorer stops, set date and travellers, open a Google Maps route, copy / WhatsApp share |
 | `/budget-calculator` | Budget calculator (formulas from the business report) |
 | `/food-finder`, `/travel-facilities`, `/travel-safety` | Live Google Maps searches, emergency numbers, safety tips |
-| `/blog`, `/about`, `/contact`, `/ai-assistant` | Simple pages ("coming soon" where nothing is ready) |
+| `/blog`, `/about`, `/contact`, `/ai-assistant` | Blog has travel guides; About provides project information; Contact form is enabled only when `NEXT_PUBLIC_CONTACT_EMAIL` is configured; AI Assistant is a disabled placeholder until its backend is connected |
 | `/kalol` | Kalol Explorer (early version): many fields Verification Pending; last checked 2026-12-26 |
 | `/gondal` | Gondal Explorer (early version): many fields Verification Pending; last checked 2026-12-26 |
 | `/botad` | Botad Explorer (early version): many fields Verification Pending; last checked 2026-12-26 |
@@ -88,9 +88,9 @@ Ticket prices, opening hours and safari timings are shown only where a primary s
 
 ## Still to do (not built)
 
-- Destination galleries: not every destination has a photo yet; destinations without an owned photo use a neutral fallback (no photo is used just to fill a slot). The gallery supports multiple photos per destination, clickable thumbnails, a full-screen viewer, Escape to close, and left/right arrow navigation. Only photos actually present in `public/images/` are shown; remaining gallery slots say “Photo coming soon”. Statue of Unity currently has two mapped images; add further licensed/owned photos to `public/images/` and list their keys in `GALLERY` in `src/lib/images.js.
-- Contact details (phone / WhatsApp / email) – the Contact page says "coming soon". Add them in `src/components/simple.js`.
-- Reviews and the AI assistant need a backend; both pages say "coming soon" and show no fake ratings.
+- Destination galleries: not every destination has a photo yet; destinations without an owned photo use a neutral fallback (no photo is used just to fill a slot). The gallery supports multiple photos per destination, clickable thumbnails, a full-screen viewer, Escape to close, and left/right arrow navigation. Only photos actually present in `public/images/` are shown; remaining gallery slots say “Photo coming soon”. The Statue of Unity gallery currently has 11 entries in `GALLERY`; 10 are explicitly marked as illustrations (not photographs) in `src/lib/images.js`. Replace those with owned or licensed real photographs when available.
+- Contact form: it appears only when `NEXT_PUBLIC_CONTACT_EMAIL` is configured; it opens the visitor’s email app and does not send mail through a server. WhatsApp and social links are displayed separately.
+- The AI Assistant page is a disabled interface placeholder; it needs a secure backend/API integration before questions can be submitted. Reviews are not connected to a genuine review source and no fake ratings are shown.
 - Have a Gujarati reader proofread all Gujarati text before you publish.
 
 
@@ -99,7 +99,7 @@ Ticket prices, opening hours and safari timings are shown only where a primary s
 Copy `.env.example` to `.env.local` for local configuration. Set:
 
 - `NEXT_PUBLIC_SITE_URL`: your real production origin, for example `https://your-real-domain.com`. This enables the generated `/sitemap.xml` and the sitemap reference in `/robots.txt`. Do not leave a sample domain in production.
-- `NEXT_PUBLIC_CONTACT_EMAIL` (optional): an inbox you control. When configured, the Contact page opens the visitor's email application with a prefilled message. It does not send mail through a server.
+- `NEXT_PUBLIC_CONTACT_EMAIL` (optional): an inbox you control. When configured, the Contact page displays a form and opens the visitor’s email application with a prefilled message. It does not send mail through a server. Without this variable, the page explains that contact is not switched on; WhatsApp and social links remain separate.
 
 The AI Assistant page is an integration-ready placeholder only. To enable it, implement a server-side API route, add provider credentials as server-only environment variables (never `NEXT_PUBLIC_*`), and add rate limiting and input validation. Reviews are not fabricated and remain unavailable without a genuine review source.
 
