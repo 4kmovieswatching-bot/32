@@ -168,7 +168,7 @@ const RAW_DAY_STOPS = {
       distanceFromPrevGu: "ગુજરાત ટુરિઝમ: મહેસાણાથી 26 km; જિલ્લા પોર્ટલ: 35 km (Maps પર જુઓ)",
       approxDurationGu: pendingGu,
       sourceUrl: "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html",
-       mapQuery: "Sun Temple, Modhera, Gujarat",
+      mapQuery: "Sun Temple, Modhera, Gujarat",
       image: "",
     },
     {
