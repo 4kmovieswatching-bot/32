@@ -16939,7 +16939,17 @@ export const rich = {
         "official": true
       },
       {
-        "label": "Incredible India: Dwarka cuisine",
+        "label": "Incredible India – Sudarshan Setu",
+        "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/sudarshan-setu",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Bet Dwarka Trip Planner",
+        "url": "https://gujarattourism.com/tripplanner/details/313",
+        "official": true
+      },
+      {
+        "label": "Incredible India – Dwarka cuisine",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/taste-the-mouth-watering-cuisine-of-dwarka",
         "official": true
       }
@@ -16964,10 +16974,29 @@ export const rich = {
           "Shrines to Hanuman, Vishnu, Shiva, Lakshmi Narayan, Jambavati and Devi",
           "Sudarshan Setu: cable bridge linking Okha and Bet Dwarka (opened February 2024)"
         ]
-      }
+      },
+      "mapsUrl": [
+        "https://www.google.com/maps/search/?api=1&query=Bet+Dwarka+Temple%2C+Devbhumi+Dwarka%2C+Gujarat",
+        "https://www.google.com/maps/search/?api=1&query=Hanuman+Dandi+Temple%2C+Bet+Dwarka%2C+Gujarat",
+        "https://www.google.com/maps/search/?api=1&query=Sudarshan+Setu%2C+Okha%2C+Gujarat"
+      ]
     },
     "todo": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Darshan: visit the main Bet Dwarka temple associated with Lord Krishna.",
+          "Temple complex: see the shrines dedicated to Hanuman, Vishnu, Shiva, Lakshmi Narayan, Jambavati and Devi.",
+          "Sudarshan Setu: travel between Okha and Bet Dwarka and enjoy the sea views from permitted areas.",
+          "Explore the island’s coastal setting; follow local access and safety instructions."
+        ],
+        "gu": [
+          "દર્શન: શ્રીકૃષ્ણ સાથે જોડાયેલા બેટ દ્વારકાના મુખ્ય મંદિરમાં દર્શન કરો.",
+          "મંદિર સંકુલ: હનુમાન, વિષ્ણુ, શિવ, લક્ષ્મીનારાયણ, જાંબવતી અને દેવીનાં સ્થાનકો જુઓ.",
+          "સુદર્શન સેતુ: ઓખા અને બેટ દ્વારકા વચ્ચે પુલ પરથી મુસાફરી કરો અને મંજૂર જગ્યાએથી દરિયાના નજારા જુઓ.",
+          "ટાપુના દરિયાકાંઠાના વાતાવરણનો આનંદ લો; સ્થાનિક પ્રવેશ અને સલામતી સૂચનાઓનું પાલન કરો."
+        ]
+      }
     },
     "bestTime": {
       "status": "estimate",
@@ -16988,35 +17017,63 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Okha has the bus station and rail; then cross by road on the Sudarshan Setu bridge. Airports: Porbandar 95, Jamnagar 145 km.",
-          "gu": "ઓખામાં બસ સ્ટેશન અને રેલ; પછી સુદર્શન સેતુ પરથી રસ્તે. એરપોર્ટ: પોરબંદર 95, જામનગર 145 કિમી."
+          "en": "Okha is the nearest bus access point. From Okha, road access to Bet Dwarka is via Sudarshan Setu, inaugurated in February 2024. Note: the Gujarat Tourism page still mentions a 15-minute public ferry, so confirm locally whether any ferry service is operating before relying on it.",
+          "gu": "ઓખા નજીકનું બસ ઍક્સેસ પોઇન્ટ છે. ઓખાથી ફેબ્રુઆરી 2024માં ખુલ્લા મુકાયેલા સુદર્શન સેતુ પરથી રસ્તે બેટ દ્વારકા જઈ શકાય છે. નોંધ: ગુજરાત ટુરિઝમના પેજ પર હજી 15 મિનિટની જાહેર ફેરીનો ઉલ્લેખ છે; ફેરી પર આધાર રાખતા પહેલાં તેની હાલની સેવા સ્થાનિક રીતે ચકાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Gujarat Tourism lists rail access at Okha; Incredible India lists Dwarka Railway Station as the nearest railway station. Check your train’s actual stop and onward road connection before booking.",
+          "gu": "ગુજરાત ટુરિઝમ ઓખાને રેલવે જોડાણ ધરાવતું બતાવે છે; ઇન્ક્રેડિબલ ઇન્ડિયા દ્વારકા રેલવે સ્ટેશનને નજીકનું સ્ટેશન બતાવે છે. ટિકિટ બુક કરતાં પહેલાં ટ્રેનનું વાસ્તવિક સ્ટોપ અને આગળનો રસ્તો ચકાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Gujarat Tourism lists Porbandar Airport (about 95 km) and Jamnagar Airport (about 145 km) as the closest airports to Dwarka. Road distance and travel time can vary.",
+          "gu": "ગુજરાત ટુરિઝમ દ્વારકા માટે પોરબંદર એરપોર્ટ (લગભગ 95 કિમી) અને જામનગર એરપોર્ટ (લગભગ 145 કિમી) નજીકનાં એરપોર્ટ તરીકે દર્શાવે છે. રસ્તાનું અંતર અને મુસાફરીનો સમય બદલાઈ શકે છે."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Around 1.5 hours for the main visit (Gujarat Tourism trip-planner estimate). Allow extra time for travel, queues and the bridge approach.",
+        "gu": "મુખ્ય સ્થળની મુલાકાત માટે અંદાજે 1.5 કલાક (ગુજરાત ટુરિઝમ ટ્રિપ-પ્લાનરનો અંદાજ). મુસાફરી, કતાર અને પુલ સુધી પહોંચવા માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "checked",
+      "status": "estimate",
       "text": {
-        "gu": "દ્વારકા શહેરમાં: ગુજરાતી થાળી, ખમણ ઢોકળાં, ફાફડા-જલેબી, ગાંઠિયા, ગુજરાતી કઢી અને મોહનથાળ.",
-        "en": "In Dwarka town: Gujarati thali, khaman dhokla, fafda-jalebi, gathiya, Gujarati kadhi and mohanthal."
+        "en": "Food options on the island may be limited or vary by season. Plan meals in Okha or Dwarka town if needed. The Dwarka region is known for Gujarati thali, khaman dhokla, fafda-jalebi, gathiya, Gujarati kadhi and mohanthal.",
+        "gu": "ટાપુ પર ખાવા-પીવાના વિકલ્પો મર્યાદિત હોઈ શકે અથવા મોસમ પ્રમાણે બદલાઈ શકે. જરૂર હોય તો ઓખા અથવા દ્વારકા શહેરમાં ભોજનનું આયોજન કરો. દ્વારકા વિસ્તારમાં ગુજરાતી થાળી, ખમણ ઢોકળાં, ફાફડા-જલેબી, ગાંઠિયા, ગુજરાતી કઢી અને મોહનથાળ જાણીતા છે."
       }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Temple timings differ across published information; confirm the current darshan schedule before travelling.",
+          "Follow the temple’s rules for dress, footwear, photography and restricted areas.",
+          "Check bridge access, traffic instructions and weather conditions before starting the journey.",
+          "Carry drinking water and sun protection, especially during hot months.",
+          "Do not enter the sea or restricted coastal areas; follow local safety instructions."
+        ],
+        "gu": [
+          "પ્રકાશિત માહિતીમાં મંદિરના સમયમાં ફરક છે; મુસાફરી પહેલાં હાલનો દર્શન સમય ખાતરી કરો.",
+          "પહેરવેશ, પગરખાં, ફોટોગ્રાફી અને પ્રતિબંધિત વિસ્તારો અંગે મંદિરના નિયમો પાળો.",
+          "મુસાફરી શરૂ કરતાં પહેલાં પુલની અવરજવર, ટ્રાફિક સૂચનાઓ અને હવામાન તપાસો.",
+          "ખાસ કરીને ગરમીના મહિનામાં પીવાનું પાણી અને તડકાથી બચવાની વસ્તુઓ સાથે રાખો.",
+          "દરિયામાં અથવા પ્રતિબંધિત દરિયાકાંઠાના વિસ્તારોમાં ન જાઓ; સ્થાનિક સલામતી સૂચનાઓનું પાલન કરો."
+        ]
+      }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "en": "Hours differ: Gujarat Tourism 7:30–12 and 4:30–6; Incredible India 9–1 and 3–6. No fee stated; confirm.",
-        "gu": "સમય જુદા: Gujarat Tourism 7:30–12, 4:30–6; Incredible India 9–1, 3–6. ફી નથી લખી; પૂછો."
+        "en": "Incredible India currently lists temple hours as 9:00 AM–1:00 PM and 3:00 PM–6:00 PM. Gujarat Tourism’s page does not publish temple hours and still contains older ferry-route wording. No entry fee is stated on the cited official pages; confirm timings and any charges with the temple before visiting.",
+        "gu": "ઇન્ક્રેડિબલ ઇન્ડિયા હાલમાં મંદિરનો સમય સવારે 9:00–બપોરે 1:00 અને બપોરે 3:00–સાંજે 6:00 દર્શાવે છે. ગુજરાત ટુરિઝમના પેજ પર મંદિરનો સમય આપેલો નથી અને ફેરી માર્ગની જૂની માહિતી હજી છે. ઉલ્લેખિત સત્તાવાર પેજ પર પ્રવેશ ફી દર્શાવેલી નથી; મુલાકાત પહેલાં સમય અને કોઈ ચાર્જ હોય તો મંદિર પાસે ખાતરી કરો."
       }
     },
     "nearby": [
@@ -17060,32 +17117,52 @@ export const rich = {
     "faq": [
       {
         "q": {
-          "en": "How do you reach Bet Dwarka?",
-          "gu": "બેટ દ્વારકા કેવી રીતે જવું?"
+          "en": "How do you reach Bet Dwarka now?",
+          "gu": "હાલ બેટ દ્વારકા કેવી રીતે પહોંચવું?"
         },
         "a": {
-          "en": "From Okha by road over the Sudarshan Setu bridge.",
-          "gu": "ઓખાથી સુદર્શન સેતુ પરથી રસ્તે."
+          "en": "Road access from Okha is via Sudarshan Setu. Gujarat Tourism’s page still mentions a public ferry, so check locally if you specifically plan to use a ferry.",
+          "gu": "ઓખાથી સુદર્શન સેતુ દ્વારા રસ્તે પહોંચી શકાય છે. ગુજરાત ટુરિઝમના પેજ પર હજી જાહેર ફેરીનો ઉલ્લેખ છે; ખાસ ફેરીથી જવાનું હોય તો તેની હાલની સેવા સ્થાનિક રીતે ચકાસો."
         }
       },
       {
         "q": {
-          "en": "What are the timings?",
-          "gu": "સમય શું છે?"
+          "en": "What are the temple timings?",
+          "gu": "મંદિરનો સમય શું છે?"
         },
         "a": {
-          "en": "Official pages differ; confirm before you go.",
-          "gu": "સત્તાવાર પેજ જુદાં છે; પૂછીને જાઓ."
+          "en": "Incredible India lists 9:00 AM–1:00 PM and 3:00 PM–6:00 PM. Confirm with the temple before travelling.",
+          "gu": "ઇન્ક્રેડિબલ ઇન્ડિયા સવારે 9:00–બપોરે 1:00 અને બપોરે 3:00–સાંજે 6:00 સમય દર્શાવે છે. મુસાફરી પહેલાં મંદિર પાસે ખાતરી કરો."
         }
       },
       {
         "q": {
-          "en": "When is the best time?",
-          "gu": "ક્યારે જવું?"
+          "en": "Is there an entry fee?",
+          "gu": "પ્રવેશ ફી છે?"
         },
         "a": {
-          "en": "November to February, and Janmashtami.",
-          "gu": "નવેમ્બર થી ફેબ્રુઆરી અને જન્માષ્ટમી."
+          "en": "The cited official pages do not state an entry fee. Confirm locally before your visit.",
+          "gu": "ઉલ્લેખિત સત્તાવાર પેજ પર પ્રવેશ ફી દર્શાવેલી નથી. મુલાકાત પહેલાં સ્થાનિક રીતે ખાતરી કરો."
+        }
+      },
+      {
+        "q": {
+          "en": "How long should I allow for the visit?",
+          "gu": "મુલાકાત માટે કેટલો સમય રાખવો?"
+        },
+        "a": {
+          "en": "Gujarat Tourism’s trip planner gives an approximate exploration time of 1.5 hours. Keep additional time for travel and queues.",
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ સ્થળ જોવા માટે અંદાજે 1.5 કલાક રાખવા. મુસાફરી અને કતાર માટે વધારાનો સમય રાખો."
+        }
+      },
+      {
+        "q": {
+          "en": "When is the best time to visit?",
+          "gu": "મુલાકાત માટે શ્રેષ્ઠ સમય કયો?"
+        },
+        "a": {
+          "en": "November to February is recommended; Janmashtami is also a major festive period.",
+          "gu": "નવેમ્બરથી ફેબ્રુઆરીનો સમય યોગ્ય ગણાય છે; જન્માષ્ટમી પણ મોટો તહેવારી સમય છે."
         }
       }
     ],
