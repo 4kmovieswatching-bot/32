@@ -17482,6 +17482,11 @@ export const rich = {
         "label": "Incredible India: Dwarka cuisine",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/taste-the-mouth-watering-cuisine-of-dwarka",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Nageshwar Jyotirlinga (approx. 1 hour)",
+        "url": "https://gujarattourism.com/tripplanner/details/312",
+        "official": true
       }
     ],
     "overview": {
@@ -17554,7 +17559,11 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "About 1 hour for the temple visit (Gujarat Tourism trip-planner estimate); allow extra time on festivals and busy days.",
+        "gu": "મંદિર દર્શન માટે આશરે 1 કલાક (ગુજરાત ટૂરિઝમ ટ્રિપ-પ્લાનરનો અંદાજ); તહેવાર અને ભીડના દિવસે વધારાનો સમય રાખો."
+      }
     },
     "food": {
       "status": "checked",
@@ -17564,7 +17573,19 @@ export const rich = {
       }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Visit between November and February for more comfortable weather; Shivratri can be very busy.",
+          "Follow temple rules for footwear, photography and queue arrangements.",
+          "Keep the temple premises clean and respect worshippers."
+        ],
+        "gu": [
+          "વધુ અનુકૂળ હવામાન માટે નવેમ્બરથી ફેબ્રુઆરી વચ્ચે જાઓ; મહાશિવરાત્રિએ ભારે ભીડ હોઈ શકે.",
+          "પગરખાં, ફોટોગ્રાફી અને કતાર અંગે મંદિરના નિયમો પાળો.",
+          "મંદિર પરિસર સ્વચ્છ રાખો અને ભક્તોની ધાર્મિક ભાવનાનો આદર કરો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -17741,6 +17762,11 @@ export const rich = {
         "label": "Incredible India: Dwarka cuisine",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/taste-the-mouth-watering-cuisine-of-dwarka",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Rukmini Devi Temple (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/307",
+        "official": true
       }
     ],
     "overview": {
@@ -17811,7 +17837,11 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "About 2 hours according to Gujarat Tourism’s trip planner; the actual temple visit may be shorter depending on darshan queues.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ આશરે 2 કલાક; દર્શનની કતાર પ્રમાણે વાસ્તવિક સમય ઓછો-વધુ થઈ શકે."
+      }
     },
     "food": {
       "status": "checked",
@@ -18188,6 +18218,11 @@ export const rich = {
         "label": "Incredible India – Adalaj Stepwell",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/gandhinagar/adalaj-stepwell",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Adalaj Ni Vav (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1762",
+        "official": true
       }
     ],
     "overview": {
@@ -18260,13 +18295,29 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "About 2 hours according to Gujarat Tourism’s trip planner; take time to view the carvings and stepwell levels.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ આશરે 2 કલાક; કોતરણી અને વાવના વિવિધ સ્તરો જોવા સમય રાખો."
+      }
     },
     "food": {
       "status": "pending"
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Wear comfortable footwear; the stepwell has multiple levels and stairs.",
+          "Take care on steps, especially with children and older visitors.",
+          "Do not touch, scratch or damage the carvings; avoid littering."
+        ],
+        "gu": [
+          "આરામદાયક પગરખાં પહેરો; વાવમાં અનેક સ્તર અને પગથિયાં છે.",
+          "ખાસ કરીને બાળકો અને વડીલો સાથે પગથિયાં પર સાવચેતી રાખો.",
+          "કોતરણીને અડશો, ખોતરશો કે નુકસાન કરશો નહીં; કચરો ન કરો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -18879,6 +18930,11 @@ export const rich = {
         "label": "Incredible India – Shamlaji Melo",
         "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/shamlaji-melo",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Shamlaji Temple (approx. 1 hour)",
+        "url": "https://gujarattourism.com/tripplanner/details/1747",
+        "official": true
       }
     ],
     "overview": {
@@ -18949,13 +19005,29 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "About 1 hour for the temple visit according to Gujarat Tourism’s trip planner; allow extra time during festivals.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર દર્શન માટે આશરે 1 કલાક; તહેવારો દરમિયાન વધારાનો સમય રાખો."
+      }
     },
     "food": {
       "status": "pending"
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Visit outside major festival periods if you prefer fewer crowds; the Shamlaji fair draws many pilgrims.",
+          "Dress respectfully and follow temple instructions for darshan and photography.",
+          "Take care around the riverbank and rocky areas; supervise children."
+        ],
+        "gu": [
+          "ઓછી ભીડ ગમતી હોય તો મોટા તહેવાર સિવાય જાઓ; શામળાજી મેળામાં ઘણા યાત્રાળુ આવે છે.",
+          "મર્યાદિત પહેરવેશ રાખો અને દર્શન તથા ફોટોગ્રાફી અંગે મંદિરની સૂચનાઓ પાળો.",
+          "નદી કિનારે અને પથ્થરાળ વિસ્તારમાં સાવચેતી રાખો; બાળકો પર નજર રાખો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
