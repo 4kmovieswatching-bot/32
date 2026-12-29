@@ -1024,14 +1024,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "draft",
+      "status": "pending",
       "text": {
-        "gu": "ગીર વિસ્તાર કેસર કેરી માટે જાણીતો છે (ઉનાળાની ઋતુમાં).",
-        "en": "The Gir region is known for Kesar mangoes (in the summer season)."
-      },
-      "note": {
-        "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-        "en": "This has not yet been checked against a source."
+        "en": "The official safari information does not confirm food service inside the forest safari zone. Arrange meals at Sasan Gir or your registered stay before/after the safari; carry water and follow park rules.",
+        "gu": "સત્તાવાર સફારી માહિતીમાં જંગલ સફારી ઝોનની અંદર ભોજન સેવાની પુષ્ટિ નથી. સફારી પહેલાં કે પછી સાસણ ગીર અથવા નોંધાયેલા રોકાણમાં ભોજન ગોઠવો; પાણી સાથે રાખો અને પાર્કના નિયમો પાળો."
       }
     },
     "tips": {
@@ -1463,14 +1459,14 @@ export const rich = {
       }
     },
     "food": {
-      "status": "draft",
+      "status": "estimate",
       "text": {
-        "gu": "કચ્છી દાબેલી કચ્છની જાણીતી વાનગી છે. ટેન્ટ સિટીના કેટલાક પૅકેજમાં ભોજન સામેલ હોવાનું જણાવાયું છે (પૅકેજ મુજબ ચકાસો).",
-        "en": "Kutchi dabeli is a well-known dish of Kutch. Some Tent City packages are reported to include meals (check each package)."
+        "en": "Kutchi dabeli and local Kutchi meals are regional specialties. Rann Utsav Tent City meal inclusions depend on the booked package; confirm the menu and meal plan with the operator. Outside the festival area, food options can be limited in remote stretches.",
+        "gu": "કચ્છી દાબેલી અને સ્થાનિક કચ્છી ભોજન પ્રાદેશિક વિશેષતા છે. રણ ઉત્સવ ટેન્ટ સિટીમાં ભોજન બુક કરેલા પેકેજ પર આધારિત છે; મેનૂ અને ભોજન યોજના ઓપરેટર પાસે ખાતરી કરો. ઉત્સવ વિસ્તારની બહાર દૂરના ભાગોમાં ભોજનના વિકલ્પો મર્યાદિત હોઈ શકે."
       },
       "note": {
-        "gu": "આ માહિતી સત્તાવાર સ્ત્રોતથી ચકાસી નથી.",
-        "en": "This has not been checked against an official source."
+        "en": "Regional food guidance; individual stalls, menus and package inclusions are not verified.",
+        "gu": "પ્રાદેશિક ભોજન અંગે માર્ગદર્શન; ચોક્કસ સ્ટૉલ, મેનૂ અને પેકેજમાં સમાવિષ્ટ ભોજન ચકાસેલું નથી."
       }
     },
     "tips": {
@@ -1806,6 +1802,11 @@ export const rich = {
         "label": "Incredible India: Dwarka cuisine",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/taste-the-mouth-watering-cuisine-of-dwarka",
         "official": true
+      },
+      {
+        "label": "Devbhumi Dwarka District – Sudama Setu access and location",
+        "url": "https://devbhumidwarka.nic.in/tourist-place/sudama-setu/",
+        "official": true
       }
     ],
     "overview": {
@@ -2106,6 +2107,17 @@ export const rich = {
           "en": "Janmashtami, Diwali and Holi; very crowded.",
           "gu": "જન્માષ્ટમી, દિવાળી અને હોળી; ભારે ભીડ."
         }
+      },
+      {
+        "status": "checked",
+        "q": {
+          "en": "What are the visiting hours for Sudama Setu?",
+          "gu": "સુદામા સેતુનો મુલાકાત સમય શું છે?"
+        },
+        "a": {
+          "en": "Gujarat Tourism lists 7 AM–1 PM and 4 PM–7:30 PM. Confirm locally before visiting.",
+          "gu": "ગુજરાત ટૂરિઝમ સવારે 7 થી બપોરે 1 અને સાંજે 4 થી 7:30 સમય દર્શાવે છે. જતાં પહેલાં સ્થાનિક રીતે ખાતરી કરો."
+        }
       }
     ],
     "verify": [
@@ -2185,21 +2197,21 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Dwarkadhish: free; confirm darshan timings at the temple.",
-          "Sudama Setu: reported closed since October 2022; confirm locally.",
-          "Bet Dwarka: by road from Okha over the Sudarshan Setu. Temple 7:30 AM–12 PM, 4:30–6 PM (confirm).",
-          "Lighthouse: confirm timing and ticket."
+          "Dwarkadhish Temple: free entry. Gujarat Tourism lists visiting hours as 7:00 AM–12:30 PM and 5:00–9:00 PM; confirm on festival days.",
+          "Sudama Setu: Gujarat Tourism lists 7:00 AM–1:00 PM and 4:00–7:30 PM. Confirm current access locally.",
+          "Bet Dwarka: use the Sudarshan Setu road connection from Okha; confirm the temple’s current darshan hours separately.",
+          "Lighthouse: ticket and visiting hours must be confirmed with the operator."
         ],
         "gu": [
-          "દ્વારકાધીશ: મફત; દર્શનનો સમય મંદિરે પૂછો.",
-          "સુદામા સેતુ: ઓક્ટોબર 2022 થી બંધ હોવાના અહેવાલ; સ્થળ પર પૂછો.",
-          "બેટ દ્વારકા: ઓખાથી સુદર્શન સેતુ પરથી રસ્તે. મંદિર 7:30 થી 12, 4:30 થી 6 (ખાતરી કરો).",
-          "દીવાદાંડી: સમય અને ટિકિટ પૂછો."
+          "દ્વારકાધીશ મંદિર: પ્રવેશ મફત. ગુજરાત ટૂરિઝમ મુજબ દર્શન સમય સવારે 7:00–બપોરે 12:30 અને સાંજે 5:00–9:00; તહેવારના દિવસે ખાતરી કરો.",
+          "સુદામા સેતુ: ગુજરાત ટૂરિઝમ મુજબ સવારે 7:00–બપોરે 1:00 અને સાંજે 4:00–7:30. હાલનો પ્રવેશ સ્થાનિક રીતે તપાસો.",
+          "બેટ દ્વારકા: ઓખાથી સુદર્શન સેતુના રસ્તે જાઓ; મંદિરના હાલના દર્શન સમય અલગથી તપાસો.",
+          "દીવાદાંડી: ટિકિટ અને મુલાકાત સમય સંચાલક પાસે પૂછો."
         ]
       },
       "text": {
-        "en": "No phones, cameras, smartwatches or bags inside the temple; free cloakroom.",
-        "gu": "મંદિરમાં ફોન, કેમેરા, સ્માર્ટ વૉચ કે બેગ નહીં; મફત ક્લોકરૂમ."
+        "en": "Temple entry is free; follow temple rules for phones, cameras and bags. Timings may change on festivals.",
+        "gu": "મંદિર પ્રવેશ મફત છે; ફોન, કેમેરા અને બેગ અંગે મંદિરના નિયમો પાળો. તહેવારોમાં સમય બદલાઈ શકે."
       }
     },
     "clean": true,
@@ -16340,15 +16352,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Nadiad 35, Anand 43, Vadodara 78, Ahmedabad 90 km. ST and private buses. Stations: Nadiad, Anand. Check Google Maps.",
-          "gu": "નડિયાદ 35, આણંદ 43, વડોદરા 78, અમદાવાદ 90 કિમી. ST અને ખાનગી બસ. સ્ટેશન: નડિયાદ, આણંદ. Google Maps જુઓ."
+          "en": "Dakor is about 35 km east of Nadiad and 43 km northeast of Anand. Private and state buses run from Ahmedabad, Vadodara and Anand.",
+          "gu": "ડાકોર નડિયાદથી આશરે 35 કિમી પૂર્વમાં અને આણંદથી 43 કિમી ઉત્તરપૂર્વમાં છે. અમદાવાદ, વડોદરા અને આણંદથી ખાનગી તથા રાજ્ય બસો મળે છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Nadiad and Anand are the nearest major railway stations. Umreth has a branch-line terminus about 7–8 km away; confirm the train service and local transfer.",
+          "gu": "નડિયાદ અને આણંદ નજીકનાં મુખ્ય રેલવે સ્ટેશન છે. ઉમરેઠમાં આશરે 7–8 કિમી દૂર બ્રાન્ચ લાઇનનું ટર્મિનસ છે; ટ્રેન સેવા અને સ્થાનિક વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Vadodara Airport is about 78 km away. Ahmedabad Airport is about 90 km away and has more flight options, according to Gujarat Tourism.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ વડોદરા એરપોર્ટ આશરે 78 કિમી અને અમદાવાદ એરપોર્ટ આશરે 90 કિમી દૂર છે; અમદાવાદથી ફ્લાઇટ વિકલ્પ વધુ છે."
+        }
       }
     },
     "duration": {
@@ -16359,7 +16379,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official temple page does not confirm a meal service inside the temple. Dakor’s main bazaar is around the temple; check local eateries and opening hours before visiting.",
+        "gu": "સત્તાવાર મંદિર પેજમાં મંદિરની અંદર ભોજન સેવાની પુષ્ટિ નથી. ડાકોરનું મુખ્ય બજાર મંદિરની આસપાસ છે; મુલાકાત પહેલાં સ્થાનિક ભોજનાલય અને સમય તપાસો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -18682,7 +18706,7 @@ export const rich = {
     ]
   },
   "adalaj-ni-vav": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Adalaj ni Vav",
@@ -18758,15 +18782,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "~19 km north of Ahmedabad (about 30 minutes; 15 from Gandhinagar). Ahmedabad station and SVP Airport.",
-          "gu": "અમદાવાદથી ઉત્તરે ~19 કિમી (આશરે 30 મિનિટ; ગાંધીનગરથી 15). અમદાવાદ સ્ટેશન અને SVP એરપોર્ટ."
+          "en": "Adalaj Stepwell is about 19 km north of Ahmedabad. State and private buses serve the smaller towns along this route.",
+          "gu": "અડાલજની વાવ અમદાવાદથી આશરે 19 કિમી ઉત્તરે છે. આ માર્ગે નાના નગરો માટે રાજ્ય અને ખાનગી બસો મળે છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Railway Station is about 18 km away according to Gujarat Tourism’s heritage brochure. Confirm the route and current traffic.",
+          "gu": "ગુજરાત ટૂરિઝમના હેરિટેજ બ્રોશર મુજબ અમદાવાદ રેલવે સ્ટેશન આશરે 18 કિમી દૂર છે. રૂટ અને હાલનો ટ્રાફિક તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Sardar Vallabhbhai Patel International Airport, Ahmedabad, is the nearest airport. Check the road transfer before booking.",
+          "gu": "અમદાવાદનું સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ નજીકનું એરપોર્ટ છે. બુકિંગ પહેલાં રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
@@ -18777,7 +18809,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official stepwell page does not confirm a food outlet at the monument. Check nearby Adalaj/Gandhinagar or Ahmedabad options and carry drinking water.",
+        "gu": "સત્તાવાર વાવ પેજમાં સ્મારક પાસે ભોજનની દુકાનની પુષ્ટિ નથી. નજીકના અડાલજ/ગાંધીનગર અથવા અમદાવાદના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -18797,8 +18833,8 @@ export const rich = {
     "fee": {
       "status": "checked",
       "text": {
-        "en": "8 AM–6 PM. No fee stated; confirm.",
-        "gu": "8 થી 6. ફી નથી લખી; પૂછો."
+        "en": "Gujarat Tourism’s archaeological brochure lists free entry and 9 AM–6 PM visiting hours. Check the gate for any current changes.",
+        "gu": "ગુજરાત ટૂરિઝમના પુરાતત્ત્વ બ્રોશર મુજબ પ્રવેશ મફત અને મુલાકાત સમય સવારે 9 થી સાંજે 6 છે. હાલના ફેરફાર માટે ગેટ પર તપાસો."
       }
     },
     "nearby": [
