@@ -26,8 +26,8 @@ export const DAY_STOPS = {
       approxDuration: pendingEn,
       ticketPrice: pendingEn,
       ticketPriceGu: pendingGu,
-      openingHours: pendingEn,
-      openingHoursGu: pendingGu,
+      openingHours: "Winter (16 Oct–Feb): 6:30–11:30 AM and 2:00–7:00 PM. Summer (1 Mar–15 Jun): 6:00–11:00 AM and 2:30–7:30 PM. Closed 16 Jun–15 Oct (Gujarat Forest Department booking portal).",
+      openingHoursGu: "શિયાળો (16 ઑક્ટો–ફેબ્રુઆરી): સવારે 6:30–11:30 અને બપોરે 2:00–સાંજે 7:00. ઉનાળો (1 માર્ચ–15 જૂન): સવારે 6:00–11:00 અને બપોરે 2:30–સાંજે 7:30. 16 જૂન–15 ઑક્ટોબર બંધ (ગુજરાત વન વિભાગ બુકિંગ પોર્ટલ).",
       notes: "Confirm darshan timings and dress guidelines locally.",
       notesGu: "દર્શનનો સમય અને પોશાકના નિયમો સ્થળ પર ચકાસો.",
       mapQuery: "Takhteshwar Temple, Bhavnagar, Gujarat",
@@ -228,9 +228,9 @@ export const DAY_STOPS = {
       openingHours: pendingEn,
       openingHoursGu: pendingGu,
       notes:
-        "Scheduled on its own day (separate from Palitana). Confirm Forest Department permits, safari availability, and fees locally.",
+        "Scheduled on its own day (separate from Palitana). Seasonal visiting slots and the annual monsoon closure are listed by the Gujarat Forest Department booking portal. Confirm permit availability and current fees before travel.",
       notesGu:
-        "પાલીતાણાથી અલગ દિવસે રાખેલ છે. વન વિભાગની પરવાનગી, સફારી અને ફી સ્થળ પર ચકાસો.",
+        "પાલીતાણાથી અલગ દિવસે રાખેલ છે. મોસમી મુલાકાત સમય અને વાર્ષિક ચોમાસાની બંધી ગુજરાત વન વિભાગના બુકિંગ પોર્ટલ પર દર્શાવેલી છે. પ્રવાસ પહેલાં પરવાનગીની ઉપલબ્ધતા અને વર્તમાન ફી ખાતરી કરો.",
       mapQuery: "Velavadar Blackbuck National Park, Gujarat",
       image: "",
     },
