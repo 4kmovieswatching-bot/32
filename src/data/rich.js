@@ -3484,10 +3484,10 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "en": "7 AM–7 PM. No entry fee listed; confirm.",
-        "gu": "7 થી 7. પ્રવેશ ફી લખી નથી; પૂછો."
+        "en": "Gujarat Tourism’s palace page does not publish fixed visiting hours or a public entry fee. The palace is a private royal residence and access may be restricted; contact the palace/estate before travelling.",
+        "gu": "ગુજરાત ટૂરિઝમના મહેલ પેજમાં નિશ્ચિત મુલાકાત સમય કે જાહેર પ્રવેશ ફી દર્શાવેલી નથી. મહેલ ખાનગી રાજવી નિવાસ છે અને પ્રવેશ મર્યાદિત હોઈ શકે; પ્રવાસ પહેલાં મહેલ/એસ્ટેટનો સંપર્ક કરો."
       }
     },
     "nearby": [
@@ -3510,8 +3510,8 @@ export const rich = {
           "gu": "સમય શું છે?"
         },
         "a": {
-          "en": "7 AM to 7 PM.",
-          "gu": "7 થી 7."
+          "en": "The official tourism page does not publish fixed public visiting hours. Confirm access and timings with the palace before travelling.",
+          "gu": "સત્તાવાર ટૂરિઝમ પેજમાં જાહેર મુલાકાતનો નિશ્ચિત સમય આપેલો નથી. પ્રવાસ પહેલાં મહેલ પાસે પ્રવેશ અને સમયની પુષ્ટિ કરો."
         }
       },
       {
@@ -3973,10 +3973,10 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "en": "Sunrise to sunset. No fee listed.",
-        "gu": "સૂર્યોદય થી સૂર્યાસ્ત. ફી લખી નથી."
+        "en": "The reviewed official pages do not publish temple visiting hours or an entry fee. Confirm access with the temple locally; coastal access can be affected by weather.",
+        "gu": "ચકાસેલા સત્તાવાર પેજમાં મંદિરનો મુલાકાત સમય કે પ્રવેશ ફી જાહેર નથી. મંદિર પાસે સ્થાનિક રીતે પ્રવેશની પુષ્ટિ કરો; હવામાનથી દરિયાકાંઠાનો પ્રવેશ અસરગ્રસ્ત થઈ શકે છે."
       }
     },
     "nearby": [
@@ -3999,8 +3999,8 @@ export const rich = {
           "gu": "સમય શું છે?"
         },
         "a": {
-          "en": "Sunrise to sunset.",
-          "gu": "સૂર્યોદય થી સૂર્યાસ્ત."
+          "en": "The official page does not publish fixed visiting hours. Confirm locally before travelling.",
+          "gu": "સત્તાવાર પેજમાં નિશ્ચિત મુલાકાત સમય આપેલો નથી. મુસાફરી પહેલાં સ્થાનિક રીતે પૂછો."
         }
       },
       {
@@ -6323,8 +6323,8 @@ export const rich = {
           "en": "Are there entry fees for Wilson Hills?"
         },
         "a": {
-          "en": "No for the hill or viewpoints; parking or museum fees may apply.",
-          "gu": "ડુંગર કે વ્યૂ પોઇન્ટની નહીં; પાર્કિંગ કે મ્યુઝિયમ ફી લાગી શકે."
+          "en": "The official tourism page does not publish a separate hill entry fee or fixed hours. Confirm parking and viewpoint access locally.",
+          "gu": "સત્તાવાર ટૂરિઝમ પેજમાં ટેકરીની અલગ પ્રવેશ ફી કે નિશ્ચિત સમય જાહેર નથી. પાર્કિંગ અને વ્યૂપોઇન્ટ પ્રવેશ સ્થાનિક રીતે તપાસો."
         }
       },
       {
@@ -6358,19 +6358,17 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Hill station: free; 6 AM–6:30 PM.",
-          "Viewpoints: free.",
-          "Lady Wilson Museum, Dharampur: confirm fee.",
-          "Parking: not published; confirm."
+          "The official Gujarat Tourism page does not publish a fixed entry fee or opening hours for Wilson Hills.",
+          "Confirm viewpoint access, parking charges and any seasonal restrictions locally.",
+          "Lady Wilson Museum in Dharampur has separate access and fee arrangements; confirm before visiting."
         ],
         "gu": [
-          "હિલ સ્ટેશન: મફત; 6 થી 6:30.",
-          "વ્યૂ પોઇન્ટ: મફત.",
-          "લેડી વિલ્સન મ્યુઝિયમ, ધરમપુર: ફી પૂછો.",
-          "પાર્કિંગ: જાહેર નથી; પૂછો."
+          "ગુજરાત ટૂરિઝમના સત્તાવાર પેજમાં વિલ્સન હિલ્સ માટે નિશ્ચિત પ્રવેશ ફી કે ખુલવાનો સમય જાહેર નથી.",
+          "વ્યૂપોઇન્ટનો પ્રવેશ, પાર્કિંગ ચાર્જ અને મોસમી પ્રતિબંધો સ્થાનિક રીતે તપાસો.",
+          "ધરમપુરના લેડી વિલ્સન મ્યુઝિયમના પ્રવેશ અને ફીની વ્યવસ્થા અલગ છે; જતાં પહેલાં પૂછો."
         ]
       }
     },
@@ -6708,8 +6706,8 @@ export const rich = {
           "en": "Are there entry fees for Tithal Beach?"
         },
         "a": {
-          "en": "No, beach and promenade are free.",
-          "gu": "ના, બીચ અને પ્રોમેનેડ મફત છે."
+          "en": "The official page does not list a separate beach entry fee. Confirm any parking or activity charges locally.",
+          "gu": "સત્તાવાર પેજમાં બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. પાર્કિંગ કે પ્રવૃત્તિના ચાર્જ સ્થાનિક રીતે પૂછો."
         }
       },
       {
@@ -6719,8 +6717,8 @@ export const rich = {
           "en": "What are the visiting hours for the beach?"
         },
         "a": {
-          "en": "6 AM to 9 PM daily.",
-          "gu": "રોજ 6 થી 9."
+          "en": "Fixed public visiting hours are not published on the reviewed official page. Check local access before visiting.",
+          "gu": "ચકાસેલા સત્તાવાર પેજમાં જાહેર મુલાકાતનો નિશ્ચિત સમય આપેલો નથી. મુલાકાત પહેલાં સ્થાનિક પ્રવેશ તપાસો."
         }
       },
       {
@@ -6765,23 +6763,21 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Beach: free; 6 AM–9 PM daily.",
-          "Temples: free; darshan ~6 AM–8 PM.",
-          "Rides: rates vary by operator; confirm.",
-          "Parking: not published; confirm."
+          "The reviewed official beach page does not confirm fixed public visiting hours or a separate beach entry fee.",
+          "Temple darshan hours, rides and parking charges are separate; confirm them locally.",
+          "Follow beach safety signs and lifeguard instructions; swimming is prohibited."
         ],
         "gu": [
-          "બીચ: મફત; રોજ 6 થી 9.",
-          "મંદિર: મફત; દર્શન ~6 થી 8.",
-          "રાઇડ: ભાવ જુદા જુદા; પૂછો.",
-          "પાર્કિંગ: જાહેર નથી; પૂછો."
+          "ચકાસેલા સત્તાવાર બીચ પેજમાં જાહેર મુલાકાતનો નિશ્ચિત સમય કે અલગ બીચ પ્રવેશ ફીની પુષ્ટિ નથી.",
+          "મંદિર દર્શન સમય, રાઇડ અને પાર્કિંગ ચાર્જ અલગ છે; સ્થાનિક રીતે પૂછો.",
+          "બીચ સલામતી બોર્ડ અને લાઇફગાર્ડની સૂચનાઓ પાળો; તરવાની મનાઈ છે."
         ]
       }
     },
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Tithal Beach",
