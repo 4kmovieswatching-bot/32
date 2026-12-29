@@ -422,7 +422,7 @@ const RAW_OPTIONAL_ATTRACTIONS = [
     notes: "Official Gir Forest Department booking portal: one e-permit covers up to 6 persons plus one child aged 3–12, for the selected slot and route. Original photo ID is compulsory for every visitor. Guide and gypsy charges are separate; check date availability and festival closures on the portal.",
     notesGu: "ગીર વન વિભાગના સત્તાવાર બુકિંગ પોર્ટલ મુજબ એક ઈ-પરમિટમાં પસંદ કરેલા સ્લોટ અને રૂટ માટે 6 વ્યક્તિ અને 3–12 વર્ષનું એક વધારાનું બાળક સામેલ થઈ શકે છે. દરેક મુલાકાતી માટે મૂળ ફોટો ID ફરજિયાત છે. ગાઇડ અને જીપનો ચાર્જ અલગ છે; તારીખની ઉપલબ્ધતા અને તહેવારની બંધી પોર્ટલ પર તપાસો.",
     sourceUrl: "https://girlion.gujarat.gov.in/GirnarNatureSafariBooking.aspx",
-     sourceUrlTerms: "https://girlion.gujarat.gov.in/TermsConditions.aspx",
+    sourceUrlTerms: "https://girlion.gujarat.gov.in/TermsConditions.aspx",
     mapQuery: "Girnar Nature Safari, Junagadh, Gujarat",
     image: "",
   },
