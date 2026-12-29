@@ -133,7 +133,17 @@ export default function CityExplorer({ city }) {
     }
   };
   const sharePlan = () => {
-    const msg = `*${t('heroTitle')} – ${t('brand')}*\n${t('day1Title')}\n${t('day2Title')}\n${t('day3Title')}\n${t('resTotal')} (${budget.days}): ${inr(result.total)}`;
+    const nm = (s) => (gu ? s.nameGu : s.name);
+    const day = (n, label) => `${label}\\n` + (DAY_STOPS[n] || []).map((s) => `• ${nm(s)}`).join('\\n');
+    const msg = [
+      `*${CITY_META.brandHeader}*`,
+      `${gu ? 'શરૂઆતનું સ્થળ' : 'Starting point'}: ${start || '—'}`,
+      day(1, t('day1Title')),
+      day(2, t('day2Title')),
+      day(3, t('day3Title')),
+      ...(DAY_STOPS[4] ? [day(4, t('day4Title'))] : []),
+      `${t('resTotal')}: ${inr(result.total)} (${inr(result.perPerson)} ${t('perPerson')}) · ${result.people}, ${budget.days} ${t('day')}`,
+    ].join('\\n\\n');
     window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
     notify('toastShare');
   };
