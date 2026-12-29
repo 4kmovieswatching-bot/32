@@ -9112,7 +9112,7 @@ export const rich = {
   },
   "diu": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Diu Administration – Tourist Places",
@@ -9122,6 +9122,21 @@ export const rich = {
       {
         "label": "Incredible India – Diu",
         "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/diu",
+        "official": true
+      },
+      {
+        "label": "Diu District – Location and mainland bridge connection",
+        "url": "https://diu.gov.in/location/",
+        "official": true
+      },
+      {
+        "label": "Diu District – How to Reach",
+        "url": "https://diu.gov.in/how-to-reach/",
+        "official": true
+      },
+      {
+        "label": "Incredible India – Culinary Delights of Diu",
+        "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/diu/culinary-delights-of-diu",
         "official": true
       }
     ],
@@ -9229,22 +9244,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Reached by bridges and ferries. Gir ~45 km, Somnath ~85 km.",
-          "gu": "પુલ અને ફેરીથી પહોંચાય. ગીર ~45 કિમી, સોમનાથ ~85 કિમી."
+          "en": "Diu is connected to mainland Gujarat by two bridges. GSRTC and private buses serve Diu from several Gujarat cities; check current schedules before travel.",
+          "gu": "દીવ બે પુલ દ્વારા ગુજરાતના મુખ્ય ભૂમિ ભાગ સાથે જોડાયેલું છે. ગુજરાતનાં અનેક શહેરોથી GSRTC અને ખાનગી બસો મળે છે; જતાં પહેલાં હાલનું સમયપત્રક તપાસો."
         }
       },
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Delvada station (DVA).",
-          "gu": "દેલવાડા સ્ટેશન (DVA)."
+          "en": "Delwada is the nearest station, about 8–9 km away; Veraval is the major rail junction, about 90 km away. Confirm current train services.",
+          "gu": "દેલવાડા આશરે 8–9 કિમી દૂરનું નજીકનું સ્ટેશન છે; વેરાવળ આશરે 90 કિમી દૂરનું મુખ્ય રેલવે જંક્શન છે. હાલની ટ્રેન સેવા તપાસો."
         }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Diu Airport (DIU).",
-          "gu": "દીવ એરપોર્ટ (DIU)."
+          "en": "Diu Airport (DIU) is at Nagoa. Flight availability and routes can change; verify before booking.",
+          "gu": "દીવ એરપોર્ટ (DIU) નાગોઆ ખાતે છે. ફ્લાઇટ અને રૂટ બદલાઈ શકે છે; બુકિંગ પહેલાં ચકાસો."
         }
       }
     },
@@ -9320,7 +9335,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Diu’s food blends Gujarati and Portuguese influences. Seafood such as prawn curry and fried bangda is popular; vegetarian choices include Gujarati kadhi and local vegetable dishes. Menus and availability vary by restaurant.",
+        "gu": "દીવના ભોજનમાં ગુજરાતી અને પોર્ટુગીઝ સ્વાદનું મિશ્રણ જોવા મળે છે. પ્રૉન કરી અને તળેલી બાંગડા જેવી સીફૂડ વાનગીઓ લોકપ્રિય છે; શાકાહારી વિકલ્પોમાં ગુજરાતી કઢી અને સ્થાનિક શાકભાજીની વાનગીઓ મળે છે. મેનૂ અને ઉપલબ્ધતા રેસ્ટોરન્ટ પ્રમાણે બદલાય છે."
+      }
     },
     "lastNote": {
       "gu": "દીવ પ્રશાસન અને ઇન્ક્રેડિબલ ઇન્ડિયાના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, સમય અને રોડ અંતર ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો. દીવ ગુજરાતનો જિલ્લો નથી, કેન્દ્રશાસિત પ્રદેશ છે.",
@@ -9360,8 +9379,8 @@ export const rich = {
           "en": "Is Diu in Gujarat?"
         },
         "a": {
-          "en": "It is off Gujarat’s coast but belongs to a union territory, not Gujarat.",
-          "gu": "ગુજરાત કિનારે છે, પણ કેન્દ્રશાસિત પ્રદેશનો ભાગ છે, ગુજરાતનો નહીં."
+          "en": "No. Diu is part of the Union Territory of Dadra and Nagar Haveli and Daman and Diu, although it is connected to mainland Gujarat by bridges.",
+          "gu": "ના. દીવ દાદરા અને નગર હવેલી તથા દમણ અને દીવ કેન્દ્રશાસિત પ્રદેશનો ભાગ છે, જોકે પુલ દ્વારા ગુજરાતના મુખ્ય ભૂમિ ભાગ સાથે જોડાયેલું છે."
         }
       },
       {
@@ -9834,7 +9853,7 @@ export const rich = {
   },
   "rani-ki-vav": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Rani Ki Vav",
@@ -9849,6 +9868,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Rani Ki Vav brochure (visiting hours)",
         "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/rani_ki_vav_stepwell_15.pdf",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Rani Ki Vav (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/61",
         "official": true
       }
     ],
@@ -10031,12 +10055,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "1 થી 2 કલાક (અંદાજ); સાંજનો શો જોવા હોય તો વધુ.",
-        "en": "1 to 2 hours (estimate); longer if you stay for the evening show."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the stepwell; allow extra time if you also attend the evening projection show.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ વાવ જોવા આશરે 2 કલાક રાખો; સાંજનો પ્રોજેક્શન શો જોવો હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The monument information does not confirm a food outlet inside the site. Plan meals in Patan town and check local opening hours; no specific restaurant or menu is verified here.",
+        "gu": "સ્મારકની માહિતીમાં સ્થળની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પાટણ શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો; અહીં કોઈ ચોક્કસ રેસ્ટોરન્ટ કે મેનૂ ચકાસેલું નથી."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; દિવસનો સમય, વાવની પ્રવેશ ફી અને શ્રેષ્ઠ સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -10170,7 +10198,7 @@ export const rich = {
   },
   "modhera-sun-temple": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Modhera Sun Temple",
@@ -10180,6 +10208,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Modhera Dance Festival",
         "url": "https://gujarattourism.com/fair-and-festival/modhera-dance-festival.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Modhera Sun Temple (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/58",
         "official": true
       }
     ],
@@ -10362,12 +10395,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "1 થી 2 કલાક (અંદાજ).",
-        "en": "1 to 2 hours (estimate)."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the temple complex; add time if you plan to attend the projection-mapping show.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર પરિસર માટે આશરે 2 કલાક રાખો; પ્રોજેક્શન-મેપિંગ શો જોવો હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official temple page does not confirm a food service inside the monument. Check meal options in Modhera or Mehsana before travelling; carry drinking water.",
+        "gu": "સત્તાવાર મંદિર પેજમાં સ્મારકની અંદર ભોજન સેવાની પુષ્ટિ નથી. જતાં પહેલાં મોઢેરા અથવા મહેસાણામાં ભોજનના વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, 3D શો સમય અને શ્રેષ્ઠ સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો. મહેસાણાથી અંતર 26 કિમી ગણ્યું છે (પેજ પર એક જગ્યાએ 25 કિમી પણ લખ્યું છે).",
@@ -10513,7 +10550,7 @@ export const rich = {
   },
   "champaner-pavagadh": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Champaner & Pavagadh Archaeological Park",
@@ -10528,6 +10565,11 @@ export const rich = {
       {
         "label": "Incredible India – Champaner-Pavagadh",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/champaner/champaner-pavagarh-archaeological-park",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Champaner & Pavagadh Archaeological Park (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/170",
         "official": true
       }
     ],
@@ -10721,12 +10763,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "અડધો દિવસ થી 1 દિવસ (અંદાજ).",
-        "en": "Half day to 1 day (estimate)."
+        "en": "Gujarat Tourism’s trip planner gives about 2 hours as a general site estimate. Exploring both Champaner monuments and the Pavagadh hill/temple can take longer, especially with the climb or ropeway queues.",
+        "gu": "ગુજરાત ટૂરિઝમનો ટ્રિપ-પ્લાનર સ્થળ માટે સામાન્ય અંદાજે 2 કલાક આપે છે. ચાંપાનેરનાં સ્મારકો અને પાવાગઢ ટેકરી/મંદિર બંને જોવા, ખાસ કરીને ચઢાણ કે રોપવેની કતાર સાથે, વધુ સમય લાગી શકે."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Food options inside the archaeological park are not confirmed in the reviewed official information. Check facilities around Champaner and Pavagadh/Machi before starting the visit; carry water.",
+        "gu": "ચકાસેલી સત્તાવાર માહિતીમાં પુરાતત્ત્વીય પાર્કની અંદર ભોજનના વિકલ્પોની પુષ્ટિ નથી. મુલાકાત શરૂ કરતાં પહેલાં ચાંપાનેર અને પાવાગઢ/માચી વિસ્તારની સગવડો તપાસો; પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ અને યુનેસ્કો યાદી મુજબ તપાસેલું; પ્રવેશ ફી, ચોક્કસ સમય, શ્રેષ્ઠ સમય અને અંતર ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -11186,7 +11232,7 @@ export const rich = {
   },
   "dholavira": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Dholavira",
@@ -11302,10 +11348,10 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Samakhiali ~137, Bhachau ~152, Gandhidham ~187, Anjar ~191 km.",
-          "gu": "સામખિયાળી ~137, ભચાઉ ~152, ગાંધીધામ ~187, અંજાર ~191 કિમી."
+          "en": "Gujarat Tourism’s destination page lists Samakhiali as the nearest railhead (~137 km), while its visitor brochure names Bhuj as the nearest railhead. Because the official sources differ, verify the best operational station and train connection before booking.",
+          "gu": "ગુજરાત ટૂરિઝમના સ્થળ પેજમાં સામખિયાળીને નજીકનું રેલવે મથક (~137 કિમી) કહે છે, જ્યારે મુલાકાતી બ્રોશરમાં ભુજને નજીકનું મથક દર્શાવ્યું છે. સત્તાવાર સ્ત્રોતોમાં તફાવત હોવાથી બુકિંગ પહેલાં ચાલુ ટ્રેન સેવા અને અનુકૂળ સ્ટેશનની પુષ્ટિ કરો."
         }
       },
       "air": {
@@ -11392,7 +11438,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official brochure mentions accommodation at Dholavira but does not confirm a public restaurant or regular meal service. Arrange meals with your stay provider in advance and carry drinking water and essentials for the remote journey.",
+        "gu": "સત્તાવાર બ્રોશરમાં ધોળાવીરા ખાતે રોકાણની વ્યવસ્થા દર્શાવાય છે, પરંતુ જાહેર રેસ્ટોરન્ટ કે નિયમિત ભોજન સેવાની પુષ્ટિ નથી. રહેવાની જગ્યા સાથે ભોજનની અગાઉથી વ્યવસ્થા કરો અને લાંબી/દૂરની મુસાફરી માટે પાણી તથા જરૂરી સામાન રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ અને બ્રોશર મુજબ તપાસેલું; ટિકિટની રકમ ત્યાં પ્રકાશિત નથી, અને બસ સમય બદલાઈ શકે છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -11540,7 +11590,7 @@ export const rich = {
   },
   "junagadh-girnar": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Junagadh",
@@ -11695,18 +11745,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Girnar and Uparkot: dawn to dusk.",
-          "Temples: many locked about 11 AM–3 PM; Neminath open all day.",
-          "Ropeway fare: check udankhatola.com (operator site, not government).",
-          "Safari: eco-guide ₹400, gypsy ₹2,000; permit fee: confirm.",
-          "Safari time: winter 6:45–9:45, 3–6; summer 6–9, 4–7. Closed 16 Jun–15 Oct, Parikrama and Shivratri."
+          "Girnar climb: begin at dawn and allow a full day for the upper temples; many Jain temples close around 11 AM–3 PM, while Neminath Temple remains open all day (Gujarat Tourism).",
+          "Uparkot Fort: check current entry fee and opening hours at the ticket counter before visiting.",
+          "Girnar Ropeway: fare and operating status are set by the operator; verify on the official operator booking site.",
+          "Gir National Park safari fees and timings do not apply to Girnar Hill; check them separately if visiting the national park."
         ],
         "gu": [
-          "ગિરનાર અને ઉપરકોટ: સવારથી સાંજ.",
-          "મંદિરો: ઘણાં આશરે 11 થી 3 બંધ; નેમિનાથ આખો દિવસ ખુલ્લું.",
-          "રોપવે ભાડું: udankhatola.com જુઓ (ઓપરેટર સાઇટ, સરકારી નહીં).",
-          "સફારી: ગાઇડ ₹400, જીપ્સી ₹2,000; પરમિટ ફી પૂછો.",
-          "સફારી સમય: શિયાળો 6:45–9:45, 3–6; ઉનાળો 6–9, 4–7. 16 જૂન–15 ઑક્ટો, પરિક્રમા અને શિવરાત્રિએ બંધ."
+          "ગિરનાર ચઢાણ: વહેલી સવારે શરૂ કરો અને ઉપરનાં મંદિરો માટે આખો દિવસ રાખો; ગુજરાત ટૂરિઝમ મુજબ ઘણાં જૈન મંદિરો આશરે સવારે 11 થી બપોરે 3 બંધ રહે છે, જ્યારે નેમિનાથ મંદિર આખો દિવસ ખુલ્લું રહે છે.",
+          "ઉપરકોટ કિલ્લો: જતાં પહેલાં ટિકિટ કાઉન્ટર પર હાલની પ્રવેશ ફી અને ખુલવાનો સમય તપાસો.",
+          "ગિરનાર રોપવે: ભાડું અને સંચાલન સમય ઓપરેટર નક્કી કરે છે; સત્તાવાર ઓપરેટર બુકિંગ સાઇટ પર ચકાસો.",
+          "ગીર નેશનલ પાર્કની સફારી ફી અને સમય ગિરનાર ટેકરી માટે લાગુ પડતા નથી; નેશનલ પાર્ક જવાનું હોય તો અલગથી તપાસો."
         ]
       }
     },
@@ -11767,7 +11815,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Junagadh city has Gujarati and Kathiawadi meal options; common regional choices include bajra rotla, sev-tameta shaak, kadhi and Gujarati thali. Food availability near the Girnar steps and individual menus are not verified; plan meals in the city and carry water for the climb.",
+        "gu": "જૂનાગઢ શહેરમાં ગુજરાતી અને કાઠિયાવાડી ભોજનના વિકલ્પો મળે છે; બાજરીનો રોટલો, સેવ-ટમેટાનું શાક, કઢી અને ગુજરાતી થાળી જેવા પ્રાદેશિક વિકલ્પો પૂછો. ગિરનારનાં પગથિયાં પાસે ભોજનની ઉપલબ્ધતા અને ચોક્કસ મેનૂ ચકાસેલા નથી; શહેરમાં ભોજનનું આયોજન કરો અને ચઢાણ માટે પાણી રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ અને વન વિભાગના ગિરનાર નેચર સફારી પેજ મુજબ તપાસેલું; રોપ-વે દર ઓપરેટર સાઇટ પરથી છે, પ્રવેશ ફી અને કિમી અંતર પ્રકાશિત નથી, અને ઘણાં સ્થળોનાં ફક્ત નામ આપ્યાં છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
