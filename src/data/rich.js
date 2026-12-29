@@ -4104,6 +4104,11 @@ export const rich = {
         "label": "Gujarat Tourism – Narayan Sarovar regional pilgrimage guide",
         "url": "https://gujarattourism.com/content/dam/gujrattourism/images/ebroucher/50GoldenDestinationofGujarat.pdf",
         "official": true
+      },
+      {
+        "label": "Kachchh District – Heritage: Narayan Sarovar, Koteshwar and Lakhpat",
+        "url": "https://kachchh.nic.in/heritage/",
+        "official": true
       }
     ],
     "overview": {
@@ -4161,10 +4166,18 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The Kachchh District page names Naliya as the nearest railway station; confirm whether passenger services are currently operating before planning rail travel.",
+          "gu": "કચ્છ જિલ્લા પેજ નલિયાને નજીકનું રેલવે સ્ટેશન દર્શાવે છે; ટ્રેનથી જવાનું નક્કી કરતાં પહેલાં હાલની પેસેન્જર સેવા ચાલુ છે કે નહીં તે ખાતરી કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The Kachchh District page names Naliya as the nearest airport; confirm current commercial flight availability before booking.",
+          "gu": "કચ્છ જિલ્લા પેજ નલિયાને નજીકનું એરપોર્ટ દર્શાવે છે; બુકિંગ પહેલાં હાલની વ્યાપારી ફ્લાઇટ ઉપલબ્ધતા ચકાસો."
+        }
       }
     },
     "duration": {
@@ -4203,7 +4216,44 @@ export const rich = {
         "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં પ્રવેશ ફી અને દર્શન સમયની પુષ્ટિ નથી; જતાં પહેલાં મંદિરને પૂછો."
       }
     },
-    "nearby": [],
+    "nearby": [
+      {
+        "n": {
+          "en": "Narayan Sarovar",
+          "gu": "નારાયણ સરોવર"
+        },
+        "d": {
+          "en": "A major regional pilgrimage site and sacred lake in western Kutch; check the road route before combining visits.",
+          "gu": "પશ્ચિમ કચ્છનું મહત્વનું યાત્રાધામ અને પવિત્ર સરોવર; બંને સ્થળ સાથે જોતા પહેલાં રસ્તો તપાસો."
+        },
+        "status": "checked",
+        "slug": "narayan-sarovar"
+      },
+      {
+        "n": {
+          "en": "Koteshwar Mahadev Temple",
+          "gu": "કોટેશ્વર મહાદેવ મંદિર"
+        },
+        "d": {
+          "en": "Coastal Shiva temple near Narayan Sarovar, listed in the Kachchh District heritage guide.",
+          "gu": "નારાયણ સરોવર નજીકનું દરિયાકાંઠાનું શિવમંદિર; કચ્છ જિલ્લા હેરિટેજ માર્ગદર્શિકામાં દર્શાવેલ."
+        },
+        "status": "checked",
+        "slug": "koteshwar-temple"
+      },
+      {
+        "n": {
+          "en": "Lakhpat Fort",
+          "gu": "લખપત કિલ્લો"
+        },
+        "d": {
+          "en": "Historic walled town and fort in western Kutch, listed in the district heritage guide.",
+          "gu": "પશ્ચિમ કચ્છનું ઐતિહાસિક કિલ્લેબંધ નગર; જિલ્લા હેરિટેજ માર્ગદર્શિકામાં દર્શાવેલ."
+        },
+        "status": "checked",
+        "slug": "lakhpat-fort"
+      }
+    ],
     "faq": [
       {
         "q": {
@@ -4303,11 +4353,6 @@ export const rich = {
         "label": "Gujarat Tourism – Zarwani Waterfall",
         "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
         "official": true
-      },
-      {
-        "label": "Gujarat Tourism – Zarwani Waterfall",
-        "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
-        "official": true
       }
     ],
     "overview": {
@@ -4395,24 +4440,26 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
-        "en": "Food availability at the site is not confirmed. Carry drinking water and snacks; check campsite arrangements in advance.",
-        "gu": "સ્થળે ભોજનની સગવડની પુષ્ટિ નથી. પીવાનું પાણી અને નાસ્તો સાથે રાખો; કેમ્પસાઇટની વ્યવસ્થા અગાઉથી પૂછો."
+        "en": "Gujarat Tourism lists vegetarian and non-vegetarian food through the Eco Tourism Committee (ETC), along with a separate kitchen and dining area. Confirm current service, meal timings and rates before arrival.",
+        "gu": "ગુજરાત ટૂરિઝમ મુજબ ઇકો ટૂરિઝમ કમિટી (ETC) મારફતે શાકાહારી અને માંસાહારી ભોજન મળે છે તથા અલગ રસોડું અને ભોજન વિસ્તાર છે. જતાં પહેલાં હાલની સેવા, ભોજનનો સમય અને દરની પુષ્ટિ કરો."
       }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "No smoking, flash, music systems, pets, litter or weapons.",
-          "Keep away from animals.",
-          "Cottages, tents and food are listed; confirm availability and rates."
+          "Visit the orientation centre before exploring the campsite.",
+          "No smoking, flash photography, music systems or pets; do not litter or carry weapons.",
+          "Do not feed, approach or disturb wildlife, and do not remove plants or insects.",
+          "Use solar electricity responsibly and dispose of waste only in designated bins."
         ],
         "gu": [
-          "ધૂમ્રપાન, ફ્લેશ, મ્યુઝિક, પાળતુ પ્રાણી, કચરો કે હથિયાર નહીં.",
-          "પ્રાણીઓથી દૂર રહો.",
-          "કોટેજ, ટેન્ટ અને ભોજન લખેલાં છે; ઉપલબ્ધતા અને દર પૂછો."
+          "કેમ્પસાઇટ ફરતાં પહેલાં ઓરિએન્ટેશન સેન્ટરની મુલાકાત લો.",
+          "ધૂમ્રપાન, ફ્લેશ ફોટોગ્રાફી, મ્યુઝિક સિસ્ટમ અને પાળતુ પ્રાણી મનાઈ છે; કચરો ન કરો અને હથિયાર ન લાવો.",
+          "વન્યજીવોને ખવડાવશો નહીં, નજીક જશો નહીં કે ખલેલ પહોંચાડશો નહીં; છોડ કે જીવજંતુ લઈ ન જશો.",
+          "સૌર ઊર્જાનો સમજદારીથી ઉપયોગ કરો અને કચરો ફક્ત નક્કી કરેલા ડબ્બામાં નાખો."
         ]
       }
     },
@@ -4636,14 +4683,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Check permits, access restrictions and current forest rules before travelling.",
-          "Do not feed, approach or disturb wildlife; stay with authorised routes or guides.",
-          "Carry drinking water, suitable footwear and rain protection in monsoon."
+          "Visiting hours are dawn to dusk; November to February is the cooler recommended period.",
+          "Check forest permits, access restrictions and current rules before travelling.",
+          "Do not feed, approach or disturb wildlife; remain on authorised routes.",
+          "Carry drinking water and suitable footwear; avoid entering restricted forest areas."
         ],
         "gu": [
-          "પ્રવાસ પહેલાં પરમિટ, પ્રવેશ પ્રતિબંધ અને વન વિભાગના હાલના નિયમો તપાસો.",
-          "વન્યજીવોને ખવડાવશો નહીં કે નજીક જશો નહીં; અધિકૃત માર્ગ અથવા ગાઇડ સાથે રહો.",
-          "પીવાનું પાણી, યોગ્ય પગરખાં અને ચોમાસામાં વરસાદથી બચવાનું સાધન રાખો."
+          "મુલાકાતનો સમય સવારથી સાંજ સુધી છે; નવેમ્બરથી ફેબ્રુઆરી ઠંડા હવામાનને કારણે અનુકૂળ ગણાય છે.",
+          "પ્રવાસ પહેલાં વન પરમિટ, પ્રવેશ મર્યાદા અને હાલના નિયમો તપાસો.",
+          "વન્યજીવોને ખવડાવશો નહીં, નજીક જશો નહીં કે ખલેલ પહોંચાડશો નહીં; અધિકૃત માર્ગ પર રહો.",
+          "પીવાનું પાણી અને યોગ્ય પગરખાં રાખો; પ્રતિબંધિત જંગલ વિસ્તારમાં પ્રવેશશો નહીં."
         ]
       }
     },
@@ -5229,20 +5278,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Waterfall: view from the riverside platforms.",
-          "Bamboo crafts: tribal stalls.",
-          "Photography: Ambika River and forest.",
-          "Waghai Botanical Garden: plants and trails.",
-          "Dangi snacks: roasted corn and tea.",
-          "Picnic: shaded riverside woods."
+          "View the seasonal waterfall from the designated viewpoint; do not enter the water.",
+          "Enjoy the Ambika River and forest scenery from safe public areas.",
+          "Use a hired jeep if required for the final approach; confirm local availability."
         ],
         "gu": [
-          "ધોધ: નદી કિનારેથી જુઓ.",
-          "વાંસકામ: આદિવાસી સ્ટોલ.",
-          "ફોટોગ્રાફી: અંબિકા નદી અને જંગલ.",
-          "વઘઈ બોટનિકલ ગાર્ડન: વનસ્પતિ અને પગદંડી.",
-          "ડાંગી નાસ્તો: શેકેલી મકાઈ અને ચા.",
-          "પિકનિક: નદી કિનારે છાંયો."
+          "નક્કી કરેલા વ્યૂપોઇન્ટ પરથી મોસમી ધોધ જુઓ; પાણીમાં ન ઉતરો.",
+          "સુરક્ષિત જાહેર વિસ્તારમાંથી અંબિકા નદી અને જંગલનાં દૃશ્યો માણો.",
+          "છેલ્લા માર્ગ માટે જરૂર પડે તો ભાડાની જીપ લો; સ્થાનિક ઉપલબ્ધતા પૂછો."
         ]
       }
     },
@@ -5265,22 +5308,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "About 3 km or 6 km from Waghai (the official page gives both); check Google Maps. From Saputara: Waghai 51, Surat 164 km.",
-          "gu": "વઘઈથી આશરે 3 કે 6 કિમી (સત્તાવાર પેજ બંને આપે છે); Google Maps જુઓ. સાપુતારાથી: વઘઈ 51, સુરત 164 કિમી."
+          "en": "Gujarat Tourism gives two figures for Waghai: about 3 km in the location description and 6 km in the road section. It also lists Surat 164 km, Ahmedabad 409 km, Mumbai 250 km and Vadodara 309 km. Check the live route.",
+          "gu": "ગુજરાત ટૂરિઝમ વઘઈનું અંતર બે રીતે આપે છે: સ્થળના વર્ણનમાં આશરે 3 કિમી અને રોડ વિભાગમાં 6 કિમી. સુરત 164, અમદાવાદ 409, મુંબઈ 250 અને વડોદરા 309 કિમી દર્શાવ્યાં છે. લાઇવ રૂટ તપાસો."
         }
       },
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Nearest station: Waghai on the Bilimora–Waghai narrow-gauge line. Bilimora is the more convenient railhead for many longer-distance travellers; buses connect onward.",
-          "gu": "નજીકનું સ્ટેશન: બીલીમોરા–વઘઈ નેરો ગેજ લાઇન પર વઘઈ. લાંબી મુસાફરી માટે બીલીમોરા વધુ અનુકૂળ રેલવે મથક; ત્યાંથી બસ મળે છે."
+          "en": "Waghai is the nearest station on the Bilimora–Waghai narrow-gauge section. Gujarat Tourism says Bilimora is the more convenient railhead for many long-distance travellers, with bus service onward.",
+          "gu": "બીલીમોરા–વઘઈ નેરો ગેજ લાઇન પર વઘઈ નજીકનું સ્ટેશન છે. લાંબી મુસાફરી માટે ગુજરાત ટૂરિઝમ બીલીમોરાને વધુ અનુકૂળ રેલવે મથક કહે છે; ત્યાંથી બસ સેવા મળે છે."
         }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Nearest airport: not confirmed officially.",
-          "gu": "નજીકનું એરપોર્ટ: સત્તાવાર પુષ્ટિ નથી."
+          "en": "Gujarat Tourism lists Vadodara Airport as the nearest airport, about 309 km away.",
+          "gu": "ગુજરાત ટૂરિઝમ વડોદરા એરપોર્ટને આશરે 309 કિમી દૂરનું નજીકનું એરપોર્ટ દર્શાવે છે."
         }
       }
     },
@@ -5501,14 +5544,12 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "No separate entry fee or fixed visiting hours are listed on the official page. Confirm local access, seasonal restrictions and any parking charge before travel.",
-          "Parking: not published; confirm.",
-          "Waghai Botanical Garden: free, 8 AM–6 PM; confirm at the gate."
+          "Gujarat Tourism does not list a separate entry fee or fixed visiting hours for Gira Waterfalls.",
+          "The falls are seasonal and are most scenic after the rains; confirm local access and any parking or vehicle charges before travel."
         ],
         "gu": [
-          "સત્તાવાર પેજ પર અલગ પ્રવેશ ફી કે નિશ્ચિત મુલાકાત સમય આપ્યો નથી. જતાં પહેલાં સ્થાનિક પ્રવેશ, ઋતુની મર્યાદા અને પાર્કિંગ ચાર્જ પૂછો.",
-          "પાર્કિંગ: જાહેર નથી; પૂછો.",
-          "વઘઈ બોટનિકલ ગાર્ડન: મફત, 8 થી 6; ગેટ પર પુષ્ટિ કરો."
+          "ગુજરાત ટૂરિઝમ ગીરા ધોધ માટે અલગ પ્રવેશ ફી કે નિશ્ચિત મુલાકાત સમય દર્શાવતું નથી.",
+          "ધોધ મોસમી છે અને વરસાદ પછી વધુ સુંદર દેખાય છે; જતાં પહેલાં સ્થાનિક પ્રવેશ તથા પાર્કિંગ કે વાહન ચાર્જની પુષ્ટિ કરો."
         ]
       }
     },
@@ -5517,11 +5558,6 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Gira Waterfalls",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html",
-        "official": true
-      },
-      {
-        "label": "Gujarat Tourism – Official portal",
-        "url": "https://gujarattourism.com/",
         "official": true
       },
       {
@@ -7609,7 +7645,7 @@ export const rich = {
   },
   "vansda-national-park": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Vansda National Park",
@@ -7810,7 +7846,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official park page does not confirm a food outlet or meal service inside the park. Carry drinking water and confirm food arrangements before entering.",
+        "gu": "સત્તાવાર પાર્ક પેજમાં પાર્કની અંદર ભોજનની દુકાન કે ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પ્રવેશ પહેલાં ભોજનની વ્યવસ્થા પૂછો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, સમય અને સફારી બુકિંગ સત્તાવાર રીતે પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -8005,7 +8045,7 @@ export const rich = {
   },
   "padam-dungri-eco-tourism": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Padam Dungri Eco Tourism",
@@ -8111,22 +8151,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Vyara ~30, Unai ~8 km. Bus to Vansda village from Surat, Bilimora, Valsad, then jeep ~₹50 per person; cabs too.",
-          "gu": "વ્યારા ~30, ઉનાઈ ~8 કિમી. સુરત, બીલીમોરા, વલસાડથી વાંસદા ગામ બસ, પછી જીપ ~₹50 પ્રતિ વ્યક્તિ; કેબ પણ."
+          "en": "Gujarat Tourism places the campsite about 30 km from Vyara and 8 km from Unai. Confirm the final approach and current public-transport options locally; the older Vansda-village jeep fare is not a verified Padam Dungri fare.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ કેમ્પસાઇટ વ્યારાથી આશરે 30 કિમી અને ઉનાઈથી 8 કિમી છે. છેલ્લો માર્ગ અને હાલના જાહેર પરિવહનના વિકલ્પો સ્થાનિક રીતે પૂછો; વાંસદા ગામની જૂની જીપનો દર પદમ ડુંગરી માટે ચકાસેલો નથી."
         }
       },
       "rail": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Waghai station; check if the Ahwa–Bilimora narrow-gauge line still runs.",
-          "gu": "વઘઈ સ્ટેશન; આહવા–બીલીમોરા નેરો ગેજ ચાલુ છે કે તપાસો."
+          "en": "A reliable current railway connection for Padam Dungri is not confirmed on the official destination page. Check the nearest operational station and train service before travel.",
+          "gu": "પદમ ડુંગરી માટે હાલનું વિશ્વસનીય રેલવે જોડાણ સત્તાવાર સ્થળ પેજ પર પુષ્ટિ થયેલું નથી. મુસાફરી પહેલાં નજીકનું ચાલુ સ્ટેશન અને ટ્રેન સેવા તપાસો."
         }
       },
       "air": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Surat Airport ~120 km.",
-          "gu": "સુરત એરપોર્ટ ~120 કિમી."
+          "en": "The official destination page does not clearly confirm the nearest operational airport for Padam Dungri. Verify the route and flight availability before booking.",
+          "gu": "પદમ ડુંગરી માટે નજીકનું ચાલુ એરપોર્ટ સત્તાવાર સ્થળ પેજ પર સ્પષ્ટ રીતે પુષ્ટિ થયેલું નથી. બુકિંગ પહેલાં રસ્તો અને ફ્લાઇટ ઉપલબ્ધતા તપાસો."
         }
       }
     },
@@ -8208,7 +8248,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official page lists a separate kitchen and dining area, but does not confirm whether meals are currently served to visitors. Confirm meal service, timings and rates before booking; do not assume food is included with a stay.",
+        "gu": "સત્તાવાર પેજમાં અલગ રસોડું અને ભોજન વિસ્તાર દર્શાવેલ છે, પરંતુ મુલાકાતીઓને હાલ ભોજન પીરસાય છે કે નહીં તેની પુષ્ટિ નથી. બુકિંગ પહેલાં ભોજન સેવા, સમય અને દર પૂછો; રોકાણ સાથે ભોજન સામેલ છે એવું ન માનો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; ફી, સમય અને શ્રેષ્ઠ સમય સત્તાવાર રીતે પ્રકાશિત નથી, અને પેજમાં તાપી તથા ડાંગના અંતર ભેગા આપેલા છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
