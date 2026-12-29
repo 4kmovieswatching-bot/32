@@ -16172,7 +16172,18 @@ export const rich = {
                 "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
               },
               "status": "checked"
-            }
+            },
+      {
+        "n": {
+          "gu": "અંબાજી મંદિર",
+          "en": "Ambaji Temple"
+        },
+        "d": {
+          "gu": "ગુજરાત ટૂરિઝમના સત્તાવાર પેજ પર બાલારામ–અંબાજી અભયારણ્યના નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+          "en": "Listed as a nearby attraction on the official Gujarat Tourism page for Balaram–Ambaji Wildlife Sanctuary."
+        },
+        "status": "checked"
+      }
     ],
     "faq": [
       {
