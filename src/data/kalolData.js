@@ -69,8 +69,8 @@ const RAW_DAY_STOPS = {
       openingHoursGu: 'દરરોજ સવારે 8:30–સાંજે 5:30 (ગુજરાત ટુરિઝમ બ્રોશર); પ્રવાસ પહેલાં ASI ગેટનો વર્તમાન સમય ખાતરી કરો.',
       notes: 'Gujarat Tourism brochure lists daily hours 8:30 AM–5:30 PM and Indian entry free / foreign entry ₹300. Current ASI ticketing may differ; verify the gate price and schedule.',
       notesGu: 'ગુજરાત ટુરિઝમ બ્રોશર દરરોજ સવારે 8:30–સાંજે 5:30 સમય અને ભારતીય પ્રવેશ મફત / વિદેશી પ્રવેશ ₹300 દર્શાવે છે. ASIના હાલના ટિકિટ દર અલગ હોઈ શકે; ગેટ પર ફી અને સમય ખાતરી કરો.',
-             sourceUrlGujaratTourism: 'https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/Explore_Ahmedabad_n_Gandhinagar_Brochure.pdf#page=12',
-mapQuery: 'Adalaj Stepwell, Adalaj, Gujarat',
+      sourceUrlGujaratTourism: 'https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/Explore_Ahmedabad_n_Gandhinagar_Brochure.pdf#page=12',
+      mapQuery: 'Adalaj Stepwell, Adalaj, Gujarat',
       image: '',
     },
     {
