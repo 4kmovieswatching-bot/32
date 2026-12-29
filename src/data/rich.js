@@ -14547,7 +14547,7 @@ export const rich = {
   },
   "chorwad-beach": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Chorwad Beach",
@@ -14664,17 +14664,15 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "9:30 AM–5 PM; closed Monday.",
-          "Fee, parking, facilities: not given.",
-          "Gujarat Tourism toll free: 1800 203 1111."
+          "Gujarat Tourism does not publish fixed visiting hours or an entry fee for Chorwad Beach.",
+          "Swimming is unsafe. Confirm local access, parking and any seasonal restrictions before travel."
         ],
         "gu": [
-          "9:30 થી 5; સોમવારે બંધ.",
-          "ફી, પાર્કિંગ, સગવડ: નથી આપ્યાં.",
-          "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
+          "ગુજરાત ટૂરિઝમ ચોરવાડ બીચનો નિશ્ચિત મુલાકાત સમય કે પ્રવેશ ફી જાહેર કરતું નથી.",
+          "તરવું જોખમી છે. જતાં પહેલાં સ્થાનિક પ્રવેશ, પાર્કિંગ અને ઋતુ પ્રમાણેના પ્રતિબંધો પૂછો."
         ]
       }
     },
@@ -14682,16 +14680,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Unsafe for swimming; do not enter the water.",
-          "Closed Mondays.",
-          "No stay at the beach; hotels are in Junagadh.",
-          "Confirm fee and rules on site."
+          "Do not swim; Gujarat Tourism explicitly describes the beach as unsafe for swimming.",
+          "There is no accommodation facility at the beach; plan an overnight stay in a nearby town.",
+          "Check local access and parking before travelling; do not rely on unverified opening-hour claims."
         ],
         "gu": [
-          "તરવું જોખમી; પાણીમાં ન જાઓ.",
-          "સોમવારે બંધ.",
-          "બીચ પર રહેવાનું નથી; હોટલ જૂનાગઢમાં.",
-          "ફી અને નિયમ સ્થળ પર પૂછો."
+          "તરશો નહીં; ગુજરાત ટૂરિઝમ બીચને તરવા માટે અસુરક્ષિત કહે છે.",
+          "બીચ પર રહેવાની સગવડ નથી; રાત્રિ રોકાણ નજીકના નગરમાં ગોઠવો.",
+          "પ્રવાસ પહેલાં સ્થાનિક પ્રવેશ અને પાર્કિંગ તપાસો; અચકાસેલા ખુલવાના સમય પર આધાર ન રાખો."
         ]
       }
     },
@@ -14733,7 +14729,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official beach page does not confirm food stalls or restaurants at the beach. Check food options in Chorwad village or Somnath before visiting and carry drinking water.",
+        "gu": "સત્તાવાર બીચ પેજમાં બીચ પર ખાણી-પીણીના સ્ટૉલ કે રેસ્ટોરન્ટની પુષ્ટિ નથી. મુલાકાત પહેલાં ચોરવાડ ગામ અથવા સોમનાથમાં ભોજનના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; ફી, શ્રેષ્ઠ સમય અને સુવિધાઓ ત્યાં પ્રકાશિત નથી, અને સોમનાથથી અંતર પેજ પર 34, 35 અને 37 કિમી એમ જુદું છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -14867,7 +14867,7 @@ export const rich = {
   },
   "parnera-hill": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Valsad District – Parnera Hills",
@@ -14982,8 +14982,8 @@ export const rich = {
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Valsad, Atul or Pardi stations.",
-          "gu": "વલસાડ, અતુલ કે પારડી સ્ટેશન."
+          "en": "Valsad, Atul and Pardi are the railway stations listed by the Valsad District Administration; Pardi is the closest town-side option. Check the train timetable for your travel date.",
+          "gu": "વલસાડ જિલ્લા વહીવટીતંત્ર વલસાડ, અતુલ અને પારડી રેલવે સ્ટેશન દર્શાવે છે; પારડી નજીકનો વિકલ્પ છે. તમારી મુસાફરીની તારીખનું ટ્રેન સમયપત્રક તપાસો."
         }
       },
       "air": {
@@ -15064,7 +15064,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed district page does not confirm regular food outlets on the hill. Food stalls may be present during the Navratri fair, but availability outside the fair is not confirmed; carry water and plan meals in Valsad or Pardi.",
+        "gu": "ચકાસેલા જિલ્લા પેજમાં ટેકરી પર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. નવરાત્રિના મેળામાં ખાણી-પીણીના સ્ટૉલ હોઈ શકે, પરંતુ મેળા સિવાય ઉપલબ્ધતા પુષ્ટિ થયેલી નથી; પાણી સાથે રાખો અને વલસાડ અથવા પારડીમાં ભોજનનું આયોજન કરો."
+      }
     },
     "lastNote": {
       "gu": "વલસાડ જિલ્લા અને ઇન્ક્રેડિબલ ઇન્ડિયાના સત્તાવાર પેજ મુજબ તપાસેલું; સમય, ફી અને ચઢાણની વધુ વિગતો ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -15174,7 +15178,7 @@ export const rich = {
   },
   "prabhas-patan-museum": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Prabhas Patan Museum",
@@ -15309,14 +15313,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Wednesday is not an open day; confirm.",
-          "Best November to February.",
-          "Combine with Somnath Temple."
+          "The museum is open Thursday to Tuesday, 10:30 AM–5:30 PM; it is closed on Wednesdays and the 2nd and 4th Saturday.",
+          "Do not touch carved stone fragments or exhibits; follow museum photography instructions.",
+          "Combine the visit with Somnath Temple, about 300 m away."
         ],
         "gu": [
-          "બુધવાર ખુલ્લા દિવસમાં નથી; પૂછો.",
-          "નવેમ્બર થી ફેબ્રુઆરી શ્રેષ્ઠ.",
-          "સોમનાથ મંદિર સાથે જોઈ શકાય."
+          "મ્યુઝિયમ ગુરુવારથી મંગળવાર સવારે 10:30 થી સાંજે 5:30 ખુલ્લું રહે છે; બુધવાર અને બીજા તથા ચોથા શનિવારે બંધ રહે છે.",
+          "કોતરેલા પથ્થર કે પ્રદર્શિત વસ્તુઓને અડશો નહીં; ફોટોગ્રાફી અંગે મ્યુઝિયમની સૂચનાઓ પાળો.",
+          "આશરે 300 મીટર દૂર આવેલા સોમનાથ મંદિર સાથે મુલાકાત ગોઠવો."
         ]
       }
     },
@@ -15358,7 +15362,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official museum page does not list a food outlet inside the museum. Somnath town is nearby; plan meals there and check local opening hours.",
+        "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં મ્યુઝિયમની અંદર ભોજનની દુકાન દર્શાવેલી નથી. સોમનાથ નગર નજીક છે; ત્યાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી અને ફોટોગ્રાફી નિયમો ત્યાં પ્રકાશિત નથી. ખુલવાના દિવસો ગુરુથી મંગળ છે, એટલે બુધવાર ખુલવાનો દિવસ નથી; મુલાકાત પહેલાં ખાતરી કરો.",
@@ -15560,10 +15568,18 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Junction is about 2 km from the museum, according to the existing destination route information. Confirm the current route locally.",
+          "gu": "હાલની સ્થળ માર્ગ માહિતી મુજબ રાજકોટ જંક્શન મ્યુઝિયમથી આશરે 2 કિમી છે. સ્થાનિક રીતે હાલનો રસ્તો તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Airport is about 3 km from the museum in the existing destination route information; check the current airport/route details before travel.",
+          "gu": "હાલની સ્થળ માર્ગ માહિતી મુજબ રાજકોટ એરપોર્ટ મ્યુઝિયમથી આશરે 3 કિમી છે; મુસાફરી પહેલાં હાલના એરપોર્ટ અને રૂટની વિગતો તપાસો."
+        }
       }
     },
     "duration": {
@@ -15574,7 +15590,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official museum pages do not confirm a food counter inside the museum. It is in Jubilee Gardens in Rajkot, so check nearby city food options before or after the visit.",
+        "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં અંદર ભોજન કાઉન્ટરની પુષ્ટિ નથી. મ્યુઝિયમ રાજકોટના જ્યુબિલી ગાર્ડનમાં છે; મુલાકાત પહેલાં કે પછી શહેરમાં નજીકના ભોજન વિકલ્પો તપાસો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -15803,15 +15823,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Ahmedabad 103, Rajkot 175, Bhuj 196 km. Patadi station ~25 km; Ahmedabad airport ~111.8 km. Check Google Maps.",
-          "gu": "અમદાવાદ 103, રાજકોટ 175, ભુજ 196 કિમી. પાટડી સ્ટેશન ~25 કિમી; અમદાવાદ એરપોર્ટ ~111.8 કિમી. Google Maps જુઓ."
+          "en": "Gujarat Tourism lists Ahmedabad about 103 km, Rajkot 175 km and Bhuj 196 km away. Patadi is a nearby railhead area; check the live road route and arrange a registered safari vehicle in advance.",
+          "gu": "ગુજરાત ટૂરિઝમ અમદાવાદ આશરે 103 કિમી, રાજકોટ 175 કિમી અને ભુજ 196 કિમી દર્શાવે છે. પાટડી નજીકનું રેલવે મથક વિસ્તાર છે; લાઇવ રોડ રૂટ તપાસો અને નોંધાયેલ સફારી વાહન અગાઉથી ગોઠવો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Patadi is mentioned in the existing destination information as about 25 km away, but current passenger service and the best operational railhead need confirmation. Check Indian Railways before booking.",
+          "gu": "હાલની સ્થળ માહિતીમાં પાટડી આશરે 25 કિમી દૂર દર્શાવાયું છે, પરંતુ હાલની પેસેન્જર સેવા અને અનુકૂળ ચાલુ રેલવે મથકની પુષ્ટિ જરૂરી છે. બુકિંગ પહેલાં ભારતીય રેલવેમાં તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Ahmedabad Airport is listed at about 112 km in the existing destination information. Verify the route and airport choice for your safari entry point before booking.",
+          "gu": "હાલની સ્થળ માહિતીમાં અમદાવાદ એરપોર્ટ આશરે 112 કિમી દર્શાવાયું છે. બુકિંગ પહેલાં તમારા સફારી પ્રવેશ સ્થળ પ્રમાણે રૂટ અને એરપોર્ટની પસંદગી તપાસો."
+        }
       }
     },
     "duration": {
@@ -15822,7 +15850,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official sanctuary page does not confirm a restaurant or meal service inside the sanctuary. Arrange food with your safari operator or stay in advance and carry water; do not rely on finding food during the safari.",
+        "gu": "સત્તાવાર અભયારણ્ય પેજમાં અંદર રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. સફારી ઓપરેટર અથવા રોકાણની જગ્યાએ અગાઉથી ભોજન ગોઠવો અને પાણી સાથે રાખો; સફારી દરમિયાન ભોજન મળી જશે એવું માની ન લો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -15995,6 +16027,11 @@ export const rich = {
         "label": "BAPS Sarangpur – Mandir Information and Darshan Timings",
         "url": "https://www.baps.org/Sarangpur/Mandir-Info.aspx",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Shree Kashtabhanjan Dev Hanumanji Mandir, Sarangpur (approx. 1 hour)",
+        "url": "https://gujarattourism.com/tripplanner/details/1750",
+        "official": true
       }
     ],
     "overview": {
@@ -16054,17 +16091,33 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Botad Junction is the nearest railway station, according to Gujarat Tourism. Ahmedabad Junction is about 150 km from Botad; check current connections to Botad.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ બોટાદ જંક્શન નજીકનું રેલવે સ્ટેશન છે. અમદાવાદ જંક્શન બોટાદથી આશરે 150 કિમી છે; બોટાદ સુધીની હાલની ટ્રેન કનેક્શન તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Airport is the nearest airport listed by Gujarat Tourism. Verify current flights and the road transfer to Sarangpur before booking.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ અમદાવાદ એરપોર્ટ નજીકનું એરપોર્ટ છે. બુકિંગ પહેલાં હાલની ફ્લાઇટ અને સારંગપુર સુધીની રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1 hour for Kashtabhanjan Hanumanji Temple. Allow additional time for the separate BAPS Swaminarayan Mandir visit and queues.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ કષ્ટભંજન હનુમાનજી મંદિર માટે આશરે 1 કલાક રાખો. અલગ આવેલા BAPS સ્વામિનારાયણ મંદિરના દર્શન અને કતાર માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "BAPS visitor guidelines do not allow food or drinks inside the Mandir, Haveli or Exhibition. The reviewed official pages do not confirm a public meal service; arrange food outside the sacred complex and check locally.",
+        "gu": "BAPS મુલાકાતી માર્ગદર્શિકા મુજબ મંદિર, હવેલી કે પ્રદર્શન વિસ્તારમાં ખોરાક અને પીણાં લઈ જવાની મંજૂરી નથી. ચકાસેલા સત્તાવાર પેજમાં જાહેર ભોજન સેવાની પુષ્ટિ નથી; પવિત્ર પરિસરની બહાર ભોજન ગોઠવો અને સ્થાનિક રીતે પૂછો."
+      }
     },
     "tips": {
       "status": "checked",
