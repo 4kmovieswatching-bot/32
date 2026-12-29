@@ -1,0 +1,116 @@
+'use client';
+
+// Main and nearby attraction cards (Dumas layout). Pictures are listed in dumas-config.js.
+import { useState } from 'react';
+import Link from './L';
+import { useLang } from '../lib/i18n';
+import { mapsSearch, tp } from '../lib/format';
+import { LAYOUT, NEARBY_PHOTOS } from './dumas-config';
+
+const ICONS = ['📍', '🏞️', '🌅', '⭐'];
+const DUMAS_ICONS = ['🏖️', '🛕', '🌅', '🍽️'];
+
+// Icon for each nearby place, matched by the start of the English name.
+const NEARBY = [['Surat City', '🏰'], ['Sneh Rashmi', '🌳'], ['Suvali', '🏖️'], ['Hazira', '⚓'], ['Ubharat', '🌴'], ['Science', '🔭'], ['Chintamani', '🛕'], ['Sarthana', '🦌'], ['Bardoli', '🏛️']];
+
+// The moving row of cards. cards: [{ label, sub, icon, photo, href, internal }]. Without a photo a card shows only icon and name.
+function CardRow({ cards }) {
+  const [paused, setPaused] = useState(false);
+  const { tx } = useLang();
+  // Up to 4 cards fit on one screen: show each once, without moving.
+  const slide = cards.length > 4;
+  const set = [];
+  while (slide && set.length < 8) cards.forEach((c) => set.push({ ...c, extra: set.length >= cards.length }));
+
+  const tile = (c, n, hidden) => {
+    const Tag = c.internal ? Link : 'a';
+    return (
+      <Tag
+        key={n}
+        className={c.photo ? 'tile' : 'tile plain'}
+        href={c.href}
+        {...(c.internal ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+        tabIndex={hidden || c.extra ? -1 : undefined}
+        aria-hidden={c.extra ? 'true' : undefined}
+      >
+        {c.photo ? (
+          <div className="im">
+            <img src={c.photo} alt="" />
+          </div>
+        ) : null}
+        <span className="ic" aria-hidden="true">{c.icon}</span>
+        <div className="lb">
+          {c.label}
+          {c.sub ? <small>{c.sub}</small> : null}
+          <span className="maplink">📍 {tx({ en: 'Map', gu: 'નકશો' })} ↗</span>
+        </div>
+      </Tag>
+    );
+  };
+
+  if (!slide) return <div className="cardgrid">{cards.map((c, n) => tile(c, n, false))}</div>;
+
+  return (
+    <div
+      className={'category-carousel' + (paused ? ' is-paused' : '')}
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onTouchStart={() => setPaused(true)}
+      onTouchEnd={() => setPaused(false)}
+    >
+      <div className="category-track" style={{ animationDuration: set.length * 6 + 's' }}>
+        {[0, 1].map((copy) => (
+          <div className="category-set" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
+            {set.map((c, n) => tile(c, n, copy === 1))}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default function DumasCards({ slug, fact }) {
+  const page = LAYOUT[slug];
+  const { tx, txs } = useLang();
+  if (!fact.items) return null;
+  const cards = txs(fact.items).map((name, i) => ({
+    label: tp(name),
+    icon: (slug === 'dumas-beach' ? DUMAS_ICONS : ICONS)[i % 4],
+    photo: (Object.entries(page.cards).find(([start]) => fact.items.en[i].startsWith(start)) || [])[1],
+    href: (fact.mapsUrl && fact.mapsUrl[i]) || mapsSearch(fact.items.en[i] + ', ' + page.near),
+  }));
+  return (
+    <section id="x-attractions" className="dcards">
+      <h2>⭐ {tx({ en: 'Main attractions', gu: 'મુખ્ય આકર્ષણો' })}</h2>
+      <CardRow cards={cards} />
+    </section>
+  );
+}
+
+export function DumasNearby({ list }) {
+  const { tx, t } = useLang();
+  if (!list.length) return <p className="muted">{t('pendingText')}</p>;
+  const cards = list.map((n) => {
+    // "Suvali Beach (~28 km, indicative)" -> name on top, distance on the small line.
+    const split = (v) => {
+      const m = v.match(/^(.*?)\s*\((.*)\)\s*$/);
+      return m ? [m[1], m[2]] : [v, ''];
+    };
+    const [name, dist] = split(tx(n.n));
+    const [en] = split(n.n.en);
+    const found = NEARBY.find(([start]) => en.startsWith(start)) || [en, '📍'];
+    return {
+      label: tp(name),
+      sub: dist ? tp(dist) : '',
+      icon: found[1],
+      photo: NEARBY_PHOTOS[en],
+      // Every card opens Google Maps; the Surat City card shows the castle, so it points there.
+      href: mapsSearch((en === 'Surat City Heritage' ? 'Surat Castle, Surat' : en) + ', Gujarat, India'),
+    };
+  });
+  return (
+    <div className="dcards dnear">
+      <CardRow cards={cards} />
+    </div>
+  );
+}
