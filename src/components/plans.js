@@ -256,9 +256,11 @@ export function PlanPage({ slug }) {
   const { toggle, info } = useTrip();
   const [added, setAdded] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [copyFailed, setCopyFailed] = useState(false);
   const [startSel, setStartSel] = useState('');
   const [startCustom, setStartCustom] = useState('');
   const [date, setDate] = useState('');
+  const [dateEdited, setDateEdited] = useState(false);
   const [resetKey, setResetKey] = useState(0);
   // Today's date is set in the browser, so it is not frozen at build time.
   const [today, setToday] = useState('');
@@ -271,7 +273,7 @@ export function PlanPage({ slug }) {
   const enc = encodeURIComponent;
   const startCity = START_CITIES.find((c) => c.id === startSel);
   const from = startSel === 'other' ? startCustom.trim() : startCity ? startCity.q : '';
-  const when = date || (info && info.date) || '';
+  const when = dateEdited ? date : (info && info.date) || '';
   const isMonday = p.explorer && when ? new Date(when + 'T00:00:00').getDay() === 1 : false;
   // Navigation link for one stop. Starting point is optional and can be anything the visitor types.
   const navUrl = (q) => 'https://www.google.com/maps/dir/?api=1&destination=' + enc(q) + (from ? '&origin=' + enc(from) : '');
@@ -315,8 +317,12 @@ export function PlanPage({ slug }) {
     try {
       await navigator.clipboard.writeText(planText());
       setCopied(true);
+      setCopyFailed(false);
       setTimeout(() => setCopied(false), 2000);
-    } catch {}
+    } catch {
+      setCopied(false);
+      setCopyFailed(true);
+    }
   };
   const addAll = () => {
     p.destinations.forEach((s) => getDestination(s) && toggle(s, true));
@@ -393,7 +399,7 @@ export function PlanPage({ slug }) {
                   <div className="form" style={{ marginBottom: 10 }}>
                     <label>
                       {tx({ gu: 'પ્રવાસની તારીખ (વૈકલ્પિક)', en: 'Travel date (optional)' })}
-                      <input type="date" min={today || undefined} value={when} onChange={(e) => setDate(e.target.value)} />
+                      <input type="date" min={today || undefined} value={when} onChange={(e) => { setDate(e.target.value); setDateEdited(true); }} />
                     </label>
                   </div>
                   {isMonday ? (
@@ -578,6 +584,7 @@ export function PlanPage({ slug }) {
               <button type="button" className="btn out" onClick={copyPlan}>
                 {copied ? tx({ gu: '✓ કૉપિ થયું', en: '✓ Copied' }) : tx({ gu: 'પ્લાન કૉપિ કરો', en: 'Copy this plan' })}
               </button>
+              {copyFailed ? <p className="note" role="status">{t('copyFailed')}</p> : null}
               <a
                 className="btn out"
                 target="_blank"
@@ -594,8 +601,10 @@ export function PlanPage({ slug }) {
                     setStartSel('');
                     setStartCustom('');
                     setDate('');
+                    setDateEdited(true);
                     setAdded(false);
                     setCopied(false);
+                    setCopyFailed(false);
                     setResetKey((k) => k + 1);
                   }}
                 >
