@@ -246,7 +246,7 @@ export default function DestinationPage({ slug }) {
   const isNew = Boolean(LAYOUT[d.slug]); // Dumas layout
   // On the Dumas layout a box with nothing verified in it is left out instead of showing an empty "pending" box.
   const empty = (f) => isNew && (!f || (f.status === 'pending' && !f.text && !f.items));
-  // Every picture on these pages is AI-made: say so in the FAQ when the page shows one.
+  // Image types can vary; avoid claiming that every destination image is AI-made.
   const hasPics = Boolean(im) || r.nearby.some((n) => NEARBY_PHOTOS[n.n.en.replace(/\s*\(.*\)\s*$/, '')]);
   const pos = IMG_POS[d.slug] || 'center';
   const name = tx(d.name);
@@ -540,7 +540,7 @@ export default function DestinationPage({ slug }) {
             <Section title={t('sFaq')}>
               {r.faq.length || (isNew && hasPics) ? (
                 // Dumas: the card pictures are AI-made, so the last question says so .
-                (isNew && hasPics ? [...r.faq, { q: { en: 'Are the pictures on this page real photos?', gu: 'આ પેજ પરનાં ચિત્રો અસલી ફોટા છે?' }, a: { en: 'No. The pictures on this page are AI illustrations, not real photos.', gu: 'ના. આ પેજ પરનાં ચિત્રો AI થી બનાવેલાં છે, અસલી ફોટા નથી.' } }] : r.faq).map((q) => (
+                (isNew && hasPics ? [...r.faq, { q: { en: 'Are all pictures on this page real photographs?', gu: 'શું આ પેજ પરનાં બધાં ચિત્રો અસલી ફોટા છે?' }, a: { en: 'Image types can vary: a page may include real photographs as well as illustrations.', gu: 'ચિત્રોના પ્રકાર અલગ હોઈ શકે છે: પેજ પર વાસ્તવિક ફોટા અને ચિત્રાત્મક ઇલસ્ટ્રેશન બંને હોઈ શકે છે.' } }] : r.faq).map((q) => (
                   <details className="faq" key={q.q.en}>
                     <summary>{tp(tx(q.q))}</summary>
                     <p>{tp(tx(q.a))}</p>
