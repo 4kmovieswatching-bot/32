@@ -13,7 +13,7 @@ const DUMAS_ICONS = ['🏖️', '🛕', '🌅', '🍽️'];
 // Icon for each nearby place, matched by the start of the English name.
 const NEARBY = [['Surat City', '🏰'], ['Sneh Rashmi', '🌳'], ['Suvali', '🏖️'], ['Hazira', '⚓'], ['Ubharat', '🌴'], ['Science', '🔭'], ['Chintamani', '🛕'], ['Sarthana', '🦌'], ['Bardoli', '🏛️']];
 
-// Build a predictable filename from an English attraction name. Existing explicit mappings take priority.
+// Build a predictable filename inside the destination's own image folder.
 function imageSlug(value) {
   return String(value || '')
     .replace(/\s*\([^)]*\)\s*/g, ' ')
@@ -27,7 +27,7 @@ function imageSlug(value) {
 
 function attractionPhoto(destination, name, type) {
   const attraction = imageSlug(name);
-  return attraction ? `/images/${destination}-${type}-${attraction}.webp` : null;
+  return attraction ? `/images/${destination}/${attraction}.webp` : null;
 }
 
 // The moving row of cards. cards: [{ label, sub, icon, photo, href, internal }]. Without a photo a card shows only icon and name.
@@ -54,6 +54,7 @@ function CardRow({ cards }) {
           <div className="im">
             <img
               src={c.photo}
+              data-fallback={c.fallback || undefined}
               alt=""
               loading="lazy"
               onError={(event) => {
