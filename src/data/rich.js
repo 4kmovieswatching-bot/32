@@ -3101,11 +3101,21 @@ export const rich = {
     }
   },
   "mandvi-beach": {
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Mandvi Beach",
         "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Mandvi Beach",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Mandvi Beach",
+        "url": "https://gujarattourism.com/tripplanner/details/1726",
         "official": true
       }
     ],
@@ -3191,13 +3201,33 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "About 1–2 hours for the beach; allow extra time for activities and the town.",
+        "gu": "બીચ માટે આશરે 1–2 કલાક; પ્રવૃત્તિઓ અને નગર જોવા વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Beachside snack stalls are mentioned by Gujarat Tourism. Check stall availability and prices on arrival.",
+        "gu": "ગુજરાત ટૂરિઝમ મુજબ બીચ પાસે નાસ્તાના સ્ટોલ મળે છે. ઉપલબ્ધતા અને ભાવ સ્થળ પર તપાસો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Visit in the cooler morning or evening; sunset is a popular time.",
+          "Use only activity operators and water-sports areas that are open and authorised.",
+          "Follow local sea-condition and safety warnings; do not enter rough water."
+        ],
+        "gu": [
+          "ઠંડા વાતાવરણમાં સવારે કે સાંજે જાઓ; સૂર્યાસ્ત લોકપ્રિય સમય છે.",
+          "ચાલુ અને અધિકૃત પ્રવૃત્તિ ઓપરેટર તથા વોટર-સ્પોર્ટ્સ વિસ્તાર જ પસંદ કરો.",
+          "દરિયાની સ્થિતિ અને સલામતી સૂચનાઓ પાળો; ઉગ્ર પાણીમાં ન ઉતરો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -3322,11 +3352,26 @@ export const rich = {
     ]
   },
   "vijay-vilas-palace": {
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Vijay Vilas Palace",
         "url": "https://gujarattourism.com/kutch-zone/kutch/vijay-vilas-palace.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Vijay Vilas Palace",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/vijay-vilas-palace.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Vijay Vilas Palace Heritage Hotel",
+        "url": "https://gujarattourism.com/accommodation/heritage-hotel/vijay-vilas-palace--mandavi--kutch.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Vijay Vilas Palace",
+        "url": "https://gujarattourism.com/tripplanner/details/350",
         "official": true
       }
     ],
@@ -3408,13 +3453,33 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Allow about 2 hours for the palace visit; extra time may be needed for the estate and beach.",
+        "gu": "મહેલ જોવા આશરે 2 કલાક રાખો; એસ્ટેટ અને બીચ માટે વધારાનો સમય લાગી શકે."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "A multi-cuisine restaurant is listed at the heritage beach resort in the palace estate. Confirm access, opening hours and rates before visiting.",
+        "gu": "મહેલ એસ્ટેટના હેરિટેજ બીચ રિસોર્ટમાં મલ્ટી-ક્યુઝિન રેસ્ટોરન્ટ દર્શાવ્યું છે. જતાં પહેલાં પ્રવેશ, સમય અને ભાવ પૂછો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Check current palace access and ticket details before travelling.",
+          "The palace estate includes a private beach; access may be subject to resort rules.",
+          "Wear comfortable footwear and follow photography instructions on site."
+        ],
+        "gu": [
+          "પ્રવાસ પહેલાં મહેલમાં પ્રવેશ અને ટિકિટની હાલની માહિતી તપાસો.",
+          "મહેલ એસ્ટેટમાં ખાનગી બીચ છે; પ્રવેશ રિસોર્ટના નિયમોને આધીન હોઈ શકે.",
+          "આરામદાયક પગરખાં પહેરો અને સ્થળના ફોટોગ્રાફી નિયમો પાળો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -3539,7 +3604,7 @@ export const rich = {
     ]
   },
   "lakhpat-fort": {
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Lakhpat Fort and Gurudwara",
@@ -3549,6 +3614,21 @@ export const rich = {
       {
         "label": "Kutch District – Heritage",
         "url": "https://kachchh.nic.in/heritage/",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Lakhpat Fort and Gurudwara",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/lakhpat-fort-and-gurudwara.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Siyot Caves (food and access guidance)",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/siyot-caves.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Lakhpat Fort",
+        "url": "https://gujarattourism.com/tripplanner/details/1712",
         "official": true
       }
     ],
@@ -3624,13 +3704,33 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Allow around 2 hours for the fort ramparts and the historic gurdwara.",
+        "gu": "કિલ્લાની દીવાલો અને ઐતિહાસિક ગુરુદ્વારા જોવા આશરે 2 કલાક રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Food options are limited in this remote area. Gujarat Tourism notes food at the Lakhpat gurdwara; carry drinking water and confirm arrangements locally.",
+        "gu": "આ દૂરના વિસ્તારમાં ભોજનની સગવડ મર્યાદિત છે. ગુજરાત ટૂરિઝમ લખપતના ગુરુદ્વારામાં ભોજનનો ઉલ્લેખ કરે છે; પીવાનું પાણી સાથે રાખો અને વ્યવસ્થા સ્થળ પર પૂછો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Carry drinking water and essentials; services are limited in this remote area.",
+          "Respect the gurdwara’s rules and maintain a quiet, respectful atmosphere.",
+          "Use caution on the fort ramparts and avoid climbing unsafe sections."
+        ],
+        "gu": [
+          "પીવાનું પાણી અને જરૂરી વસ્તુઓ સાથે રાખો; દૂરના વિસ્તારમાં સગવડો મર્યાદિત છે.",
+          "ગુરુદ્વારાના નિયમો પાળો અને શાંતિ જાળવો.",
+          "કિલ્લાની દીવાલો પર સાવચેતી રાખો અને અસુરક્ષિત ભાગ પર ન ચડો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -3755,11 +3855,21 @@ export const rich = {
     ]
   },
   "koteshwar-temple": {
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Koteshwar Mahadev Temple",
         "url": "https://gujarattourism.com/kutch-zone/kutch/koteshwar-mahadev-temple.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Koteshwar Mahadev Temple",
+        "url": "https://gujarattourism.com/tripplanner/details/344",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Siyot Caves (food and transport guidance)",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/siyot-caves.html",
         "official": true
       }
     ],
@@ -3837,13 +3947,33 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "About 1 hour for darshan and the coastal viewpoint; allow extra travel time from Bhuj.",
+        "gu": "દર્શન અને દરિયાકાંઠાનો નજારો જોવા આશરે 1 કલાક; ભુજથી મુસાફરી માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Gujarat Tourism lists food facilities at nearby Narayan Sarovar, not at the temple itself. Carry water and plan meals at Narayan Sarovar.",
+        "gu": "ગુજરાત ટૂરિઝમ નજીકના નારાયણ સરોવરમાં ભોજનની સગવડ દર્શાવે છે, મંદિરમાં નહીં. પાણી સાથે રાખો અને ભોજન નારાયણ સરોવરમાં ગોઠવો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Public buses to Narayan Sarovar are limited; arrange return transport in advance.",
+          "Carry water and food if you plan to visit multiple remote sites.",
+          "Stay away from the sea edge and follow temple instructions."
+        ],
+        "gu": [
+          "નારાયણ સરોવર માટે જાહેર બસ ઓછી છે; પરત આવવાનું વાહન અગાઉથી ગોઠવો.",
+          "ઘણાં દૂરનાં સ્થળો જોવાના હોય તો પાણી અને ભોજન સાથે રાખો.",
+          "દરિયાની ધારથી દૂર રહો અને મંદિરની સૂચનાઓ પાળો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -3958,11 +4088,21 @@ export const rich = {
     ]
   },
   "mata-no-madh": {
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Kutch District – Mata Na Madh",
         "url": "https://kachchh.nic.in/tourist-place/mata-na-madh/",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Navratri Festival (Ashapura Mata-no-Madh)",
+        "url": "https://gujarattourism.com/fair-and-festival/navratri-festival.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Narayan Sarovar regional pilgrimage guide",
+        "url": "https://gujarattourism.com/content/dam/gujrattourism/images/ebroucher/50GoldenDestinationofGujarat.pdf",
         "official": true
       }
     ],
@@ -3985,7 +4125,17 @@ export const rich = {
       }
     },
     "todo": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Visit the Ashapura Mata temple for darshan.",
+          "During Navratri, expect a major pilgrimage period; check crowd and travel arrangements in advance."
+        ],
+        "gu": [
+          "આશાપુરા માતાના મંદિરમાં દર્શન કરો.",
+          "નવરાત્રિ દરમિયાન મોટી યાત્રા રહે છે; ભીડ અને મુસાફરીની વ્યવસ્થા અગાઉથી તપાસો."
+        ]
+      }
     },
     "bestTime": {
       "status": "estimate",
@@ -4018,16 +4168,40 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Allow 1–2 hours for the temple visit; festival days may take longer.",
+        "gu": "મંદિર દર્શન માટે 1–2 કલાક રાખો; મેળા કે તહેવારના દિવસે વધુ સમય લાગી શકે."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Food availability is not confirmed in the reviewed official sources. Carry water and check locally.",
+        "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં ભોજનની સગવડની પુષ્ટિ નથી. પાણી સાથે રાખો અને સ્થળ પર પૂછો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Dress respectfully and follow temple instructions.",
+          "During Navratri and other busy days, allow extra time for queues and parking.",
+          "Carry drinking water; confirm local facilities before travelling."
+        ],
+        "gu": [
+          "મર્યાદિત પહેરવેશ રાખો અને મંદિરની સૂચનાઓ પાળો.",
+          "નવરાત્રિ અને ભીડના દિવસોમાં કતાર તથા પાર્કિંગ માટે વધારાનો સમય રાખો.",
+          "પીવાનું પાણી સાથે રાખો; મુસાફરી પહેલાં સ્થાનિક સગવડો તપાસો."
+        ]
+      }
     },
     "fee": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Entry fee and darshan hours were not confirmed in the reviewed official sources; check with the temple before visiting.",
+        "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં પ્રવેશ ફી અને દર્શન સમયની પુષ્ટિ નથી; જતાં પહેલાં મંદિરને પૂછો."
+      }
     },
     "nearby": [],
     "faq": [
@@ -4123,8 +4297,13 @@ export const rich = {
     ]
   },
   "zarwani-waterfall": {
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
+      {
+        "label": "Gujarat Tourism – Zarwani Waterfall",
+        "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
+        "official": true
+      },
       {
         "label": "Gujarat Tourism – Zarwani Waterfall",
         "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
@@ -4209,10 +4388,18 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Allow 2–3 hours for the waterfall area, subject to seasonal access and forest permissions.",
+        "gu": "ધોધ વિસ્તાર માટે 2–3 કલાક રાખો; પ્રવેશ મોસમ અને વન વિભાગની પરવાનગી પર આધારિત છે."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Food availability at the site is not confirmed. Carry drinking water and snacks; check campsite arrangements in advance.",
+        "gu": "સ્થળે ભોજનની સગવડની પુષ્ટિ નથી. પીવાનું પાણી અને નાસ્તો સાથે રાખો; કેમ્પસાઇટની વ્યવસ્થા અગાઉથી પૂછો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -4338,7 +4525,7 @@ export const rich = {
     ]
   },
   "shoolpaneshwar-sanctuary": {
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Forest Department – Shoolpaneshwar Sanctuary",
@@ -4348,6 +4535,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Shoolpaneshwar Wildlife Sanctuary",
         "url": "https://gujarattourism.com/central-zone/narmada/shoolpaneshwar-wildlife-sanctuary.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Zarwani Waterfall and sanctuary access",
+        "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
         "official": true
       }
     ],
@@ -4427,13 +4619,33 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Plan at least half a day; time varies by the forest area, route and activities you are permitted to visit.",
+        "gu": "ઓછામાં ઓછો અડધો દિવસ રાખો; સમય વન વિસ્તાર, માર્ગ અને મંજૂર પ્રવૃત્તિઓ પ્રમાણે બદલાય છે."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Food facilities inside the sanctuary are not confirmed. Carry water and food, and check with the Forest Department before entering.",
+        "gu": "અભયારણ્યની અંદર ભોજનની સગવડની પુષ્ટિ નથી. પાણી અને ભોજન સાથે રાખો તથા પ્રવેશ પહેલાં વન વિભાગને પૂછો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Check permits, access restrictions and current forest rules before travelling.",
+          "Do not feed, approach or disturb wildlife; stay with authorised routes or guides.",
+          "Carry drinking water, suitable footwear and rain protection in monsoon."
+        ],
+        "gu": [
+          "પ્રવાસ પહેલાં પરમિટ, પ્રવેશ પ્રતિબંધ અને વન વિભાગના હાલના નિયમો તપાસો.",
+          "વન્યજીવોને ખવડાવશો નહીં કે નજીક જશો નહીં; અધિકૃત માર્ગ અથવા ગાઇડ સાથે રહો.",
+          "પીવાનું પાણી, યોગ્ય પગરખાં અને ચોમાસામાં વરસાદથી બચવાનું સાધન રાખો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
