@@ -392,8 +392,8 @@ export const rich = {
           "en": "Visit time"
         },
         "value": {
-          "gu": "મંગળ–રવિ, સવારે 8–સાંજે 6",
-          "en": "Tue–Sun, 8 AM–6 PM"
+          "gu": "મંગળ–રવિ, સવારે 8 થી સાંજે 7 (છેલ્લો પ્રવેશ સાંજે 6)",
+          "en": "Tue–Sun, 8 AM–7 PM (last entry 6 PM)"
         },
         "status": "official"
       }
@@ -402,16 +402,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Statue and Viewing Gallery: 8 AM–6 PM, closed Monday.",
-          "Ticket prices: not on official pages; check soutickets.in (operator site, not government).",
+          "Monument: Tue–Sun, 8 AM–7 PM; last entry 6 PM. Viewing Gallery slots run 8 AM–6 PM; closed Monday.",
+          "Official ticket portal rate chart: SoU Entry ₹150 adult / ₹90 child; Viewing Gallery ₹380 adult / ₹230 child; Express Entry ₹1,030 per person. Adult: 16+; child: 3–15. Recheck before booking.",
           "Jungle Safari and Glow Garden: timing and price not confirmed.",
-          "Laser show: included with ticket, subject to availability; confirm time."
+          "Projection Mapping Show: 7:15–7:45 PM; slot/availability is subject to the official booking portal."
         ],
         "gu": [
-          "પ્રતિમા અને વ્યૂઇંગ ગેલેરી: સવારે 8 થી સાંજે 6, સોમવારે બંધ.",
-          "ટિકિટ ભાવ: સત્તાવાર પેજ પર નથી; soutickets.in જુઓ (ઓપરેટર સાઇટ, સરકારી નહીં).",
+          "પ્રતિમા: મંગળ–રવિ, સવારે 8 થી સાંજે 7; છેલ્લો પ્રવેશ સાંજે 6. વ્યૂઇંગ ગેલેરીના સ્લોટ સવારે 8 થી સાંજે 6; સોમવારે બંધ.",
+          "સત્તાવાર ટિકિટ પોર્ટલ મુજબ: SoU પ્રવેશ ₹150 પુખ્ત / ₹90 બાળક; વ્યૂઇંગ ગેલેરી ₹380 પુખ્ત / ₹230 બાળક; એક્સપ્રેસ પ્રવેશ ₹1,030 પ્રતિ વ્યક્તિ. પુખ્ત: 16+, બાળક: 3–15. બુકિંગ પહેલાં ફરી તપાસો.",
           "જંગલ સફારી અને ગ્લો ગાર્ડન: સમય અને ભાવ પુષ્ટિ નથી.",
-          "લેસર શો: ટિકિટમાં સામેલ, ઉપલબ્ધતા મુજબ; સમય પૂછો."
+          "પ્રોજેક્શન મેપિંગ શો: સાંજે 7:15–7:45; સ્લોટ અને ઉપલબ્ધતા સત્તાવાર બુકિંગ પોર્ટલ પર તપાસો."
         ]
       },
       "text": {
@@ -435,7 +435,7 @@ export const rich = {
     }
   },
   "somnath": {
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Shree Somnath Trust – Official website",
@@ -565,22 +565,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Veraval 5, Junagadh 85, Porbandar 130, Rajkot 195, Ahmedabad 410 km. Regular GSRTC and private buses.",
-          "gu": "વેરાવળ 5, જૂનાગઢ 85, પોરબંદર 130, રાજકોટ 195, અમદાવાદ 410 કિમી. નિયમિત GSRTC અને ખાનગી બસો."
+          "en": "Veraval 7, Junagadh 85, Porbandar 130, Rajkot 195, Ahmedabad 425 km. Regular GSRTC and private buses.",
+          "gu": "વેરાવળ 7, જૂનાગઢ 85, પોરબંદર 130, રાજકોટ 195, અમદાવાદ 425 કિમી. નિયમિત GSRTC અને ખાનગી બસો."
         }
       },
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Veraval (VRL) about 5 km; Somnath (SMNH) has select trains.",
-          "gu": "વેરાવળ (VRL) આશરે 5 કિમી; સોમનાથ (SMNH) પર અમુક ટ્રેનો."
+          "en": "Somnath (SMNH) about 0.5 km; Veraval (VRL) about 7 km.",
+          "gu": "સોમનાથ (SMNH) આશરે 0.5 કિમી; વેરાવળ (VRL) આશરે 7 કિમી."
         }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Diu Airport ~85 km; Rajkot ~195 km.",
-          "gu": "દીવ એરપોર્ટ ~85 કિમી; રાજકોટ ~195 કિમી."
+          "en": "Diu Airport about 95 km; Rajkot about 195 km (confirm route before travel).",
+          "gu": "દીવ એરપોર્ટ આશરે 95 કિમી; રાજકોટ આશરે 195 કિમી (પ્રવાસ પહેલાં રૂટ તપાસો)."
         }
       }
     },
@@ -634,8 +634,8 @@ export const rich = {
       },
       {
         "n": {
-          "gu": "સાસણ ગીર નેશનલ પાર્ક (~40–45 કિમી, સૂચક)",
-          "en": "Sasan Gir National Park (~40–45 km, indicative)"
+          "gu": "સાસણ ગીર નેશનલ પાર્ક (~65 કિમી, સૂચક)",
+          "en": "Sasan Gir National Park (~65 km, indicative)"
         },
         "d": {
           "gu": "એશિયાટિક સિંહ, સફારી અને જંગલ ટ્રેલ્સ માટે જાણીતું પ્રસિદ્ધ વન્યજીવ અનામત.",
@@ -721,8 +721,8 @@ export const rich = {
           "en": "How far is Somnath from Rajkot and Ahmedabad?"
         },
         "a": {
-          "en": "About 195 km from Rajkot (~4 hours) and 410 km from Ahmedabad (~8 hours).",
-          "gu": "રાજકોટથી આશરે 195 કિમી (~4 કલાક), અમદાવાદથી 410 કિમી (~8 કલાક)."
+          "en": "About 195 km from Rajkot and 425 km from Ahmedabad (road distances; check the live route before travel).",
+          "gu": "રાજકોટથી આશરે 195 કિમી અને અમદાવાદથી 425 કિમી (રસ્તાનું અંતર; જતાં પહેલાં લાઇવ રૂટ તપાસો)."
         }
       },
       {
@@ -732,8 +732,8 @@ export const rich = {
           "en": "Which is the nearest railway station?"
         },
         "a": {
-          "en": "Veraval (VRL), about 5 km.",
-          "gu": "વેરાવળ (VRL), આશરે 5 કિમી."
+          "en": "Somnath (SMNH), about 0.5 km; Veraval (VRL), about 7 km.",
+          "gu": "સોમનાથ (SMNH), આશરે 0.5 કિમી; વેરાવળ (VRL), આશરે 7 કિમી."
         }
       },
       {
@@ -887,7 +887,7 @@ export const rich = {
     }
   },
   "gir-national-park": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Gir National Park",
@@ -997,22 +997,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Somnath/Veraval 40, Junagadh 55, Rajkot 155, Ahmedabad 350 km. GSRTC buses and taxis.",
-          "gu": "સોમનાથ/વેરાવળ 40, જૂનાગઢ 55, રાજકોટ 155, અમદાવાદ 350 કિમી. GSRTC બસ અને ટેક્સી."
+          "en": "Veraval 45, Junagadh 60, Diu 100, Rajkot 160, Ahmedabad 370 km. GSRTC buses and taxis are available.",
+          "gu": "વેરાવળ 45, જૂનાગઢ 60, દીવ 100, રાજકોટ 160, અમદાવાદ 370 કિમી. GSRTC બસ અને ટેક્સી મળે છે."
         }
       },
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Sasan Gir has few trains. Main: Veraval 40 km, Junagadh 55 km.",
-          "gu": "સાસણ ગીરમાં ઓછી ટ્રેનો. મુખ્ય: વેરાવળ 40 કિમી, જૂનાગઢ 55 કિમી."
+          "en": "Sasan Gir has limited rail access. Nearest practical stations: Veraval about 45 km and Junagadh about 60 km.",
+          "gu": "સાસણ ગીરમાં રેલ સુવિધા મર્યાદિત છે. નજીકનાં ઉપયોગી સ્ટેશન: વેરાવળ આશરે 45 કિમી અને જૂનાગઢ આશરે 60 કિમી."
         }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Diu ~85 km, Rajkot ~155 km; international: Ahmedabad ~350 km.",
-          "gu": "દીવ ~85 કિમી, રાજકોટ ~155 કિમી; આંતરરાષ્ટ્રીય: અમદાવાદ ~350 કિમી."
+          "en": "Keshod Airport about 60 km; Diu 100 km, Rajkot 160 km and Ahmedabad 370 km.",
+          "gu": "કેશોદ એરપોર્ટ આશરે 60 કિમી; દીવ 100 કિમી, રાજકોટ 160 કિમી અને અમદાવાદ 370 કિમી."
         }
       }
     },
@@ -1054,8 +1054,8 @@ export const rich = {
     "nearby": [
       {
         "n": {
-          "gu": "સોમનાથ જ્યોતિર્લિંગ મંદિર (~40–45 કિમી, સૂચક)",
-          "en": "Somnath Jyotirlinga Temple (~40–45 km, indicative)"
+          "gu": "સોમનાથ જ્યોતિર્લિંગ મંદિર (~65 કિમી, સૂચક)",
+          "en": "Somnath Jyotirlinga Temple (~65 km, indicative)"
         },
         "d": {
           "gu": "વેરાવળ નજીક દરિયાકાંઠાનું પ્રતિષ્ઠિત શિવમંદિર અને મુખ્ય ઐતિહાસિક યાત્રાધામ.",
@@ -1066,8 +1066,8 @@ export const rich = {
       },
       {
         "n": {
-          "gu": "જૂનાગઢ અને ગિરનાર હિલ (~55 કિમી, સૂચક)",
-          "en": "Junagadh & Girnar Hill (~55 km, indicative)"
+          "gu": "જૂનાગઢ અને ગિરનાર હિલ (~60 કિમી, સૂચક)",
+          "en": "Junagadh & Girnar Hill (~60 km, indicative)"
         },
         "d": {
           "gu": "ઉપરકોટ કિલ્લો, મહાબત મકબરો અને ગિરનારનાં પવિત્ર પગથિયાં ધરાવતું ઐતિહાસિક શહેર.",
@@ -1154,8 +1154,8 @@ export const rich = {
           "en": "How far is Gir National Park from Ahmedabad and Rajkot?"
         },
         "a": {
-          "en": "About 155 km from Rajkot (~3.5 hours) and 350 km from Ahmedabad (~7.5 hours).",
-          "gu": "રાજકોટથી આશરે 155 કિમી (~3.5 કલાક), અમદાવાદથી 350 કિમી (~7.5 કલાક)."
+          "en": "About 160 km from Rajkot and 370 km from Ahmedabad; road travel time varies by route.",
+          "gu": "રાજકોટથી આશરે 160 કિમી અને અમદાવાદથી 370 કિમી; રસ્તાના સમય રૂટ મુજબ બદલાય છે."
         }
       },
       {
@@ -1330,10 +1330,10 @@ export const rich = {
     }
   },
   "rann-of-kutch": {
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
-        "label": "Gujarat Tourism – Rann Utsav page (permit link; the page still shows 2025–26 dates)",
+        "label": "Gujarat Tourism – Rann Utsav 2026–27 dates and White Rann booking",
         "url": "https://gujarattourism.com/fair-and-festival/rann-utsav.html",
         "official": true
       },
@@ -1719,10 +1719,10 @@ export const rich = {
           "en": "Visit time"
         },
         "value": {
-          "gu": "24 કલાક ખુલ્લું (રણ ઉત્સવ / ધોરડો ટેન્ટ સિટી)",
-          "en": "Open 24 Hours (Rann Utsav / Dhordo Tent City)"
+          "gu": "વ્હાઇટ રણમાં પરમિટ મુજબ પ્રવેશ; સમય અને નિયમો તપાસો",
+          "en": "White Rann access is permit-controlled; check current entry hours"
         },
-        "status": "checked"
+        "status": "pending"
       }
     ],
     "fee": {
