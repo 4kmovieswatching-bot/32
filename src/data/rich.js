@@ -15345,7 +15345,7 @@ export const rich = {
     ]
   },
   "watson-museum": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Watson Museum, Rajkot",
@@ -15355,6 +15355,11 @@ export const rich = {
       {
         "label": "Rajkot district (rajkot.nic.in) – Watson Museum",
         "url": "https://rajkot.nic.in/tourist-place/watson-museum/",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Watson Museum (approx. 2.5 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/198",
         "official": true
       }
     ],
@@ -15428,13 +15433,29 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Allow about 2.5 hours for the museum visit, based on Gujarat Tourism’s trip planner.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મ્યુઝિયમ મુલાકાત માટે આશરે 2.5 કલાક રાખો."
+      }
     },
     "food": {
       "status": "pending"
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "The museum is closed every Wednesday and on the 2nd and 4th Saturday.",
+          "Check the current opening hours and entry fee before travelling; they are not listed on the tourism page.",
+          "Allow time for the collections in Jubilee Gardens and follow any photography instructions inside."
+        ],
+        "gu": [
+          "મ્યુઝિયમ દર બુધવારે અને બીજા તથા ચોથા શનિવારે બંધ રહે છે.",
+          "પ્રવાસ પહેલાં હાલનો ખુલવાનો સમય અને પ્રવેશ ફી ચકાસો; ટૂરિઝમ પેજ પર તે આપેલ નથી.",
+          "જ્યુબિલી ગાર્ડનમાં આવેલાં સંગ્રહો જોવા સમય રાખો અને અંદર ફોટોગ્રાફી અંગેની સૂચનાઓ પાળો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -15581,11 +15602,16 @@ export const rich = {
     ]
   },
   "little-rann-wild-ass-sanctuary": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Wild Ass Sanctuary, Little Rann of Kutch",
         "url": "https://gujarattourism.com/saurashtra/surendranagar/wild-ass-sanctuary-in-little-rann-of-kutch.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Wild Ass Sanctuary (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/80",
         "official": true
       }
     ],
@@ -15655,13 +15681,29 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours; allow extra time for safari transfers and wildlife viewing.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ આશરે 1.25 કલાક; સફારી સુધી આવવા-જવા અને વન્યજીવ જોવા વધારાનો સમય રાખો."
+      }
     },
     "food": {
       "status": "pending"
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Visit only during the published season: 16 October to 15 June; confirm local access before setting out.",
+          "Arrange a jeep safari through a registered local operator or guide and check permit requirements in advance.",
+          "Winter (especially November to February) is good for migratory birds; carry water and sun protection, and do not disturb wildlife."
+        ],
+        "gu": [
+          "જાહેર કરેલી મુલાકાતની મોસમ 16 ઑક્ટોબરથી 15 જૂન છે; નીકળતાં પહેલાં સ્થાનિક પ્રવેશની સ્થિતિ ચકાસો.",
+          "નોંધાયેલા સ્થાનિક ઓપરેટર અથવા ગાઇડ મારફતે જીપ સફારી ગોઠવો અને પરમિટની જરૂરિયાત અગાઉથી પૂછો.",
+          "યાયાવર પક્ષીઓ માટે શિયાળો (ખાસ કરીને નવેમ્બરથી ફેબ્રુઆરી) સારો છે; પાણી અને તડકાથી બચાવ રાખો તથા વન્યજીવોને પરેશાન ન કરો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -15798,7 +15840,7 @@ export const rich = {
     ]
   },
   "sarangpur-swaminarayan-mandir": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – BAPS Swaminarayan Mandir, Sarangpur",
@@ -15808,6 +15850,16 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Hanuman Temple, Sarangpur",
         "url": "https://gujarattourism.com/saurashtra/botad/hanuman-temple--sarangpur.html",
+        "official": true
+      },
+      {
+        "label": "BAPS Sarangpur – Visitor Information and Guidelines",
+        "url": "https://www.baps.org/Sarangpur/Visit.aspx",
+        "official": true
+      },
+      {
+        "label": "BAPS Sarangpur – Mandir Information and Darshan Timings",
+        "url": "https://www.baps.org/Sarangpur/Mandir-Info.aspx",
         "official": true
       }
     ],
@@ -15881,13 +15933,27 @@ export const rich = {
       "status": "pending"
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Remove footwear before entering the mandir; shoe racks are provided.",
+          "Wear modest clothing; sleeveless tops and shorts are not permitted.",
+          "Do not use camera phones for photos or videos inside the mandir or haveli; keep phones silent.",
+          "Children aged 16 and under must be accompanied by a responsible adult."
+        ],
+        "gu": [
+          "મંદિરમાં પ્રવેશતાં પહેલાં પગરખાં ઉતારો; તેના માટે શૂ-રેકની વ્યવસ્થા છે.",
+          "સાદો અને શિષ્ટ પહેરવેશ રાખો; સ્લીવલેસ ટોપ અને શોર્ટ્સ માન્ય નથી.",
+          "મંદિર કે હવેલીની અંદર કેમેરાવાળા ફોનથી ફોટો કે વીડિયો ન લો; ફોન સાઇલેન્ટ રાખો.",
+          "16 વર્ષ અને તેથી નાની ઉંમરના બાળકો સાથે જવાબદાર પુખ્ત વ્યક્તિ હોવી જરૂરી છે."
+        ]
+      }
     },
     "fee": {
-      "status": "checked",
+      "status": "official",
       "text": {
-        "en": "Hours and fee not stated; see baps.org (organisation site, not government) and confirm.",
-        "gu": "સમય અને ફી નથી લખ્યાં; baps.org (સંસ્થાની સાઇટ, સરકારી નહીં) જુઓ અને પૂછો."
+        "en": "Entry is free. BAPS lists campus hours as 7:00 AM–8:15 PM; murti darshan runs in separate morning and evening slots. Check the official visitor page for current timings and guidelines.",
+        "gu": "પ્રવેશ મફત છે. BAPS મુજબ પરિસરનો સમય સવારે 7:00 થી રાત્રે 8:15 છે; મૂર્તિ દર્શન માટે અલગ સવાર અને સાંજના સ્લોટ છે. હાલનો સમય અને નિયમો સત્તાવાર મુલાકાત પેજ પર ચકાસો."
       }
     },
     "nearby": [
@@ -16018,11 +16084,16 @@ export const rich = {
     ]
   },
   "dakor-ranchhodraiji-temple": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Shri Ranchhodraiji Maharaj Temple, Dakor",
         "url": "https://gujarattourism.com/central-zone/kheda/ranchhodrai-temple.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Ranchhodrai Temple, Dakor (approx. 1 hour)",
+        "url": "https://gujarattourism.com/tripplanner/details/192",
         "official": true
       }
     ],
@@ -16094,13 +16165,29 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Allow about 1 hour for the temple visit, according to Gujarat Tourism’s trip planner; festival queues may take longer.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર મુલાકાત માટે આશરે 1 કલાક રાખો; તહેવારોની કતારમાં વધુ સમય લાગી શકે."
+      }
     },
     "food": {
       "status": "pending"
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "The temple is in Dakor’s main bazaar near Gomti Lake; allow extra time for busy festival days.",
+          "Follow the temple’s instructions for footwear, queues and photography.",
+          "The temple’s music room has shehnai and drum performances; check locally if you want to plan around them."
+        ],
+        "gu": [
+          "મંદિર ડાકોરના મુખ્ય બજારમાં ગોમતી તળાવ પાસે છે; તહેવારના દિવસોમાં વધારાનો સમય રાખો.",
+          "પગરખાં, કતાર અને ફોટોગ્રાફી અંગે મંદિરની સૂચનાઓ પાળો.",
+          "મંદિરના સંગીતખંડમાં શરણાઈ અને નગારાં વગાડાય છે; તે મુજબ સમય ગોઠવવો હોય તો સ્થળ પર પૂછો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
