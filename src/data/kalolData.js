@@ -71,7 +71,6 @@ const RAW_DAY_STOPS = {
       notesGu: 'ગુજરાત ટુરિઝમના બ્રોશરમાં સમય અને પ્રવેશ ફી અંગે તફાવત છે: એકમાં ભારતીય પ્રવેશ મફત / વિદેશી પ્રવેશ ₹300 છે, જ્યારે બીજામાં પ્રવેશ મફત લખ્યું છે. ASIની હાલની ટિકિટ ફી પુષ્ટિ થયેલી નથી; ગેટ પર ફી અને સમય ખાતરી કરો.',
       sourceUrlExploreBrochure: 'https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/Explore_Ahmedabad_n_Gandhinagar_Brochure.pdf#page=12',
       sourceUrlGujaratTourism: 'https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html',
-      sourceUrlExploreBrochure: 'https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/Explore_Ahmedabad_n_Gandhinagar_Brochure.pdf#page=12',
       sourceUrlArchaeologyBrochure: 'https://www.gujarattourism.com/content/dam/gujrattourism/images/articles/archeological_3.pdf#page=4',
       mapQuery: 'Adalaj Stepwell, Adalaj, Gujarat',
       image: '',
