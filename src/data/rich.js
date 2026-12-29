@@ -16034,6 +16034,11 @@ export const rich = {
         "official": true
       },
       {
+        "label": "BAPS Sarangpur – Premvati Food Centre",
+        "url": "https://www.baps.org/Sarangpur/Visit.aspx",
+        "official": true
+      },
+      {
         "label": "Gujarat Tourism Trip Planner – Shree Kashtabhanjan Dev Hanumanji Mandir, Sarangpur (approx. 1 hour)",
         "url": "https://gujarattourism.com/tripplanner/details/1750",
         "official": true
@@ -16118,10 +16123,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
-        "en": "BAPS visitor guidelines do not allow food or drinks inside the Mandir, Haveli or Exhibition. The reviewed official pages do not confirm a public meal service; arrange food outside the sacred complex and check locally.",
-        "gu": "BAPS મુલાકાતી માર્ગદર્શિકા મુજબ મંદિર, હવેલી કે પ્રદર્શન વિસ્તારમાં ખોરાક અને પીણાં લઈ જવાની મંજૂરી નથી. ચકાસેલા સત્તાવાર પેજમાં જાહેર ભોજન સેવાની પુષ્ટિ નથી; પવિત્ર પરિસરની બહાર ભોજન ગોઠવો અને સ્થાનિક રીતે પૂછો."
+        "en": "The BAPS campus has a vegetarian Premvati Food Centre (snacks and food), listed as open 9:00 AM–8:30 PM. Food and drinks are not allowed inside the Mandir, Haveli or Exhibition. Recheck hours on the official visitor page before travelling.",
+        "gu": "BAPS પરિસરમાં શાકાહારી પ્રેમવતી ફૂડ સેન્ટર (નાસ્તો અને ભોજન) છે; સત્તાવાર માહિતી મુજબ સમય સવારે 9:00 થી રાત્રે 8:30 છે. મંદિર, હવેલી અને પ્રદર્શનની અંદર ખોરાક-પીણાં લઈ જવાની મંજૂરી નથી. પ્રવાસ પહેલાં સત્તાવાર મુલાકાત પેજ પર સમય ફરી તપાસો."
       }
     },
     "tips": {
