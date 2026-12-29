@@ -9589,6 +9589,11 @@ export const rich = {
         "label": "Incredible India – Rani ki Vav",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/patan/rani-ki-vav",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Rani Ki Vav brochure (visiting hours)",
+        "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/rani_ki_vav_stepwell_15.pdf",
+        "official": true
       }
     ],
     "tagline": {
@@ -9711,12 +9716,12 @@ export const rich = {
         "en": [
           "3D show: ₹30.",
           "Winter show: 6:30–7 PM and 7–7:30 PM.",
-          "Day entry fee and hours: confirm."
+          "Day entry: 8 AM–6 PM daily (Gujarat Tourism brochure). Ticket fee: confirm at the counter."
         ],
         "gu": [
           "3D શો: ₹30.",
           "શિયાળુ શો: 6:30–7 અને 7–7:30.",
-          "દિવસની ફી અને સમય: પૂછો."
+          "દિવસનો સમય: રોજ સવારે 8 થી સાંજે 6 (ગુજરાત ટુરિઝમ બ્રોશર). ટિકિટ ફી કાઉન્ટર પર પૂછો."
         ]
       }
     },
