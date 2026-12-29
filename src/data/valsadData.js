@@ -278,8 +278,8 @@ export const ESSENTIALS = [
     openByDefault: true,
     title: { en: "Coastal, Hill & Fee Notice", gu: "દરિયાકિનારો, ટેકરી અને ફી સૂચના" },
     body: {
-      en: "Check tide alerts at Tithal Beach and road/weather conditions before visiting Wilson Hill. Confirm Parnera Hill timings, Iranshah Atash Behram entry is for Parsi Zoroastrians only,, and Daman fort access locally. ₹0 pending tickets are excluded from totals (NOT free entry).",
-      gu: "તિથલ બીચ પર ભરતી-ઓટ અને વિલ્સન હિલ માટે રસ્તા/હવામાનની સ્થિતિ ચકાસો. પારનેરા હિલનો સમય, આતશ બહેરામ નિયમો અને દમણ કિલ્લાનો પ્રવેશ સ્થળ પર ચકાસો. ₹0 બાકી ટિકિટ કુલ ખર્ચમાં સામેલ નથી (મફત પ્રવેશ નથી).",
+      en: "Check tide alerts at Tithal Beach and road/weather conditions before visiting Wilson Hills. Confirm Parnera Hill timings; Iranshah Atash Behram entry is restricted to Parsi Zoroastrians; verify Daman Fort access locally. ₹0 pending tickets are excluded from totals (NOT free entry).",
+      gu: "તિથલ બીચ પર ભરતી-ઓટ અને વિલ્સન હિલ્સ માટે રસ્તા/હવામાનની સ્થિતિ ચકાસો. પારનેરા હિલનો સમય અને દમણ કિલ્લાનો પ્રવેશ સ્થળ પર ખાતરી કરો; ઈરાનશાહ આતશ બહેરામમાં પ્રવેશ માત્ર પારસી ઝોરોસ્ટ્રિયન માટે મર્યાદિત છે. ₹0 બાકી ટિકિટ કુલ ખર્ચમાં સામેલ નથી (મફત પ્રવેશ નથી).",
     },
   },
   {
