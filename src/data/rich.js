@@ -17029,7 +17029,7 @@ export const rich = {
     ]
   },
   "ambardi-safari-park": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Ambardi Safari Park",
@@ -17039,6 +17039,11 @@ export const rich = {
       {
         "label": "Amreli District – Ambardi Safari Park",
         "url": "https://amreli.nic.in/tourist-place/ambardi-safari-park/",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Ambardi Safari Park (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1680",
         "official": true
       }
     ],
@@ -17098,25 +17103,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Visavadar bus stop and station ~10 km. Airports: Rajkot ~150, Ahmedabad ~300 km. Check Google Maps.",
-          "gu": "વિસાવદર બસ સ્ટોપ અને સ્ટેશન ~10 કિમી. એરપોર્ટ: રાજકોટ ~150, અમદાવાદ ~300 કિમી. Google Maps જુઓ."
+          "en": "The nearest bus station is Visavadar, about 10 km away, according to Gujarat Tourism. The park is about 7 km from Dhari; arrange local transport for the final stretch.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ વિસાવદર નજીકનું બસ સ્ટેશન છે, આશરે 10 કિમી દૂર. પાર્ક ધારીથી આશરે 7 કિમી છે; છેલ્લાં અંતર માટે સ્થાનિક વાહન ગોઠવો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Visavadar Railway Station is about 10 km away, according to Gujarat Tourism. Confirm train service and local transfers before travel.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ વિસાવદર રેલવે સ્ટેશન આશરે 10 કિમી દૂર છે. મુસાફરી પહેલાં ટ્રેન સેવા અને સ્થાનિક વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Airport is about 150 km away; Ahmedabad Airport is about 300 km away, according to Gujarat Tourism.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ રાજકોટ એરપોર્ટ આશરે 150 કિમી અને અમદાવાદ એરપોર્ટ આશરે 300 કિમી દૂર છે."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours for the safari-park visit. Confirm the actual safari slot and reporting time when booking.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સફારી પાર્કની મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. બુકિંગ સમયે વાસ્તવિક સફારી સ્લોટ અને રિપોર્ટિંગ સમયની પુષ્ટિ કરો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official park page does not confirm a food outlet inside Ambardi Safari Park. Arrange meals in Dhari before or after the safari and carry drinking water.",
+        "gu": "સત્તાવાર પાર્ક પેજમાં આંબરડી સફારી પાર્કની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. સફારી પહેલાં કે પછી ધારીમાં ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "The park is closed every Tuesday, according to the Forest Department information.",
+          "Confirm safari slots, entry rules and charges before travelling.",
+          "Wildlife sightings are not guaranteed; remain quiet and follow the guide’s instructions.",
+          "Do not feed animals or leave the vehicle unless instructed by staff."
+        ],
+        "gu": [
+          "વન વિભાગની માહિતી મુજબ પાર્ક દર મંગળવારે બંધ રહે છે.",
+          "મુસાફરી પહેલાં સફારી સ્લોટ, પ્રવેશના નિયમો અને ચાર્જની પુષ્ટિ કરો.",
+          "વન્યજીવ દેખાશે તેની ખાતરી નથી; શાંતિ રાખો અને ગાઇડની સૂચનાઓ પાળો.",
+          "સ્ટાફની સૂચના વિના પ્રાણીઓને ખવડાવશો નહીં કે વાહનમાંથી બહાર નીકળશો નહીં."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -17243,7 +17278,7 @@ export const rich = {
     ]
   },
   "marine-national-park": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Marine National Park, Jamnagar",
@@ -17253,6 +17288,11 @@ export const rich = {
       {
         "label": "Incredible India – Marine National Park",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/marine-national-park",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Marine National Park (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/319",
         "official": true
       }
     ],
@@ -17314,35 +17354,61 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "~56 km from Jamnagar; hire a car. Boats from Jamnagar jetty. Check Google Maps.",
-          "gu": "જામનગરથી ~56 કિમી; કાર ભાડે લો. જામનગર જેટીથી બોટ. Google Maps જુઓ."
+          "en": "Gujarat Tourism’s trip planner identifies Narara as about 65 km from Jamnagar. The main destination page gives a different approximate distance; confirm the exact island/jetty route before travel.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ નારારા જામનગરથી આશરે 65 કિમી છે. મુખ્ય સ્થળ પેજ પર અંદાજિત અંતર જુદું છે; જતાં પહેલાં ચોક્કસ ટાપુ/જેટીનો માર્ગ તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Jamnagar Railway Station is the practical railhead for the marine park area. Confirm onward road transfer to the permitted jetty and island access point.",
+          "gu": "મરીન પાર્ક વિસ્તાર માટે જામનગર રેલવે સ્ટેશન વ્યવહારુ રેલવે મથક છે. મંજૂર જેટી અને ટાપુ પ્રવેશ સ્થળ સુધીની આગળની રોડ મુસાફરીની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Jamnagar Airport is the practical airport for the park area. Confirm current flight availability and the road transfer to the permitted jetty.",
+          "gu": "પાર્ક વિસ્તાર માટે જામનગર એરપોર્ટ વ્યવહારુ એરપોર્ટ છે. હાલની ફ્લાઇટ ઉપલબ્ધતા અને મંજૂર જેટી સુધીની રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as an exploration estimate. Actual time depends on the tide, boat schedule, permissions and the island selected; keep extra time for transfers.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સ્થળ જોવા માટે આશરે 1.25 કલાકનો અંદાજ છે. વાસ્તવિક સમય ભરતી-ઓટ, બોટ સમય, પરવાનગી અને પસંદ કરેલા ટાપુ પર આધારિત છે; આવનજાવન માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official park information does not confirm food service on the islands or during boat trips. Eat in Jamnagar before departure and carry water in accordance with the operator’s rules; do not leave food waste in the sanctuary.",
+        "gu": "સત્તાવાર પાર્ક માહિતીમાં ટાપુઓ પર અથવા બોટ મુસાફરી દરમિયાન ભોજન સેવાની પુષ્ટિ નથી. નીકળતાં પહેલાં જામનગરમાં ભોજન કરો અને ઓપરેટરના નિયમ મુજબ પાણી સાથે રાખો; અભયારણ્યમાં ખાદ્ય કચરો ન છોડો."
+      }
     },
     "tips": {
       "status": "checked",
-      "text": {
-        "en": "Guided tours recommended for safety.",
-        "gu": "સલામતી માટે ગાઇડ સાથે જાઓ."
+      "items": {
+        "en": [
+          "Obtain permission from the Forest Department before entering the islands; request an authorised guide.",
+          "Plan around the actual low-tide window and boat schedule; access changes with tides.",
+          "Do not touch or collect coral, shells or marine animals; walk carefully on exposed reef areas.",
+          "Follow the guide’s safety instructions and do not enter the sea or restricted zones."
+        ],
+        "gu": [
+          "ટાપુઓમાં પ્રવેશ પહેલાં વન વિભાગની પરવાનગી લો; અધિકૃત ગાઇડની વ્યવસ્થા કરો.",
+          "વાસ્તવિક ઓટના સમય અને બોટ સમયપત્રક પ્રમાણે આયોજન કરો; ભરતી-ઓટથી પ્રવેશ બદલાય છે.",
+          "પરવાળા, શંખ કે દરિયાઈ જીવોને અડશો કે એકત્ર કરશો નહીં; ખુલ્લા રીફ વિસ્તારમાં સાવચેતીથી ચાલો.",
+          "ગાઇડની સલામતી સૂચનાઓ પાળો અને દરિયામાં કે પ્રતિબંધિત વિસ્તારમાં પ્રવેશશો નહીં."
+        ]
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "en": "Permission needed to enter islands; passport and paperwork required, guide suggested. Narara and Positara open only at low tide. Fees not stated: Conservator of Forests Office, Nagnath Gate, Van Sankul, Ganjiwada, Jamnagar. Incredible India lists 6 AM–8 PM, but entry changes daily with tide; confirm.",
-        "gu": "ટાપુ પર જવા પરવાનગી જરૂરી; પાસપોર્ટ અને કાગળકામ, ગાઇડ સલાહભર્યો. નરારા અને પોશિત્રા ફક્ત ઓટમાં. ફી નથી લખી: વન સંરક્ષક કચેરી, નાગનાથ ગેટ, વન સંકુલ, ગંજીવાડા, જામનગર. Incredible India 6 થી 8 લખે છે, પણ પ્રવેશ રોજ ભરતી મુજબ બદલાય; પૂછો."
+        "en": "Permission is required to enter the islands. The official Gujarat Tourism trip planner directs visitors to the Conservator of Forests Office, Jamnagar (0288 2679355) for permission and fee details. The official page does not say that a passport is required; confirm the current document checklist with the Forest Department.",
+        "gu": "ટાપુઓમાં પ્રવેશ માટે પરવાનગી જરૂરી છે. ગુજરાત ટૂરિઝમનો સત્તાવાર ટ્રિપ-પ્લાનર પરવાનગી અને ફીની માહિતી માટે વન સંરક્ષક કચેરી, જામનગર (0288 2679355)નો સંપર્ક કરવા કહે છે. સત્તાવાર પેજ પાસપોર્ટ જરૂરી હોવાનું કહેતું નથી; હાલના જરૂરી દસ્તાવેજોની યાદી વન વિભાગ પાસે પૂછો."
       }
     },
     "nearby": [
@@ -17875,15 +17941,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "18 km from Dwarka city and station. Airports: Porbandar 107, Jamnagar 126 km. Check Google Maps.",
-          "gu": "દ્વારકા શહેર અને સ્ટેશનથી 18 કિમી. એરપોર્ટ: પોરબંદર 107, જામનગર 126 કિમી. Google Maps જુઓ."
+          "en": "Nageshwar Temple is about 18 km from Dwarka city. Arrange local transport from Dwarka and confirm the return option.",
+          "gu": "નાગેશ્વર મંદિર દ્વારકા શહેરથી આશરે 18 કિમી દૂર છે. દ્વારકાથી સ્થાનિક વાહન ગોઠવો અને પરત આવવાની વ્યવસ્થા તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Dwarka Railway Station is about 18 km from the temple. Confirm local transport from the station.",
+          "gu": "મંદિરથી દ્વારકા રેલવે સ્ટેશન આશરે 18 કિમી દૂર છે. સ્ટેશનથી સ્થાનિક વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar Airport is about 107 km away and Jamnagar Airport about 126 km away, according to the existing Gujarat Tourism route information. Check current flight availability.",
+          "gu": "હાલની ગુજરાત ટૂરિઝમ માર્ગ માહિતી મુજબ પોરબંદર એરપોર્ટ આશરે 107 કિમી અને જામનગર એરપોર્ટ આશરે 126 કિમી દૂર છે. હાલની ફ્લાઇટ ઉપલબ્ધતા તપાસો."
+        }
       }
     },
     "duration": {
