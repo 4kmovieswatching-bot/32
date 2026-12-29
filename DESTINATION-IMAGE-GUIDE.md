@@ -50,7 +50,7 @@ The destination part must use the exact destination slug from the page URL, for 
 ## Important
 
 - Do not rename the destination slug.
-- Keep the existing image mappings; they take priority over the automatic filename pattern. To replace an already mapped photo, upload the replacement using its current filename. Use the patterns above for new or currently unmapped attraction photos.
+- The automatic filename pattern is checked first. If that file is missing, the site automatically tries the older mapped image. This keeps existing photos working while allowing you to replace them simply by uploading the new standard filename. You do not need to rename old files or edit page code.
 - If an image file is not present, its card falls back to the existing icon/name style. A broken image should not remain visible.
 - Uploading a correctly named file into `public/images/` is enough for the automatic filename pattern; no per-page code edit is required.
 - This guide covers Main Attractions and Nearby Attractions. Hero and Gallery images continue using their existing mappings.
