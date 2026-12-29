@@ -4976,8 +4976,8 @@ export const rich = {
     "overview": {
       "status": "checked",
       "text": {
-        "en": "Cascading waterfall on the Ambika River near Waghai, Dang district; forest hills and bamboo groves. Popular in and after the monsoon.",
-        "gu": "ડાંગ જિલ્લામાં વઘઈ પાસે અંબિકા નદી પરનો ધોધ; જંગલ, ડુંગર અને વાંસ. ચોમાસા અને પછી લોકપ્રિય."
+        "en": "Seasonal waterfall on the Ambika River near Waghai in Dang district, with a natural drop of about 30 m. It is most scenic during and after the monsoon.",
+        "gu": "ડાંગ જિલ્લામાં વઘઈ પાસે અંબિકા નદી પર આશરે 30 મીટરનો મોસમી ધોધ. ચોમાસા દરમિયાન અને પછી સુંદર દેખાય છે."
       }
     },
     "attractions": {
@@ -5060,8 +5060,8 @@ export const rich = {
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Nearest station: not confirmed officially.",
-          "gu": "નજીકનું સ્ટેશન: સત્તાવાર પુષ્ટિ નથી."
+          "en": "Nearest station: Waghai on the Bilimora–Waghai narrow-gauge line. Bilimora is the more convenient railhead for many longer-distance travellers; buses connect onward.",
+          "gu": "નજીકનું સ્ટેશન: બીલીમોરા–વઘઈ નેરો ગેજ લાઇન પર વઘઈ. લાંબી મુસાફરી માટે બીલીમોરા વધુ અનુકૂળ રેલવે મથક; ત્યાંથી બસ મળે છે."
         }
       },
       "air": {
@@ -5289,18 +5289,18 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Waterfall: free; ~8 AM–5 PM (changes with season; confirm).",
+          "No separate entry fee or fixed visiting hours are listed on the official page. Confirm local access, seasonal restrictions and any parking charge before travel.",
           "Parking: not published; confirm.",
           "Waghai Botanical Garden: free, 8 AM–6 PM; confirm at the gate."
         ],
         "gu": [
-          "ધોધ: મફત; ~8 થી 5 (ઋતુ પ્રમાણે બદલાય; પૂછો).",
+          "સત્તાવાર પેજ પર અલગ પ્રવેશ ફી કે નિશ્ચિત મુલાકાત સમય આપ્યો નથી. જતાં પહેલાં સ્થાનિક પ્રવેશ, ઋતુની મર્યાદા અને પાર્કિંગ ચાર્જ પૂછો.",
           "પાર્કિંગ: જાહેર નથી; પૂછો.",
           "વઘઈ બોટનિકલ ગાર્ડન: મફત, 8 થી 6; ગેટ પર પુષ્ટિ કરો."
         ]
       }
     },
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Gira Waterfalls",
@@ -5363,7 +5363,7 @@ export const rich = {
           "gu": "મુલાકાત સમય",
           "en": "Visit time"
         },
-        "value": "~8:00 AM – 5:00 PM",
+        "value": "Seasonal access; confirm locally",
         "status": "checked"
       }
     ],
