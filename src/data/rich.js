@@ -3469,11 +3469,15 @@ export const rich = {
       "items": {
         "gu": [
           "કિલ્લાની રાંગ પરથી દરિયાનો નજારો, ખાસ કરીને સૂર્યાસ્તે",
-          "કિલ્લાની અંદર 16મી સદીનો ગુરુદ્વારા (ગુરુ નાનક અહીં બે વાર રોકાયા હોવાની માન્યતા)"
+          "કિલ્લાની અંદર 16મી સદીનો ગુરુદ્વારા (ગુરુ નાનક અહીં બે વાર રોકાયા હોવાની માન્યતા)",
+          "પીર ગૌસ મહંમદની કબર (કૂબો) – કાળા પથ્થરનું કોતરણીવાળું સ્મારક",
+          "સૈયદ પીર શાહની નવ ગુંબજવાળી મકબરો"
         ],
         "en": [
           "Views of the sea from the fort rampart, especially at sunset",
-          "A 16th-century gurdwara inside the walls, where Guru Nanak is said to have stayed twice"
+          "A 16th-century gurdwara inside the walls, where Guru Nanak is said to have stayed twice",
+          "Pir Ghaus Muhammad Tomb (Kubo), an intricately carved black-stone monument",
+          "Sayyed Pir Shah's nine-domed mausoleum"
         ]
       }
     },
@@ -3482,11 +3486,13 @@ export const rich = {
       "items": {
         "en": [
           "Walk the fort rampart; lovely at sunset.",
-          "16th-century gurdwara with relics and manuscripts."
+          "Visit the 16th-century gurdwara and see its historic relics.",
+          "See the carved Pir Ghaus Muhammad Tomb (Kubo) and Sayyed Pir Shah's nine-domed mausoleum."
         ],
         "gu": [
           "કિલ્લાની રાંગ પર ફરો; સૂર્યાસ્તે સુંદર.",
-          "16મી સદીનો ગુરુદ્વારા, અવશેષો અને હસ્તપ્રતો."
+          "16મી સદીના ગુરુદ્વારાની મુલાકાત લો અને તેના ઐતિહાસિક અવશેષો જુઓ.",
+          "કોતરણીવાળી પીર ગૌસ મહંમદની કબર (કૂબો) અને સૈયદ પીર શાહની નવ ગુંબજવાળી મકબરો જુઓ."
         ]
       }
     },
