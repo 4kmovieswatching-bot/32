@@ -110,14 +110,28 @@ export function TripProvider({ children }) {
     let t = [];
     let i = { date: '', trav: '' };
     let o = '';
+
+    // Read each key independently: one corrupted value must not hide the other saved trip details.
     try {
       const saved = JSON.parse(localStorage.getItem(K_TRIP) || '[]');
       if (Array.isArray(saved)) t = Array.from(new Set(saved.filter((x) => typeof x === 'string' && getDestination(x))));
+    } catch {}
+
+    try {
       const ti = JSON.parse(localStorage.getItem(K_INFO) || 'null');
-      if (ti) i = { date: ti.date || '', trav: ti.trav || '' };
+      if (ti && typeof ti === 'object' && !Array.isArray(ti)) {
+        i = {
+          date: typeof ti.date === 'string' ? ti.date : '',
+          trav: typeof ti.trav === 'string' || typeof ti.trav === 'number' ? String(ti.trav) : '',
+        };
+      }
+    } catch {}
+
+    try {
       const ob = localStorage.getItem(K_ORIGIN);
       if (ob !== null) o = ob;
     } catch {}
+
     return { t, i, o };
   }, []);
 
