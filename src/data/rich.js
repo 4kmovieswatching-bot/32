@@ -4461,7 +4461,11 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official destination page does not publish a separate entry fee or a fixed public ticket rate for the waterfall/campsite. Confirm current entry, accommodation and activity charges with the Eco Tourism Committee before visiting.",
+        "gu": "સત્તાવાર સ્થળ પેજમાં ધોધ/કેમ્પસાઇટ માટે અલગ પ્રવેશ ફી કે નિશ્ચિત ટિકિટ દર જાહેર નથી. મુલાકાત પહેલાં ઇકો ટૂરિઝમ કમિટી પાસે હાલની પ્રવેશ, રોકાણ અને પ્રવૃત્તિના ચાર્જ પૂછો."
+      }
     },
     "nearby": [
       {
@@ -14076,7 +14080,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official destination page does not confirm a restaurant or meal service at the sanctuary/temple complex. Check food availability in Narayan Sarovar village before travelling and carry drinking water for the remote route.",
+        "gu": "સત્તાવાર સ્થળ પેજમાં અભયારણ્ય/મંદિર સંકુલમાં રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. મુસાફરી પહેલાં નારાયણ સરોવર ગામમાં ભોજનની ઉપલબ્ધતા તપાસો અને દૂરના માર્ગ માટે પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, શ્રેષ્ઠ સમય, તહેવારો અને નિયમો ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
