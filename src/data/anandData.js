@@ -51,9 +51,9 @@ export const DAY_STOPS = {
       openingHours: pendingEn,
       openingHoursGu: pendingGu,
       notes:
-        "Gujarat Tourism describes a two-hour guided walk through the Amul butter and dry-milk plant. Whether advance booking is needed, and the slots and fee, are not stated there; confirm with Amul before travelling.",
+        "Gujarat Tourism describes a two-hour guided walk through the Amul butter and dry-milk plant. Amul provides an official visitor booking portal with availability checks and selectable visit slots; check the portal and confirm the current fee before travelling.",
       notesGu:
-        "ગુજરાત ટુરિઝમ અમૂલના બટર અને ડ્રાય-મિલ્ક પ્લાન્ટમાં બે કલાકની ગાઇડેડ વૉક દર્શાવે છે. અગાઉથી બુકિંગ જરૂરી છે કે નહીં, સ્લોટ અને ફી ત્યાં દર્શાવ્યા નથી; પ્રવાસ પહેલાં અમૂલ પાસે ખાતરી કરો.",
+        "ગુજરાત ટુરિઝમ અમૂલના બટર અને ડ્રાય-મિલ્ક પ્લાન્ટમાં બે કલાકની ગાઇડેડ વૉક દર્શાવે છે. અમૂલના સત્તાવાર વિઝિટર બુકિંગ પોર્ટલ પર ઉપલબ્ધતા તપાસી મુલાકાતનો સ્લોટ પસંદ કરી શકાય છે; પ્રવાસ પહેલાં પોર્ટલ પર તપાસો અને વર્તમાન ફી ખાતરી કરો.",
       mapQuery: "Amul Dairy, Anand, Gujarat",
       image: "",
     },
