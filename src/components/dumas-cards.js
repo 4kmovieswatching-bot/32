@@ -57,8 +57,15 @@ function CardRow({ cards }) {
               alt=""
               loading="lazy"
               onError={(event) => {
-                const tileElement = event.currentTarget.closest('.tile');
-                event.currentTarget.parentElement?.remove();
+                const image = event.currentTarget;
+                const fallback = image.dataset.fallback;
+                if (fallback && image.src !== new URL(fallback, window.location.href).href) {
+                  image.dataset.fallback = '';
+                  image.src = fallback;
+                  return;
+                }
+                const tileElement = image.closest('.tile');
+                image.parentElement?.remove();
                 tileElement?.classList.add('plain');
               }}
             />
@@ -102,7 +109,8 @@ export default function DumasCards({ slug, fact }) {
   const cards = txs(fact.items).map((name, i) => ({
     label: tp(name),
     icon: (slug === 'dumas-beach' ? DUMAS_ICONS : ICONS)[i % 4],
-    photo: (Object.entries(page.cards || {}).find(([start]) => fact.items.en[i].startsWith(start)) || [])[1] || attractionPhoto(slug, fact.items.en[i], 'att'),
+    photo: attractionPhoto(slug, fact.items.en[i], 'att') || (Object.entries(page.cards || {}).find(([start]) => fact.items.en[i].startsWith(start)) || [])[1],
+    fallback: attractionPhoto(slug, fact.items.en[i], 'att') ? (Object.entries(page.cards || {}).find(([start]) => fact.items.en[i].startsWith(start)) || [])[1] : null,
     href: (fact.mapsUrl && fact.mapsUrl[i]) || mapsSearch(fact.items.en[i] + ', ' + page.near),
   }));
   return (
@@ -129,7 +137,8 @@ export function DumasNearby({ slug, list }) {
       label: tp(name),
       sub: dist ? tp(dist) : '',
       icon: found[1],
-      photo: NEARBY_PHOTOS[en] || attractionPhoto(slug, en, 'near'),
+      photo: attractionPhoto(slug, en, 'near') || NEARBY_PHOTOS[en],
+      fallback: attractionPhoto(slug, en, 'near') ? NEARBY_PHOTOS[en] : null,
       // Every card opens Google Maps; the Surat City card shows the castle, so it points there.
       href: mapsSearch((en === 'Surat City Heritage' ? 'Surat Castle, Surat' : en) + ', Gujarat, India'),
     };
