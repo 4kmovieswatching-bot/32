@@ -15792,7 +15792,7 @@ export const rich = {
       }
     ]
   },
-  "dakor-ranchhodraiji-temple": {
+{
     "lastChecked": "2026-12-29",
     "sources": [{
         "label": "Gujarat Tourism – Shri Ranchhodraiji Maharaj Temple, Dakor",
@@ -15824,14 +15824,12 @@ export const rich = {
   "રણછોડરાયજી મંદિર, ડાકોર (27 મીટર ઊંચો ગુંબજ)",
   "ગોમતી તળાવ અને ગોમતી ઘાટ",
   "દરવાજા પરથી દર ત્રણ કલાકે શરણાઈ અને ઢોલ",
-  "ગોમતી તળાવ અને ઘાટ",
   "શ્રી લક્ષ્મીજી મંદિર અને રાધાકુંડ"
 ],
         "en": [
   "Ranchhodraiji Temple, Dakor (27 m dome)",
   "Gomti Lake and Gomtighat",
   "Shehnai and drums from the gate every three hours",
-  "Gomti Lake & Ghats",
   "Sri Lakshmiji Temple and Radhakunda"
 ]
       }
