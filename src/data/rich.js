@@ -565,8 +565,8 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Veraval 5, Junagadh 85, Porbandar 130, Rajkot 195, Ahmedabad 410 km. Regular GSRTC and private buses.",
-          "gu": "વેરાવળ 5, જૂનાગઢ 85, પોરબંદર 130, રાજકોટ 195, અમદાવાદ 410 કિમી. નિયમિત GSRTC અને ખાનગી બસો."
+          "en": "Veraval 7, Junagadh 85, Porbandar 130, Rajkot 195, Ahmedabad 425 km. Regular GSRTC and private buses.",
+          "gu": "વેરાવળ 7, જૂનાગઢ 85, પોરબંદર 130, રાજકોટ 195, અમદાવાદ 425 કિમી. નિયમિત GSRTC અને ખાનગી બસો."
         }
       },
       "rail": {
@@ -579,8 +579,8 @@ export const rich = {
       "air": {
         "status": "checked",
         "text": {
-          "en": "Diu Airport about 95 km; Rajkot about 200 km (confirm route before travel).",
-          "gu": "દીવ એરપોર્ટ આશરે 95 કિમી; રાજકોટ આશરે 200 કિમી (પ્રવાસ પહેલાં રૂટ તપાસો)."
+          "en": "Diu Airport about 95 km; Rajkot about 195 km (confirm route before travel).",
+          "gu": "દીવ એરપોર્ટ આશરે 95 કિમી; રાજકોટ આશરે 195 કિમી (પ્રવાસ પહેલાં રૂટ તપાસો)."
         }
       }
     },
