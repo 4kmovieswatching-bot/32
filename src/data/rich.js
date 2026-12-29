@@ -1296,7 +1296,7 @@ export const rich = {
           "Jeep timing: 16 Oct–Feb 6:30–9:30 AM, 3–6 PM; 1 Mar–15 Jun 6–9 AM, 4–7 PM.",
           "Devalia bus: Indians ₹150 (Mon–Fri), ₹190 (Sat/Sun/festivals); foreigners ₹3,680/₹4,600. Closed Wednesday.",
           "Devalia Gypsy: permit ₹800/₹1,000 (foreigners ₹7,360/₹9,200), up to 6; extra child ₹100/₹125 (foreigners ₹1,840/₹2,300); vehicle ₹2,000/₹2,500/₹3,000 for 4/6/8; guide ₹700/₹500/₹400. Confirm before paying.",
-          "Devalia bus timing: winter 7:30–11 AM, 3–5 PM; summer 7–10:30 AM, 4:30–6 PM (another page says 6:30).",
+          "Devalia bus timing: winter 7:30–11 AM and 3–5 PM; summer 7–10:30 AM and 4:30–6:30 PM (official booking timetable).",
           "Camera (amateur): Indians ₹200; foreigners 20 times the dollar rate. Professional gear: ask at the park."
         ],
         "gu": [
@@ -1305,7 +1305,7 @@ export const rich = {
           "જીપ સમય: 16 ઑક્ટો–ફેબ્રુ 6:30–9:30, 3–6; 1 માર્ચ–15 જૂન 6–9, 4–7.",
           "દેવળિયા બસ: ભારતીય ₹150 (સોમ–શુક્ર), ₹190 (શનિ/રવિ/તહેવાર); વિદેશી ₹3,680/₹4,600. બુધવારે બંધ.",
           "દેવળિયા જીપ્સી: પરમિટ ₹800/₹1,000 (વિદેશી ₹7,360/₹9,200), 6 સુધી; વધારાનું બાળક ₹100/₹125 (વિદેશી ₹1,840/₹2,300); વાહન ₹2,000/₹2,500/₹3,000 (4/6/8); ગાઇડ ₹700/₹500/₹400. પૈસા આપતા પહેલાં પુષ્ટિ કરો.",
-          "દેવળિયા બસ સમય: શિયાળો 7:30–11, 3–5; ઉનાળો 7–10:30, 4:30–6 (બીજા પેજ પર 6:30).",
+          "દેવળિયા બસ સમય: શિયાળો 7:30–11 અને 3–5; ઉનાળો 7–10:30 અને 4:30–6:30 (સત્તાવાર બુકિંગ સમયપત્રક).",
           "કેમેરા (શોખ માટે): ભારતીય ₹200; વિદેશી ડૉલર ભાવના 20 ગણા. પ્રોફેશનલ સાધન: પાર્કમાં પૂછો."
         ]
       },
@@ -4976,8 +4976,8 @@ export const rich = {
     "overview": {
       "status": "checked",
       "text": {
-        "en": "Cascading waterfall on the Ambika River near Waghai, Dang district; forest hills and bamboo groves. Popular in and after the monsoon.",
-        "gu": "ડાંગ જિલ્લામાં વઘઈ પાસે અંબિકા નદી પરનો ધોધ; જંગલ, ડુંગર અને વાંસ. ચોમાસા અને પછી લોકપ્રિય."
+        "en": "Seasonal waterfall on the Ambika River near Waghai in Dang district, with a natural drop of about 30 m. It is most scenic during and after the monsoon.",
+        "gu": "ડાંગ જિલ્લામાં વઘઈ પાસે અંબિકા નદી પર આશરે 30 મીટરનો મોસમી ધોધ. ચોમાસા દરમિયાન અને પછી સુંદર દેખાય છે."
       }
     },
     "attractions": {
@@ -5060,8 +5060,8 @@ export const rich = {
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Nearest station: not confirmed officially.",
-          "gu": "નજીકનું સ્ટેશન: સત્તાવાર પુષ્ટિ નથી."
+          "en": "Nearest station: Waghai on the Bilimora–Waghai narrow-gauge line. Bilimora is the more convenient railhead for many longer-distance travellers; buses connect onward.",
+          "gu": "નજીકનું સ્ટેશન: બીલીમોરા–વઘઈ નેરો ગેજ લાઇન પર વઘઈ. લાંબી મુસાફરી માટે બીલીમોરા વધુ અનુકૂળ રેલવે મથક; ત્યાંથી બસ મળે છે."
         }
       },
       "air": {
@@ -5289,18 +5289,18 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Waterfall: free; ~8 AM–5 PM (changes with season; confirm).",
+          "No separate entry fee or fixed visiting hours are listed on the official page. Confirm local access, seasonal restrictions and any parking charge before travel.",
           "Parking: not published; confirm.",
           "Waghai Botanical Garden: free, 8 AM–6 PM; confirm at the gate."
         ],
         "gu": [
-          "ધોધ: મફત; ~8 થી 5 (ઋતુ પ્રમાણે બદલાય; પૂછો).",
+          "સત્તાવાર પેજ પર અલગ પ્રવેશ ફી કે નિશ્ચિત મુલાકાત સમય આપ્યો નથી. જતાં પહેલાં સ્થાનિક પ્રવેશ, ઋતુની મર્યાદા અને પાર્કિંગ ચાર્જ પૂછો.",
           "પાર્કિંગ: જાહેર નથી; પૂછો.",
           "વઘઈ બોટનિકલ ગાર્ડન: મફત, 8 થી 6; ગેટ પર પુષ્ટિ કરો."
         ]
       }
     },
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Gira Waterfalls",
@@ -5363,7 +5363,7 @@ export const rich = {
           "gu": "મુલાકાત સમય",
           "en": "Visit time"
         },
-        "value": "~8:00 AM – 5:00 PM",
+        "value": "Seasonal access; confirm locally",
         "status": "checked"
       }
     ],
@@ -8574,8 +8574,8 @@ export const rich = {
           "en": "Entry"
         },
         "value": {
-          "gu": "સત્તાવાર પેજ મુજબ મફત; સ્થળ પર ખાતરી કરો",
-          "en": "Free per official page; confirm on site"
+          "gu": "મફત (સત્તાવાર માહિતી મુજબ)",
+          "en": "Free (official listing)"
         },
         "status": "checked"
       },
@@ -8649,12 +8649,12 @@ export const rich = {
       "status": "checked",
       "items": {
         "gu": [
-          "પ્રવેશ: ગુજરાત ટુરિઝમ પેજ મફત પ્રવેશ બતાવે છે; અન્ય તપાસમાં આશરે ₹10 પ્રવેશ ફી મળી છે. દ્વાર પર ખાતરી કરો.",
-          "સમય: ગુજરાત ટુરિઝમ પેજ મુજબ સવારે 8 થી સાંજે 6; અન્ય તપાસમાં 9 થી 6. દ્વાર પર ખાતરી કરો."
+          "પ્રવેશ: મફત (ગુજરાત ટુરિઝમની સત્તાવાર માહિતી મુજબ).",
+          "સમય: સવારે 8 થી સાંજે 6 (ગુજરાત ટુરિઝમની સત્તાવાર માહિતી મુજબ)."
         ],
         "en": [
-          "Entry: the Gujarat Tourism page shows free entry; another check found an entry fee of about ₹10. Confirm at the gate.",
-          "Timings: the Gujarat Tourism page says 8 AM – 6 PM; another check found 9 AM – 6 PM. Confirm at the gate."
+          "Entry: Free, according to Gujarat Tourism.",
+          "Timings: 8 AM–6 PM, according to Gujarat Tourism."
         ]
       },
       "text": {
@@ -9589,6 +9589,11 @@ export const rich = {
         "label": "Incredible India – Rani ki Vav",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/patan/rani-ki-vav",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism – Rani Ki Vav brochure (visiting hours)",
+        "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/rani_ki_vav_stepwell_15.pdf",
+        "official": true
       }
     ],
     "tagline": {
@@ -9711,12 +9716,12 @@ export const rich = {
         "en": [
           "3D show: ₹30.",
           "Winter show: 6:30–7 PM and 7–7:30 PM.",
-          "Day entry fee and hours: confirm."
+          "Day entry: 8 AM–6 PM daily (Gujarat Tourism brochure). Ticket fee: confirm at the counter."
         ],
         "gu": [
           "3D શો: ₹30.",
           "શિયાળુ શો: 6:30–7 અને 7–7:30.",
-          "દિવસની ફી અને સમય: પૂછો."
+          "દિવસનો સમય: રોજ સવારે 8 થી સાંજે 6 (ગુજરાત ટુરિઝમ બ્રોશર). ટિકિટ ફી કાઉન્ટર પર પૂછો."
         ]
       }
     },
@@ -13199,6 +13204,11 @@ export const rich = {
         "label": "Gujarat Tourism – Lothal",
         "url": "https://gujarattourism.com/central-zone/ahmedabad/lothal.html",
         "official": true
+      },
+      {
+        "label": "ASI – Archaeological Museum, Lothal",
+        "url": "https://asi.nic.in/search?searchText=Lothal",
+        "official": true
       }
     ],
     "tagline": {
@@ -13321,13 +13331,13 @@ export const rich = {
         "en": [
           "Museum: 10 AM–5 PM; closed Friday.",
           "Tickets online: asi.payumoney.com.",
-          "Fee and site hours: not given.",
+          "Museum entry: ₹5 per person; children up to 15 years free (ASI listing). Site hours: verify locally.",
           "Gujarat Tourism toll free: 1800 203 1111."
         ],
         "gu": [
           "મ્યુઝિયમ: 10 થી 5; શુક્રવારે બંધ.",
           "ઑનલાઇન ટિકિટ: asi.payumoney.com.",
-          "ફી અને સાઇટનો સમય: નથી આપ્યાં.",
+          "મ્યુઝિયમ પ્રવેશ: પ્રતિ વ્યક્તિ ₹5; 15 વર્ષ સુધીનાં બાળકો મફત (ASI માહિતી). સ્થળના સમય સ્થાનિક રીતે ચકાસો.",
           "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
         ]
       }
