@@ -281,8 +281,8 @@ const RAW_OPTIONAL_ATTRACTIONS = [
     openingHoursGu: "સામાન્ય રીતે પરોઢથી સાંજ, આશરે 16 ઑક્ટોબર–15 જૂન (ગુજરાત ટુરિઝમ); વન વિભાગની વાર્ષિક સૂચના પ્રમાણે શરૂઆતની તારીખ બદલાઈ શકે છે. 2026–27માં અભયારણ્ય 9 ઑક્ટોબરે ફરી ખુલ્યાનો અહેવાલ છે. પ્રવાસ પહેલાં તારીખ ખાતરી કરો.",
     notes: "Very large sanctuary area. Entry points, permits and fees are not stated on the official pages checked; confirm with the Forest Department. Seasonal opening dates can be revised; the 2026–27 reopening was reported earlier than the usual 16 October date.",
     notesGu: "ખૂબ મોટો અભયારણ્ય વિસ્તાર. તપાસેલા સત્તાવાર પેજ પર પ્રવેશદ્વાર, પરવાનગી અને ફી દર્શાવ્યા નથી; વન વિભાગ પાસે ચકાસો. મોસમી શરૂઆતની તારીખ બદલાઈ શકે છે; 2026–27માં સામાન્ય 16 ઑક્ટોબર કરતાં વહેલું ફરી ખુલ્યાનો અહેવાલ હતો.",
-       sourceUrlReopening: "https://www.ahmedabadmirror.com/little-ranns-wild-ass-sanctuary-reopens/81924194.html",
-mapQuery: "Little Rann of Kutch Wild Ass Sanctuary, Gujarat",
+    sourceUrlReopening: "https://www.ahmedabadmirror.com/little-ranns-wild-ass-sanctuary-reopens/81924194.html",
+    mapQuery: "Little Rann of Kutch Wild Ass Sanctuary, Gujarat",
     image: "",
   },
   {
