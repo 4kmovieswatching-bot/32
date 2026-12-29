@@ -1024,14 +1024,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "draft",
+      "status": "pending",
       "text": {
-        "gu": "ગીર વિસ્તાર કેસર કેરી માટે જાણીતો છે (ઉનાળાની ઋતુમાં).",
-        "en": "The Gir region is known for Kesar mangoes (in the summer season)."
-      },
-      "note": {
-        "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-        "en": "This has not yet been checked against a source."
+        "en": "The official safari information does not confirm food service inside the forest safari zone. Arrange meals at Sasan Gir or your registered stay before/after the safari; carry water and follow park rules.",
+        "gu": "સત્તાવાર સફારી માહિતીમાં જંગલ સફારી ઝોનની અંદર ભોજન સેવાની પુષ્ટિ નથી. સફારી પહેલાં કે પછી સાસણ ગીર અથવા નોંધાયેલા રોકાણમાં ભોજન ગોઠવો; પાણી સાથે રાખો અને પાર્કના નિયમો પાળો."
       }
     },
     "tips": {
@@ -1463,14 +1459,14 @@ export const rich = {
       }
     },
     "food": {
-      "status": "draft",
+      "status": "estimate",
       "text": {
-        "gu": "કચ્છી દાબેલી કચ્છની જાણીતી વાનગી છે. ટેન્ટ સિટીના કેટલાક પૅકેજમાં ભોજન સામેલ હોવાનું જણાવાયું છે (પૅકેજ મુજબ ચકાસો).",
-        "en": "Kutchi dabeli is a well-known dish of Kutch. Some Tent City packages are reported to include meals (check each package)."
+        "en": "Kutchi dabeli and local Kutchi meals are regional specialties. Rann Utsav Tent City meal inclusions depend on the booked package; confirm the menu and meal plan with the operator. Outside the festival area, food options can be limited in remote stretches.",
+        "gu": "કચ્છી દાબેલી અને સ્થાનિક કચ્છી ભોજન પ્રાદેશિક વિશેષતા છે. રણ ઉત્સવ ટેન્ટ સિટીમાં ભોજન બુક કરેલા પેકેજ પર આધારિત છે; મેનૂ અને ભોજન યોજના ઓપરેટર પાસે ખાતરી કરો. ઉત્સવ વિસ્તારની બહાર દૂરના ભાગોમાં ભોજનના વિકલ્પો મર્યાદિત હોઈ શકે."
       },
       "note": {
-        "gu": "આ માહિતી સત્તાવાર સ્ત્રોતથી ચકાસી નથી.",
-        "en": "This has not been checked against an official source."
+        "en": "Regional food guidance; individual stalls, menus and package inclusions are not verified.",
+        "gu": "પ્રાદેશિક ભોજન અંગે માર્ગદર્શન; ચોક્કસ સ્ટૉલ, મેનૂ અને પેકેજમાં સમાવિષ્ટ ભોજન ચકાસેલું નથી."
       }
     },
     "tips": {
@@ -1806,6 +1802,11 @@ export const rich = {
         "label": "Incredible India: Dwarka cuisine",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/taste-the-mouth-watering-cuisine-of-dwarka",
         "official": true
+      },
+      {
+        "label": "Devbhumi Dwarka District – Sudama Setu access and location",
+        "url": "https://devbhumidwarka.nic.in/tourist-place/sudama-setu/",
+        "official": true
       }
     ],
     "overview": {
@@ -2106,6 +2107,17 @@ export const rich = {
           "en": "Janmashtami, Diwali and Holi; very crowded.",
           "gu": "જન્માષ્ટમી, દિવાળી અને હોળી; ભારે ભીડ."
         }
+      },
+      {
+        "status": "checked",
+        "q": {
+          "en": "What are the visiting hours for Sudama Setu?",
+          "gu": "સુદામા સેતુનો મુલાકાત સમય શું છે?"
+        },
+        "a": {
+          "en": "Gujarat Tourism lists 7 AM–1 PM and 4 PM–7:30 PM. Confirm locally before visiting.",
+          "gu": "ગુજરાત ટૂરિઝમ સવારે 7 થી બપોરે 1 અને સાંજે 4 થી 7:30 સમય દર્શાવે છે. જતાં પહેલાં સ્થાનિક રીતે ખાતરી કરો."
+        }
       }
     ],
     "verify": [
@@ -2185,21 +2197,21 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Dwarkadhish: free; confirm darshan timings at the temple.",
-          "Sudama Setu: reported closed since October 2022; confirm locally.",
-          "Bet Dwarka: by road from Okha over the Sudarshan Setu. Temple 7:30 AM–12 PM, 4:30–6 PM (confirm).",
-          "Lighthouse: confirm timing and ticket."
+          "Dwarkadhish Temple: free entry. Gujarat Tourism lists visiting hours as 7:00 AM–12:30 PM and 5:00–9:00 PM; confirm on festival days.",
+          "Sudama Setu: Gujarat Tourism lists 7:00 AM–1:00 PM and 4:00–7:30 PM. Confirm current access locally.",
+          "Bet Dwarka: use the Sudarshan Setu road connection from Okha; confirm the temple’s current darshan hours separately.",
+          "Lighthouse: ticket and visiting hours must be confirmed with the operator."
         ],
         "gu": [
-          "દ્વારકાધીશ: મફત; દર્શનનો સમય મંદિરે પૂછો.",
-          "સુદામા સેતુ: ઓક્ટોબર 2022 થી બંધ હોવાના અહેવાલ; સ્થળ પર પૂછો.",
-          "બેટ દ્વારકા: ઓખાથી સુદર્શન સેતુ પરથી રસ્તે. મંદિર 7:30 થી 12, 4:30 થી 6 (ખાતરી કરો).",
-          "દીવાદાંડી: સમય અને ટિકિટ પૂછો."
+          "દ્વારકાધીશ મંદિર: પ્રવેશ મફત. ગુજરાત ટૂરિઝમ મુજબ દર્શન સમય સવારે 7:00–બપોરે 12:30 અને સાંજે 5:00–9:00; તહેવારના દિવસે ખાતરી કરો.",
+          "સુદામા સેતુ: ગુજરાત ટૂરિઝમ મુજબ સવારે 7:00–બપોરે 1:00 અને સાંજે 4:00–7:30. હાલનો પ્રવેશ સ્થાનિક રીતે તપાસો.",
+          "બેટ દ્વારકા: ઓખાથી સુદર્શન સેતુના રસ્તે જાઓ; મંદિરના હાલના દર્શન સમય અલગથી તપાસો.",
+          "દીવાદાંડી: ટિકિટ અને મુલાકાત સમય સંચાલક પાસે પૂછો."
         ]
       },
       "text": {
-        "en": "No phones, cameras, smartwatches or bags inside the temple; free cloakroom.",
-        "gu": "મંદિરમાં ફોન, કેમેરા, સ્માર્ટ વૉચ કે બેગ નહીં; મફત ક્લોકરૂમ."
+        "en": "Temple entry is free; follow temple rules for phones, cameras and bags. Timings may change on festivals.",
+        "gu": "મંદિર પ્રવેશ મફત છે; ફોન, કેમેરા અને બેગ અંગે મંદિરના નિયમો પાળો. તહેવારોમાં સમય બદલાઈ શકે."
       }
     },
     "clean": true,
@@ -3109,11 +3121,6 @@ export const rich = {
         "official": true
       },
       {
-        "label": "Gujarat Tourism – Mandvi Beach",
-        "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html",
-        "official": true
-      },
-      {
         "label": "Gujarat Tourism Trip Planner – Mandvi Beach",
         "url": "https://gujarattourism.com/tripplanner/details/1726",
         "official": true
@@ -3360,11 +3367,6 @@ export const rich = {
         "official": true
       },
       {
-        "label": "Gujarat Tourism – Vijay Vilas Palace",
-        "url": "https://gujarattourism.com/kutch-zone/kutch/vijay-vilas-palace.html",
-        "official": true
-      },
-      {
         "label": "Gujarat Tourism – Vijay Vilas Palace Heritage Hotel",
         "url": "https://gujarattourism.com/accommodation/heritage-hotel/vijay-vilas-palace--mandavi--kutch.html",
         "official": true
@@ -3482,10 +3484,10 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "en": "7 AM–7 PM. No entry fee listed; confirm.",
-        "gu": "7 થી 7. પ્રવેશ ફી લખી નથી; પૂછો."
+        "en": "Gujarat Tourism’s palace page does not publish fixed visiting hours or a public entry fee. The palace is a private royal residence and access may be restricted; contact the palace/estate before travelling.",
+        "gu": "ગુજરાત ટૂરિઝમના મહેલ પેજમાં નિશ્ચિત મુલાકાત સમય કે જાહેર પ્રવેશ ફી દર્શાવેલી નથી. મહેલ ખાનગી રાજવી નિવાસ છે અને પ્રવેશ મર્યાદિત હોઈ શકે; પ્રવાસ પહેલાં મહેલ/એસ્ટેટનો સંપર્ક કરો."
       }
     },
     "nearby": [
@@ -3508,8 +3510,8 @@ export const rich = {
           "gu": "સમય શું છે?"
         },
         "a": {
-          "en": "7 AM to 7 PM.",
-          "gu": "7 થી 7."
+          "en": "The official tourism page does not publish fixed public visiting hours. Confirm access and timings with the palace before travelling.",
+          "gu": "સત્તાવાર ટૂરિઝમ પેજમાં જાહેર મુલાકાતનો નિશ્ચિત સમય આપેલો નથી. પ્રવાસ પહેલાં મહેલ પાસે પ્રવેશ અને સમયની પુષ્ટિ કરો."
         }
       },
       {
@@ -3619,11 +3621,6 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Lakhpat Fort and Gurudwara",
         "url": "https://gujarattourism.com/kutch-zone/kutch/lakhpat-fort-and-gurudwara.html",
-        "official": true
-      },
-      {
-        "label": "Gujarat Tourism – Siyot Caves (food and access guidance)",
-        "url": "https://gujarattourism.com/kutch-zone/kutch/siyot-caves.html",
         "official": true
       },
       {
@@ -3976,10 +3973,10 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "en": "Sunrise to sunset. No fee listed.",
-        "gu": "સૂર્યોદય થી સૂર્યાસ્ત. ફી લખી નથી."
+        "en": "The reviewed official pages do not publish temple visiting hours or an entry fee. Confirm access with the temple locally; coastal access can be affected by weather.",
+        "gu": "ચકાસેલા સત્તાવાર પેજમાં મંદિરનો મુલાકાત સમય કે પ્રવેશ ફી જાહેર નથી. મંદિર પાસે સ્થાનિક રીતે પ્રવેશની પુષ્ટિ કરો; હવામાનથી દરિયાકાંઠાનો પ્રવેશ અસરગ્રસ્ત થઈ શકે છે."
       }
     },
     "nearby": [
@@ -4002,8 +3999,8 @@ export const rich = {
           "gu": "સમય શું છે?"
         },
         "a": {
-          "en": "Sunrise to sunset.",
-          "gu": "સૂર્યોદય થી સૂર્યાસ્ત."
+          "en": "The official page does not publish fixed visiting hours. Confirm locally before travelling.",
+          "gu": "સત્તાવાર પેજમાં નિશ્ચિત મુલાકાત સમય આપેલો નથી. મુસાફરી પહેલાં સ્થાનિક રીતે પૂછો."
         }
       },
       {
@@ -4104,6 +4101,11 @@ export const rich = {
         "label": "Gujarat Tourism – Narayan Sarovar regional pilgrimage guide",
         "url": "https://gujarattourism.com/content/dam/gujrattourism/images/ebroucher/50GoldenDestinationofGujarat.pdf",
         "official": true
+      },
+      {
+        "label": "Kachchh District – Heritage: Narayan Sarovar, Koteshwar and Lakhpat",
+        "url": "https://kachchh.nic.in/heritage/",
+        "official": true
       }
     ],
     "overview": {
@@ -4161,10 +4163,18 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The Kachchh District page names Naliya as the nearest railway station; confirm whether passenger services are currently operating before planning rail travel.",
+          "gu": "કચ્છ જિલ્લા પેજ નલિયાને નજીકનું રેલવે સ્ટેશન દર્શાવે છે; ટ્રેનથી જવાનું નક્કી કરતાં પહેલાં હાલની પેસેન્જર સેવા ચાલુ છે કે નહીં તે ખાતરી કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The Kachchh District page names Naliya as the nearest airport; confirm current commercial flight availability before booking.",
+          "gu": "કચ્છ જિલ્લા પેજ નલિયાને નજીકનું એરપોર્ટ દર્શાવે છે; બુકિંગ પહેલાં હાલની વ્યાપારી ફ્લાઇટ ઉપલબ્ધતા ચકાસો."
+        }
       }
     },
     "duration": {
@@ -4203,7 +4213,44 @@ export const rich = {
         "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં પ્રવેશ ફી અને દર્શન સમયની પુષ્ટિ નથી; જતાં પહેલાં મંદિરને પૂછો."
       }
     },
-    "nearby": [],
+    "nearby": [
+      {
+        "n": {
+          "en": "Narayan Sarovar",
+          "gu": "નારાયણ સરોવર"
+        },
+        "d": {
+          "en": "A major regional pilgrimage site and sacred lake in western Kutch; check the road route before combining visits.",
+          "gu": "પશ્ચિમ કચ્છનું મહત્વનું યાત્રાધામ અને પવિત્ર સરોવર; બંને સ્થળ સાથે જોતા પહેલાં રસ્તો તપાસો."
+        },
+        "status": "checked",
+        "slug": "narayan-sarovar"
+      },
+      {
+        "n": {
+          "en": "Koteshwar Mahadev Temple",
+          "gu": "કોટેશ્વર મહાદેવ મંદિર"
+        },
+        "d": {
+          "en": "Coastal Shiva temple near Narayan Sarovar, listed in the Kachchh District heritage guide.",
+          "gu": "નારાયણ સરોવર નજીકનું દરિયાકાંઠાનું શિવમંદિર; કચ્છ જિલ્લા હેરિટેજ માર્ગદર્શિકામાં દર્શાવેલ."
+        },
+        "status": "checked",
+        "slug": "koteshwar-temple"
+      },
+      {
+        "n": {
+          "en": "Lakhpat Fort",
+          "gu": "લખપત કિલ્લો"
+        },
+        "d": {
+          "en": "Historic walled town and fort in western Kutch, listed in the district heritage guide.",
+          "gu": "પશ્ચિમ કચ્છનું ઐતિહાસિક કિલ્લેબંધ નગર; જિલ્લા હેરિટેજ માર્ગદર્શિકામાં દર્શાવેલ."
+        },
+        "status": "checked",
+        "slug": "lakhpat-fort"
+      }
+    ],
     "faq": [
       {
         "q": {
@@ -4303,11 +4350,6 @@ export const rich = {
         "label": "Gujarat Tourism – Zarwani Waterfall",
         "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
         "official": true
-      },
-      {
-        "label": "Gujarat Tourism – Zarwani Waterfall",
-        "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html",
-        "official": true
       }
     ],
     "overview": {
@@ -4395,29 +4437,35 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
-        "en": "Food availability at the site is not confirmed. Carry drinking water and snacks; check campsite arrangements in advance.",
-        "gu": "સ્થળે ભોજનની સગવડની પુષ્ટિ નથી. પીવાનું પાણી અને નાસ્તો સાથે રાખો; કેમ્પસાઇટની વ્યવસ્થા અગાઉથી પૂછો."
+        "en": "Gujarat Tourism lists vegetarian and non-vegetarian food through the Eco Tourism Committee (ETC), along with a separate kitchen and dining area. Confirm current service, meal timings and rates before arrival.",
+        "gu": "ગુજરાત ટૂરિઝમ મુજબ ઇકો ટૂરિઝમ કમિટી (ETC) મારફતે શાકાહારી અને માંસાહારી ભોજન મળે છે તથા અલગ રસોડું અને ભોજન વિસ્તાર છે. જતાં પહેલાં હાલની સેવા, ભોજનનો સમય અને દરની પુષ્ટિ કરો."
       }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "No smoking, flash, music systems, pets, litter or weapons.",
-          "Keep away from animals.",
-          "Cottages, tents and food are listed; confirm availability and rates."
+          "Visit the orientation centre before exploring the campsite.",
+          "No smoking, flash photography, music systems or pets; do not litter or carry weapons.",
+          "Do not feed, approach or disturb wildlife, and do not remove plants or insects.",
+          "Use solar electricity responsibly and dispose of waste only in designated bins."
         ],
         "gu": [
-          "ધૂમ્રપાન, ફ્લેશ, મ્યુઝિક, પાળતુ પ્રાણી, કચરો કે હથિયાર નહીં.",
-          "પ્રાણીઓથી દૂર રહો.",
-          "કોટેજ, ટેન્ટ અને ભોજન લખેલાં છે; ઉપલબ્ધતા અને દર પૂછો."
+          "કેમ્પસાઇટ ફરતાં પહેલાં ઓરિએન્ટેશન સેન્ટરની મુલાકાત લો.",
+          "ધૂમ્રપાન, ફ્લેશ ફોટોગ્રાફી, મ્યુઝિક સિસ્ટમ અને પાળતુ પ્રાણી મનાઈ છે; કચરો ન કરો અને હથિયાર ન લાવો.",
+          "વન્યજીવોને ખવડાવશો નહીં, નજીક જશો નહીં કે ખલેલ પહોંચાડશો નહીં; છોડ કે જીવજંતુ લઈ ન જશો.",
+          "સૌર ઊર્જાનો સમજદારીથી ઉપયોગ કરો અને કચરો ફક્ત નક્કી કરેલા ડબ્બામાં નાખો."
         ]
       }
     },
     "fee": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official destination page does not publish a separate entry fee or a fixed public ticket rate for the waterfall/campsite. Confirm current entry, accommodation and activity charges with the Eco Tourism Committee before visiting.",
+        "gu": "સત્તાવાર સ્થળ પેજમાં ધોધ/કેમ્પસાઇટ માટે અલગ પ્રવેશ ફી કે નિશ્ચિત ટિકિટ દર જાહેર નથી. મુલાકાત પહેલાં ઇકો ટૂરિઝમ કમિટી પાસે હાલની પ્રવેશ, રોકાણ અને પ્રવૃત્તિના ચાર્જ પૂછો."
+      }
     },
     "nearby": [
       {
@@ -4636,14 +4684,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Check permits, access restrictions and current forest rules before travelling.",
-          "Do not feed, approach or disturb wildlife; stay with authorised routes or guides.",
-          "Carry drinking water, suitable footwear and rain protection in monsoon."
+          "Visiting hours are dawn to dusk; November to February is the cooler recommended period.",
+          "Check forest permits, access restrictions and current rules before travelling.",
+          "Do not feed, approach or disturb wildlife; remain on authorised routes.",
+          "Carry drinking water and suitable footwear; avoid entering restricted forest areas."
         ],
         "gu": [
-          "પ્રવાસ પહેલાં પરમિટ, પ્રવેશ પ્રતિબંધ અને વન વિભાગના હાલના નિયમો તપાસો.",
-          "વન્યજીવોને ખવડાવશો નહીં કે નજીક જશો નહીં; અધિકૃત માર્ગ અથવા ગાઇડ સાથે રહો.",
-          "પીવાનું પાણી, યોગ્ય પગરખાં અને ચોમાસામાં વરસાદથી બચવાનું સાધન રાખો."
+          "મુલાકાતનો સમય સવારથી સાંજ સુધી છે; નવેમ્બરથી ફેબ્રુઆરી ઠંડા હવામાનને કારણે અનુકૂળ ગણાય છે.",
+          "પ્રવાસ પહેલાં વન પરમિટ, પ્રવેશ મર્યાદા અને હાલના નિયમો તપાસો.",
+          "વન્યજીવોને ખવડાવશો નહીં, નજીક જશો નહીં કે ખલેલ પહોંચાડશો નહીં; અધિકૃત માર્ગ પર રહો.",
+          "પીવાનું પાણી અને યોગ્ય પગરખાં રાખો; પ્રતિબંધિત જંગલ વિસ્તારમાં પ્રવેશશો નહીં."
         ]
       }
     },
@@ -5229,20 +5279,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Waterfall: view from the riverside platforms.",
-          "Bamboo crafts: tribal stalls.",
-          "Photography: Ambika River and forest.",
-          "Waghai Botanical Garden: plants and trails.",
-          "Dangi snacks: roasted corn and tea.",
-          "Picnic: shaded riverside woods."
+          "View the seasonal waterfall from the designated viewpoint; do not enter the water.",
+          "Enjoy the Ambika River and forest scenery from safe public areas.",
+          "Use a hired jeep if required for the final approach; confirm local availability."
         ],
         "gu": [
-          "ધોધ: નદી કિનારેથી જુઓ.",
-          "વાંસકામ: આદિવાસી સ્ટોલ.",
-          "ફોટોગ્રાફી: અંબિકા નદી અને જંગલ.",
-          "વઘઈ બોટનિકલ ગાર્ડન: વનસ્પતિ અને પગદંડી.",
-          "ડાંગી નાસ્તો: શેકેલી મકાઈ અને ચા.",
-          "પિકનિક: નદી કિનારે છાંયો."
+          "નક્કી કરેલા વ્યૂપોઇન્ટ પરથી મોસમી ધોધ જુઓ; પાણીમાં ન ઉતરો.",
+          "સુરક્ષિત જાહેર વિસ્તારમાંથી અંબિકા નદી અને જંગલનાં દૃશ્યો માણો.",
+          "છેલ્લા માર્ગ માટે જરૂર પડે તો ભાડાની જીપ લો; સ્થાનિક ઉપલબ્ધતા પૂછો."
         ]
       }
     },
@@ -5265,22 +5309,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "About 3 km or 6 km from Waghai (the official page gives both); check Google Maps. From Saputara: Waghai 51, Surat 164 km.",
-          "gu": "વઘઈથી આશરે 3 કે 6 કિમી (સત્તાવાર પેજ બંને આપે છે); Google Maps જુઓ. સાપુતારાથી: વઘઈ 51, સુરત 164 કિમી."
+          "en": "Gujarat Tourism gives two figures for Waghai: about 3 km in the location description and 6 km in the road section. It also lists Surat 164 km, Ahmedabad 409 km, Mumbai 250 km and Vadodara 309 km. Check the live route.",
+          "gu": "ગુજરાત ટૂરિઝમ વઘઈનું અંતર બે રીતે આપે છે: સ્થળના વર્ણનમાં આશરે 3 કિમી અને રોડ વિભાગમાં 6 કિમી. સુરત 164, અમદાવાદ 409, મુંબઈ 250 અને વડોદરા 309 કિમી દર્શાવ્યાં છે. લાઇવ રૂટ તપાસો."
         }
       },
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Nearest station: Waghai on the Bilimora–Waghai narrow-gauge line. Bilimora is the more convenient railhead for many longer-distance travellers; buses connect onward.",
-          "gu": "નજીકનું સ્ટેશન: બીલીમોરા–વઘઈ નેરો ગેજ લાઇન પર વઘઈ. લાંબી મુસાફરી માટે બીલીમોરા વધુ અનુકૂળ રેલવે મથક; ત્યાંથી બસ મળે છે."
+          "en": "Waghai is the nearest station on the Bilimora–Waghai narrow-gauge section. Gujarat Tourism says Bilimora is the more convenient railhead for many long-distance travellers, with bus service onward.",
+          "gu": "બીલીમોરા–વઘઈ નેરો ગેજ લાઇન પર વઘઈ નજીકનું સ્ટેશન છે. લાંબી મુસાફરી માટે ગુજરાત ટૂરિઝમ બીલીમોરાને વધુ અનુકૂળ રેલવે મથક કહે છે; ત્યાંથી બસ સેવા મળે છે."
         }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Nearest airport: not confirmed officially.",
-          "gu": "નજીકનું એરપોર્ટ: સત્તાવાર પુષ્ટિ નથી."
+          "en": "Gujarat Tourism lists Vadodara Airport as the nearest airport, about 309 km away.",
+          "gu": "ગુજરાત ટૂરિઝમ વડોદરા એરપોર્ટને આશરે 309 કિમી દૂરનું નજીકનું એરપોર્ટ દર્શાવે છે."
         }
       }
     },
@@ -5501,14 +5545,12 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "No separate entry fee or fixed visiting hours are listed on the official page. Confirm local access, seasonal restrictions and any parking charge before travel.",
-          "Parking: not published; confirm.",
-          "Waghai Botanical Garden: free, 8 AM–6 PM; confirm at the gate."
+          "Gujarat Tourism does not list a separate entry fee or fixed visiting hours for Gira Waterfalls.",
+          "The falls are seasonal and are most scenic after the rains; confirm local access and any parking or vehicle charges before travel."
         ],
         "gu": [
-          "સત્તાવાર પેજ પર અલગ પ્રવેશ ફી કે નિશ્ચિત મુલાકાત સમય આપ્યો નથી. જતાં પહેલાં સ્થાનિક પ્રવેશ, ઋતુની મર્યાદા અને પાર્કિંગ ચાર્જ પૂછો.",
-          "પાર્કિંગ: જાહેર નથી; પૂછો.",
-          "વઘઈ બોટનિકલ ગાર્ડન: મફત, 8 થી 6; ગેટ પર પુષ્ટિ કરો."
+          "ગુજરાત ટૂરિઝમ ગીરા ધોધ માટે અલગ પ્રવેશ ફી કે નિશ્ચિત મુલાકાત સમય દર્શાવતું નથી.",
+          "ધોધ મોસમી છે અને વરસાદ પછી વધુ સુંદર દેખાય છે; જતાં પહેલાં સ્થાનિક પ્રવેશ તથા પાર્કિંગ કે વાહન ચાર્જની પુષ્ટિ કરો."
         ]
       }
     },
@@ -5517,11 +5559,6 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Gira Waterfalls",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html",
-        "official": true
-      },
-      {
-        "label": "Gujarat Tourism – Official portal",
-        "url": "https://gujarattourism.com/",
         "official": true
       },
       {
@@ -6121,10 +6158,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "estimate",
       "text": {
-        "gu": "ડાંગી અને ગુજરાતી નાસ્તા: શેકેલો મકાઈનો ભુટ્ટો, ગરમ ચા, પકોડા, સ્થાનિક નાગલીનો રોટલો અને રસ્તામાં સ્થાનિક સ્ટોલ પર મોસમી જંગલ ઉપજ મળે છે.",
-        "en": "Dangi & Gujarati snacks: Freshly roasted corn (bhutta), hot tea, pakoras, local finger-millet (nagli) rotla, and seasonal forest produce available at local stalls along the route."
+        "en": "Local stalls along the Dharampur–Wilson Hills route may offer tea, corn, pakoras and simple Dangi/Gujarati snacks. Availability is seasonal and not guaranteed; carry water and check locally.",
+        "gu": "ધરમપુર–વિલ્સન હિલ્સ માર્ગ પરના સ્થાનિક સ્ટૉલમાં ચા, મકાઈ, પકોડા અને સાદા ડાંગી/ગુજરાતી નાસ્તા મળી શકે. ઉપલબ્ધતા મોસમી છે અને ખાતરીપૂર્વક નથી; પાણી સાથે રાખો અને સ્થળ પર પૂછો."
       }
     },
     "tips": {
@@ -6290,8 +6327,8 @@ export const rich = {
           "en": "Are there entry fees for Wilson Hills?"
         },
         "a": {
-          "en": "No for the hill or viewpoints; parking or museum fees may apply.",
-          "gu": "ડુંગર કે વ્યૂ પોઇન્ટની નહીં; પાર્કિંગ કે મ્યુઝિયમ ફી લાગી શકે."
+          "en": "The official tourism page does not publish a separate hill entry fee or fixed hours. Confirm parking and viewpoint access locally.",
+          "gu": "સત્તાવાર ટૂરિઝમ પેજમાં ટેકરીની અલગ પ્રવેશ ફી કે નિશ્ચિત સમય જાહેર નથી. પાર્કિંગ અને વ્યૂપોઇન્ટ પ્રવેશ સ્થાનિક રીતે તપાસો."
         }
       },
       {
@@ -6325,23 +6362,21 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Hill station: free; 6 AM–6:30 PM.",
-          "Viewpoints: free.",
-          "Lady Wilson Museum, Dharampur: confirm fee.",
-          "Parking: not published; confirm."
+          "The official Gujarat Tourism page does not publish a fixed entry fee or opening hours for Wilson Hills.",
+          "Confirm viewpoint access, parking charges and any seasonal restrictions locally.",
+          "Lady Wilson Museum in Dharampur has separate access and fee arrangements; confirm before visiting."
         ],
         "gu": [
-          "હિલ સ્ટેશન: મફત; 6 થી 6:30.",
-          "વ્યૂ પોઇન્ટ: મફત.",
-          "લેડી વિલ્સન મ્યુઝિયમ, ધરમપુર: ફી પૂછો.",
-          "પાર્કિંગ: જાહેર નથી; પૂછો."
+          "ગુજરાત ટૂરિઝમના સત્તાવાર પેજમાં વિલ્સન હિલ્સ માટે નિશ્ચિત પ્રવેશ ફી કે ખુલવાનો સમય જાહેર નથી.",
+          "વ્યૂપોઇન્ટનો પ્રવેશ, પાર્કિંગ ચાર્જ અને મોસમી પ્રતિબંધો સ્થાનિક રીતે તપાસો.",
+          "ધરમપુરના લેડી વિલ્સન મ્યુઝિયમના પ્રવેશ અને ફીની વ્યવસ્થા અલગ છે; જતાં પહેલાં પૂછો."
         ]
       }
     },
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Wilson Hills",
@@ -6675,8 +6710,8 @@ export const rich = {
           "en": "Are there entry fees for Tithal Beach?"
         },
         "a": {
-          "en": "No, beach and promenade are free.",
-          "gu": "ના, બીચ અને પ્રોમેનેડ મફત છે."
+          "en": "The official page does not list a separate beach entry fee. Confirm any parking or activity charges locally.",
+          "gu": "સત્તાવાર પેજમાં બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. પાર્કિંગ કે પ્રવૃત્તિના ચાર્જ સ્થાનિક રીતે પૂછો."
         }
       },
       {
@@ -6686,8 +6721,8 @@ export const rich = {
           "en": "What are the visiting hours for the beach?"
         },
         "a": {
-          "en": "6 AM to 9 PM daily.",
-          "gu": "રોજ 6 થી 9."
+          "en": "Fixed public visiting hours are not published on the reviewed official page. Check local access before visiting.",
+          "gu": "ચકાસેલા સત્તાવાર પેજમાં જાહેર મુલાકાતનો નિશ્ચિત સમય આપેલો નથી. મુલાકાત પહેલાં સ્થાનિક પ્રવેશ તપાસો."
         }
       },
       {
@@ -6732,23 +6767,21 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Beach: free; 6 AM–9 PM daily.",
-          "Temples: free; darshan ~6 AM–8 PM.",
-          "Rides: rates vary by operator; confirm.",
-          "Parking: not published; confirm."
+          "The reviewed official beach page does not confirm fixed public visiting hours or a separate beach entry fee.",
+          "Temple darshan hours, rides and parking charges are separate; confirm them locally.",
+          "Follow beach safety signs and lifeguard instructions; swimming is prohibited."
         ],
         "gu": [
-          "બીચ: મફત; રોજ 6 થી 9.",
-          "મંદિર: મફત; દર્શન ~6 થી 8.",
-          "રાઇડ: ભાવ જુદા જુદા; પૂછો.",
-          "પાર્કિંગ: જાહેર નથી; પૂછો."
+          "ચકાસેલા સત્તાવાર બીચ પેજમાં જાહેર મુલાકાતનો નિશ્ચિત સમય કે અલગ બીચ પ્રવેશ ફીની પુષ્ટિ નથી.",
+          "મંદિર દર્શન સમય, રાઇડ અને પાર્કિંગ ચાર્જ અલગ છે; સ્થાનિક રીતે પૂછો.",
+          "બીચ સલામતી બોર્ડ અને લાઇફગાર્ડની સૂચનાઓ પાળો; તરવાની મનાઈ છે."
         ]
       }
     },
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Tithal Beach",
@@ -6928,10 +6961,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "estimate",
       "text": {
-        "gu": "પરંપરાગત ગુજરાતી અને આદિવાસી નાસ્તા: શેકેલો સ્વીટ કોર્ન (ભુટ્ટો), ગરમ ચા, પકોડા, સ્થાનિક તાજા પાણીની માછલીની વાનગીઓ (પ્રતિબંધિત વિસ્તારની બહારના નિયત સ્થાનિક ભોજનાલયોમાં) અને પ્રાદેશિક ડાંગી/ખાનદેશી નાસ્તા.",
-        "en": "Traditional Gujarati & Tribal snacks: Freshly roasted sweet corn (bhutta), hot tea, pakoras, local freshwater fish dishes (at designated local eateries outside restricted zones), and regional Dangi/Khandeshi snacks."
+        "en": "Small eateries in nearby Songadh and Vyara may offer Gujarati and local tribal-style snacks. Food outlets at the dam viewpoints are not confirmed; carry water and arrange a meal in town.",
+        "gu": "નજીકના સોનગઢ અને વ્યારામાં નાના ભોજનાલયોમાં ગુજરાતી અને સ્થાનિક આદિવાસી શૈલીના નાસ્તા મળી શકે. ડેમ વ્યૂપોઇન્ટ પર ભોજનની દુકાનોની પુષ્ટિ નથી; પાણી સાથે રાખો અને નગરમાં ભોજન ગોઠવો."
       }
     },
     "tips": {
@@ -7146,7 +7179,7 @@ export const rich = {
         ]
       }
     },
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "India.gov.in – Tapi district places of interest (lists Ukai Dam)",
@@ -7328,26 +7361,26 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "gu": "પરંપરાગત ગુજરાતી નાસ્તા અને પીણાં: ગરમ ચા, બટાકા વડા, ભજિયા, દાબેલી, કુલ્ફી, મોસમી ફળો અને તાજું નાળિયેર પાણી શુક્લતીર્થ જેટી અને ટાપુના પ્રવેશ પાસેના નાના સ્ટોલ પર મળે છે.",
-        "en": "Traditional Gujarati Snacks & Refreshments: Hot tea, batata vada, bhajiya, dabeli, kulfi, seasonal fruits, and fresh coconut water available at small stalls near Shuklatirth Jetty and the island entrance."
+        "en": "Small snack stalls may operate near Shuklatirth Jetty or the island entrance, but regular meal service is not confirmed. Carry drinking water and plan a full meal in Bharuch.",
+        "gu": "શુક્લતીર્થ જેટી અથવા ટાપુના પ્રવેશ પાસે નાના નાસ્તાના સ્ટૉલ હોઈ શકે, પરંતુ નિયમિત ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પૂરું ભોજન ભરૂચમાં ગોઠવો."
       }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "Wear a life jacket and follow the boatman.",
-          "Dress modestly and keep quiet at shrines.",
-          "Do not climb, carve or damage the banyan.",
-          "Take the return boat early; boats stop after sunset (~6 PM)."
+          "Wear a life jacket and follow the boat operator’s safety instructions.",
+          "Confirm the return boat before boarding; do not assume a fixed last-boat time.",
+          "Do not climb, carve or damage the banyan tree or temple structures.",
+          "Avoid boat travel during heavy rain, high river flow or unsafe conditions."
         ],
         "gu": [
-          "લાઇફ જેકેટ પહેરો અને બોટવાળાનું માનો.",
-          "મર્યાદિત પહેરવેશ; મંદિરે શાંતિ રાખો.",
-          "વડ પર ચઢવું, કોતરવું કે નુકસાન નહીં.",
-          "વળતી બોટ વહેલી લો; સૂર્યાસ્ત (~6) પછી બંધ."
+          "લાઇફ જેકેટ પહેરો અને બોટ ઓપરેટરની સલામતી સૂચનાઓ પાળો.",
+          "બોટમાં બેસતાં પહેલાં પરત આવતી બોટની ખાતરી કરો; છેલ્લી બોટનો નિશ્ચિત સમય માની ન લો.",
+          "વડના વૃક્ષ કે મંદિરના માળખા પર ચઢશો, કોતરશો કે નુકસાન કરશો નહીં.",
+          "ભારે વરસાદ, નદીના ઊંચા પ્રવાહ અથવા અસુરક્ષિત પરિસ્થિતિમાં બોટ મુસાફરી ટાળો."
         ]
       }
     },
@@ -7450,8 +7483,8 @@ export const rich = {
           "en": "Is there an entry fee for Kabirvad?"
         },
         "a": {
-          "en": "No fee listed; open all days. Boat fare not published; confirm.",
-          "gu": "ફી નથી લખી; બધા દિવસ ખુલ્લું. બોટ ભાડું જાહેર નથી; પૂછો."
+          "en": "The official page does not publish an entry fee. Boat fare and operating times must be confirmed with the local operator.",
+          "gu": "સત્તાવાર પેજમાં પ્રવેશ ફી જાહેર નથી. બોટ ભાડું અને સંચાલન સમય સ્થાનિક ઓપરેટર પાસે પૂછો."
         }
       },
       {
@@ -7461,8 +7494,8 @@ export const rich = {
           "en": "What are the visiting hours for Kabirvad?"
         },
         "a": {
-          "en": "During boat hours, typically ~9 AM–6 PM.",
-          "gu": "બોટ ચાલે ત્યારે, સામાન્ય રીતે ~9 થી 6."
+          "en": "Access depends on the boat service and river conditions. Confirm the day’s operating hours and last return boat at Shuklatirth Jetty.",
+          "gu": "પ્રવેશ બોટ સેવા અને નદીની સ્થિતિ પર આધારિત છે. શુક્લતીર્થ જેટી પર તે દિવસનો સમય અને છેલ્લી પરત બોટ પૂછો."
         }
       },
       {
@@ -7518,21 +7551,21 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Island: free.",
-          "Boat from Shuklatirth: fare not published; ask the operator.",
-          "Sant Kabir Temple: free."
+          "The reviewed official destination page does not publish a separate island or temple entry fee.",
+          "Boat fare, operating hours and last departure are not published; confirm with the Shuklatirth boat operator on the day of travel.",
+          "Boat service may be affected by river level, weather and safety instructions."
         ],
         "gu": [
-          "ટાપુ: મફત.",
-          "શુક્લતીર્થથી બોટ: ભાડું જાહેર નથી; બોટવાળાને પૂછો.",
-          "સંત કબીર મંદિર: મફત."
+          "ચકાસેલા સત્તાવાર સ્થળ પેજમાં ટાપુ કે મંદિરની અલગ પ્રવેશ ફી જાહેર નથી.",
+          "બોટ ભાડું, સંચાલન સમય અને છેલ્લી બોટનો સમય જાહેર નથી; મુસાફરીના દિવસે શુક્લતીર્થના બોટ ઓપરેટર પાસે પૂછો.",
+          "નદીનું પાણી, હવામાન અને સલામતી સૂચનાઓને કારણે બોટ સેવા બદલાઈ શકે છે."
         ]
       }
     },
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Kabirvad",
@@ -7609,7 +7642,7 @@ export const rich = {
   },
   "vansda-national-park": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Vansda National Park",
@@ -7810,7 +7843,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official park page does not confirm a food outlet or meal service inside the park. Carry drinking water and confirm food arrangements before entering.",
+        "gu": "સત્તાવાર પાર્ક પેજમાં પાર્કની અંદર ભોજનની દુકાન કે ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પ્રવેશ પહેલાં ભોજનની વ્યવસ્થા પૂછો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, સમય અને સફારી બુકિંગ સત્તાવાર રીતે પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -8005,7 +8042,7 @@ export const rich = {
   },
   "padam-dungri-eco-tourism": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Padam Dungri Eco Tourism",
@@ -8111,22 +8148,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Vyara ~30, Unai ~8 km. Bus to Vansda village from Surat, Bilimora, Valsad, then jeep ~₹50 per person; cabs too.",
-          "gu": "વ્યારા ~30, ઉનાઈ ~8 કિમી. સુરત, બીલીમોરા, વલસાડથી વાંસદા ગામ બસ, પછી જીપ ~₹50 પ્રતિ વ્યક્તિ; કેબ પણ."
+          "en": "Gujarat Tourism places the campsite about 30 km from Vyara and 8 km from Unai. Confirm the final approach and current public-transport options locally; the older Vansda-village jeep fare is not a verified Padam Dungri fare.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ કેમ્પસાઇટ વ્યારાથી આશરે 30 કિમી અને ઉનાઈથી 8 કિમી છે. છેલ્લો માર્ગ અને હાલના જાહેર પરિવહનના વિકલ્પો સ્થાનિક રીતે પૂછો; વાંસદા ગામની જૂની જીપનો દર પદમ ડુંગરી માટે ચકાસેલો નથી."
         }
       },
       "rail": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Waghai station; check if the Ahwa–Bilimora narrow-gauge line still runs.",
-          "gu": "વઘઈ સ્ટેશન; આહવા–બીલીમોરા નેરો ગેજ ચાલુ છે કે તપાસો."
+          "en": "A reliable current railway connection for Padam Dungri is not confirmed on the official destination page. Check the nearest operational station and train service before travel.",
+          "gu": "પદમ ડુંગરી માટે હાલનું વિશ્વસનીય રેલવે જોડાણ સત્તાવાર સ્થળ પેજ પર પુષ્ટિ થયેલું નથી. મુસાફરી પહેલાં નજીકનું ચાલુ સ્ટેશન અને ટ્રેન સેવા તપાસો."
         }
       },
       "air": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Surat Airport ~120 km.",
-          "gu": "સુરત એરપોર્ટ ~120 કિમી."
+          "en": "The official destination page does not clearly confirm the nearest operational airport for Padam Dungri. Verify the route and flight availability before booking.",
+          "gu": "પદમ ડુંગરી માટે નજીકનું ચાલુ એરપોર્ટ સત્તાવાર સ્થળ પેજ પર સ્પષ્ટ રીતે પુષ્ટિ થયેલું નથી. બુકિંગ પહેલાં રસ્તો અને ફ્લાઇટ ઉપલબ્ધતા તપાસો."
         }
       }
     },
@@ -8208,7 +8245,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official page lists a separate kitchen and dining area, but does not confirm whether meals are currently served to visitors. Confirm meal service, timings and rates before booking; do not assume food is included with a stay.",
+        "gu": "સત્તાવાર પેજમાં અલગ રસોડું અને ભોજન વિસ્તાર દર્શાવેલ છે, પરંતુ મુલાકાતીઓને હાલ ભોજન પીરસાય છે કે નહીં તેની પુષ્ટિ નથી. બુકિંગ પહેલાં ભોજન સેવા, સમય અને દર પૂછો; રોકાણ સાથે ભોજન સામેલ છે એવું ન માનો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; ફી, સમય અને શ્રેષ્ઠ સમય સત્તાવાર રીતે પ્રકાશિત નથી, અને પેજમાં તાપી તથા ડાંગના અંતર ભેગા આપેલા છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -8507,17 +8548,15 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Entry fee: not published; confirm on site.",
-          "Open all days; exact hours not given.",
-          "Gujarat Tourism toll free: 1800 203 1111."
+          "Gujarat Tourism does not publish a fixed entry fee or daily opening hours for Girmal Waterfall.",
+          "Confirm seasonal access, local parking and any forest restrictions before travelling."
         ],
         "gu": [
-          "પ્રવેશ ફી: જાહેર નથી; સ્થળ પર પૂછો.",
-          "બધા દિવસ ખુલ્લું; ચોક્કસ સમય નથી.",
-          "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
+          "ગુજરાત ટૂરિઝમ ગિરમાળ ધોધ માટે નિશ્ચિત પ્રવેશ ફી કે દૈનિક ખુલવાનો સમય જાહેર કરતું નથી.",
+          "મુસાફરી પહેલાં મોસમી પ્રવેશ, સ્થાનિક પાર્કિંગ અને વન વિભાગના પ્રતિબંધો તપાસો."
         ]
       }
     },
@@ -9068,7 +9107,7 @@ export const rich = {
   },
   "diu": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Diu Administration – Tourist Places",
@@ -9078,6 +9117,21 @@ export const rich = {
       {
         "label": "Incredible India – Diu",
         "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/diu",
+        "official": true
+      },
+      {
+        "label": "Diu District – Location and mainland bridge connection",
+        "url": "https://diu.gov.in/location/",
+        "official": true
+      },
+      {
+        "label": "Diu District – How to Reach",
+        "url": "https://diu.gov.in/how-to-reach/",
+        "official": true
+      },
+      {
+        "label": "Incredible India – Culinary Delights of Diu",
+        "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/diu/culinary-delights-of-diu",
         "official": true
       }
     ],
@@ -9185,22 +9239,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Reached by bridges and ferries. Gir ~45 km, Somnath ~85 km.",
-          "gu": "પુલ અને ફેરીથી પહોંચાય. ગીર ~45 કિમી, સોમનાથ ~85 કિમી."
+          "en": "Diu is connected to mainland Gujarat by two bridges. GSRTC and private buses serve Diu from several Gujarat cities; check current schedules before travel.",
+          "gu": "દીવ બે પુલ દ્વારા ગુજરાતના મુખ્ય ભૂમિ ભાગ સાથે જોડાયેલું છે. ગુજરાતનાં અનેક શહેરોથી GSRTC અને ખાનગી બસો મળે છે; જતાં પહેલાં હાલનું સમયપત્રક તપાસો."
         }
       },
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Delvada station (DVA).",
-          "gu": "દેલવાડા સ્ટેશન (DVA)."
+          "en": "Delwada is the nearest station, about 8–9 km away; Veraval is the major rail junction, about 90 km away. Confirm current train services.",
+          "gu": "દેલવાડા આશરે 8–9 કિમી દૂરનું નજીકનું સ્ટેશન છે; વેરાવળ આશરે 90 કિમી દૂરનું મુખ્ય રેલવે જંક્શન છે. હાલની ટ્રેન સેવા તપાસો."
         }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Diu Airport (DIU).",
-          "gu": "દીવ એરપોર્ટ (DIU)."
+          "en": "Diu Airport (DIU) is at Nagoa. Flight availability and routes can change; verify before booking.",
+          "gu": "દીવ એરપોર્ટ (DIU) નાગોઆ ખાતે છે. ફ્લાઇટ અને રૂટ બદલાઈ શકે છે; બુકિંગ પહેલાં ચકાસો."
         }
       }
     },
@@ -9276,7 +9330,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Diu’s food blends Gujarati and Portuguese influences. Seafood such as prawn curry and fried bangda is popular; vegetarian choices include Gujarati kadhi and local vegetable dishes. Menus and availability vary by restaurant.",
+        "gu": "દીવના ભોજનમાં ગુજરાતી અને પોર્ટુગીઝ સ્વાદનું મિશ્રણ જોવા મળે છે. પ્રૉન કરી અને તળેલી બાંગડા જેવી સીફૂડ વાનગીઓ લોકપ્રિય છે; શાકાહારી વિકલ્પોમાં ગુજરાતી કઢી અને સ્થાનિક શાકભાજીની વાનગીઓ મળે છે. મેનૂ અને ઉપલબ્ધતા રેસ્ટોરન્ટ પ્રમાણે બદલાય છે."
+      }
     },
     "lastNote": {
       "gu": "દીવ પ્રશાસન અને ઇન્ક્રેડિબલ ઇન્ડિયાના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, સમય અને રોડ અંતર ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો. દીવ ગુજરાતનો જિલ્લો નથી, કેન્દ્રશાસિત પ્રદેશ છે.",
@@ -9316,8 +9374,8 @@ export const rich = {
           "en": "Is Diu in Gujarat?"
         },
         "a": {
-          "en": "It is off Gujarat’s coast but belongs to a union territory, not Gujarat.",
-          "gu": "ગુજરાત કિનારે છે, પણ કેન્દ્રશાસિત પ્રદેશનો ભાગ છે, ગુજરાતનો નહીં."
+          "en": "No. Diu is part of the Union Territory of Dadra and Nagar Haveli and Daman and Diu, although it is connected to mainland Gujarat by bridges.",
+          "gu": "ના. દીવ દાદરા અને નગર હવેલી તથા દમણ અને દીવ કેન્દ્રશાસિત પ્રદેશનો ભાગ છે, જોકે પુલ દ્વારા ગુજરાતના મુખ્ય ભૂમિ ભાગ સાથે જોડાયેલું છે."
         }
       },
       {
@@ -9436,6 +9494,16 @@ export const rich = {
       {
         "label": "Incredible India: Ahmedabad food guide",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/food-guide-the-best-gujarati",
+        "official": true
+      },
+      {
+        "label": "Sabarmati Ashram – Official visitor information (10 AM–6 PM, free entry)",
+        "url": "https://dr.gandhiashramsabarmati.org/en/visitor-information",
+        "official": true
+      },
+      {
+        "label": "Kamla Nehru Zoological Garden – Official ticketing",
+        "url": "https://www.ahmedabadzoo.in/ticketing/",
         "official": true
       }
     ],
@@ -9563,20 +9631,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Kankaria lake: ₹10 adult / ₹5 child (AMC, undated); confirm at gate.",
-          "Zoo: ₹20 / ₹10, camera ₹5 (not an official figure).",
-          "Kankaria hours: official pages differ; confirm.",
-          "Riverfront: sunrise to sunset.",
-          "Hutheesing Temple: 8 AM–5 PM.",
-          "Sabarmati Ashram: daytime; confirm hours."
+          "Kankaria Lakefront: AMC heritage portal lists ₹10 adult / ₹5 child; Tuesday–Sunday, 9 AM–10 PM; closed Monday. Separate tickets apply to rides and attractions; confirm at the gate.",
+          "Kamla Nehru Zoo: official zoo ticketing lists ₹20 adult (12+), ₹10 child (3–12), free up to age 3; simple camera ₹5. Closed Monday. Seasonal hours: 9 AM–6:15 PM (March–October), 9 AM–5:30 PM (November–February); recheck before visiting.",
+          "Sabarmati Ashram: free entry, 10 AM–6 PM daily according to its official visitor information.",
+          "Hutheesing Jain Temple: Gujarat Tourism brochure lists free entry; check current visiting hours and worship rules locally."
         ],
         "gu": [
-          "કાંકરિયા તળાવ: ₹10 પુખ્ત / ₹5 બાળક (AMC, તારીખ વગર); ગેટ પર પુષ્ટિ કરો.",
-          "ઝૂ: ₹20 / ₹10, કેમેરા ₹5 (સત્તાવાર આંકડો નથી).",
-          "કાંકરિયા સમય: સત્તાવાર પેજ જુદાં છે; પૂછો.",
-          "રિવરફ્રન્ટ: સૂર્યોદય થી સૂર્યાસ્ત.",
-          "હઠીસિંહ મંદિર: 8 થી 5.",
-          "સાબરમતી આશ્રમ: દિવસે; સમય પૂછો."
+          "કાંકરિયા લેકફ્રન્ટ: AMC હેરિટેજ પોર્ટલ મુજબ પુખ્ત ₹10 / બાળક ₹5; મંગળ–રવિ સવારે 9 થી રાત્રે 10; સોમવારે બંધ. રાઇડ અને આકર્ષણ માટે અલગ ટિકિટ; ગેટ પર તપાસો.",
+          "કમલા નેહરુ ઝૂ: સત્તાવાર ઝૂ ટિકિટિંગ મુજબ પુખ્ત (12+) ₹20, બાળક (3–12) ₹10, 3 વર્ષ સુધી મફત; સાદો કેમેરો ₹5. સોમવારે બંધ. ઋતુ મુજબ સમય: માર્ચ–ઓક્ટોબર 9 થી 6:15, નવેમ્બર–ફેબ્રુઆરી 9 થી 5:30; જતાં પહેલાં ફરી તપાસો.",
+          "સાબરમતી આશ્રમ: સત્તાવાર મુલાકાતી માહિતી મુજબ પ્રવેશ મફત, રોજ સવારે 10 થી સાંજે 6.",
+          "હઠીસિંહ જૈન મંદિર: ગુજરાત ટૂરિઝમ બ્રોશર મુજબ પ્રવેશ મફત; હાલનો મુલાકાત સમય અને પૂજાના નિયમો સ્થાનિક રીતે તપાસો."
         ]
       }
     },
@@ -9790,7 +9854,7 @@ export const rich = {
   },
   "rani-ki-vav": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Rani Ki Vav",
@@ -9805,6 +9869,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Rani Ki Vav brochure (visiting hours)",
         "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/rani_ki_vav_stepwell_15.pdf",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Rani Ki Vav (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/61",
         "official": true
       }
     ],
@@ -9987,12 +10056,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "1 થી 2 કલાક (અંદાજ); સાંજનો શો જોવા હોય તો વધુ.",
-        "en": "1 to 2 hours (estimate); longer if you stay for the evening show."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the stepwell; allow extra time if you also attend the evening projection show.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ વાવ જોવા આશરે 2 કલાક રાખો; સાંજનો પ્રોજેક્શન શો જોવો હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The monument information does not confirm a food outlet inside the site. Plan meals in Patan town and check local opening hours; no specific restaurant or menu is verified here.",
+        "gu": "સ્મારકની માહિતીમાં સ્થળની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પાટણ શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો; અહીં કોઈ ચોક્કસ રેસ્ટોરન્ટ કે મેનૂ ચકાસેલું નથી."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; દિવસનો સમય, વાવની પ્રવેશ ફી અને શ્રેષ્ઠ સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -10126,7 +10199,7 @@ export const rich = {
   },
   "modhera-sun-temple": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Modhera Sun Temple",
@@ -10136,6 +10209,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Modhera Dance Festival",
         "url": "https://gujarattourism.com/fair-and-festival/modhera-dance-festival.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Modhera Sun Temple (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/58",
         "official": true
       }
     ],
@@ -10318,12 +10396,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "1 થી 2 કલાક (અંદાજ).",
-        "en": "1 to 2 hours (estimate)."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the temple complex; add time if you plan to attend the projection-mapping show.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર પરિસર માટે આશરે 2 કલાક રાખો; પ્રોજેક્શન-મેપિંગ શો જોવો હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official temple page does not confirm a food service inside the monument. Check meal options in Modhera or Mehsana before travelling; carry drinking water.",
+        "gu": "સત્તાવાર મંદિર પેજમાં સ્મારકની અંદર ભોજન સેવાની પુષ્ટિ નથી. જતાં પહેલાં મોઢેરા અથવા મહેસાણામાં ભોજનના વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, 3D શો સમય અને શ્રેષ્ઠ સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો. મહેસાણાથી અંતર 26 કિમી ગણ્યું છે (પેજ પર એક જગ્યાએ 25 કિમી પણ લખ્યું છે).",
@@ -10469,7 +10551,7 @@ export const rich = {
   },
   "champaner-pavagadh": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Champaner & Pavagadh Archaeological Park",
@@ -10484,6 +10566,11 @@ export const rich = {
       {
         "label": "Incredible India – Champaner-Pavagadh",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/champaner/champaner-pavagarh-archaeological-park",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Champaner & Pavagadh Archaeological Park (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/170",
         "official": true
       }
     ],
@@ -10677,12 +10764,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "અડધો દિવસ થી 1 દિવસ (અંદાજ).",
-        "en": "Half day to 1 day (estimate)."
+        "en": "Gujarat Tourism’s trip planner gives about 2 hours as a general site estimate. Exploring both Champaner monuments and the Pavagadh hill/temple can take longer, especially with the climb or ropeway queues.",
+        "gu": "ગુજરાત ટૂરિઝમનો ટ્રિપ-પ્લાનર સ્થળ માટે સામાન્ય અંદાજે 2 કલાક આપે છે. ચાંપાનેરનાં સ્મારકો અને પાવાગઢ ટેકરી/મંદિર બંને જોવા, ખાસ કરીને ચઢાણ કે રોપવેની કતાર સાથે, વધુ સમય લાગી શકે."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Food options inside the archaeological park are not confirmed in the reviewed official information. Check facilities around Champaner and Pavagadh/Machi before starting the visit; carry water.",
+        "gu": "ચકાસેલી સત્તાવાર માહિતીમાં પુરાતત્ત્વીય પાર્કની અંદર ભોજનના વિકલ્પોની પુષ્ટિ નથી. મુલાકાત શરૂ કરતાં પહેલાં ચાંપાનેર અને પાવાગઢ/માચી વિસ્તારની સગવડો તપાસો; પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ અને યુનેસ્કો યાદી મુજબ તપાસેલું; પ્રવેશ ફી, ચોક્કસ સમય, શ્રેષ્ઠ સમય અને અંતર ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -11142,7 +11233,7 @@ export const rich = {
   },
   "dholavira": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Dholavira",
@@ -11258,10 +11349,10 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Samakhiali ~137, Bhachau ~152, Gandhidham ~187, Anjar ~191 km.",
-          "gu": "સામખિયાળી ~137, ભચાઉ ~152, ગાંધીધામ ~187, અંજાર ~191 કિમી."
+          "en": "Gujarat Tourism’s destination page lists Samakhiali as the nearest railhead (~137 km), while its visitor brochure names Bhuj as the nearest railhead. Because the official sources differ, verify the best operational station and train connection before booking.",
+          "gu": "ગુજરાત ટૂરિઝમના સ્થળ પેજમાં સામખિયાળીને નજીકનું રેલવે મથક (~137 કિમી) કહે છે, જ્યારે મુલાકાતી બ્રોશરમાં ભુજને નજીકનું મથક દર્શાવ્યું છે. સત્તાવાર સ્ત્રોતોમાં તફાવત હોવાથી બુકિંગ પહેલાં ચાલુ ટ્રેન સેવા અને અનુકૂળ સ્ટેશનની પુષ્ટિ કરો."
         }
       },
       "air": {
@@ -11348,7 +11439,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official brochure mentions accommodation at Dholavira but does not confirm a public restaurant or regular meal service. Arrange meals with your stay provider in advance and carry drinking water and essentials for the remote journey.",
+        "gu": "સત્તાવાર બ્રોશરમાં ધોળાવીરા ખાતે રોકાણની વ્યવસ્થા દર્શાવાય છે, પરંતુ જાહેર રેસ્ટોરન્ટ કે નિયમિત ભોજન સેવાની પુષ્ટિ નથી. રહેવાની જગ્યા સાથે ભોજનની અગાઉથી વ્યવસ્થા કરો અને લાંબી/દૂરની મુસાફરી માટે પાણી તથા જરૂરી સામાન રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ અને બ્રોશર મુજબ તપાસેલું; ટિકિટની રકમ ત્યાં પ્રકાશિત નથી, અને બસ સમય બદલાઈ શકે છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -11496,7 +11591,7 @@ export const rich = {
   },
   "junagadh-girnar": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Junagadh",
@@ -11651,18 +11746,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Girnar and Uparkot: dawn to dusk.",
-          "Temples: many locked about 11 AM–3 PM; Neminath open all day.",
-          "Ropeway fare: check udankhatola.com (operator site, not government).",
-          "Safari: eco-guide ₹400, gypsy ₹2,000; permit fee: confirm.",
-          "Safari time: winter 6:45–9:45, 3–6; summer 6–9, 4–7. Closed 16 Jun–15 Oct, Parikrama and Shivratri."
+          "Girnar climb: begin at dawn and allow a full day for the upper temples; many Jain temples close around 11 AM–3 PM, while Neminath Temple remains open all day (Gujarat Tourism).",
+          "Uparkot Fort: check current entry fee and opening hours at the ticket counter before visiting.",
+          "Girnar Ropeway: fare and operating status are set by the operator; verify on the official operator booking site.",
+          "Gir National Park safari fees and timings do not apply to Girnar Hill; check them separately if visiting the national park."
         ],
         "gu": [
-          "ગિરનાર અને ઉપરકોટ: સવારથી સાંજ.",
-          "મંદિરો: ઘણાં આશરે 11 થી 3 બંધ; નેમિનાથ આખો દિવસ ખુલ્લું.",
-          "રોપવે ભાડું: udankhatola.com જુઓ (ઓપરેટર સાઇટ, સરકારી નહીં).",
-          "સફારી: ગાઇડ ₹400, જીપ્સી ₹2,000; પરમિટ ફી પૂછો.",
-          "સફારી સમય: શિયાળો 6:45–9:45, 3–6; ઉનાળો 6–9, 4–7. 16 જૂન–15 ઑક્ટો, પરિક્રમા અને શિવરાત્રિએ બંધ."
+          "ગિરનાર ચઢાણ: વહેલી સવારે શરૂ કરો અને ઉપરનાં મંદિરો માટે આખો દિવસ રાખો; ગુજરાત ટૂરિઝમ મુજબ ઘણાં જૈન મંદિરો આશરે સવારે 11 થી બપોરે 3 બંધ રહે છે, જ્યારે નેમિનાથ મંદિર આખો દિવસ ખુલ્લું રહે છે.",
+          "ઉપરકોટ કિલ્લો: જતાં પહેલાં ટિકિટ કાઉન્ટર પર હાલની પ્રવેશ ફી અને ખુલવાનો સમય તપાસો.",
+          "ગિરનાર રોપવે: ભાડું અને સંચાલન સમય ઓપરેટર નક્કી કરે છે; સત્તાવાર ઓપરેટર બુકિંગ સાઇટ પર ચકાસો.",
+          "ગીર નેશનલ પાર્કની સફારી ફી અને સમય ગિરનાર ટેકરી માટે લાગુ પડતા નથી; નેશનલ પાર્ક જવાનું હોય તો અલગથી તપાસો."
         ]
       }
     },
@@ -11723,7 +11816,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "Junagadh city has Gujarati and Kathiawadi meal options; common regional choices include bajra rotla, sev-tameta shaak, kadhi and Gujarati thali. Food availability near the Girnar steps and individual menus are not verified; plan meals in the city and carry water for the climb.",
+        "gu": "જૂનાગઢ શહેરમાં ગુજરાતી અને કાઠિયાવાડી ભોજનના વિકલ્પો મળે છે; બાજરીનો રોટલો, સેવ-ટમેટાનું શાક, કઢી અને ગુજરાતી થાળી જેવા પ્રાદેશિક વિકલ્પો પૂછો. ગિરનારનાં પગથિયાં પાસે ભોજનની ઉપલબ્ધતા અને ચોક્કસ મેનૂ ચકાસેલા નથી; શહેરમાં ભોજનનું આયોજન કરો અને ચઢાણ માટે પાણી રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ અને વન વિભાગના ગિરનાર નેચર સફારી પેજ મુજબ તપાસેલું; રોપ-વે દર ઓપરેટર સાઇટ પરથી છે, પ્રવેશ ફી અને કિમી અંતર પ્રકાશિત નથી, અને ઘણાં સ્થળોનાં ફક્ત નામ આપ્યાં છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -11857,11 +11954,16 @@ export const rich = {
   },
   "palitana": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Palitana and Shatrunjaya Hill",
         "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html",
+        "official": true
+      },
+      {
+        "label": "Indian Railways – Mail/Express train list (Palitana station service)",
+        "url": "https://www.indianrail.gov.in/mail_express_trn_list.html",
         "official": true
       }
     ],
@@ -11967,8 +12069,8 @@ export const rich = {
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Bhavnagar station, 51 km.",
-          "gu": "ભાવનગર સ્ટેશન, 51 કિમી."
+          "en": "Palitana has its own railway station (PIT); Indian Railways lists trains serving Palitana. Bhavnagar railway station is about 51 km away as an alternate railhead. Check the live timetable for your date.",
+          "gu": "પાલિતાણા ખાતે પોતાનું રેલવે સ્ટેશન (PIT) છે; ભારતીય રેલવેની યાદીમાં પાલિતાણા આવતી ટ્રેનો દર્શાવેલી છે. વિકલ્પ તરીકે ભાવનગર રેલવે સ્ટેશન આશરે 51 કિમી દૂર છે. તમારી તારીખનું હાલનું સમયપત્રક તપાસો."
         }
       },
       "air": {
@@ -12040,12 +12142,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "અડધો થી આખો દિવસ (અંદાજ); ચઢાણનો સમય સત્તાવાર પેજ પર નથી.",
-        "en": "Half to a full day (estimate); the climb duration is not on the official page."
+        "en": "Allow about 2 hours for the ascent to the temple complex and additional time to explore the hundreds of shrines; a full-day visit may be needed at a relaxed pace.",
+        "gu": "મંદિર સંકુલ સુધી ચઢાણ માટે આશરે 2 કલાક અને સેંકડો મંદિરો જોવા વધારાનો સમય રાખો; આરામથી ફરવું હોય તો આખો દિવસ લાગી શકે."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Gujarat Tourism notes that curd is sold by vendors on the descent from Shatrunjaya Hill. It does not confirm full meal services on the hill, so eat in Palitana town before or after the climb and carry water.",
+        "gu": "ગુજરાત ટૂરિઝમ મુજબ શત્રુંજય ટેકરી પરથી ઊતરતાં રસ્તામાં દહીં વેચતા ફેરિયાઓ મળે છે. ટેકરી પર સંપૂર્ણ ભોજનની સેવા પુષ્ટિ થયેલી નથી, તેથી ચઢાણ પહેલાં કે પછી પાલિતાણા શહેરમાં ભોજન કરો અને પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, ચઢાણનો સમય, ડ્રેસ કોડ અને ફોટોગ્રાફી નિયમો ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -12673,10 +12779,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
-        "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        "en": "The official campsite page does not confirm whether meals are included or served to guests. Confirm meal service, menu, rates and booking requirements with Gujarat Tourism before arrival; carry essential snacks and water.",
+        "gu": "સત્તાવાર કેમ્પસાઇટ પેજમાં મહેમાનોને ભોજન આપવામાં આવે છે કે ભોજન સામેલ છે તેની પુષ્ટિ નથી. જતાં પહેલાં ગુજરાત ટૂરિઝમ પાસે ભોજન સેવા, મેનૂ, દર અને બુકિંગની જરૂરિયાત પૂછો; જરૂરી નાસ્તો અને પાણી સાથે રાખો."
       }
     },
     "lastNote": {
@@ -12811,7 +12917,7 @@ export const rich = {
   },
   "unai-hot-springs": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Navsari District – Unai Mata Temple",
@@ -12918,10 +13024,10 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Navsari station 60 km, Surat 85 km.",
-          "gu": "નવસારી સ્ટેશન 60 કિમી, સુરત 85 કિમી."
+          "en": "The reviewed district tourism page does not confirm the nearest operational railway station. Existing references mention Navsari and Surat as rail options, but verify the best station and current train service before travel.",
+          "gu": "ચકાસેલા જિલ્લા ટૂરિઝમ પેજમાં નજીકના ચાલુ રેલવે સ્ટેશનની પુષ્ટિ નથી. અગાઉના સંદર્ભોમાં નવસારી અને સુરત રેલવે વિકલ્પ તરીકે છે, પરંતુ જતાં પહેલાં અનુકૂળ સ્ટેશન અને હાલની ટ્રેન સેવા તપાસો."
         }
       },
       "air": {
@@ -12998,7 +13104,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "No reliable official information confirms food outlets at the temple or kunds. Plan meals in Vansda or nearby towns and carry drinking water.",
+        "gu": "મંદિર કે કુંડ પાસે ભોજનની દુકાનો હોવાની વિશ્વસનીય સત્તાવાર માહિતી નથી. વાંસદા અથવા નજીકનાં નગરોમાં ભોજનનું આયોજન કરો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "નવસારી જિલ્લાના સત્તાવાર પેજ મુજબ તપાસેલું; કુંડનું તાપમાન, મંદિરનો સમય, ફી અને શ્રેષ્ઠ સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -13048,8 +13158,8 @@ export const rich = {
           "en": "Nearest airport and station?"
         },
         "a": {
-          "en": "Surat Airport ~90, Navsari station 60, Surat station 85 km.",
-          "gu": "સુરત એરપોર્ટ ~90, નવસારી સ્ટેશન 60, સુરત સ્ટેશન 85 કિમી."
+          "en": "Surat Airport is listed at about 90 km. The nearest operational railway station is not confirmed; verify before travel.",
+          "gu": "સુરત એરપોર્ટ આશરે 90 કિમી દર્શાવેલ છે. નજીકનું ચાલુ રેલવે સ્ટેશન પુષ્ટિ થયેલું નથી; જતાં પહેલાં તપાસો."
         }
       },
       {
@@ -13096,7 +13206,7 @@ export const rich = {
   },
   "songadh-fort": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Incredible India – Dussehra Fair, Songadh Fort",
@@ -13288,7 +13398,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Food stalls are mentioned at the fort top and foothill during the Dussehra fair. Regular food service outside the fair is not confirmed; carry water and plan meals in Songadh town.",
+        "gu": "દશેરાના મેળા દરમિયાન કિલ્લાની ટોચે અને તળેટીમાં ખાણી-પીણીના સ્ટૉલનો ઉલ્લેખ છે. મેળા સિવાય નિયમિત ભોજન સેવાની પુષ્ટિ નથી; પાણી સાથે રાખો અને સોનગઢ નગરમાં ભોજનનું આયોજન કરો."
+      }
     },
     "lastNote": {
       "gu": "ઇન્ક્રેડિબલ ઇન્ડિયા અને તાપી જિલ્લાના સત્તાવાર પેજ મુજબ તપાસેલું; બાંધકામનું વર્ષ, બાંધનાર, ફી, સમય અને અંતર ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -13410,7 +13524,7 @@ export const rich = {
   },
   "lothal": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Lothal",
@@ -13420,6 +13534,11 @@ export const rich = {
       {
         "label": "ASI – Archaeological Museum, Lothal",
         "url": "https://asi.nic.in/search?searchText=Lothal",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Lothal (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1719",
         "official": true
       }
     ],
@@ -13604,12 +13723,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "2 થી 3 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
-        "en": "2 to 3 hours (estimate); no duration on the official page."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official Lothal page does not confirm a food outlet at the archaeological site. Arrange food before leaving Ahmedabad or check local facilities; carry drinking water.",
+        "gu": "સત્તાવાર લોથલ પેજમાં પુરાતત્ત્વીય સ્થળે ભોજનની દુકાનની પુષ્ટિ નથી. અમદાવાદથી નીકળતાં પહેલાં ભોજનની વ્યવસ્થા કરો અથવા સ્થાનિક સગવડો તપાસો; પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, શ્રેષ્ઠ સમય અને સાઇટનો સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -13755,7 +13878,7 @@ export const rich = {
   },
   "narayan-sarovar": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Narayan Sarovar",
@@ -13765,6 +13888,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Koteshwar Mahadev Temple",
         "url": "https://gujarattourism.com/kutch-zone/kutch/koteshwar-mahadev-temple.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Narayan Sarovar (approx. 1 hour)",
+        "url": "https://gujarattourism.com/tripplanner/details/1727",
         "official": true
       }
     ],
@@ -13883,17 +14011,15 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Open all day.",
-          "Fee, best time, festivals, rules: not given.",
-          "Gujarat Tourism toll free: 1800 203 1111."
+          "The reviewed official page does not publish temple visiting hours or an entry fee; confirm locally before travelling.",
+          "Sanctuary access and any permit requirements should be checked with the Forest Department."
         ],
         "gu": [
-          "આખો દિવસ ખુલ્લું.",
-          "ફી, ઋતુ, ઉત્સવ, નિયમ: નથી આપ્યાં.",
-          "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
+          "ચકાસેલા સત્તાવાર પેજમાં મંદિરનો મુલાકાત સમય કે પ્રવેશ ફી જાહેર નથી; જતાં પહેલાં સ્થાનિક રીતે પૂછો.",
+          "અભયારણ્યમાં પ્રવેશ અને પરમિટની જરૂરિયાત વન વિભાગ પાસે તપાસો."
         ]
       }
     },
@@ -13949,12 +14075,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "2 થી 3 કલાક (અંદાજ), ભુજથી લાંબી મુસાફરી અલગ.",
-        "en": "2 to 3 hours (estimate), plus the long journey from Bhuj."
+        "en": "Gujarat Tourism’s trip planner suggests about 1 hour for the lake and temple complex; add time if you also visit Koteshwar Mahadev Temple or the wildlife sanctuary.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સરોવર અને મંદિર સંકુલ માટે આશરે 1 કલાક રાખો; કોટેશ્વર મહાદેવ મંદિર અથવા વન્યજીવ અભયારણ્ય પણ જોવું હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official destination page does not confirm a restaurant or meal service at the sanctuary/temple complex. Check food availability in Narayan Sarovar village before travelling and carry drinking water for the remote route.",
+        "gu": "સત્તાવાર સ્થળ પેજમાં અભયારણ્ય/મંદિર સંકુલમાં રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. મુસાફરી પહેલાં નારાયણ સરોવર ગામમાં ભોજનની ઉપલબ્ધતા તપાસો અને દૂરના માર્ગ માટે પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, શ્રેષ્ઠ સમય, તહેવારો અને નિયમો ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -14052,8 +14182,8 @@ export const rich = {
           "en": "Timings and fee?"
         },
         "a": {
-          "en": "Open all day; no fee stated.",
-          "gu": "આખો દિવસ ખુલ્લું; ફી નથી લખી."
+          "en": "The official page does not publish temple hours or an entry fee; confirm locally.",
+          "gu": "સત્તાવાર પેજમાં મંદિરનો સમય કે પ્રવેશ ફી જાહેર નથી; સ્થાનિક રીતે પૂછો."
         }
       },
       {
@@ -14089,7 +14219,7 @@ export const rich = {
   },
   "madhavpur-ghed": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Madhavpur Beach",
@@ -14104,6 +14234,11 @@ export const rich = {
       {
         "label": "Incredible India – Madhavpur Ghed Fair 2026",
         "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/madhavpur-ghed-fair",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Madhavpur Beach (approx. 1.5 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1721",
         "official": true
       }
     ],
@@ -14286,12 +14421,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "2 થી 3 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
-        "en": "2 to 3 hours (estimate); no duration on the official page."
+        "en": "Gujarat Tourism’s trip planner suggests about 1.5 hours at Madhavpur Beach. Allow extra time if you also visit the temple and Rukmini no Choro.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ માધવપુર બીચ પર આશરે 1.5 કલાક રાખો. મંદિર અને રુક્મિણીનો ચોરો પણ જોવો હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official beach page does not confirm specific food outlets or menus. Check local options in Madhavpur village before visiting; carry drinking water and do not assume every stall is open year-round.",
+        "gu": "સત્તાવાર બીચ પેજમાં ચોક્કસ ભોજનની દુકાનો કે મેનૂની પુષ્ટિ નથી. મુલાકાત પહેલાં માધવપુર ગામમાં સ્થાનિક વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો અને દરેક સ્ટૉલ આખું વર્ષ ખુલ્લો હશે એવું ન માનો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; સમય, ફી, શ્રેષ્ઠ સમય અને નિયમો ત્યાં પ્રકાશિત નથી, અને મેળાની તારીખ તથા પોરબંદરનું અંતર પેજ પર એકબીજાથી જુદાં છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -14413,7 +14552,7 @@ export const rich = {
   },
   "chorwad-beach": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Chorwad Beach",
@@ -14530,17 +14669,15 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "9:30 AM–5 PM; closed Monday.",
-          "Fee, parking, facilities: not given.",
-          "Gujarat Tourism toll free: 1800 203 1111."
+          "Gujarat Tourism does not publish fixed visiting hours or an entry fee for Chorwad Beach.",
+          "Swimming is unsafe. Confirm local access, parking and any seasonal restrictions before travel."
         ],
         "gu": [
-          "9:30 થી 5; સોમવારે બંધ.",
-          "ફી, પાર્કિંગ, સગવડ: નથી આપ્યાં.",
-          "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
+          "ગુજરાત ટૂરિઝમ ચોરવાડ બીચનો નિશ્ચિત મુલાકાત સમય કે પ્રવેશ ફી જાહેર કરતું નથી.",
+          "તરવું જોખમી છે. જતાં પહેલાં સ્થાનિક પ્રવેશ, પાર્કિંગ અને ઋતુ પ્રમાણેના પ્રતિબંધો પૂછો."
         ]
       }
     },
@@ -14548,16 +14685,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Unsafe for swimming; do not enter the water.",
-          "Closed Mondays.",
-          "No stay at the beach; hotels are in Junagadh.",
-          "Confirm fee and rules on site."
+          "Do not swim; Gujarat Tourism explicitly describes the beach as unsafe for swimming.",
+          "There is no accommodation facility at the beach; plan an overnight stay in a nearby town.",
+          "Check local access and parking before travelling; do not rely on unverified opening-hour claims."
         ],
         "gu": [
-          "તરવું જોખમી; પાણીમાં ન જાઓ.",
-          "સોમવારે બંધ.",
-          "બીચ પર રહેવાનું નથી; હોટલ જૂનાગઢમાં.",
-          "ફી અને નિયમ સ્થળ પર પૂછો."
+          "તરશો નહીં; ગુજરાત ટૂરિઝમ બીચને તરવા માટે અસુરક્ષિત કહે છે.",
+          "બીચ પર રહેવાની સગવડ નથી; રાત્રિ રોકાણ નજીકના નગરમાં ગોઠવો.",
+          "પ્રવાસ પહેલાં સ્થાનિક પ્રવેશ અને પાર્કિંગ તપાસો; અચકાસેલા ખુલવાના સમય પર આધાર ન રાખો."
         ]
       }
     },
@@ -14599,7 +14734,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official beach page does not confirm food stalls or restaurants at the beach. Check food options in Chorwad village or Somnath before visiting and carry drinking water.",
+        "gu": "સત્તાવાર બીચ પેજમાં બીચ પર ખાણી-પીણીના સ્ટૉલ કે રેસ્ટોરન્ટની પુષ્ટિ નથી. મુલાકાત પહેલાં ચોરવાડ ગામ અથવા સોમનાથમાં ભોજનના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; ફી, શ્રેષ્ઠ સમય અને સુવિધાઓ ત્યાં પ્રકાશિત નથી, અને સોમનાથથી અંતર પેજ પર 34, 35 અને 37 કિમી એમ જુદું છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -14733,7 +14872,7 @@ export const rich = {
   },
   "parnera-hill": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Valsad District – Parnera Hills",
@@ -14848,8 +14987,8 @@ export const rich = {
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Valsad, Atul or Pardi stations.",
-          "gu": "વલસાડ, અતુલ કે પારડી સ્ટેશન."
+          "en": "Valsad, Atul and Pardi are the railway stations listed by the Valsad District Administration; Pardi is the closest town-side option. Check the train timetable for your travel date.",
+          "gu": "વલસાડ જિલ્લા વહીવટીતંત્ર વલસાડ, અતુલ અને પારડી રેલવે સ્ટેશન દર્શાવે છે; પારડી નજીકનો વિકલ્પ છે. તમારી મુસાફરીની તારીખનું ટ્રેન સમયપત્રક તપાસો."
         }
       },
       "air": {
@@ -14930,7 +15069,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed district page does not confirm regular food outlets on the hill. Food stalls may be present during the Navratri fair, but availability outside the fair is not confirmed; carry water and plan meals in Valsad or Pardi.",
+        "gu": "ચકાસેલા જિલ્લા પેજમાં ટેકરી પર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. નવરાત્રિના મેળામાં ખાણી-પીણીના સ્ટૉલ હોઈ શકે, પરંતુ મેળા સિવાય ઉપલબ્ધતા પુષ્ટિ થયેલી નથી; પાણી સાથે રાખો અને વલસાડ અથવા પારડીમાં ભોજનનું આયોજન કરો."
+      }
     },
     "lastNote": {
       "gu": "વલસાડ જિલ્લા અને ઇન્ક્રેડિબલ ઇન્ડિયાના સત્તાવાર પેજ મુજબ તપાસેલું; સમય, ફી અને ચઢાણની વધુ વિગતો ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -15040,7 +15183,7 @@ export const rich = {
   },
   "prabhas-patan-museum": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Prabhas Patan Museum",
@@ -15175,14 +15318,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Wednesday is not an open day; confirm.",
-          "Best November to February.",
-          "Combine with Somnath Temple."
+          "The museum is open Thursday to Tuesday, 10:30 AM–5:30 PM; it is closed on Wednesdays and the 2nd and 4th Saturday.",
+          "Do not touch carved stone fragments or exhibits; follow museum photography instructions.",
+          "Combine the visit with Somnath Temple, about 300 m away."
         ],
         "gu": [
-          "બુધવાર ખુલ્લા દિવસમાં નથી; પૂછો.",
-          "નવેમ્બર થી ફેબ્રુઆરી શ્રેષ્ઠ.",
-          "સોમનાથ મંદિર સાથે જોઈ શકાય."
+          "મ્યુઝિયમ ગુરુવારથી મંગળવાર સવારે 10:30 થી સાંજે 5:30 ખુલ્લું રહે છે; બુધવાર અને બીજા તથા ચોથા શનિવારે બંધ રહે છે.",
+          "કોતરેલા પથ્થર કે પ્રદર્શિત વસ્તુઓને અડશો નહીં; ફોટોગ્રાફી અંગે મ્યુઝિયમની સૂચનાઓ પાળો.",
+          "આશરે 300 મીટર દૂર આવેલા સોમનાથ મંદિર સાથે મુલાકાત ગોઠવો."
         ]
       }
     },
@@ -15224,7 +15367,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official museum page does not list a food outlet inside the museum. Somnath town is nearby; plan meals there and check local opening hours.",
+        "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં મ્યુઝિયમની અંદર ભોજનની દુકાન દર્શાવેલી નથી. સોમનાથ નગર નજીક છે; ત્યાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી અને ફોટોગ્રાફી નિયમો ત્યાં પ્રકાશિત નથી. ખુલવાના દિવસો ગુરુથી મંગળ છે, એટલે બુધવાર ખુલવાનો દિવસ નથી; મુલાકાત પહેલાં ખાતરી કરો.",
@@ -15426,10 +15573,18 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Junction is about 2 km from the museum, according to the existing destination route information. Confirm the current route locally.",
+          "gu": "હાલની સ્થળ માર્ગ માહિતી મુજબ રાજકોટ જંક્શન મ્યુઝિયમથી આશરે 2 કિમી છે. સ્થાનિક રીતે હાલનો રસ્તો તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Airport is about 3 km from the museum in the existing destination route information; check the current airport/route details before travel.",
+          "gu": "હાલની સ્થળ માર્ગ માહિતી મુજબ રાજકોટ એરપોર્ટ મ્યુઝિયમથી આશરે 3 કિમી છે; મુસાફરી પહેલાં હાલના એરપોર્ટ અને રૂટની વિગતો તપાસો."
+        }
       }
     },
     "duration": {
@@ -15440,7 +15595,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official museum pages do not confirm a food counter inside the museum. It is in Jubilee Gardens in Rajkot, so check nearby city food options before or after the visit.",
+        "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં અંદર ભોજન કાઉન્ટરની પુષ્ટિ નથી. મ્યુઝિયમ રાજકોટના જ્યુબિલી ગાર્ડનમાં છે; મુલાકાત પહેલાં કે પછી શહેરમાં નજીકના ભોજન વિકલ્પો તપાસો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -15669,15 +15828,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Ahmedabad 103, Rajkot 175, Bhuj 196 km. Patadi station ~25 km; Ahmedabad airport ~111.8 km. Check Google Maps.",
-          "gu": "અમદાવાદ 103, રાજકોટ 175, ભુજ 196 કિમી. પાટડી સ્ટેશન ~25 કિમી; અમદાવાદ એરપોર્ટ ~111.8 કિમી. Google Maps જુઓ."
+          "en": "Gujarat Tourism lists Ahmedabad about 103 km, Rajkot 175 km and Bhuj 196 km away. Patadi is a nearby railhead area; check the live road route and arrange a registered safari vehicle in advance.",
+          "gu": "ગુજરાત ટૂરિઝમ અમદાવાદ આશરે 103 કિમી, રાજકોટ 175 કિમી અને ભુજ 196 કિમી દર્શાવે છે. પાટડી નજીકનું રેલવે મથક વિસ્તાર છે; લાઇવ રોડ રૂટ તપાસો અને નોંધાયેલ સફારી વાહન અગાઉથી ગોઠવો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Patadi is mentioned in the existing destination information as about 25 km away, but current passenger service and the best operational railhead need confirmation. Check Indian Railways before booking.",
+          "gu": "હાલની સ્થળ માહિતીમાં પાટડી આશરે 25 કિમી દૂર દર્શાવાયું છે, પરંતુ હાલની પેસેન્જર સેવા અને અનુકૂળ ચાલુ રેલવે મથકની પુષ્ટિ જરૂરી છે. બુકિંગ પહેલાં ભારતીય રેલવેમાં તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Ahmedabad Airport is listed at about 112 km in the existing destination information. Verify the route and airport choice for your safari entry point before booking.",
+          "gu": "હાલની સ્થળ માહિતીમાં અમદાવાદ એરપોર્ટ આશરે 112 કિમી દર્શાવાયું છે. બુકિંગ પહેલાં તમારા સફારી પ્રવેશ સ્થળ પ્રમાણે રૂટ અને એરપોર્ટની પસંદગી તપાસો."
+        }
       }
     },
     "duration": {
@@ -15688,7 +15855,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official sanctuary page does not confirm a restaurant or meal service inside the sanctuary. Arrange food with your safari operator or stay in advance and carry water; do not rely on finding food during the safari.",
+        "gu": "સત્તાવાર અભયારણ્ય પેજમાં અંદર રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. સફારી ઓપરેટર અથવા રોકાણની જગ્યાએ અગાઉથી ભોજન ગોઠવો અને પાણી સાથે રાખો; સફારી દરમિયાન ભોજન મળી જશે એવું માની ન લો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -15861,6 +16032,11 @@ export const rich = {
         "label": "BAPS Sarangpur – Mandir Information and Darshan Timings",
         "url": "https://www.baps.org/Sarangpur/Mandir-Info.aspx",
         "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Shree Kashtabhanjan Dev Hanumanji Mandir, Sarangpur (approx. 1 hour)",
+        "url": "https://gujarattourism.com/tripplanner/details/1750",
+        "official": true
       }
     ],
     "overview": {
@@ -15920,17 +16096,33 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Botad Junction is the nearest railway station, according to Gujarat Tourism. Ahmedabad Junction is about 150 km from Botad; check current connections to Botad.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ બોટાદ જંક્શન નજીકનું રેલવે સ્ટેશન છે. અમદાવાદ જંક્શન બોટાદથી આશરે 150 કિમી છે; બોટાદ સુધીની હાલની ટ્રેન કનેક્શન તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Airport is the nearest airport listed by Gujarat Tourism. Verify current flights and the road transfer to Sarangpur before booking.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ અમદાવાદ એરપોર્ટ નજીકનું એરપોર્ટ છે. બુકિંગ પહેલાં હાલની ફ્લાઇટ અને સારંગપુર સુધીની રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1 hour for Kashtabhanjan Hanumanji Temple. Allow additional time for the separate BAPS Swaminarayan Mandir visit and queues.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ કષ્ટભંજન હનુમાનજી મંદિર માટે આશરે 1 કલાક રાખો. અલગ આવેલા BAPS સ્વામિનારાયણ મંદિરના દર્શન અને કતાર માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "BAPS visitor guidelines do not allow food or drinks inside the Mandir, Haveli or Exhibition. The reviewed official pages do not confirm a public meal service; arrange food outside the sacred complex and check locally.",
+        "gu": "BAPS મુલાકાતી માર્ગદર્શિકા મુજબ મંદિર, હવેલી કે પ્રદર્શન વિસ્તારમાં ખોરાક અને પીણાં લઈ જવાની મંજૂરી નથી. ચકાસેલા સત્તાવાર પેજમાં જાહેર ભોજન સેવાની પુષ્ટિ નથી; પવિત્ર પરિસરની બહાર ભોજન ગોઠવો અને સ્થાનિક રીતે પૂછો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -16153,15 +16345,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Nadiad 35, Anand 43, Vadodara 78, Ahmedabad 90 km. ST and private buses. Stations: Nadiad, Anand. Check Google Maps.",
-          "gu": "નડિયાદ 35, આણંદ 43, વડોદરા 78, અમદાવાદ 90 કિમી. ST અને ખાનગી બસ. સ્ટેશન: નડિયાદ, આણંદ. Google Maps જુઓ."
+          "en": "Dakor is about 35 km east of Nadiad and 43 km northeast of Anand. Private and state buses run from Ahmedabad, Vadodara and Anand.",
+          "gu": "ડાકોર નડિયાદથી આશરે 35 કિમી પૂર્વમાં અને આણંદથી 43 કિમી ઉત્તરપૂર્વમાં છે. અમદાવાદ, વડોદરા અને આણંદથી ખાનગી તથા રાજ્ય બસો મળે છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Nadiad and Anand are the nearest major railway stations. Umreth has a branch-line terminus about 7–8 km away; confirm the train service and local transfer.",
+          "gu": "નડિયાદ અને આણંદ નજીકનાં મુખ્ય રેલવે સ્ટેશન છે. ઉમરેઠમાં આશરે 7–8 કિમી દૂર બ્રાન્ચ લાઇનનું ટર્મિનસ છે; ટ્રેન સેવા અને સ્થાનિક વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Vadodara Airport is about 78 km away. Ahmedabad Airport is about 90 km away and has more flight options, according to Gujarat Tourism.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ વડોદરા એરપોર્ટ આશરે 78 કિમી અને અમદાવાદ એરપોર્ટ આશરે 90 કિમી દૂર છે; અમદાવાદથી ફ્લાઇટ વિકલ્પ વધુ છે."
+        }
       }
     },
     "duration": {
@@ -16172,7 +16372,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official temple page does not confirm a meal service inside the temple. Dakor’s main bazaar is around the temple; check local eateries and opening hours before visiting.",
+        "gu": "સત્તાવાર મંદિર પેજમાં મંદિરની અંદર ભોજન સેવાની પુષ્ટિ નથી. ડાકોરનું મુખ્ય બજાર મંદિરની આસપાસ છે; મુલાકાત પહેલાં સ્થાનિક ભોજનાલય અને સમય તપાસો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -16324,11 +16528,16 @@ export const rich = {
     ]
   },
   "balaram-ambaji-wildlife-sanctuary": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Balaram Ambaji Wildlife Sanctuary",
         "url": "https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Balaram Ambaji Wildlife Sanctuary (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1682",
         "official": true
       }
     ],
@@ -16356,12 +16565,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Forest treks around Danta, Ambaji and Amirgadh.",
-          "Look for leopards, sloth bears and birds."
+          "Enjoy the Aravalli hills and dry deciduous forest from authorised routes.",
+          "Look for birds and wildlife from a safe distance; sightings are not guaranteed.",
+          "Trekking is possible in the Danta, Ambaji and Amirgadh hills, but confirm access and permissions locally."
         ],
         "gu": [
-          "દાંતા, અંબાજી, અમીરગઢ આસપાસ જંગલ ટ્રેક.",
-          "દીપડા, રીંછ અને પક્ષી જુઓ."
+          "અધિકૃત માર્ગ પરથી અરવલ્લીની ટેકરીઓ અને સૂકા પાનખર જંગલનો આનંદ લો.",
+          "પક્ષીઓ અને વન્યજીવોને સુરક્ષિત અંતરેથી જુઓ; દેખાશે તેની ખાતરી નથી.",
+          "દાંતા, અંબાજી અને અમીરગઢની ટેકરીઓમાં ટ્રેકિંગ શક્ય છે, પરંતુ પ્રવેશ અને પરવાનગી સ્થાનિક રીતે તપાસો."
         ]
       }
     },
@@ -16384,31 +16595,53 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Palanpur bus and rail 75 km; Ahmedabad airport 213 km. Check Google Maps.",
-          "gu": "પાલનપુર બસ-રેલ 75 કિમી; અમદાવાદ એરપોર્ટ 213 કિમી. Google Maps જુઓ."
+          "en": "Palanpur is about 75 km away and is the nearest bus access point listed by Gujarat Tourism. Ambaji and Abu Road are also access points; confirm the last-mile route locally.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ પાલનપુર આશરે 75 કિમી દૂરનું નજીકનું બસ ઍક્સેસ પોઇન્ટ છે. અંબાજી અને આબુ રોડ પણ પ્રવેશ માટેના વિકલ્પ છે; છેલ્લો માર્ગ સ્થાનિક રીતે તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Palanpur Railway Station is about 75 km away, according to Gujarat Tourism. Check current train connections and onward transport.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ પાલનપુર રેલવે સ્ટેશન આશરે 75 કિમી દૂર છે. હાલની ટ્રેન કનેક્શન અને આગળના વાહનની વ્યવસ્થા તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Airport is about 213 km away, according to Gujarat Tourism. Check the road transfer before booking.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ અમદાવાદ એરપોર્ટ આશરે 213 કિમી દૂર છે. બુકિંગ પહેલાં રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general visit estimate. Longer forest walks or treks need additional time; organised ecotourism is not listed.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. લાંબી જંગલ-વોક કે ટ્રેક માટે વધારાનો સમય રાખો; સંગઠિત ઇકો-ટુરિઝમ સેવા દર્શાવેલી નથી."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official sanctuary information does not confirm food outlets inside the forest. Arrange meals in Palanpur, Danta or Ambaji before entering and carry sufficient drinking water.",
+        "gu": "સત્તાવાર અભયારણ્ય માહિતીમાં જંગલની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. પ્રવેશ પહેલાં પાલનપુર, દાંતા અથવા અંબાજીમાં ભોજન ગોઠવો અને પૂરતું પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "Water is limited here; carry enough."
+          "Water is limited; carry enough drinking water.",
+          "Organised ecotourism is not listed; confirm access and any permissions before trekking.",
+          "Do not feed, approach or disturb wildlife; stay on authorised routes.",
+          "Avoid entering remote forest areas alone."
         ],
         "gu": [
-          "અહીં પાણી ઓછું છે; પૂરતું સાથે રાખો."
+          "અહીં પાણી મર્યાદિત છે; પૂરતું પીવાનું પાણી સાથે રાખો.",
+          "સંગઠિત ઇકો-ટુરિઝમ સેવા દર્શાવેલી નથી; ટ્રેકિંગ પહેલાં પ્રવેશ અને પરવાનગી તપાસો.",
+          "વન્યજીવોને ખવડાવશો નહીં, નજીક જશો નહીં કે ખલેલ પહોંચાડશો નહીં; અધિકૃત માર્ગ પર રહો.",
+          "દૂરના જંગલ વિસ્તારમાં એકલા પ્રવેશશો નહીં."
         ]
       }
     },
@@ -16547,11 +16780,16 @@ export const rich = {
     ]
   },
   "polo-forest": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Polo Forest, Sabarkantha",
         "url": "https://gujarattourism.com/north-zone/sabarkantha/polo-forest.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Polo Forest (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/82",
         "official": true
       }
     ],
@@ -16618,28 +16856,48 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The reviewed official Polo Forest page does not identify a nearest operational railway station. Confirm the best railhead and onward transport before travel.",
+          "gu": "ચકાસેલા સત્તાવાર પોળો ફોરેસ્ટ પેજમાં નજીકનું ચાલુ રેલવે સ્ટેશન દર્શાવેલું નથી. મુસાફરી પહેલાં અનુકૂળ રેલવે મથક અને આગળના વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The reviewed official Polo Forest page does not identify a nearest airport. Verify the most practical airport and road transfer before booking.",
+          "gu": "ચકાસેલા સત્તાવાર પોળો ફોરેસ્ટ પેજમાં નજીકનું એરપોર્ટ દર્શાવેલું નથી. બુકિંગ પહેલાં અનુકૂળ એરપોર્ટ અને રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours for a general visit. Add time for temple ruins, birdwatching and forest walks.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાક રાખો. મંદિરના અવશેષો, પક્ષી નિરીક્ષણ અને જંગલમાં ચાલવા માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official forest page does not confirm regular food outlets inside Polo Forest. Arrange meals in Vijaynagar or at your accommodation and carry drinking water.",
+        "gu": "સત્તાવાર જંગલ પેજમાં પોળો ફોરેસ્ટની અંદર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. વિજયનગર અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "Fruiting fig trees attract Grey Hornbills and barbets.",
-          "Visit humbly and be aware of your impact on the place and people."
+          "Visit the forest and temple ruins respectfully; do not damage structures or leave litter.",
+          "Use local guidance where paths are unclear and avoid entering the forest alone.",
+          "Birdwatch quietly; fig trees may attract Grey Hornbills and Brown-headed Barbets when fruiting.",
+          "Public transport can be unreliable; arrange the return journey in advance."
         ],
         "gu": [
-          "ફળવાળાં ઉંબરાં-વડ પર ગ્રે હોર્નબિલ અને બાર્બેટ આવે.",
-          "નમ્રતાથી જાઓ; જગ્યા અને લોકો પર તમારી અસરનું ધ્યાન રાખો."
+          "જંગલ અને મંદિરના અવશેષોનો આદર કરો; માળખાને નુકસાન ન કરો અને કચરો ન છોડો.",
+          "રસ્તા સ્પષ્ટ ન હોય ત્યાં સ્થાનિક માર્ગદર્શન લો અને જંગલમાં એકલા ન જાઓ.",
+          "શાંતિથી પક્ષી નિરીક્ષણ કરો; ફળ આવતાં ઉંબરા/વડનાં ઝાડ પર ગ્રે હોર્નબિલ અને બ્રાઉન-હેડેડ બાર્બેટ આવી શકે.",
+          "જાહેર પરિવહન અનિયમિત હોઈ શકે છે; પરત ફરવાની વ્યવસ્થા અગાઉથી કરો."
         ]
       }
     },
@@ -16788,7 +17046,7 @@ export const rich = {
     ]
   },
   "ambardi-safari-park": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Ambardi Safari Park",
@@ -16798,6 +17056,11 @@ export const rich = {
       {
         "label": "Amreli District – Ambardi Safari Park",
         "url": "https://amreli.nic.in/tourist-place/ambardi-safari-park/",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Ambardi Safari Park (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1680",
         "official": true
       }
     ],
@@ -16857,25 +17120,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Visavadar bus stop and station ~10 km. Airports: Rajkot ~150, Ahmedabad ~300 km. Check Google Maps.",
-          "gu": "વિસાવદર બસ સ્ટોપ અને સ્ટેશન ~10 કિમી. એરપોર્ટ: રાજકોટ ~150, અમદાવાદ ~300 કિમી. Google Maps જુઓ."
+          "en": "The nearest bus station is Visavadar, about 10 km away, according to Gujarat Tourism. The park is about 7 km from Dhari; arrange local transport for the final stretch.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ વિસાવદર નજીકનું બસ સ્ટેશન છે, આશરે 10 કિમી દૂર. પાર્ક ધારીથી આશરે 7 કિમી છે; છેલ્લાં અંતર માટે સ્થાનિક વાહન ગોઠવો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Visavadar Railway Station is about 10 km away, according to Gujarat Tourism. Confirm train service and local transfers before travel.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ વિસાવદર રેલવે સ્ટેશન આશરે 10 કિમી દૂર છે. મુસાફરી પહેલાં ટ્રેન સેવા અને સ્થાનિક વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Airport is about 150 km away; Ahmedabad Airport is about 300 km away, according to Gujarat Tourism.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ રાજકોટ એરપોર્ટ આશરે 150 કિમી અને અમદાવાદ એરપોર્ટ આશરે 300 કિમી દૂર છે."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours for the safari-park visit. Confirm the actual safari slot and reporting time when booking.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સફારી પાર્કની મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. બુકિંગ સમયે વાસ્તવિક સફારી સ્લોટ અને રિપોર્ટિંગ સમયની પુષ્ટિ કરો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official park page does not confirm a food outlet inside Ambardi Safari Park. Arrange meals in Dhari before or after the safari and carry drinking water.",
+        "gu": "સત્તાવાર પાર્ક પેજમાં આંબરડી સફારી પાર્કની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. સફારી પહેલાં કે પછી ધારીમાં ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "The park is closed every Tuesday, according to the Forest Department information.",
+          "Confirm safari slots, entry rules and charges before travelling.",
+          "Wildlife sightings are not guaranteed; remain quiet and follow the guide’s instructions.",
+          "Do not feed animals or leave the vehicle unless instructed by staff."
+        ],
+        "gu": [
+          "વન વિભાગની માહિતી મુજબ પાર્ક દર મંગળવારે બંધ રહે છે.",
+          "મુસાફરી પહેલાં સફારી સ્લોટ, પ્રવેશના નિયમો અને ચાર્જની પુષ્ટિ કરો.",
+          "વન્યજીવ દેખાશે તેની ખાતરી નથી; શાંતિ રાખો અને ગાઇડની સૂચનાઓ પાળો.",
+          "સ્ટાફની સૂચના વિના પ્રાણીઓને ખવડાવશો નહીં કે વાહનમાંથી બહાર નીકળશો નહીં."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -17002,7 +17295,7 @@ export const rich = {
     ]
   },
   "marine-national-park": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Marine National Park, Jamnagar",
@@ -17012,6 +17305,11 @@ export const rich = {
       {
         "label": "Incredible India – Marine National Park",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/marine-national-park",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Marine National Park (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/319",
         "official": true
       }
     ],
@@ -17073,35 +17371,61 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "~56 km from Jamnagar; hire a car. Boats from Jamnagar jetty. Check Google Maps.",
-          "gu": "જામનગરથી ~56 કિમી; કાર ભાડે લો. જામનગર જેટીથી બોટ. Google Maps જુઓ."
+          "en": "Gujarat Tourism’s trip planner identifies Narara as about 65 km from Jamnagar. The main destination page gives a different approximate distance; confirm the exact island/jetty route before travel.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ નારારા જામનગરથી આશરે 65 કિમી છે. મુખ્ય સ્થળ પેજ પર અંદાજિત અંતર જુદું છે; જતાં પહેલાં ચોક્કસ ટાપુ/જેટીનો માર્ગ તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Jamnagar Railway Station is the practical railhead for the marine park area. Confirm onward road transfer to the permitted jetty and island access point.",
+          "gu": "મરીન પાર્ક વિસ્તાર માટે જામનગર રેલવે સ્ટેશન વ્યવહારુ રેલવે મથક છે. મંજૂર જેટી અને ટાપુ પ્રવેશ સ્થળ સુધીની આગળની રોડ મુસાફરીની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Jamnagar Airport is the practical airport for the park area. Confirm current flight availability and the road transfer to the permitted jetty.",
+          "gu": "પાર્ક વિસ્તાર માટે જામનગર એરપોર્ટ વ્યવહારુ એરપોર્ટ છે. હાલની ફ્લાઇટ ઉપલબ્ધતા અને મંજૂર જેટી સુધીની રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as an exploration estimate. Actual time depends on the tide, boat schedule, permissions and the island selected; keep extra time for transfers.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સ્થળ જોવા માટે આશરે 1.25 કલાકનો અંદાજ છે. વાસ્તવિક સમય ભરતી-ઓટ, બોટ સમય, પરવાનગી અને પસંદ કરેલા ટાપુ પર આધારિત છે; આવનજાવન માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official park information does not confirm food service on the islands or during boat trips. Eat in Jamnagar before departure and carry water in accordance with the operator’s rules; do not leave food waste in the sanctuary.",
+        "gu": "સત્તાવાર પાર્ક માહિતીમાં ટાપુઓ પર અથવા બોટ મુસાફરી દરમિયાન ભોજન સેવાની પુષ્ટિ નથી. નીકળતાં પહેલાં જામનગરમાં ભોજન કરો અને ઓપરેટરના નિયમ મુજબ પાણી સાથે રાખો; અભયારણ્યમાં ખાદ્ય કચરો ન છોડો."
+      }
     },
     "tips": {
       "status": "checked",
-      "text": {
-        "en": "Guided tours recommended for safety.",
-        "gu": "સલામતી માટે ગાઇડ સાથે જાઓ."
+      "items": {
+        "en": [
+          "Obtain permission from the Forest Department before entering the islands; request an authorised guide.",
+          "Plan around the actual low-tide window and boat schedule; access changes with tides.",
+          "Do not touch or collect coral, shells or marine animals; walk carefully on exposed reef areas.",
+          "Follow the guide’s safety instructions and do not enter the sea or restricted zones."
+        ],
+        "gu": [
+          "ટાપુઓમાં પ્રવેશ પહેલાં વન વિભાગની પરવાનગી લો; અધિકૃત ગાઇડની વ્યવસ્થા કરો.",
+          "વાસ્તવિક ઓટના સમય અને બોટ સમયપત્રક પ્રમાણે આયોજન કરો; ભરતી-ઓટથી પ્રવેશ બદલાય છે.",
+          "પરવાળા, શંખ કે દરિયાઈ જીવોને અડશો કે એકત્ર કરશો નહીં; ખુલ્લા રીફ વિસ્તારમાં સાવચેતીથી ચાલો.",
+          "ગાઇડની સલામતી સૂચનાઓ પાળો અને દરિયામાં કે પ્રતિબંધિત વિસ્તારમાં પ્રવેશશો નહીં."
+        ]
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "en": "Permission needed to enter islands; passport and paperwork required, guide suggested. Narara and Positara open only at low tide. Fees not stated: Conservator of Forests Office, Nagnath Gate, Van Sankul, Ganjiwada, Jamnagar. Incredible India lists 6 AM–8 PM, but entry changes daily with tide; confirm.",
-        "gu": "ટાપુ પર જવા પરવાનગી જરૂરી; પાસપોર્ટ અને કાગળકામ, ગાઇડ સલાહભર્યો. નરારા અને પોશિત્રા ફક્ત ઓટમાં. ફી નથી લખી: વન સંરક્ષક કચેરી, નાગનાથ ગેટ, વન સંકુલ, ગંજીવાડા, જામનગર. Incredible India 6 થી 8 લખે છે, પણ પ્રવેશ રોજ ભરતી મુજબ બદલાય; પૂછો."
+        "en": "Permission is required to enter the islands. The official Gujarat Tourism trip planner directs visitors to the Conservator of Forests Office, Jamnagar (0288 2679355) for permission and fee details. The official page does not say that a passport is required; confirm the current document checklist with the Forest Department.",
+        "gu": "ટાપુઓમાં પ્રવેશ માટે પરવાનગી જરૂરી છે. ગુજરાત ટૂરિઝમનો સત્તાવાર ટ્રિપ-પ્લાનર પરવાનગી અને ફીની માહિતી માટે વન સંરક્ષક કચેરી, જામનગર (0288 2679355)નો સંપર્ક કરવા કહે છે. સત્તાવાર પેજ પાસપોર્ટ જરૂરી હોવાનું કહેતું નથી; હાલના જરૂરી દસ્તાવેજોની યાદી વન વિભાગ પાસે પૂછો."
       }
     },
     "nearby": [
@@ -17634,15 +17958,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "18 km from Dwarka city and station. Airports: Porbandar 107, Jamnagar 126 km. Check Google Maps.",
-          "gu": "દ્વારકા શહેર અને સ્ટેશનથી 18 કિમી. એરપોર્ટ: પોરબંદર 107, જામનગર 126 કિમી. Google Maps જુઓ."
+          "en": "Nageshwar Temple is about 18 km from Dwarka city. Arrange local transport from Dwarka and confirm the return option.",
+          "gu": "નાગેશ્વર મંદિર દ્વારકા શહેરથી આશરે 18 કિમી દૂર છે. દ્વારકાથી સ્થાનિક વાહન ગોઠવો અને પરત આવવાની વ્યવસ્થા તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Dwarka Railway Station is about 18 km from the temple. Confirm local transport from the station.",
+          "gu": "મંદિરથી દ્વારકા રેલવે સ્ટેશન આશરે 18 કિમી દૂર છે. સ્ટેશનથી સ્થાનિક વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar Airport is about 107 km away and Jamnagar Airport about 126 km away, according to the existing Gujarat Tourism route information. Check current flight availability.",
+          "gu": "હાલની ગુજરાત ટૂરિઝમ માર્ગ માહિતી મુજબ પોરબંદર એરપોર્ટ આશરે 107 કિમી અને જામનગર એરપોર્ટ આશરે 126 કિમી દૂર છે. હાલની ફ્લાઇટ ઉપલબ્ધતા તપાસો."
+        }
       }
     },
     "duration": {
@@ -17912,15 +18244,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "About 2 km from Dwarkadhish Temple. Buses and rail to Dwarka. Airports: Porbandar 95, Jamnagar 110 km. Check Google Maps.",
-          "gu": "દ્વારકાધીશ મંદિરથી આશરે 2 કિમી. દ્વારકા સુધી બસ અને રેલ. એરપોર્ટ: પોરબંદર 95, જામનગર 110 કિમી. Google Maps જુઓ."
+          "en": "Rukmini Devi Temple is about 2 km from Dwarkadhish Temple in Dwarka. Local autos and taxis can be used for the short transfer.",
+          "gu": "રુક્મિણી દેવી મંદિર દ્વારકાધીશ મંદિરથી આશરે 2 કિમી દૂર છે. ટૂંકી મુસાફરી માટે સ્થાનિક રિક્ષા અથવા ટેક્સી લઈ શકાય."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Dwarka Railway Station is the practical railhead for the temple; arrange a local transfer for the final 2 km.",
+          "gu": "મંદિર માટે દ્વારકા રેલવે સ્ટેશન વ્યવહારુ રેલવે મથક છે; છેલ્લાં આશરે 2 કિમી માટે સ્થાનિક વાહન ગોઠવો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar Airport is about 95 km away and Jamnagar Airport about 110 km away in the existing Gujarat Tourism route information. Verify current flight options and road transfer.",
+          "gu": "હાલની ગુજરાત ટૂરિઝમ માર્ગ માહિતી મુજબ પોરબંદર એરપોર્ટ આશરે 95 કિમી અને જામનગર એરપોર્ટ આશરે 110 કિમી દૂર છે. હાલની ફ્લાઇટ અને રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
@@ -18096,7 +18436,7 @@ export const rich = {
     ]
   },
   "kirti-mandir": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Kirti Mandir, Porbandar",
@@ -18163,25 +18503,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Porbandar has buses, a railway station and a domestic airport.",
-          "gu": "પોરબંદરમાં બસ, રેલવે સ્ટેશન અને ઘરેલુ એરપોર્ટ છે."
+          "en": "Kirti Mandir is in Porbandar city, beside Mahatma Gandhi’s ancestral home. State and private buses serve Porbandar from major Gujarat cities.",
+          "gu": "કીર્તિ મંદિર પોરબંદર શહેરમાં મહાત્મા ગાંધીના પૈતૃક ઘરની બાજુમાં આવેલું છે. ગુજરાતનાં મુખ્ય શહેરોથી પોરબંદર માટે રાજ્ય અને ખાનગી બસો મળે છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar Railway Station serves the city; check the current train timetable for your travel date.",
+          "gu": "પોરબંદર રેલવે સ્ટેશન શહેરને સેવા આપે છે; તમારી મુસાફરીની તારીખનું હાલનું ટ્રેન સમયપત્રક તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar has a domestic airport. Verify current flight routes and availability before booking.",
+          "gu": "પોરબંદરમાં ઘરેલુ એરપોર્ટ છે. બુકિંગ પહેલાં હાલના ફ્લાઇટ રૂટ અને ઉપલબ્ધતા તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed official pages do not publish a visit-duration estimate. Allow extra time to see both the memorial and Gandhi’s adjacent ancestral home.",
+        "gu": "ચકાસેલા સત્તાવાર પેજમાં મુલાકાતનો સમયગાળો આપેલો નથી. સ્મારક અને બાજુમાં આવેલું ગાંધીજીનું પૈતૃક ઘર બંને જોવા વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official memorial page does not confirm a food outlet inside Kirti Mandir. Plan meals in Porbandar city and check local opening hours.",
+        "gu": "સત્તાવાર સ્મારક પેજમાં કીર્તિ મંદિરની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પોરબંદર શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Treat the memorial and Gandhi’s ancestral home respectfully; do not touch or damage exhibits.",
+          "Follow staff instructions for photography and movement inside the house.",
+          "Check opening hours before travelling, especially on public holidays.",
+          "Keep the courtyard and memorial clean and quiet."
+        ],
+        "gu": [
+          "સ્મારક અને ગાંધીજીના પૈતૃક ઘરનો આદર કરો; પ્રદર્શિત વસ્તુઓને અડશો કે નુકસાન કરશો નહીં.",
+          "ઘરની અંદર ફોટોગ્રાફી અને અવરજવર અંગે સ્ટાફની સૂચનાઓ પાળો.",
+          "ખાસ કરીને જાહેર રજાના દિવસે જતાં પહેલાં ખુલવાનો સમય તપાસો.",
+          "આંગણું અને સ્મારક સ્વચ્છ તથા શાંત રાખો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -18190,7 +18560,42 @@ export const rich = {
         "gu": "7:30 થી 7 (બંને સત્તાવાર પેજ). ફી નથી લખી; પૂછો."
       }
     },
-    "nearby": [],
+    "nearby": [
+      {
+        "n": {
+          "en": "Sudama Mandir",
+          "gu": "સુદામા મંદિર"
+        },
+        "d": {
+          "en": "A historic temple in Porbandar’s market area, listed by Gujarat Tourism as a nearby attraction.",
+          "gu": "પોરબંદરના બજાર વિસ્તારમાં આવેલું ઐતિહાસિક મંદિર; ગુજરાત ટૂરિઝમ દ્વારા નજીકના આકર્ષણ તરીકે દર્શાવેલ."
+        },
+        "status": "checked"
+      },
+      {
+        "n": {
+          "en": "Madhavpur Beach",
+          "gu": "માધવપુર બીચ"
+        },
+        "d": {
+          "en": "A coastal excursion in Porbandar district, listed on the official Kirti Mandir page.",
+          "gu": "પોરબંદર જિલ્લામાં દરિયાકાંઠાનું ફરવાનું સ્થળ; સત્તાવાર કીર્તિ મંદિર પેજ પર દર્શાવેલ."
+        },
+        "status": "checked",
+        "slug": "madhavpur-ghed"
+      },
+      {
+        "n": {
+          "en": "Barda Hills Wildlife Sanctuary",
+          "gu": "બરડા ડુંગર વન્યજીવ અભયારણ્ય"
+        },
+        "d": {
+          "en": "A regional nature attraction listed on the official Kirti Mandir page; check the route and travel time separately.",
+          "gu": "સત્તાવાર કીર્તિ મંદિર પેજ પર દર્શાવેલું પ્રાદેશિક કુદરતી આકર્ષણ; રૂટ અને મુસાફરીનો સમય અલગથી તપાસો."
+        },
+        "status": "checked"
+      }
+    ],
     "faq": [
       {
         "q": {
@@ -18294,7 +18699,7 @@ export const rich = {
     ]
   },
   "adalaj-ni-vav": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Adalaj ni Vav",
@@ -18370,15 +18775,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "~19 km north of Ahmedabad (about 30 minutes; 15 from Gandhinagar). Ahmedabad station and SVP Airport.",
-          "gu": "અમદાવાદથી ઉત્તરે ~19 કિમી (આશરે 30 મિનિટ; ગાંધીનગરથી 15). અમદાવાદ સ્ટેશન અને SVP એરપોર્ટ."
+          "en": "Adalaj Stepwell is about 19 km north of Ahmedabad. State and private buses serve the smaller towns along this route.",
+          "gu": "અડાલજની વાવ અમદાવાદથી આશરે 19 કિમી ઉત્તરે છે. આ માર્ગે નાના નગરો માટે રાજ્ય અને ખાનગી બસો મળે છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Railway Station is about 18 km away according to Gujarat Tourism’s heritage brochure. Confirm the route and current traffic.",
+          "gu": "ગુજરાત ટૂરિઝમના હેરિટેજ બ્રોશર મુજબ અમદાવાદ રેલવે સ્ટેશન આશરે 18 કિમી દૂર છે. રૂટ અને હાલનો ટ્રાફિક તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Sardar Vallabhbhai Patel International Airport, Ahmedabad, is the nearest airport. Check the road transfer before booking.",
+          "gu": "અમદાવાદનું સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ નજીકનું એરપોર્ટ છે. બુકિંગ પહેલાં રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
@@ -18389,7 +18802,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official stepwell page does not confirm a food outlet at the monument. Check nearby Adalaj/Gandhinagar or Ahmedabad options and carry drinking water.",
+        "gu": "સત્તાવાર વાવ પેજમાં સ્મારક પાસે ભોજનની દુકાનની પુષ્ટિ નથી. નજીકના અડાલજ/ગાંધીનગર અથવા અમદાવાદના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -18409,8 +18826,8 @@ export const rich = {
     "fee": {
       "status": "checked",
       "text": {
-        "en": "8 AM–6 PM. No fee stated; confirm.",
-        "gu": "8 થી 6. ફી નથી લખી; પૂછો."
+        "en": "Gujarat Tourism’s archaeological brochure lists free entry and 9 AM–6 PM visiting hours. Check the gate for any current changes.",
+        "gu": "ગુજરાત ટૂરિઝમના પુરાતત્ત્વ બ્રોશર મુજબ પ્રવેશ મફત અને મુલાકાત સમય સવારે 9 થી સાંજે 6 છે. હાલના ફેરફાર માટે ગેટ પર તપાસો."
       }
     },
     "nearby": [
@@ -18551,7 +18968,7 @@ export const rich = {
     ]
   },
   "amul-dairy-museum": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Dairy Museum and Amul Dairy Factory",
@@ -18620,18 +19037,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "NH8 via Vadodara; Anand is on the Mumbai–Delhi rail line; flights at Vadodara.",
-          "gu": "વડોદરા થઈ NH8; આણંદ મુંબઈ–દિલ્હી રેલ લાઇન પર; વિમાન વડોદરામાં."
+          "en": "The museum is in Anand and can be reached by road via the Vadodara–Anand corridor and NH 8. Check the live route to the visitor entrance before travel.",
+          "gu": "મ્યુઝિયમ આણંદમાં છે અને વડોદરા–આણંદ માર્ગ તથા NH 8 દ્વારા પહોંચી શકાય છે. જતાં પહેલાં મુલાકાતી પ્રવેશદ્વાર સુધીનો લાઇવ રૂટ તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Anand Junction is the nearest practical railway station; Anand is on the Mumbai–Delhi Western Railway route. Check current train stops and local transfers.",
+          "gu": "આણંદ જંક્શન નજીકનું વ્યવહારુ રેલવે સ્ટેશન છે; આણંદ મુંબઈ–દિલ્હી પશ્ચિમ રેલવે માર્ગ પર છે. હાલના ટ્રેન સ્ટોપ અને સ્થાનિક વાહન તપાસો."
+        }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Vadodara Airport, about 35 km.",
-          "gu": "વડોદરા એરપોર્ટ, આશરે 35 કિમી."
+          "en": "Vadodara Airport is about 35 km away, according to the existing destination information. Confirm the road transfer and current flights.",
+          "gu": "હાલની સ્થળ માહિતી મુજબ વડોદરા એરપોર્ટ આશરે 35 કિમી દૂર છે. રોડ મુસાફરી અને હાલની ફ્લાઇટ તપાસો."
         }
       }
     },
@@ -18643,10 +19064,28 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed museum and district pages do not confirm a public food counter or meal service during the tour. Check with Amul before visiting and plan meals in Anand town.",
+        "gu": "ચકાસેલા મ્યુઝિયમ અને જિલ્લા પેજમાં ટૂર દરમિયાન જાહેર ભોજન કાઉન્ટર કે ભોજન સેવાની પુષ્ટિ નથી. મુલાકાત પહેલાં અમૂલ પાસે પૂછો અને આણંદ શહેરમાં ભોજનનું આયોજન કરો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Confirm the museum’s 2–4 PM visitor window, open days and tour availability directly before travelling.",
+          "The audiovisual show is listed as Hindi-only; plan accordingly.",
+          "Follow staff instructions and hygiene/safety rules during the factory walk.",
+          "Photography and personal-item restrictions may apply inside production areas; ask staff first."
+        ],
+        "gu": [
+          "મુસાફરી પહેલાં મ્યુઝિયમનો બપોરે 2–4નો સમય, ખુલ્લા દિવસો અને ટૂરની ઉપલબ્ધતા સીધી રીતે ખાતરી કરો.",
+          "ઑડિયો-વિઝ્યુઅલ શો ફક્ત હિન્દીમાં દર્શાવેલો છે; તે મુજબ આયોજન કરો.",
+          "ફેક્ટરી વૉક દરમિયાન સ્ટાફની સૂચનાઓ અને સ્વચ્છતા/સલામતીના નિયમો પાળો.",
+          "ઉત્પાદન વિસ્તારમાં ફોટોગ્રાફી અને અંગત વસ્તુઓ પર પ્રતિબંધ હોઈ શકે; પહેલાં સ્ટાફને પૂછો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -18793,11 +19232,16 @@ export const rich = {
     ]
   },
   "ratanmahal-sloth-bear-sanctuary": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Ratanmahal Sloth Bear Sanctuary",
         "url": "https://gujarattourism.com/central-zone/dahod/ratanmahal-sloth-bear-sanctuary.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Ratanmahal Sloth Bear Sanctuary (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/185",
         "official": true
       }
     ],
@@ -18855,25 +19299,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Sagtala 15, Bariya 30, Kheda 45, Dahod 60, Vadodara 130, Ahmedabad 250 km. Bus: Devgadh Baria 42 km. Rail: Dahod 70, Godhra 85 km. Check Google Maps.",
-          "gu": "સાગટાળા 15, બારિયા 30, ખેડા 45, દાહોદ 60, વડોદરા 130, અમદાવાદ 250 કિમી. બસ: દેવગઢ બારિયા 42 કિમી. રેલ: દાહોદ 70, ગોધરા 85 કિમી. Google Maps જુઓ."
+          "en": "Nearest towns listed by Gujarat Tourism: Sagtala 15 km, Bariya 30 km, Kheda 45 km and Dahod 60 km. The nearest bus station is Devgadh Baria, about 42 km away.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ નજીકનાં નગરો: સાગટાળા 15 કિમી, બારિયા 30 કિમી, ખેડા 45 કિમી અને દાહોદ 60 કિમી. નજીકનું બસ સ્ટેશન દેવગઢ બારિયા આશરે 42 કિમી દૂર છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Dahod Railway Station is about 70 km away and Godhra about 85 km away, according to Gujarat Tourism. Check current train service and onward road transfer.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ દાહોદ રેલવે સ્ટેશન આશરે 70 કિમી અને ગોધરા આશરે 85 કિમી દૂર છે. હાલની ટ્રેન સેવા અને આગળની રોડ મુસાફરી તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Gujarat Tourism’s destination page lists Vadodara at about 130 km, while its trip-planner lists about 170 km; Ahmedabad is listed at about 250 km. Verify the best airport and road distance for your route before booking.",
+          "gu": "ગુજરાત ટૂરિઝમના સ્થળ પેજમાં વડોદરા આશરે 130 કિમી, જ્યારે ટ્રિપ-પ્લાનરમાં આશરે 170 કિમી દર્શાવાયું છે; અમદાવાદ આશરે 250 કિમી દર્શાવ્યું છે. બુકિંગ પહેલાં અનુકૂળ એરપોર્ટ અને રોડ અંતર તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general exploration estimate. Allow extra time for forest walks and wildlife observation.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. જંગલમાં ચાલવા અને વન્યજીવ નિરીક્ષણ માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official sanctuary page does not confirm food outlets inside the sanctuary. Arrange meals in Devgadh Baria or your accommodation and carry drinking water.",
+        "gu": "સત્તાવાર અભયારણ્ય પેજમાં અભયારણ્યની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. દેવગઢ બારિયા અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Visiting season is October to May; confirm current access with the Forest Department.",
+          "Carry drinking water and suitable footwear; terrain is rugged.",
+          "Do not approach, feed or disturb sloth bears, leopards or other wildlife.",
+          "Stay on authorised routes and avoid walking alone in remote forest areas."
+        ],
+        "gu": [
+          "મુલાકાતની મોસમ ઑક્ટોબરથી મે છે; હાલના પ્રવેશની વન વિભાગ પાસે પુષ્ટિ કરો.",
+          "પીવાનું પાણી અને યોગ્ય પગરખાં સાથે રાખો; વિસ્તાર ખડકાળ છે.",
+          "રીંછ, દીપડા કે અન્ય વન્યજીવોની નજીક ન જાઓ, ખવડાવશો નહીં કે ખલેલ પહોંચાડશો નહીં.",
+          "અધિકૃત માર્ગ પર રહો અને દૂરના જંગલ વિસ્તારમાં એકલા ન ચાલો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -19001,7 +19475,7 @@ export const rich = {
     ]
   },
   "shamlaji-temple": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Shamlaji Temple",
@@ -19080,15 +19554,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Ahmedabad 125 km (airport too); Himmatnagar station 56.4 km; non-metered autos. Check Google Maps.",
-          "gu": "અમદાવાદ 125 કિમી (એરપોર્ટ પણ); હિંમતનગર સ્ટેશન 56.4 કિમી; મીટર વગરની રિક્ષા. Google Maps જુઓ."
+          "en": "Shamlaji is about 125 km from Ahmedabad. Local non-metered auto-rickshaws are listed as an option for the last-mile transfer.",
+          "gu": "શામળાજી અમદાવાદથી આશરે 125 કિમી દૂર છે. છેલ્લાં અંતર માટે સ્થાનિક મીટર વગરની રિક્ષાનો વિકલ્પ દર્શાવેલો છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Himmatnagar Railway Station is about 56.4 km from Shamlaji, according to Gujarat Tourism. Check current trains and onward transport.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ હિંમતનગર રેલવે સ્ટેશન શામળાજીથી આશરે 56.4 કિમી દૂર છે. હાલની ટ્રેન અને આગળના વાહનની વ્યવસ્થા તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Airport is about 125 km away, according to Gujarat Tourism. Confirm current flight availability and the road transfer.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ અમદાવાદ એરપોર્ટ આશરે 125 કિમી દૂર છે. હાલની ફ્લાઇટ ઉપલબ્ધતા અને રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
@@ -19099,7 +19581,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official temple page does not confirm food service inside the temple complex. Check local eateries in Shamlaji village and carry water, especially during the fair.",
+        "gu": "સત્તાવાર મંદિર પેજમાં મંદિર સંકુલની અંદર ભોજન સેવાની પુષ્ટિ નથી. શામળાજી ગામમાં સ્થાનિક ભોજન વિકલ્પો તપાસો અને ખાસ કરીને મેળા દરમિયાન પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -19253,7 +19739,7 @@ export const rich = {
     ]
   },
   "morbi-heritage": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Morbi (Hanging Bridge page)",
@@ -19329,25 +19815,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "State buses and rail. Rajkot airport ~65 km. Check Google Maps.",
-          "gu": "ST બસ અને રેલ. રાજકોટ એરપોર્ટ ~65 કિમી. Google Maps જુઓ."
+          "en": "Morbi is about 64 km from Rajkot and is connected by state and private buses. Check the route to each heritage building separately.",
+          "gu": "મોરબી રાજકોટથી આશરે 64 કિમી દૂર છે અને રાજ્ય તથા ખાનગી બસોથી જોડાયેલું છે. દરેક હેરિટેજ ઇમારત સુધીનો રૂટ અલગથી તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The reviewed official tourism information does not confirm current passenger train service to Morbi. Check Indian Railways for the nearest operational station and onward transport before travel.",
+          "gu": "ચકાસેલી સત્તાવાર ટૂરિઝમ માહિતી મોરબી સુધીની હાલની પેસેન્જર ટ્રેન સેવાની પુષ્ટિ કરતી નથી. મુસાફરી પહેલાં ભારતીય રેલવેમાં નજીકનું ચાલુ સ્ટેશન અને આગળનું વાહન તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Airport is about 65 km away in the existing destination information. Confirm the road transfer and current flight options.",
+          "gu": "હાલની સ્થળ માહિતી મુજબ રાજકોટ એરપોર્ટ આશરે 65 કિમી દૂર છે. રોડ મુસાફરી અને હાલના ફ્લાઇટ વિકલ્પો તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed official pages do not publish a combined visit duration for Morbi’s heritage buildings. Allow extra time for travel between sites and confirm which buildings are open to visitors.",
+        "gu": "ચકાસેલા સત્તાવાર પેજ મોરબીની હેરિટેજ ઇમારતો માટે સંયુક્ત મુલાકાત સમય આપતા નથી. સ્થળો વચ્ચેની મુસાફરી માટે વધારાનો સમય રાખો અને કઈ ઇમારતો મુલાકાતીઓ માટે ખુલ્લી છે તે તપાસો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official heritage page does not list food outlets or menus for the monuments. Plan meals in Morbi town and check local opening hours.",
+        "gu": "સત્તાવાર હેરિટેજ પેજ સ્મારકો માટે ભોજનની દુકાનો કે મેનૂ દર્શાવતું નથી. મોરબી શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "The suspension bridge collapsed in 2022; do not assume it has reopened. Check official local administration notices before approaching it.",
+          "Confirm public access to heritage buildings; some may be private or closed.",
+          "Avoid entering damaged, fenced or restricted structures; follow local safety instructions.",
+          "Carry water and plan transport between separate sites."
+        ],
+        "gu": [
+          "ઝૂલતો પુલ 2022માં તૂટી પડ્યો હતો; તે ફરી ખુલ્યો છે એવું માની ન લો. ત્યાં જતાં પહેલાં સ્થાનિક વહીવટીતંત્રની સત્તાવાર સૂચનાઓ તપાસો.",
+          "હેરિટેજ ઇમારતોમાં જાહેર પ્રવેશ છે કે નહીં તેની પુષ્ટિ કરો; કેટલીક ખાનગી અથવા બંધ હોઈ શકે.",
+          "ક્ષતિગ્રસ્ત, વાડથી બંધ અથવા પ્રતિબંધિત માળખામાં પ્રવેશશો નહીં; સ્થાનિક સલામતી સૂચનાઓ પાળો.",
+          "પાણી સાથે રાખો અને અલગ-અલગ સ્થળો વચ્ચેના વાહનનું આયોજન કરો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
