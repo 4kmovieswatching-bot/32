@@ -1,0 +1,445 @@
+export const CITY_META = {
+  slug: "valsad",
+  nameEn: "Valsad",
+  nameGu: "વલસાડ",
+  mapsQuerySuffix: "Valsad Gujarat",
+  brandHeader: "VALSAD EXPLORER – GUJARAT TRAVEL ASSISTANT",
+  art: "valsad",
+};
+
+const pendingEn = "Confirm locally";
+const pendingGu = "સ્થળ પર ખાતરી કરો";
+
+const RAW_DAY_STOPS = {
+  "1": [
+    {
+      id: "tithal-beach-valsad",
+      day: 1,
+      stopNumber: 1,
+      name: "Tithal Beach & Swaminarayan Temple Coast",
+      nameGu: "તિથલ બીચ અને સ્વામિનારાયણ મંદિર કિનારો",
+      category: "Coast & Temple",
+      categoryGu: "દરિયાકિનારો અને મંદિર",
+      distanceFromPrev: "Starting Point (Valsad Coast)",
+      approxDuration: pendingEn,
+      ticketPrice: pendingEn,
+      ticketPriceGu: pendingGu,
+      openingHours: "Check tide and local coastal safety advisories",
+      openingHoursGu: "ભરતી-ઓટ અને સ્થાનિક સલામતી સૂચનાઓ ચકાસો",
+      notes: "Known for its black-sand shoreline and BAPS Swaminarayan Mandir on the coast; verify darshan timings and tide alerts locally.",
+      notesGu: "કાળી રેતીના દરિયાકિનારા અને BAPS સ્વામિનારાયણ મંદિર માટે જાણીતું; દર્શનનો સમય અને ભરતી-ઓટ સ્થળ પર ચકાસો.",
+      mapQuery: "Tithal Beach, Valsad, Gujarat",
+      image: "",
+    },
+    {
+      id: "tadkeshwar-mahadev-valsad",
+      day: 1,
+      stopNumber: 2,
+      name: "Tadkeshwar Mahadev Temple",
+      nameGu: "તડકેશ્વર મહાદેવ મંદિર",
+      category: "City Temple",
+      categoryGu: "શહેર મંદિર",
+      distanceFromPrev: pendingEn,
+      approxDuration: pendingEn,
+      ticketPrice: pendingEn,
+      ticketPriceGu: pendingGu,
+      openingHours: "Verify darshan timings locally",
+      openingHoursGu: "દર્શનનો સમય સ્થળ પર ચકાસો",
+      notes: "Historic city temple in Valsad; confirm aarti and darshan timings locally.",
+      notesGu: "વલસાડનું ઐતિહાસિક શહેર મંદિર; આરતી અને દર્શનનો સમય સ્થળ પર ચકાસો.",
+      mapQuery: "Tadkeshwar Mahadev Temple, Valsad, Gujarat",
+      image: "",
+    },
+    {
+      id: "valsad-market-food-stop",
+      day: 1,
+      stopNumber: 3,
+      name: "Halar / Stadium Market & Local Food Stop",
+      nameGu: "હાલાર / સ્ટેડિયમ બજાર અને સ્થાનિક ભોજન",
+      category: "Market & Food",
+      categoryGu: "બજાર અને ભોજન",
+      distanceFromPrev: pendingEn,
+      approxDuration: pendingEn,
+      ticketPrice: "Pay as you order (not an entry fee)",
+      ticketPriceGu: "ઓર્ડર મુજબ (પ્રવેશ ફી નથી)",
+      openingHours: pendingEn,
+      openingHoursGu: pendingGu,
+      notes: "Everyday shopping, farsan, and evening snacks; verify local shop timings on Google Maps.",
+      notesGu: "રોજિંદી ખરીદી, ફરસાણ અને સાંજનો નાસ્તો; Google Maps પર દુકાનોનો સમય ચકાસો.",
+      mapQuery: "Halar Road, Valsad, Gujarat",
+      image: "",
+      isFoodStop: true,
+    },
+  ],
+  "2": [
+    {
+      id: "parnera-hill-fort-valsad",
+      day: 2,
+      stopNumber: 1,
+      name: "Parnera Hill (Fort Ruins & Temples)",
+      nameGu: "પારનેરા હિલ (કિલ્લાના અવશેષ અને મંદિરો)",
+      category: "Heritage & Hill",
+      categoryGu: "વારસો અને ટેકરી",
+      distanceFromPrev: "Short drive from Valsad city (verify live route)",
+      approxDuration: pendingEn,
+      ticketPrice: pendingEn,
+      ticketPriceGu: pendingGu,
+      openingHours: "Verify climb/temple timings locally",
+      openingHoursGu: "ચઢાણ અને મંદિરનો સમય સ્થળ પર ચકાસો",
+      notes: "Historic hill fort ruins and temples overlooking Valsad; wear comfortable footwear and confirm timings locally.",
+      notesGu: "વલસાડ નજીકની ઐતિહાસિક ટેકરી, કિલ્લાના અવશેષ અને મંદિરો; આરામદાયક પગરખાં પહેરો.",
+      mapQuery: "Parnera Hill, Valsad, Gujarat",
+      image: "",
+    },
+  ],
+  "3": [
+    {
+      id: "wilson-hill-dharampur-excursion",
+      day: 3,
+      stopNumber: 1,
+      name: "Wilson Hill, Dharampur (Separate Full-Day Excursion)",
+      nameGu: "વિલ્સન હિલ, ધરમપુર (અલગ આખો દિવસ પ્રવાસ)",
+      category: "Hill Excursion • Separate Route",
+      categoryGu: "હિલ પ્રવાસ • અલગ રૂટ",
+      distanceFromPrev: "Separate full-day excursion from Valsad",
+      approxDuration: "Full-day allocation recommended",
+      ticketPrice: pendingEn,
+      ticketPriceGu: pendingGu,
+      openingHours: pendingEn,
+      openingHoursGu: pendingGu,
+      notes: "Plan as a separate full-day trip from Valsad; check hill-road conditions and weather before travel.",
+      notesGu: "વલસાડથી અલગ આખા દિવસના પ્રવાસ તરીકે આયોજન કરો; મુસાફરી પહેલાં રસ્તાની સ્થિતિ અને હવામાન ચકાસો.",
+      mapQuery: "Wilson Hill, Dharampur, Valsad, Gujarat",
+      image: "",
+    },
+  ],
+};
+
+const RAW_OPTIONAL_ATTRACTIONS = [
+  {
+    id: "udvada-heritage-optional",
+    day: 0,
+    isOptional: true,
+    name: "Udvada (Separate Heritage Excursion)",
+    nameGu: "ઉદવાડા (અલગ વારસા પ્રવાસ)",
+    category: "Optional • Heritage",
+    categoryGu: "વૈકલ્પિક • વારસો",
+    distanceFromPrev: pendingEn,
+    approxDuration: pendingEn,
+    ticketPrice: pendingEn,
+    ticketPriceGu: pendingGu,
+    openingHours: pendingEn,
+    openingHoursGu: pendingGu,
+    notes: "Only Parsi Zoroastrians may enter the Iranshah Atash Behram; others can view it from outside.",
+    notesGu: "ઈરાનશાહ આતશ બહેરામમાં ફક્ત પારસી જરથોસ્તી જ પ્રવેશી શકે છે; અન્ય લોકો બહારથી જોઈ શકે છે.",
+    mapQuery: "Udvada, Valsad, Gujarat",
+    image: "",
+  },
+  {
+    id: "daman-coast-optional",
+    day: 0,
+    isOptional: true,
+    name: "Daman Coast & Forts (Separate Day Trip)",
+    nameGu: "દમણ દરિયાકિનારો અને કિલ્લા (અલગ પ્રવાસ)",
+    category: "Optional • Cross-UT",
+    categoryGu: "વૈકલ્પિક • દમણ",
+    distanceFromPrev: pendingEn,
+    approxDuration: "Full-day allocation recommended",
+    ticketPrice: pendingEn,
+    ticketPriceGu: pendingGu,
+    openingHours: "Moti Daman Fort ref: 08:00 AM–04:00 PM; verify locally",
+    openingHoursGu: "મોટી દમણ કિલ્લો સંદર્ભ: સવારે 8:00–સાંજે 4:00; સ્થળ પર ચકાસો",
+    mapQuery: "Moti Daman Fort, Daman",
+    image: "",
+  },
+];
+
+const GU_TEXT = {
+  "Starting Point (Valsad Coast)": "શરૂઆતનું સ્થળ (વલસાડ દરિયાકિનારો)",
+  "Short drive from Valsad city (verify live route)": "વલસાડ શહેરથી ટૂંકું અંતર (Maps રૂટ ચકાસો)",
+  "Separate full-day excursion from Valsad": "વલસાડથી અલગ આખો દિવસ પ્રવાસ",
+  "Full-day allocation recommended": "આખો દિવસ ફાળવવાની ભલામણ",
+  [pendingEn]: pendingGu,
+};
+
+const withGuFallbacks = (raw) => {
+  const s = raw.approxDuration === pendingEn ? { ...raw, approxDuration: raw.distanceFromPrev } : raw;
+  return {
+  ...s,
+  distanceFromPrevGu: s.distanceFromPrevGu || GU_TEXT[s.distanceFromPrev] || s.distanceFromPrev,
+  approxDurationGu: s.approxDurationGu || GU_TEXT[s.approxDuration] || s.approxDuration,
+  };
+};
+
+export const DAY_STOPS = {
+  "1": RAW_DAY_STOPS["1"].map(withGuFallbacks),
+  "2": RAW_DAY_STOPS["2"].map(withGuFallbacks),
+  "3": RAW_DAY_STOPS["3"].map(withGuFallbacks),
+};
+
+export const OPTIONAL_ATTRACTIONS = RAW_OPTIONAL_ATTRACTIONS.map(withGuFallbacks);
+
+export const FOOD_ITEMS = [
+  {
+    id: "gujarati-thali-valsad",
+    name: "South Gujarat Gujarati Thali",
+    nameGu: "દક્ષિણ ગુજરાત ગુજરાતી થાળી",
+    tag: "Meals",
+    tagGu: "ભોજન",
+    description: "Confirm restaurant timings, hygiene, and prices locally.",
+    descriptionGu: "રેસ્ટોરન્ટના સમય, સ્વચ્છતા અને ભાવ સ્થળ પર ચકાસો.",
+    image: "",
+  },
+  {
+    id: "tithal-snacks-valsad",
+    name: "Beachside Snacks & Farsan",
+    nameGu: "બીચસાઇડ નાસ્તો અને ફરસાણ",
+    tag: "Evening",
+    tagGu: "સાંજનો નાસ્તો",
+    description: "Verify local stalls near Tithal Beach and Halar Road on Google Maps.",
+    descriptionGu: "તિથલ બીચ અને હાલાર રોડ નજીકની દુકાનો Google Maps પર ચકાસો.",
+    image: "",
+  },
+];
+
+export const MARKETS = [
+  {
+    id: "valsad-halar-stadium-market",
+    name: "Halar / Stadium Market",
+    nameGu: "હાલાર / સ્ટેડિયમ બજાર",
+    specialty: "Everyday essentials, garments, and local snacks.",
+    specialtyGu: "રોજિંદો સામાન, કપડાં અને નાસ્તો.",
+    mapQuery: "Halar Road, Valsad, Gujarat",
+    image: "",
+  },
+];
+
+export const TICKET_ITEMS = [
+  { id: "parneraFortAccess", nameKey: "ticketParnera", rateKey: "ticketParneraRate", defaultChecked: false },
+  { id: "wilsonHillMuseum", nameKey: "ticketWilsonHill", rateKey: "ticketWilsonHillRate", defaultChecked: false },
+];
+
+// Numeric 0 is kept strictly for shared calculator compatibility; fees are NOT included in totals (NOT free entry).
+export const RATES = {
+  parneraFortAccess: { adult: 0, child: 0, senior: 0 },
+  wilsonHillMuseum: { adult: 0, child: 0, senior: 0 },
+};
+
+export const TRANSPORT_MODES = [
+  { id: "auto", key: "modeAuto" },
+  { id: "cab", key: "modeCab" },
+  { id: "car", key: "modeCar" },
+];
+
+export const DEFAULT_START = "Valsad Railway Station, Gujarat";
+
+export const DEFAULT_BUDGET = {
+  adults: 2,
+  children: 1,
+  seniors: 0,
+  days: 2,
+  mode: "cab",
+  meal: 350,
+  transport: 600,
+  shopping: 1000,
+  tickets: { parneraFortAccess: false, wilsonHillMuseum: false },
+};
+
+export const STORAGE_KEY = "gujarat_travel_my_trip_valsad_v1";
+
+export const ALL_STOPS = [...DAY_STOPS[1], ...DAY_STOPS[2], ...DAY_STOPS[3], ...OPTIONAL_ATTRACTIONS];
+
+// Includes core Day 1 & Day 2 stops; Day 3 Wilson Hill excursion is separate.
+export const completeRouteStops = () => [...DAY_STOPS[1], ...DAY_STOPS[2]];
+
+export const SOURCES = [
+  { en: "Incredible India – Udvada Parsi Fire Temple", gu: "ઇન્ક્રેડિબલ ઇન્ડિયા – ઉદવાડા", href: "https://www.incredibleindia.gov.in/en/gujarat/valsad/udvada-parsi-fire-temple" },
+  { en: "Valsad District Portal", gu: "વલસાડ જિલ્લો પોર્ટલ", href: "https://valsad.nic.in/" },
+  { en: "Gujarat Tourism – South Gujarat", gu: "ગુજરાત ટુરિઝમ – દક્ષિણ ગુજરાત", href: "https://www.gujarattourism.com/" },
+  { en: "Incredible India", gu: "ઇન્ક્રેડિબલ ઇન્ડિયા", href: "https://www.incredibleindia.gov.in/" },
+];
+
+export const GETTING_AROUND = [
+  {
+    id: "auto-cab",
+    icon: "car",
+    title: { en: "Auto-Rickshaws & Cabs", gu: "ઓટો-રિક્ષા અને કેબ" },
+    body: {
+      en: "Use autos for Valsad city & Tithal Beach; hire a cab/car for Parnera Hill, Wilson Hill, Udvada, or Daman.",
+      gu: "વલસાડ શહેર અને તિથલ બીચ માટે ઓટો અનુકૂળ; પારનેરા હિલ, વિલ્સન હિલ, ઉદવાડા કે દમણ માટે કેબ/કાર લો.",
+    },
+  },
+];
+
+export const ESSENTIALS = [
+  {
+    id: "verify",
+    tone: "alert",
+    openByDefault: true,
+    title: { en: "Coastal, Hill & Fee Notice", gu: "દરિયાકિનારો, ટેકરી અને ફી સૂચના" },
+    body: {
+      en: "Check tide alerts at Tithal Beach and road/weather conditions before visiting Wilson Hill. Confirm Parnera Hill timings, Iranshah Atash Behram entry is for Parsi Zoroastrians only,, and Daman fort access locally. ₹0 pending tickets are excluded from totals (NOT free entry).",
+      gu: "તિથલ બીચ પર ભરતી-ઓટ અને વિલ્સન હિલ માટે રસ્તા/હવામાનની સ્થિતિ ચકાસો. પારનેરા હિલનો સમય, આતશ બહેરામ નિયમો અને દમણ કિલ્લાનો પ્રવેશ સ્થળ પર ચકાસો. ₹0 બાકી ટિકિટ કુલ ખર્ચમાં સામેલ નથી (મફત પ્રવેશ નથી).",
+    },
+  },
+  {
+    id: "safety",
+    title: { en: "Emergency & Safety", gu: "ઇમરજન્સી અને સલામતી" },
+    body: { en: "Emergency: 112 | Ambulance: 108.", gu: "ઇમરજન્સી: 112 | એમ્બ્યુલન્સ: 108." },
+  },
+];
+
+export const I18N = {
+  brand: { en: "Gujarat Travel Assistant", gu: "ગુજરાત ટ્રાવેલ આસિસ્ટન્ટ" },
+  navDestinations: { en: "Itinerary", gu: "પ્રવાસ કાર્યક્રમ" },
+  navFood: { en: "Food Finder", gu: "ફૂડ ફાઇન્ડર" },
+  navStay: { en: "Stay Options", gu: "રહેવાના વિકલ્પો" },
+  navBudget: { en: "Budget & Maps", gu: "બજેટ અને મેપ્સ" },
+  myTrip: { en: "My Trip", gu: "મારી ટ્રિપ" },
+  langBtn: { en: "ગુજરાતી", gu: "EN" },
+  heroEyebrow: { en: "GUJARAT TRAVEL ASSISTANT • VALSAD GUIDE", gu: "ગુજરાત ટ્રાવેલ આસિસ્ટન્ટ • વલસાડ ગાઇડ" },
+  heroTitle: { en: "Valsad Explorer", gu: "વલસાડ એક્સપ્લોરર" },
+  heroDesc: {
+    en: "Day 1 Valsad City & Tithal Beach, Day 2 Parnera Hill, and Day 3 Wilson Hill excursion plus optional Udvada & Daman day trips.",
+    gu: "દિવસ 1 વલસાડ શહેર અને તિથલ બીચ, દિવસ 2 પારનેરા હિલ, અને દિવસ 3 વિલ્સન હિલ પ્રવાસ તથા વૈકલ્પિક ઉદવાડા અને દમણ પ્રવાસ.",
+  },
+  heroQuote: { en: "“Gujarat... A Journey of Endless Beauty”", gu: "“ગુજરાત... અનંત સુંદરતાની સફર”" },
+  heroChip: { en: "Coast + Hills + Heritage", gu: "દરિયાકિનારો + ટેકરીઓ + વારસો" },
+  heroNote: { en: "Verify tides & hill road conditions", gu: "ભરતી-ઓટ અને રસ્તાની સ્થિતિ ચકાસો" },
+  heroCardTitle: { en: "SOUTH GUJARAT COAST & HILLS", gu: "દક્ષિણ ગુજરાત કિનારો અને ટેકરીઓ" },
+  heroCoords: { en: "20.5992° N, 72.9342° E", gu: "20.5992° ઉ, 72.9342° પૂ" },
+  heroCardBadge: { en: "Pending fees excluded (NOT free entry)", gu: "બાકી ફી ગણતરીમાં નથી (મફત નથી)" },
+  heroCardPlace: { en: "Valsad, GJ", gu: "વલસાડ, ગુજરાત" },
+  tab1: { en: "1. Day 1 – City & Coast", gu: "1. દિવસ 1 – શહેર અને કિનારો" },
+  tab2: { en: "2. Day 2 – Parnera Hill", gu: "2. દિવસ 2 – પારનેરા હિલ" },
+  tab3: { en: "3. Day 3 – Wilson Hill", gu: "3. દિવસ 3 – વિલ્સન હિલ" },
+  tab4: { en: "4. Food & Shopping", gu: "4. ભોજન અને શોપિંગ" },
+  tab5: { en: "5. Budget & Maps", gu: "5. બજેટ અને મેપ્સ" },
+  startTitle: { en: "CUSTOM STARTING POINT", gu: "તમારું પ્રારંભિક સ્થળ" },
+  startHelp: { en: "Updates Google Maps links locally.", gu: "Google Maps લિંક અપડેટ કરે છે." },
+  startPlaceholder: { en: "e.g., Valsad Station...", gu: "દા.ત. વલસાડ સ્ટેશન..." },
+  day1Kicker: { en: "DAY 01", gu: "દિવસ 01" },
+  day1Areas: { en: "Tithal Beach • Tadkeshwar • Market", gu: "તિથલ બીચ • તડકેશ્વર • બજાર" },
+  day1Title: { en: "Day 1 – Valsad City & Tithal Coast", gu: "દિવસ 1 – વલસાડ શહેર અને તિથલ કિનારો" },
+  day1Desc: { en: "Tithal Beach & Swaminarayan Temple, Tadkeshwar Mahadev, and Halar / Stadium Market.", gu: "તિથલ બીચ અને સ્વામિનારાયણ મંદિર, તડકેશ્વર મહાદેવ, અને હાલાર / સ્ટેડિયમ બજાર." },
+  day1Route: { en: "Day 1 Route on Maps", gu: "દિવસ 1 નો મેપ્સ રૂટ" },
+  day2Kicker: { en: "DAY 02", gu: "દિવસ 02" },
+  day2Areas: { en: "Parnera Hill Fort & Temples", gu: "પારનેરા હિલ કિલ્લો અને મંદિરો" },
+  day2Title: { en: "Day 2 – Parnera Hill Heritage", gu: "દિવસ 2 – પારનેરા હિલ વારસો" },
+  day2Desc: { en: "Short drive from Valsad city for hill-top views, fort ruins, and temples.", gu: "વલસાડ શહેરથી ટૂંકા અંતરે કિલ્લાના અવશેષ અને મંદિરો." },
+  day2Route: { en: "Day 2 Route on Maps", gu: "દિવસ 2 નો મેપ્સ રૂટ" },
+  day3Kicker: { en: "DAY 03 HILL EXCURSION", gu: "દિવસ 03 હિલ પ્રવાસ" },
+  day3Title: { en: "Day 3 – Wilson Hill, Dharampur (Separate Excursion)", gu: "દિવસ 3 – વિલ્સન હિલ, ધરમપુર (અલગ પ્રવાસ)" },
+  day3Desc: { en: "Plan as a full-day hill trip from Valsad; verify weather and road conditions.", gu: "વલસાડથી આખા દિવસના પ્રવાસ તરીકે આયોજન કરો; હવામાન અને રસ્તા ચકાસો." },
+  day3Route: { en: "Day 3 Route on Maps", gu: "દિવસ 3 નો મેપ્સ રૂટ" },
+  optionalKicker: { en: "OPTIONAL EXCURSIONS", gu: "વૈકલ્પિક પ્રવાસ" },
+  optionalTitle: { en: "Udvada & Daman", gu: "ઉદવાડા અને દમણ" },
+  optionalDesc: { en: "Plan Udvada and Daman as separate day trips.", gu: "ઉદવાડા અને દમણ માટે અલગ દિવસનો પ્રવાસ રાખો." },
+  foodKicker: { en: "LOCAL DINING", gu: "સ્થાનિક ભોજન" },
+  foodTitle: { en: "Food & Shopping", gu: "ભોજન અને શોપિંગ" },
+  foodDesc: { en: "Confirm timings and prices locally.", gu: "સમય અને ભાવ સ્થળ પર ચકાસો." },
+  foodSpecialties: { en: "Local Specialties", gu: "સ્થાનિક વાનગીઓ" },
+  openFinder: { en: "Open Food Finder →", gu: "ફૂડ ફાઇન્ડર ખોલો →" },
+  findInFinder: { en: "Find in Food Finder →", gu: "ફૂડ ફાઇન્ડરમાં જુઓ →" },
+  textileTitle: { en: "Markets", gu: "બજાર" },
+  navigateMarket: { en: "Navigate to Market", gu: "બજારનો નકશો" },
+  budgetKicker: { en: "TRIP PLANNER", gu: "ટ્રિપ પ્લાનર" },
+  budgetTitle: { en: "Budget Estimator", gu: "બજેટ અંદાજ" },
+  budgetSub: { en: "Pending ticket costs are NOT included in totals (NOT free entry)", gu: "બાકી ટિકિટ ખર્ચ કુલ ગણતરીમાં સામેલ નથી (મફત પ્રવેશ નથી)" },
+  adults: { en: "Adults", gu: "પુખ્ત" },
+  seniors: { en: "Seniors", gu: "સિનિયર" },
+  children: { en: "Children", gu: "બાળકો" },
+  numDays: { en: "Days", gu: "દિવસ" },
+  days2: { en: "2 Days", gu: "2 દિવસ" },
+  days3: { en: "3 Days", gu: "3 દિવસ" },
+  transportMode: { en: "Transport", gu: "પરિવહન" },
+  modeAuto: { en: "Auto-Rickshaw", gu: "ઓટો-રિક્ષા" },
+  modeCab: { en: "Cab", gu: "કેબ" },
+  modeCar: { en: "Private Car", gu: "કાર" },
+  ticketsTitle: { en: "1. Tickets", gu: "1. ટિકિટ" },
+  ticketsBadge: { en: "Not Included Yet", gu: "ગણતરીમાં બાકી" },
+  ticketsHelp: { en: "Pending fees use ₹0 internally ONLY because they are unverified—NOT free entry.", gu: "બાકી ફી અજ્ઞાત હોવાથી ગણતરીમાં ₹0 છે—મફત પ્રવેશ નથી." },
+  ticketParnera: { en: "Parnera Hill Access (Pending)", gu: "પારનેરા હિલ પ્રવેશ (બાકી)" },
+  ticketParneraRate: { en: "Confirm fee – not included in total", gu: "ફી ચકાસો – કુલમાં સામેલ નથી" },
+  ticketWilsonHill: { en: "Wilson Hill Museum / Entry (Pending)", gu: "વિલ્સન હિલ મ્યુઝિયમ / પ્રવેશ (બાકી)" },
+  ticketWilsonHillRate: { en: "Confirm fee – not included in total", gu: "ફી ચકાસો – કુલમાં સામેલ નથી" },
+  ageNote: { en: "Confirm local access and museum timings locally.", gu: "પ્રવેશ અને મ્યુઝિયમનો સમય સ્થળ પર ચકાસો." },
+  estTitle: { en: "2. Estimates", gu: "2. અંદાજ" },
+  estBadge: { en: "Editable", gu: "બદલી શકાય" },
+  estHelp: { en: "Editable starting estimates.", gu: "બદલી શકાય તેવા શરૂઆતના અંદાજ." },
+  estFood: { en: "Food (₹/person/day)", gu: "ભોજન (₹/વ્યક્તિ/દિવસ)" },
+  estFoodHelp: { en: "Meals & snacks", gu: "ભોજન અને નાસ્તો" },
+  estTransport: { en: "Transport (₹/group/day)", gu: "પરિવહન (₹/ગ્રુપ/દિવસ)" },
+  estTransportMode: { en: "Mode:", gu: "સાધન:" },
+  estEditable: { en: "(editable)", gu: "(બદલી શકાય)" },
+  estShopping: { en: "Shopping (₹ total)", gu: "શોપિંગ (₹ કુલ)" },
+  estShoppingHelp: { en: "Souvenirs & misc", gu: "સંભારણા અને અન્ય" },
+  resTickets: { en: "Tickets (Not Included)", gu: "ટિકિટ (સામેલ નથી)" },
+  resFood: { en: "Food (Est.)", gu: "ભોજન (અંદાજ)" },
+  resTransport: { en: "Transport (Est.)", gu: "પરિવહન (અંદાજ)" },
+  resShopping: { en: "Shopping (Est.)", gu: "શોપિંગ (અંદાજ)" },
+  resTotal: { en: "ESTIMATED TRIP BUDGET (EXCL. PENDING TICKETS)", gu: "અંદાજિત ટ્રિપ બજેટ (બાકી ટિકિટ સિવાય)" },
+  perPerson: { en: "/ person", gu: "/ વ્યક્તિ" },
+  pdfWithBudget: { en: "Download PDF with Budget", gu: "બજેટ સાથે PDF" },
+  actionsTitle: { en: "Trip Actions", gu: "ટ્રિપ ક્રિયાઓ" },
+  ready: { en: "READY", gu: "તૈયાર" },
+  openRoute: { en: "Open Route on Google Maps", gu: "Google Maps માં રૂટ" },
+  routeNote: { en: "Day 1 & Day 2 stops only; Day 3 Wilson Hill excursion separate.", gu: "દિવસ 1 અને 2 ના સ્ટોપ; દિવસ 3 વિલ્સન હિલ પ્રવાસ અલગ." },
+  pdfItin: { en: "Download PDF Itinerary", gu: "PDF પ્રવાસ કાર્યક્રમ" },
+  reset: { en: "Reset Plan", gu: "રીસેટ" },
+  toolsTitle: { en: "QUICK TOOLS", gu: "ઝડપી ટૂલ્સ" },
+  addAll: { en: "+ Add All Places", gu: "+ બધાં સ્થળો ઉમેરો" },
+  savedWord: { en: "saved", gu: "સેવ" },
+  copy: { en: "Copy Plan", gu: "કોપી" },
+  copied: { en: "Copied!", gu: "કોપી થયું!" },
+  share: { en: "Share WhatsApp", gu: "WhatsApp" },
+  stay: { en: "Stay Options", gu: "રહેવાના વિકલ્પો" },
+  safety: { en: "Safety Tips", gu: "સલામતી" },
+  gettingTitle: { en: "Getting Around", gu: "મુસાફરી" },
+  essentialsTitle: { en: "Essentials", gu: "જરૂરી માહિતી" },
+  verifyStatus: { en: "VERIFY", gu: "ચકાસો" },
+  stopNo: { en: "Stop #", gu: "સ્ટોપ #" },
+  save: { en: "Save", gu: "સેવ" },
+  saved: { en: "✓ Saved", gu: "✓ સેવ કર્યું" },
+  distance: { en: "Distance:", gu: "અંતર:" },
+  ticket: { en: "Ticket:", gu: "ટિકિટ:" },
+  hours: { en: "Hours:", gu: "સમય:" },
+  directions: { en: "Google Maps Directions", gu: "ગૂગલ મેપ્સ દિશા" },
+  openFoodFinder: { en: "Food Finder", gu: "ફૂડ ફાઇન્ડર" },
+  foodFinderTitle: { en: "Valsad Food Finder", gu: "વલસાડ ફૂડ ફાઇન્ડર" },
+  all: { en: "All", gu: "બધું" },
+  findOnMaps: { en: "Find on Maps", gu: "મેપ્સ પર શોધો" },
+  myTripModalTitle: { en: "My Saved Valsad Trip", gu: "મારી સેવ કરેલી ટ્રિપ" },
+  noSaved: { en: "No attractions saved yet.", gu: "કોઈ સ્થળ સેવ નથી." },
+  clearAll: { en: "Clear All", gu: "બધું દૂર કરો" },
+  done: { en: "Done", gu: "પૂર્ણ" },
+  day: { en: "Day", gu: "દિવસ" },
+  close: { en: "Close", gu: "બંધ કરો" },
+  remove: { en: "Remove", gu: "દૂર કરો" },
+  toastSaved: { en: "Saved", gu: "સેવ કર્યું" },
+  toastRemoved: { en: "Removed", gu: "દૂર કર્યું" },
+  toastAddedAll: { en: "Added all", gu: "બધાં ઉમેર્યાં" },
+  toastCleared: { en: "Cleared", gu: "ખાલી કર્યું" },
+  toastCopied: { en: "Copied", gu: "કોપી થયું" },
+  toastCopyFail: { en: "Copy failed", gu: "કોપી ન થયું" },
+  toastReset: { en: "Reset", gu: "રીસેટ" },
+  toastPdf: { en: "Choose “Save as PDF”", gu: "“Save as PDF” પસંદ કરો" },
+  toastShare: { en: "Opening WhatsApp…", gu: "WhatsApp ખુલે છે…" },
+  toastStay: { en: "Opening hotels…", gu: "હોટેલ શોધ ખુલે છે…" },
+  toastRoute: { en: "Opening route…", gu: "રૂટ ખુલે છે…" },
+  toastSafety: { en: "Safety Tips", gu: "સલામતી" },
+  toastLang: { en: "Language: English", gu: "ભાષા: ગુજરાતી" },
+  sourcesTitle: { en: "Sources", gu: "સ્ત્રોત" },
+  sourcesIntro: {
+    en: "Official tourism and district reference pages; unverified items should be confirmed locally.",
+    gu: "સત્તાવાર ટુરિઝમ અને જિલ્લા સંદર્ભ પેજ; અનિશ્ચિત માહિતી ચકાસણી બાકી છે.",
+  },
+};
+
+export const TABS = [
+  { id: "day-1", key: "tab1" },
+  { id: "day-2", key: "tab2" },
+  { id: "day-3", key: "tab3" },
+  { id: "food-shopping", key: "tab4" },
+  { id: "budget-estimator", key: "tab5" },
+];
