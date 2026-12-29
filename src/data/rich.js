@@ -3121,11 +3121,6 @@ export const rich = {
         "official": true
       },
       {
-        "label": "Gujarat Tourism – Mandvi Beach",
-        "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html",
-        "official": true
-      },
-      {
         "label": "Gujarat Tourism Trip Planner – Mandvi Beach",
         "url": "https://gujarattourism.com/tripplanner/details/1726",
         "official": true
@@ -3366,11 +3361,6 @@ export const rich = {
   "vijay-vilas-palace": {
     "lastChecked": "2026-12-29",
     "sources": [
-      {
-        "label": "Gujarat Tourism – Vijay Vilas Palace",
-        "url": "https://gujarattourism.com/kutch-zone/kutch/vijay-vilas-palace.html",
-        "official": true
-      },
       {
         "label": "Gujarat Tourism – Vijay Vilas Palace",
         "url": "https://gujarattourism.com/kutch-zone/kutch/vijay-vilas-palace.html",
@@ -3631,11 +3621,6 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Lakhpat Fort and Gurudwara",
         "url": "https://gujarattourism.com/kutch-zone/kutch/lakhpat-fort-and-gurudwara.html",
-        "official": true
-      },
-      {
-        "label": "Gujarat Tourism – Siyot Caves (food and access guidance)",
-        "url": "https://gujarattourism.com/kutch-zone/kutch/siyot-caves.html",
         "official": true
       },
       {
@@ -6169,10 +6154,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "estimate",
       "text": {
-        "gu": "ડાંગી અને ગુજરાતી નાસ્તા: શેકેલો મકાઈનો ભુટ્ટો, ગરમ ચા, પકોડા, સ્થાનિક નાગલીનો રોટલો અને રસ્તામાં સ્થાનિક સ્ટોલ પર મોસમી જંગલ ઉપજ મળે છે.",
-        "en": "Dangi & Gujarati snacks: Freshly roasted corn (bhutta), hot tea, pakoras, local finger-millet (nagli) rotla, and seasonal forest produce available at local stalls along the route."
+        "en": "Local stalls along the Dharampur–Wilson Hills route may offer tea, corn, pakoras and simple Dangi/Gujarati snacks. Availability is seasonal and not guaranteed; carry water and check locally.",
+        "gu": "ધરમપુર–વિલ્સન હિલ્સ માર્ગ પરના સ્થાનિક સ્ટૉલમાં ચા, મકાઈ, પકોડા અને સાદા ડાંગી/ગુજરાતી નાસ્તા મળી શકે. ઉપલબ્ધતા મોસમી છે અને ખાતરીપૂર્વક નથી; પાણી સાથે રાખો અને સ્થળ પર પૂછો."
       }
     },
     "tips": {
@@ -6389,7 +6374,7 @@ export const rich = {
         ]
       }
     },
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Wilson Hills",
@@ -6976,10 +6961,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "estimate",
       "text": {
-        "gu": "પરંપરાગત ગુજરાતી અને આદિવાસી નાસ્તા: શેકેલો સ્વીટ કોર્ન (ભુટ્ટો), ગરમ ચા, પકોડા, સ્થાનિક તાજા પાણીની માછલીની વાનગીઓ (પ્રતિબંધિત વિસ્તારની બહારના નિયત સ્થાનિક ભોજનાલયોમાં) અને પ્રાદેશિક ડાંગી/ખાનદેશી નાસ્તા.",
-        "en": "Traditional Gujarati & Tribal snacks: Freshly roasted sweet corn (bhutta), hot tea, pakoras, local freshwater fish dishes (at designated local eateries outside restricted zones), and regional Dangi/Khandeshi snacks."
+        "en": "Small eateries in nearby Songadh and Vyara may offer Gujarati and local tribal-style snacks. Food outlets at the dam viewpoints are not confirmed; carry water and arrange a meal in town.",
+        "gu": "નજીકના સોનગઢ અને વ્યારામાં નાના ભોજનાલયોમાં ગુજરાતી અને સ્થાનિક આદિવાસી શૈલીના નાસ્તા મળી શકે. ડેમ વ્યૂપોઇન્ટ પર ભોજનની દુકાનોની પુષ્ટિ નથી; પાણી સાથે રાખો અને નગરમાં ભોજન ગોઠવો."
       }
     },
     "tips": {
@@ -7194,7 +7179,7 @@ export const rich = {
         ]
       }
     },
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "India.gov.in – Tapi district places of interest (lists Ukai Dam)",
@@ -8563,17 +8548,15 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Entry fee: not published; confirm on site.",
-          "Open all days; exact hours not given.",
-          "Gujarat Tourism toll free: 1800 203 1111."
+          "Gujarat Tourism does not publish a fixed entry fee or daily opening hours for Girmal Waterfall.",
+          "Confirm seasonal access, local parking and any forest restrictions before travelling."
         ],
         "gu": [
-          "પ્રવેશ ફી: જાહેર નથી; સ્થળ પર પૂછો.",
-          "બધા દિવસ ખુલ્લું; ચોક્કસ સમય નથી.",
-          "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
+          "ગુજરાત ટૂરિઝમ ગિરમાળ ધોધ માટે નિશ્ચિત પ્રવેશ ફી કે દૈનિક ખુલવાનો સમય જાહેર કરતું નથી.",
+          "મુસાફરી પહેલાં મોસમી પ્રવેશ, સ્થાનિક પાર્કિંગ અને વન વિભાગના પ્રતિબંધો તપાસો."
         ]
       }
     },
@@ -9512,6 +9495,16 @@ export const rich = {
         "label": "Incredible India: Ahmedabad food guide",
         "url": "https://www.incredibleindia.gov.in/en/gujarat/ahmedabad/food-guide-the-best-gujarati",
         "official": true
+      },
+      {
+        "label": "Sabarmati Ashram – Official visitor information (10 AM–6 PM, free entry)",
+        "url": "https://dr.gandhiashramsabarmati.org/en/visitor-information",
+        "official": true
+      },
+      {
+        "label": "Kamla Nehru Zoological Garden – Official ticketing",
+        "url": "https://www.ahmedabadzoo.in/ticketing/",
+        "official": true
       }
     ],
     "tagline": {
@@ -9638,20 +9631,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Kankaria lake: ₹10 adult / ₹5 child (AMC, undated); confirm at gate.",
-          "Zoo: ₹20 / ₹10, camera ₹5 (not an official figure).",
-          "Kankaria hours: official pages differ; confirm.",
-          "Riverfront: sunrise to sunset.",
-          "Hutheesing Temple: 8 AM–5 PM.",
-          "Sabarmati Ashram: daytime; confirm hours."
+          "Kankaria Lakefront: AMC heritage portal lists ₹10 adult / ₹5 child; Tuesday–Sunday, 9 AM–10 PM; closed Monday. Separate tickets apply to rides and attractions; confirm at the gate.",
+          "Kamla Nehru Zoo: official zoo ticketing lists ₹20 adult (12+), ₹10 child (3–12), free up to age 3; simple camera ₹5. Closed Monday. Seasonal hours: 9 AM–6:15 PM (March–October), 9 AM–5:30 PM (November–February); recheck before visiting.",
+          "Sabarmati Ashram: free entry, 10 AM–6 PM daily according to its official visitor information.",
+          "Hutheesing Jain Temple: Gujarat Tourism brochure lists free entry; check current visiting hours and worship rules locally."
         ],
         "gu": [
-          "કાંકરિયા તળાવ: ₹10 પુખ્ત / ₹5 બાળક (AMC, તારીખ વગર); ગેટ પર પુષ્ટિ કરો.",
-          "ઝૂ: ₹20 / ₹10, કેમેરા ₹5 (સત્તાવાર આંકડો નથી).",
-          "કાંકરિયા સમય: સત્તાવાર પેજ જુદાં છે; પૂછો.",
-          "રિવરફ્રન્ટ: સૂર્યોદય થી સૂર્યાસ્ત.",
-          "હઠીસિંહ મંદિર: 8 થી 5.",
-          "સાબરમતી આશ્રમ: દિવસે; સમય પૂછો."
+          "કાંકરિયા લેકફ્રન્ટ: AMC હેરિટેજ પોર્ટલ મુજબ પુખ્ત ₹10 / બાળક ₹5; મંગળ–રવિ સવારે 9 થી રાત્રે 10; સોમવારે બંધ. રાઇડ અને આકર્ષણ માટે અલગ ટિકિટ; ગેટ પર તપાસો.",
+          "કમલા નેહરુ ઝૂ: સત્તાવાર ઝૂ ટિકિટિંગ મુજબ પુખ્ત (12+) ₹20, બાળક (3–12) ₹10, 3 વર્ષ સુધી મફત; સાદો કેમેરો ₹5. સોમવારે બંધ. ઋતુ મુજબ સમય: માર્ચ–ઓક્ટોબર 9 થી 6:15, નવેમ્બર–ફેબ્રુઆરી 9 થી 5:30; જતાં પહેલાં ફરી તપાસો.",
+          "સાબરમતી આશ્રમ: સત્તાવાર મુલાકાતી માહિતી મુજબ પ્રવેશ મફત, રોજ સવારે 10 થી સાંજે 6.",
+          "હઠીસિંહ જૈન મંદિર: ગુજરાત ટૂરિઝમ બ્રોશર મુજબ પ્રવેશ મફત; હાલનો મુલાકાત સમય અને પૂજાના નિયમો સ્થાનિક રીતે તપાસો."
         ]
       }
     },
@@ -12790,10 +12779,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
-        "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        "en": "The official campsite page does not confirm whether meals are included or served to guests. Confirm meal service, menu, rates and booking requirements with Gujarat Tourism before arrival; carry essential snacks and water.",
+        "gu": "સત્તાવાર કેમ્પસાઇટ પેજમાં મહેમાનોને ભોજન આપવામાં આવે છે કે ભોજન સામેલ છે તેની પુષ્ટિ નથી. જતાં પહેલાં ગુજરાત ટૂરિઝમ પાસે ભોજન સેવા, મેનૂ, દર અને બુકિંગની જરૂરિયાત પૂછો; જરૂરી નાસ્તો અને પાણી સાથે રાખો."
       }
     },
     "lastNote": {
