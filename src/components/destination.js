@@ -456,7 +456,7 @@ export default function DestinationPage({ slug }) {
             <div id="x-nearby">
               <Section title={t('sNearby')}>
                 {isNew ? (
-                  <DumasNearby list={r.nearby} />
+                  <DumasNearby slug={d.slug} list={r.nearby} />
                 ) : r.nearby.length ? (
                   <ul className="items">
                     {r.nearby.map((n, idx) => (
