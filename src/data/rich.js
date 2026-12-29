@@ -16034,8 +16034,8 @@ export const rich = {
         "official": true
       },
       {
-        "label": "BAPS Sarangpur – Premvati Food Centre",
-        "url": "https://www.baps.org/Sarangpur/Visit.aspx",
+        "label": "BAPS Sarangpur – Premvati Food Centre (food shop details)",
+        "url": "https://www.baps.org/Sarangpur/Food-Shop.aspx",
         "official": true
       },
       {
