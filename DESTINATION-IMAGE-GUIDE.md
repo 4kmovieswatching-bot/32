@@ -32,7 +32,7 @@ Examples:
 
 - `surat-city-near-dumas-beach.webp`
 - `surat-city-near-navsari-town.webp`
-- `dumas-beach-near-suvi-beach.webp`
+- `dumas-beach-near-suvali-beach.webp`
 
 ## How names are converted
 
@@ -50,7 +50,7 @@ The destination part must use the exact destination slug from the page URL, for 
 ## Important
 
 - Do not rename the destination slug.
-- Keep the existing image mappings; they take priority over the automatic filename pattern.
+- Keep the existing image mappings; they take priority over the automatic filename pattern. To replace an already mapped photo, upload the replacement using its current filename. Use the patterns above for new or currently unmapped attraction photos.
 - If an image file is not present, its card falls back to the existing icon/name style. A broken image should not remain visible.
 - Uploading a correctly named file into `public/images/` is enough for the automatic filename pattern; no per-page code edit is required.
 - This guide covers Main Attractions and Nearby Attractions. Hero and Gallery images continue using their existing mappings.
