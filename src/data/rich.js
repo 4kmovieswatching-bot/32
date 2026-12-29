@@ -18227,15 +18227,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "About 2 km from Dwarkadhish Temple. Buses and rail to Dwarka. Airports: Porbandar 95, Jamnagar 110 km. Check Google Maps.",
-          "gu": "દ્વારકાધીશ મંદિરથી આશરે 2 કિમી. દ્વારકા સુધી બસ અને રેલ. એરપોર્ટ: પોરબંદર 95, જામનગર 110 કિમી. Google Maps જુઓ."
+          "en": "Rukmini Devi Temple is about 2 km from Dwarkadhish Temple in Dwarka. Local autos and taxis can be used for the short transfer.",
+          "gu": "રુક્મિણી દેવી મંદિર દ્વારકાધીશ મંદિરથી આશરે 2 કિમી દૂર છે. ટૂંકી મુસાફરી માટે સ્થાનિક રિક્ષા અથવા ટેક્સી લઈ શકાય."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Dwarka Railway Station is the practical railhead for the temple; arrange a local transfer for the final 2 km.",
+          "gu": "મંદિર માટે દ્વારકા રેલવે સ્ટેશન વ્યવહારુ રેલવે મથક છે; છેલ્લાં આશરે 2 કિમી માટે સ્થાનિક વાહન ગોઠવો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar Airport is about 95 km away and Jamnagar Airport about 110 km away in the existing Gujarat Tourism route information. Verify current flight options and road transfer.",
+          "gu": "હાલની ગુજરાત ટૂરિઝમ માર્ગ માહિતી મુજબ પોરબંદર એરપોર્ટ આશરે 95 કિમી અને જામનગર એરપોર્ટ આશરે 110 કિમી દૂર છે. હાલની ફ્લાઇટ અને રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
@@ -18411,7 +18419,7 @@ export const rich = {
     ]
   },
   "kirti-mandir": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Kirti Mandir, Porbandar",
@@ -18478,25 +18486,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Porbandar has buses, a railway station and a domestic airport.",
-          "gu": "પોરબંદરમાં બસ, રેલવે સ્ટેશન અને ઘરેલુ એરપોર્ટ છે."
+          "en": "Kirti Mandir is in Porbandar city, beside Mahatma Gandhi’s ancestral home. State and private buses serve Porbandar from major Gujarat cities.",
+          "gu": "કીર્તિ મંદિર પોરબંદર શહેરમાં મહાત્મા ગાંધીના પૈતૃક ઘરની બાજુમાં આવેલું છે. ગુજરાતનાં મુખ્ય શહેરોથી પોરબંદર માટે રાજ્ય અને ખાનગી બસો મળે છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar Railway Station serves the city; check the current train timetable for your travel date.",
+          "gu": "પોરબંદર રેલવે સ્ટેશન શહેરને સેવા આપે છે; તમારી મુસાફરીની તારીખનું હાલનું ટ્રેન સમયપત્રક તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Porbandar has a domestic airport. Verify current flight routes and availability before booking.",
+          "gu": "પોરબંદરમાં ઘરેલુ એરપોર્ટ છે. બુકિંગ પહેલાં હાલના ફ્લાઇટ રૂટ અને ઉપલબ્ધતા તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed official pages do not publish a visit-duration estimate. Allow extra time to see both the memorial and Gandhi’s adjacent ancestral home.",
+        "gu": "ચકાસેલા સત્તાવાર પેજમાં મુલાકાતનો સમયગાળો આપેલો નથી. સ્મારક અને બાજુમાં આવેલું ગાંધીજીનું પૈતૃક ઘર બંને જોવા વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official memorial page does not confirm a food outlet inside Kirti Mandir. Plan meals in Porbandar city and check local opening hours.",
+        "gu": "સત્તાવાર સ્મારક પેજમાં કીર્તિ મંદિરની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પોરબંદર શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Treat the memorial and Gandhi’s ancestral home respectfully; do not touch or damage exhibits.",
+          "Follow staff instructions for photography and movement inside the house.",
+          "Check opening hours before travelling, especially on public holidays.",
+          "Keep the courtyard and memorial clean and quiet."
+        ],
+        "gu": [
+          "સ્મારક અને ગાંધીજીના પૈતૃક ઘરનો આદર કરો; પ્રદર્શિત વસ્તુઓને અડશો કે નુકસાન કરશો નહીં.",
+          "ઘરની અંદર ફોટોગ્રાફી અને અવરજવર અંગે સ્ટાફની સૂચનાઓ પાળો.",
+          "ખાસ કરીને જાહેર રજાના દિવસે જતાં પહેલાં ખુલવાનો સમય તપાસો.",
+          "આંગણું અને સ્મારક સ્વચ્છ તથા શાંત રાખો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -18505,7 +18543,42 @@ export const rich = {
         "gu": "7:30 થી 7 (બંને સત્તાવાર પેજ). ફી નથી લખી; પૂછો."
       }
     },
-    "nearby": [],
+    "nearby": [
+      {
+        "n": {
+          "en": "Sudama Mandir",
+          "gu": "સુદામા મંદિર"
+        },
+        "d": {
+          "en": "A historic temple in Porbandar’s market area, listed by Gujarat Tourism as a nearby attraction.",
+          "gu": "પોરબંદરના બજાર વિસ્તારમાં આવેલું ઐતિહાસિક મંદિર; ગુજરાત ટૂરિઝમ દ્વારા નજીકના આકર્ષણ તરીકે દર્શાવેલ."
+        },
+        "status": "checked"
+      },
+      {
+        "n": {
+          "en": "Madhavpur Beach",
+          "gu": "માધવપુર બીચ"
+        },
+        "d": {
+          "en": "A coastal excursion in Porbandar district, listed on the official Kirti Mandir page.",
+          "gu": "પોરબંદર જિલ્લામાં દરિયાકાંઠાનું ફરવાનું સ્થળ; સત્તાવાર કીર્તિ મંદિર પેજ પર દર્શાવેલ."
+        },
+        "status": "checked",
+        "slug": "madhavpur-ghed"
+      },
+      {
+        "n": {
+          "en": "Barda Hills Wildlife Sanctuary",
+          "gu": "બરડા ડુંગર વન્યજીવ અભયારણ્ય"
+        },
+        "d": {
+          "en": "A regional nature attraction listed on the official Kirti Mandir page; check the route and travel time separately.",
+          "gu": "સત્તાવાર કીર્તિ મંદિર પેજ પર દર્શાવેલું પ્રાદેશિક કુદરતી આકર્ષણ; રૂટ અને મુસાફરીનો સમય અલગથી તપાસો."
+        },
+        "status": "checked"
+      }
+    ],
     "faq": [
       {
         "q": {
@@ -18866,7 +18939,7 @@ export const rich = {
     ]
   },
   "amul-dairy-museum": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Dairy Museum and Amul Dairy Factory",
@@ -18935,18 +19008,22 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "NH8 via Vadodara; Anand is on the Mumbai–Delhi rail line; flights at Vadodara.",
-          "gu": "વડોદરા થઈ NH8; આણંદ મુંબઈ–દિલ્હી રેલ લાઇન પર; વિમાન વડોદરામાં."
+          "en": "The museum is in Anand and can be reached by road via the Vadodara–Anand corridor and NH 8. Check the live route to the visitor entrance before travel.",
+          "gu": "મ્યુઝિયમ આણંદમાં છે અને વડોદરા–આણંદ માર્ગ તથા NH 8 દ્વારા પહોંચી શકાય છે. જતાં પહેલાં મુલાકાતી પ્રવેશદ્વાર સુધીનો લાઇવ રૂટ તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Anand Junction is the nearest practical railway station; Anand is on the Mumbai–Delhi Western Railway route. Check current train stops and local transfers.",
+          "gu": "આણંદ જંક્શન નજીકનું વ્યવહારુ રેલવે સ્ટેશન છે; આણંદ મુંબઈ–દિલ્હી પશ્ચિમ રેલવે માર્ગ પર છે. હાલના ટ્રેન સ્ટોપ અને સ્થાનિક વાહન તપાસો."
+        }
       },
       "air": {
         "status": "checked",
         "text": {
-          "en": "Vadodara Airport, about 35 km.",
-          "gu": "વડોદરા એરપોર્ટ, આશરે 35 કિમી."
+          "en": "Vadodara Airport is about 35 km away, according to the existing destination information. Confirm the road transfer and current flights.",
+          "gu": "હાલની સ્થળ માહિતી મુજબ વડોદરા એરપોર્ટ આશરે 35 કિમી દૂર છે. રોડ મુસાફરી અને હાલની ફ્લાઇટ તપાસો."
         }
       }
     },
@@ -18958,10 +19035,28 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed museum and district pages do not confirm a public food counter or meal service during the tour. Check with Amul before visiting and plan meals in Anand town.",
+        "gu": "ચકાસેલા મ્યુઝિયમ અને જિલ્લા પેજમાં ટૂર દરમિયાન જાહેર ભોજન કાઉન્ટર કે ભોજન સેવાની પુષ્ટિ નથી. મુલાકાત પહેલાં અમૂલ પાસે પૂછો અને આણંદ શહેરમાં ભોજનનું આયોજન કરો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Confirm the museum’s 2–4 PM visitor window, open days and tour availability directly before travelling.",
+          "The audiovisual show is listed as Hindi-only; plan accordingly.",
+          "Follow staff instructions and hygiene/safety rules during the factory walk.",
+          "Photography and personal-item restrictions may apply inside production areas; ask staff first."
+        ],
+        "gu": [
+          "મુસાફરી પહેલાં મ્યુઝિયમનો બપોરે 2–4નો સમય, ખુલ્લા દિવસો અને ટૂરની ઉપલબ્ધતા સીધી રીતે ખાતરી કરો.",
+          "ઑડિયો-વિઝ્યુઅલ શો ફક્ત હિન્દીમાં દર્શાવેલો છે; તે મુજબ આયોજન કરો.",
+          "ફેક્ટરી વૉક દરમિયાન સ્ટાફની સૂચનાઓ અને સ્વચ્છતા/સલામતીના નિયમો પાળો.",
+          "ઉત્પાદન વિસ્તારમાં ફોટોગ્રાફી અને અંગત વસ્તુઓ પર પ્રતિબંધ હોઈ શકે; પહેલાં સ્ટાફને પૂછો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -19108,11 +19203,16 @@ export const rich = {
     ]
   },
   "ratanmahal-sloth-bear-sanctuary": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Ratanmahal Sloth Bear Sanctuary",
         "url": "https://gujarattourism.com/central-zone/dahod/ratanmahal-sloth-bear-sanctuary.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Ratanmahal Sloth Bear Sanctuary (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/185",
         "official": true
       }
     ],
@@ -19170,25 +19270,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Sagtala 15, Bariya 30, Kheda 45, Dahod 60, Vadodara 130, Ahmedabad 250 km. Bus: Devgadh Baria 42 km. Rail: Dahod 70, Godhra 85 km. Check Google Maps.",
-          "gu": "સાગટાળા 15, બારિયા 30, ખેડા 45, દાહોદ 60, વડોદરા 130, અમદાવાદ 250 કિમી. બસ: દેવગઢ બારિયા 42 કિમી. રેલ: દાહોદ 70, ગોધરા 85 કિમી. Google Maps જુઓ."
+          "en": "Nearest towns listed by Gujarat Tourism: Sagtala 15 km, Bariya 30 km, Kheda 45 km and Dahod 60 km. The nearest bus station is Devgadh Baria, about 42 km away.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ નજીકનાં નગરો: સાગટાળા 15 કિમી, બારિયા 30 કિમી, ખેડા 45 કિમી અને દાહોદ 60 કિમી. નજીકનું બસ સ્ટેશન દેવગઢ બારિયા આશરે 42 કિમી દૂર છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Dahod Railway Station is about 70 km away and Godhra about 85 km away, according to Gujarat Tourism. Check current train service and onward road transfer.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ દાહોદ રેલવે સ્ટેશન આશરે 70 કિમી અને ગોધરા આશરે 85 કિમી દૂર છે. હાલની ટ્રેન સેવા અને આગળની રોડ મુસાફરી તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "Gujarat Tourism’s destination page lists Vadodara at about 130 km, while its trip-planner lists about 170 km; Ahmedabad is listed at about 250 km. Verify the best airport and road distance for your route before booking.",
+          "gu": "ગુજરાત ટૂરિઝમના સ્થળ પેજમાં વડોદરા આશરે 130 કિમી, જ્યારે ટ્રિપ-પ્લાનરમાં આશરે 170 કિમી દર્શાવાયું છે; અમદાવાદ આશરે 250 કિમી દર્શાવ્યું છે. બુકિંગ પહેલાં અનુકૂળ એરપોર્ટ અને રોડ અંતર તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general exploration estimate. Allow extra time for forest walks and wildlife observation.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. જંગલમાં ચાલવા અને વન્યજીવ નિરીક્ષણ માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official sanctuary page does not confirm food outlets inside the sanctuary. Arrange meals in Devgadh Baria or your accommodation and carry drinking water.",
+        "gu": "સત્તાવાર અભયારણ્ય પેજમાં અભયારણ્યની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. દેવગઢ બારિયા અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "Visiting season is October to May; confirm current access with the Forest Department.",
+          "Carry drinking water and suitable footwear; terrain is rugged.",
+          "Do not approach, feed or disturb sloth bears, leopards or other wildlife.",
+          "Stay on authorised routes and avoid walking alone in remote forest areas."
+        ],
+        "gu": [
+          "મુલાકાતની મોસમ ઑક્ટોબરથી મે છે; હાલના પ્રવેશની વન વિભાગ પાસે પુષ્ટિ કરો.",
+          "પીવાનું પાણી અને યોગ્ય પગરખાં સાથે રાખો; વિસ્તાર ખડકાળ છે.",
+          "રીંછ, દીપડા કે અન્ય વન્યજીવોની નજીક ન જાઓ, ખવડાવશો નહીં કે ખલેલ પહોંચાડશો નહીં.",
+          "અધિકૃત માર્ગ પર રહો અને દૂરના જંગલ વિસ્તારમાં એકલા ન ચાલો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
@@ -19316,7 +19446,7 @@ export const rich = {
     ]
   },
   "shamlaji-temple": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Shamlaji Temple",
@@ -19395,15 +19525,23 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Ahmedabad 125 km (airport too); Himmatnagar station 56.4 km; non-metered autos. Check Google Maps.",
-          "gu": "અમદાવાદ 125 કિમી (એરપોર્ટ પણ); હિંમતનગર સ્ટેશન 56.4 કિમી; મીટર વગરની રિક્ષા. Google Maps જુઓ."
+          "en": "Shamlaji is about 125 km from Ahmedabad. Local non-metered auto-rickshaws are listed as an option for the last-mile transfer.",
+          "gu": "શામળાજી અમદાવાદથી આશરે 125 કિમી દૂર છે. છેલ્લાં અંતર માટે સ્થાનિક મીટર વગરની રિક્ષાનો વિકલ્પ દર્શાવેલો છે."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Himmatnagar Railway Station is about 56.4 km from Shamlaji, according to Gujarat Tourism. Check current trains and onward transport.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ હિંમતનગર રેલવે સ્ટેશન શામળાજીથી આશરે 56.4 કિમી દૂર છે. હાલની ટ્રેન અને આગળના વાહનની વ્યવસ્થા તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Airport is about 125 km away, according to Gujarat Tourism. Confirm current flight availability and the road transfer.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ અમદાવાદ એરપોર્ટ આશરે 125 કિમી દૂર છે. હાલની ફ્લાઇટ ઉપલબ્ધતા અને રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
@@ -19414,7 +19552,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official temple page does not confirm food service inside the temple complex. Check local eateries in Shamlaji village and carry water, especially during the fair.",
+        "gu": "સત્તાવાર મંદિર પેજમાં મંદિર સંકુલની અંદર ભોજન સેવાની પુષ્ટિ નથી. શામળાજી ગામમાં સ્થાનિક ભોજન વિકલ્પો તપાસો અને ખાસ કરીને મેળા દરમિયાન પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
@@ -19568,7 +19710,7 @@ export const rich = {
     ]
   },
   "morbi-heritage": {
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Morbi (Hanging Bridge page)",
@@ -19644,25 +19786,55 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "State buses and rail. Rajkot airport ~65 km. Check Google Maps.",
-          "gu": "ST બસ અને રેલ. રાજકોટ એરપોર્ટ ~65 કિમી. Google Maps જુઓ."
+          "en": "Morbi is about 64 km from Rajkot and is connected by state and private buses. Check the route to each heritage building separately.",
+          "gu": "મોરબી રાજકોટથી આશરે 64 કિમી દૂર છે અને રાજ્ય તથા ખાનગી બસોથી જોડાયેલું છે. દરેક હેરિટેજ ઇમારત સુધીનો રૂટ અલગથી તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The reviewed official tourism information does not confirm current passenger train service to Morbi. Check Indian Railways for the nearest operational station and onward transport before travel.",
+          "gu": "ચકાસેલી સત્તાવાર ટૂરિઝમ માહિતી મોરબી સુધીની હાલની પેસેન્જર ટ્રેન સેવાની પુષ્ટિ કરતી નથી. મુસાફરી પહેલાં ભારતીય રેલવેમાં નજીકનું ચાલુ સ્ટેશન અને આગળનું વાહન તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Rajkot Airport is about 65 km away in the existing destination information. Confirm the road transfer and current flight options.",
+          "gu": "હાલની સ્થળ માહિતી મુજબ રાજકોટ એરપોર્ટ આશરે 65 કિમી દૂર છે. રોડ મુસાફરી અને હાલના ફ્લાઇટ વિકલ્પો તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The reviewed official pages do not publish a combined visit duration for Morbi’s heritage buildings. Allow extra time for travel between sites and confirm which buildings are open to visitors.",
+        "gu": "ચકાસેલા સત્તાવાર પેજ મોરબીની હેરિટેજ ઇમારતો માટે સંયુક્ત મુલાકાત સમય આપતા નથી. સ્થળો વચ્ચેની મુસાફરી માટે વધારાનો સમય રાખો અને કઈ ઇમારતો મુલાકાતીઓ માટે ખુલ્લી છે તે તપાસો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official heritage page does not list food outlets or menus for the monuments. Plan meals in Morbi town and check local opening hours.",
+        "gu": "સત્તાવાર હેરિટેજ પેજ સ્મારકો માટે ભોજનની દુકાનો કે મેનૂ દર્શાવતું નથી. મોરબી શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+      }
     },
     "tips": {
-      "status": "pending"
+      "status": "checked",
+      "items": {
+        "en": [
+          "The suspension bridge collapsed in 2022; do not assume it has reopened. Check official local administration notices before approaching it.",
+          "Confirm public access to heritage buildings; some may be private or closed.",
+          "Avoid entering damaged, fenced or restricted structures; follow local safety instructions.",
+          "Carry water and plan transport between separate sites."
+        ],
+        "gu": [
+          "ઝૂલતો પુલ 2022માં તૂટી પડ્યો હતો; તે ફરી ખુલ્યો છે એવું માની ન લો. ત્યાં જતાં પહેલાં સ્થાનિક વહીવટીતંત્રની સત્તાવાર સૂચનાઓ તપાસો.",
+          "હેરિટેજ ઇમારતોમાં જાહેર પ્રવેશ છે કે નહીં તેની પુષ્ટિ કરો; કેટલીક ખાનગી અથવા બંધ હોઈ શકે.",
+          "ક્ષતિગ્રસ્ત, વાડથી બંધ અથવા પ્રતિબંધિત માળખામાં પ્રવેશશો નહીં; સ્થાનિક સલામતી સૂચનાઓ પાળો.",
+          "પાણી સાથે રાખો અને અલગ-અલગ સ્થળો વચ્ચેના વાહનનું આયોજન કરો."
+        ]
+      }
     },
     "fee": {
       "status": "checked",
