@@ -23,7 +23,7 @@ There is **no backend, database or login**.
 | URL | What it is |
 |---|---|
 | `/` | Home: hero + search (destination, date, travellers), category tiles, trust strip, popular destinations, tools |
-| `/destinations`, `/destinations/[slug]` | All destinations, and one detail page each (54 destination records) |
+| `/destinations`, `/destinations/[slug]` | All destinations, and one detail page each (61 destination records) |
 | `/category/[id]` | Beaches, heritage, wildlife, spiritual, weekend trips |
 | `/trip-plans` | Trip Plans page: link to the city guides and suggested multi-stop routes (`/trip-plans/[slug]` pages appear only when plans exist in `src/data/trip-plans.js`) |
 | `/cities` | Explore by City: list of ready City Explorer pages |
@@ -47,7 +47,7 @@ There is **no backend, database or login**.
 | `/patan` | Patan Explorer: Rani ki Vav (UNESCO, 3D show Rs 30 per Gujarat Tourism), Patola museum 10-6, Sidhpur 24 km, Modhera 25 km; rest Verification Pending; last checked 2026-12-25 |
 | `/surendranagar` | Surendranagar Explorer: Hawa Mahal 7 km, Trimandir 17.1 km, Chotila 72.2 km (district portal), Tarnetar fair and Little Rann season (Gujarat Tourism); most Wadhwan and temple stops not on official pages, shown as Verification Pending; last checked 2026-12-25 |
 | `/gandhidham` | Gandhidham Explorer (early version): Gandhi Samadhi, Purneshwar and Bhadreshwar from the Kutch District site; rest Verification Pending; last checked 2026-12-23 |
-| `/my-trip` | Pick destinations, set date and travellers, Google Maps route, copy / WhatsApp share |
+| `/my-trip` | Combine destination picks and saved City Explorer stops, set date and travellers, open a Google Maps route, copy / WhatsApp share |
 | `/budget-calculator` | Budget calculator (formulas from the business report) |
 | `/food-finder`, `/travel-facilities`, `/travel-safety` | Live Google Maps searches, emergency numbers, safety tips |
 | `/blog`, `/about`, `/contact`, `/ai-assistant` | Simple pages ("coming soon" where nothing is ready) |
@@ -108,7 +108,7 @@ The AI Assistant page is an integration-ready placeholder only. To enable it, im
 - Older destination detail pages have bilingual rich content for overview, attractions, things to do, best time, road/rail/air access, visit duration, food, safety tips, fees/timings, FAQs, nearby places, verification notes and source links. Every listed main attraction has its own Google Maps search link.
 - Changeable details such as access, permits, ticket prices, opening hours, boat services and safari schedules remain marked for day-of verification where an authoritative current source was not available.
 
-- The project contains 54 destination records and 21 suggested circuits (`src/data/circuits.js`). Destination/category/plan references should be checked when editing the data.
+- The project contains 61 destination records and 21 suggested circuits (`src/data/circuits.js`). Destination/category/plan references should be checked when editing the data.
 - Image paths referenced by `src/lib/images.js` should match files in `public/images/`. Destination gallery entries should contain only relevant, non-duplicated photos for each place; do not fill missing slots with duplicated or unrelated images.
 - Trip selections, dates, traveller count and origin are stored in the visitor's browser only. They are not synced between devices and can be cleared by the visitor's browser settings.
 - Ticket prices, opening hours, safari timings and contact details are not invented. Keep unverified destination facts marked `pending` or `draft` until supported by a reliable source.
