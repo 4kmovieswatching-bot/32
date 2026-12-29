@@ -15822,17 +15822,17 @@ export const rich = {
       "items": {
         "gu": [
   "રણછોડરાયજી મંદિર, ડાકોર (27 મીટર ઊંચો ગુંબજ)",
-  "ગોમતી તળાવ (નજીક)",
+  "ગોમતી તળાવ અને ગોમતી ઘાટ",
   "દરવાજા પરથી દર ત્રણ કલાકે શરણાઈ અને ઢોલ",
   "ગોમતી તળાવ અને ઘાટ",
-  "શ્રી લક્ષ્મીજી મંદિર, રાધાકુંડ અને ગોમતી ઘાટ"
+  "શ્રી લક્ષ્મીજી મંદિર અને રાધાકુંડ"
 ],
         "en": [
   "Ranchhodraiji Temple, Dakor (27 m dome)",
-  "Gomti lake (nearby)",
+  "Gomti Lake and Gomtighat",
   "Shehnai and drums from the gate every three hours",
   "Gomti Lake & Ghats",
-  "Sri Lakshmiji Temple, Radhakunda and Gomtighat"
+  "Sri Lakshmiji Temple and Radhakunda"
 ]
       }
     },
@@ -15926,18 +15926,18 @@ export const rich = {
       }
     },
     "nearby": [
-      {
-              "n": {
-                "gu": "ગળતેશ્વર મહાદેવ મંદિર",
-                "en": "Galteshwar Mahadev Temple"
-              },
-              "d": {
-                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-              },
-              "status": "checked"
-            }
-    ],
+  {
+    "n": {
+      "gu": "ગળતેશ્વર મહાદેવ મંદિર",
+      "en": "Galteshwar Mahadev Temple"
+    },
+    "d": {
+      "gu": "ડાકોરથી આશરે 16 કિમી દૂર માહી–ગળતી નદીના સંગમ પર આવેલું સોલંકી યુગનું શિવ મંદિર.",
+      "en": "About 16 km from Dakor; a Solanki-era Shiva temple at the Mahi–Galati river confluence."
+    },
+    "status": "checked"
+  }
+],
     "faq": [
       {
         "q": {
@@ -18570,38 +18570,49 @@ export const rich = {
     },
     "nearby": [
       {
-              "n": {
-                "gu": "રેજૂ – ધ હીલિંગ સ્પા એન્ડ નેચરોપેથી",
-                "en": "Rejou – The Healing Spa & Naturopathy"
-              },
-              "d": {
-                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-              },
-              "status": "checked"
-            },
+                    "n": {
+                      "gu": "રેજૂ – ધ હીલિંગ સ્પા એન્ડ નેચરોપેથી",
+                      "en": "Rejou – The Healing Spa & Naturopathy"
+                    },
+                    "d": {
+                      "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                      "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+                    },
+                    "status": "checked"
+                  },
       {
-              "n": {
-                "gu": "ફ્લો ગૅલેરી",
-                "en": "Flo Gallery"
-              },
-              "d": {
-                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-              },
-              "status": "checked"
-            },
+                    "n": {
+                      "gu": "ફ્લો ગૅલેરી",
+                      "en": "Flo Gallery"
+                    },
+                    "d": {
+                      "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                      "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+                    },
+                    "status": "checked"
+                  },
       {
-              "n": {
-                "gu": "કુતુબુદ્દીન હજીરો",
-                "en": "Qutubuddin Hajiro"
-              },
-              "d": {
-                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-              },
-              "status": "checked"
-            }
+                    "n": {
+                      "gu": "કુતુબુદ્દીન હજીરો",
+                      "en": "Qutubuddin Hajiro"
+                    },
+                    "d": {
+                      "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                      "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+                    },
+                    "status": "checked"
+                  },
+      {
+        "n": {
+          "gu": "BAPS શ્રી સ્વામિનારાયણ મંદિર, આણંદ",
+          "en": "BAPS Shri Swaminarayan Mandir, Anand"
+        },
+        "d": {
+          "gu": "આણંદ શહેરમાં આવેલું સ્વામિનારાયણ મંદિર; મુલાકાત પહેલાં દર્શન સમય ચકાસો.",
+          "en": "Swaminarayan temple in Anand city; confirm darshan hours before visiting."
+        },
+        "status": "checked"
+      }
     ],
     "faq": [
       {
@@ -19088,7 +19099,18 @@ export const rich = {
       }
     },
     "nearby": [
-],
+      {
+        "n": {
+          "gu": "દેવની મોરી",
+          "en": "Devni Mori"
+        },
+        "d": {
+          "gu": "શામળાજીથી આશરે 2 કિમી દૂર આવેલું પ્રાચીન બૌદ્ધ સ્તૂપ અને મઠનું પુરાતત્ત્વીય સ્થળ.",
+          "en": "Ancient Buddhist stupa and monastery site about 2 km from Shamlaji."
+        },
+        "status": "checked"
+      }
+    ],
     "faq": [
       {
         "q": {
