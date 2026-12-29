@@ -11953,11 +11953,16 @@ export const rich = {
   },
   "palitana": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Palitana and Shatrunjaya Hill",
         "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html",
+        "official": true
+      },
+      {
+        "label": "Indian Railways – Mail/Express train list (Palitana station service)",
+        "url": "https://www.indianrail.gov.in/mail_express_trn_list.html",
         "official": true
       }
     ],
@@ -12063,8 +12068,8 @@ export const rich = {
       "rail": {
         "status": "checked",
         "text": {
-          "en": "Bhavnagar station, 51 km.",
-          "gu": "ભાવનગર સ્ટેશન, 51 કિમી."
+          "en": "Palitana has its own railway station (PIT); Indian Railways lists trains serving Palitana. Bhavnagar railway station is about 51 km away as an alternate railhead. Check the live timetable for your date.",
+          "gu": "પાલિતાણા ખાતે પોતાનું રેલવે સ્ટેશન (PIT) છે; ભારતીય રેલવેની યાદીમાં પાલિતાણા આવતી ટ્રેનો દર્શાવેલી છે. વિકલ્પ તરીકે ભાવનગર રેલવે સ્ટેશન આશરે 51 કિમી દૂર છે. તમારી તારીખનું હાલનું સમયપત્રક તપાસો."
         }
       },
       "air": {
@@ -12136,12 +12141,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "અડધો થી આખો દિવસ (અંદાજ); ચઢાણનો સમય સત્તાવાર પેજ પર નથી.",
-        "en": "Half to a full day (estimate); the climb duration is not on the official page."
+        "en": "Allow about 2 hours for the ascent to the temple complex and additional time to explore the hundreds of shrines; a full-day visit may be needed at a relaxed pace.",
+        "gu": "મંદિર સંકુલ સુધી ચઢાણ માટે આશરે 2 કલાક અને સેંકડો મંદિરો જોવા વધારાનો સમય રાખો; આરામથી ફરવું હોય તો આખો દિવસ લાગી શકે."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Gujarat Tourism notes that curd is sold by vendors on the descent from Shatrunjaya Hill. It does not confirm full meal services on the hill, so eat in Palitana town before or after the climb and carry water.",
+        "gu": "ગુજરાત ટૂરિઝમ મુજબ શત્રુંજય ટેકરી પરથી ઊતરતાં રસ્તામાં દહીં વેચતા ફેરિયાઓ મળે છે. ટેકરી પર સંપૂર્ણ ભોજનની સેવા પુષ્ટિ થયેલી નથી, તેથી ચઢાણ પહેલાં કે પછી પાલિતાણા શહેરમાં ભોજન કરો અને પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, ચઢાણનો સમય, ડ્રેસ કોડ અને ફોટોગ્રાફી નિયમો ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -12907,7 +12916,7 @@ export const rich = {
   },
   "unai-hot-springs": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Navsari District – Unai Mata Temple",
@@ -13014,10 +13023,10 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "en": "Navsari station 60 km, Surat 85 km.",
-          "gu": "નવસારી સ્ટેશન 60 કિમી, સુરત 85 કિમી."
+          "en": "The reviewed district tourism page does not confirm the nearest operational railway station. Existing references mention Navsari and Surat as rail options, but verify the best station and current train service before travel.",
+          "gu": "ચકાસેલા જિલ્લા ટૂરિઝમ પેજમાં નજીકના ચાલુ રેલવે સ્ટેશનની પુષ્ટિ નથી. અગાઉના સંદર્ભોમાં નવસારી અને સુરત રેલવે વિકલ્પ તરીકે છે, પરંતુ જતાં પહેલાં અનુકૂળ સ્ટેશન અને હાલની ટ્રેન સેવા તપાસો."
         }
       },
       "air": {
@@ -13094,7 +13103,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "No reliable official information confirms food outlets at the temple or kunds. Plan meals in Vansda or nearby towns and carry drinking water.",
+        "gu": "મંદિર કે કુંડ પાસે ભોજનની દુકાનો હોવાની વિશ્વસનીય સત્તાવાર માહિતી નથી. વાંસદા અથવા નજીકનાં નગરોમાં ભોજનનું આયોજન કરો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "નવસારી જિલ્લાના સત્તાવાર પેજ મુજબ તપાસેલું; કુંડનું તાપમાન, મંદિરનો સમય, ફી અને શ્રેષ્ઠ સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -13144,8 +13157,8 @@ export const rich = {
           "en": "Nearest airport and station?"
         },
         "a": {
-          "en": "Surat Airport ~90, Navsari station 60, Surat station 85 km.",
-          "gu": "સુરત એરપોર્ટ ~90, નવસારી સ્ટેશન 60, સુરત સ્ટેશન 85 કિમી."
+          "en": "Surat Airport is listed at about 90 km. The nearest operational railway station is not confirmed; verify before travel.",
+          "gu": "સુરત એરપોર્ટ આશરે 90 કિમી દર્શાવેલ છે. નજીકનું ચાલુ રેલવે સ્ટેશન પુષ્ટિ થયેલું નથી; જતાં પહેલાં તપાસો."
         }
       },
       {
@@ -13192,7 +13205,7 @@ export const rich = {
   },
   "songadh-fort": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Incredible India – Dussehra Fair, Songadh Fort",
@@ -13384,7 +13397,11 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending"
+      "status": "checked",
+      "text": {
+        "en": "Food stalls are mentioned at the fort top and foothill during the Dussehra fair. Regular food service outside the fair is not confirmed; carry water and plan meals in Songadh town.",
+        "gu": "દશેરાના મેળા દરમિયાન કિલ્લાની ટોચે અને તળેટીમાં ખાણી-પીણીના સ્ટૉલનો ઉલ્લેખ છે. મેળા સિવાય નિયમિત ભોજન સેવાની પુષ્ટિ નથી; પાણી સાથે રાખો અને સોનગઢ નગરમાં ભોજનનું આયોજન કરો."
+      }
     },
     "lastNote": {
       "gu": "ઇન્ક્રેડિબલ ઇન્ડિયા અને તાપી જિલ્લાના સત્તાવાર પેજ મુજબ તપાસેલું; બાંધકામનું વર્ષ, બાંધનાર, ફી, સમય અને અંતર ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -13506,7 +13523,7 @@ export const rich = {
   },
   "lothal": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Lothal",
@@ -13516,6 +13533,11 @@ export const rich = {
       {
         "label": "ASI – Archaeological Museum, Lothal",
         "url": "https://asi.nic.in/search?searchText=Lothal",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Lothal (approx. 2 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1719",
         "official": true
       }
     ],
@@ -13700,12 +13722,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "2 થી 3 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
-        "en": "2 to 3 hours (estimate); no duration on the official page."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official Lothal page does not confirm a food outlet at the archaeological site. Arrange food before leaving Ahmedabad or check local facilities; carry drinking water.",
+        "gu": "સત્તાવાર લોથલ પેજમાં પુરાતત્ત્વીય સ્થળે ભોજનની દુકાનની પુષ્ટિ નથી. અમદાવાદથી નીકળતાં પહેલાં ભોજનની વ્યવસ્થા કરો અથવા સ્થાનિક સગવડો તપાસો; પીવાનું પાણી સાથે રાખો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, શ્રેષ્ઠ સમય અને સાઇટનો સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
@@ -13851,7 +13877,7 @@ export const rich = {
   },
   "narayan-sarovar": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Narayan Sarovar",
@@ -13861,6 +13887,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism – Koteshwar Mahadev Temple",
         "url": "https://gujarattourism.com/kutch-zone/kutch/koteshwar-mahadev-temple.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Narayan Sarovar (approx. 1 hour)",
+        "url": "https://gujarattourism.com/tripplanner/details/1727",
         "official": true
       }
     ],
@@ -13979,17 +14010,15 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Open all day.",
-          "Fee, best time, festivals, rules: not given.",
-          "Gujarat Tourism toll free: 1800 203 1111."
+          "The reviewed official page does not publish temple visiting hours or an entry fee; confirm locally before travelling.",
+          "Sanctuary access and any permit requirements should be checked with the Forest Department."
         ],
         "gu": [
-          "આખો દિવસ ખુલ્લું.",
-          "ફી, ઋતુ, ઉત્સવ, નિયમ: નથી આપ્યાં.",
-          "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
+          "ચકાસેલા સત્તાવાર પેજમાં મંદિરનો મુલાકાત સમય કે પ્રવેશ ફી જાહેર નથી; જતાં પહેલાં સ્થાનિક રીતે પૂછો.",
+          "અભયારણ્યમાં પ્રવેશ અને પરમિટની જરૂરિયાત વન વિભાગ પાસે તપાસો."
         ]
       }
     },
@@ -14045,8 +14074,8 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "2 થી 3 કલાક (અંદાજ), ભુજથી લાંબી મુસાફરી અલગ.",
-        "en": "2 to 3 hours (estimate), plus the long journey from Bhuj."
+        "en": "Gujarat Tourism’s trip planner suggests about 1 hour for the lake and temple complex; add time if you also visit Koteshwar Mahadev Temple or the wildlife sanctuary.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સરોવર અને મંદિર સંકુલ માટે આશરે 1 કલાક રાખો; કોટેશ્વર મહાદેવ મંદિર અથવા વન્યજીવ અભયારણ્ય પણ જોવું હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
@@ -14148,8 +14177,8 @@ export const rich = {
           "en": "Timings and fee?"
         },
         "a": {
-          "en": "Open all day; no fee stated.",
-          "gu": "આખો દિવસ ખુલ્લું; ફી નથી લખી."
+          "en": "The official page does not publish temple hours or an entry fee; confirm locally.",
+          "gu": "સત્તાવાર પેજમાં મંદિરનો સમય કે પ્રવેશ ફી જાહેર નથી; સ્થાનિક રીતે પૂછો."
         }
       },
       {
@@ -14185,7 +14214,7 @@ export const rich = {
   },
   "madhavpur-ghed": {
     "clean": true,
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Madhavpur Beach",
@@ -14200,6 +14229,11 @@ export const rich = {
       {
         "label": "Incredible India – Madhavpur Ghed Fair 2026",
         "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/madhavpur-ghed-fair",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Madhavpur Beach (approx. 1.5 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1721",
         "official": true
       }
     ],
@@ -14382,12 +14416,16 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "gu": "2 થી 3 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
-        "en": "2 to 3 hours (estimate); no duration on the official page."
+        "en": "Gujarat Tourism’s trip planner suggests about 1.5 hours at Madhavpur Beach. Allow extra time if you also visit the temple and Rukmini no Choro.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ માધવપુર બીચ પર આશરે 1.5 કલાક રાખો. મંદિર અને રુક્મિણીનો ચોરો પણ જોવો હોય તો વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official beach page does not confirm specific food outlets or menus. Check local options in Madhavpur village before visiting; carry drinking water and do not assume every stall is open year-round.",
+        "gu": "સત્તાવાર બીચ પેજમાં ચોક્કસ ભોજનની દુકાનો કે મેનૂની પુષ્ટિ નથી. મુલાકાત પહેલાં માધવપુર ગામમાં સ્થાનિક વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો અને દરેક સ્ટૉલ આખું વર્ષ ખુલ્લો હશે એવું ન માનો."
+      }
     },
     "lastNote": {
       "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; સમય, ફી, શ્રેષ્ઠ સમય અને નિયમો ત્યાં પ્રકાશિત નથી, અને મેળાની તારીખ તથા પોરબંદરનું અંતર પેજ પર એકબીજાથી જુદાં છે, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
