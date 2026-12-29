@@ -206,7 +206,7 @@ const RAW_OPTIONAL_ATTRACTIONS = [
     ticketPriceGu: "પ્રવેશ ફી સ્થળ પર ચકાસો (મફત નથી)",
     openingHours: "9:00 AM–5:00 PM daily (Incredible India); confirm current visitor access before travel.",
     openingHoursGu: "દરરોજ સવારે 9:00–સાંજે 5:00 (ઇન્ક્રેડિબલ ઇન્ડિયા); પ્રવાસ પહેલાં વર્તમાન પ્રવેશ ખાતરી કરો.",
-        sourceUrl: "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/silvassa/tribal-museum",
+        sourceUrl: "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/silvassa/silvassa-tribal-museum.html",
 mapQuery: "Tribal Cultural Museum, Silvassa",
     image: "",
   },
