@@ -18,12 +18,12 @@ public/
     ├── surat-city/
     │   ├── dumas-beach.webp
     │   ├── navsari-town.webp
-    │   └── surat-fort.webp
+    │   └── surat-castle.webp
     ├── saputara/
     │   ├── saputara-lake.webp
     │   └── sunrise-point.webp
     └── somnath/
-        ├── somnath-temple.webp
+        ├── somnath-jyotirlinga-temple.webp
         └── triveni-sangam.webp
 ```
 
@@ -54,6 +54,7 @@ Both Main Attraction and Nearby Attraction images for a destination go in that d
 
 For example:
 
+- Main Attraction on Somnath: `public/images/somnath/somnath-jyotirlinga-temple.webp`.
 - Main Attraction on Surat City: `public/images/surat-city/surat-castle.webp` (from `Surat Castle (Old Fort)`).
 - Nearby Attraction on Surat City: `public/images/surat-city/navsari-town.webp`
 
