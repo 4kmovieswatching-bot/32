@@ -56,7 +56,14 @@ export default function MyTripPage() {
     });
   }); // eslint-disable-line react-hooks/exhaustive-deps
   const hasAny = sel.length > 0 || cityCount > 0;
-  const route = tripRouteUrl(sel.map((d) => d.mapsQuery), origin);
+  // Include both destination-page picks and saved City Explorer stops in one route.
+  const routeQueries = Array.from(new Set([
+    ...sel.map((d) => d.mapsQuery),
+    ...groups.flatMap((g) => g.stops.map((stop) => stop.mapQuery)),
+  ].filter((q) => typeof q === 'string' && q.trim())));
+  const cityStopsLoading = groups.some((g) => g.loading);
+  // Google Maps URLs are most reliable with about ten stops; the notice below explains any truncation.
+  const route = !cityStopsLoading ? tripRouteUrl(routeQueries.slice(0, 10), origin) : '';
 
   const summary = () =>
     'Gujarat Travel Assistant – ' + t('myTrip') + '\n' +
@@ -214,9 +221,9 @@ export default function MyTripPage() {
               ) : (
                 <p className="muted">{t('tripEmpty')}</p>
               )}
-              {sel.length > 10 ? (
+              {routeQueries.length > 10 ? (
                 <p className="muted" style={{ marginTop: 8 }}>
-                  {tx({ gu: 'Google Maps એક સાથે લગભગ 10 સ્થળો સુધી જ રૂટ બતાવી શકે છે. વધુ સ્થળો હોય તો ટ્રિપ બે ભાગમાં વહેંચો.', en: 'Google Maps can show a route for about 10 places at a time. If you have more, split the trip into two parts.' })}
+                  {tx({ gu: 'Google Maps રૂટ લિંકમાં પસંદ કરેલા પહેલા 10 સ્થળો જ સામેલ છે. વધુ સ્થળો હોય તો ટ્રિપ બે ભાગમાં વહેંચો.', en: 'Google Maps route links are limited to the first 10 selected places. If you have more, split the trip into two parts.' })}
                 </p>
               ) : null}
               <div className="actions" style={{ marginTop: 12 }}>
@@ -225,10 +232,12 @@ export default function MyTripPage() {
                     <button type="button" className="btn alt" onClick={save}>
                       {t('saveTrip')}
                     </button>
-                    {sel.length ? (
+                    {route ? (
                       <a className="btn" target="_blank" rel="noopener noreferrer" href={route}>
                         {t('openRoute')}
                       </a>
+                    ) : cityStopsLoading ? (
+                      <p className="note">{tx({ en: 'Loading your saved city stops for the route…', gu: 'રૂટ માટે સેવ કરેલા શહેરનાં સ્થળો લોડ થઈ રહ્યાં છે…' })}</p>
                     ) : null}
                     <button type="button" className="btn alt" onClick={copy}>
                       {copied ? '✓ ' + t('copied') : t('copySummary')}
