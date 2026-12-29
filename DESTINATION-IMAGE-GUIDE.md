@@ -42,6 +42,7 @@ Examples:
 
 - `Dumas Beach` becomes `dumas-beach.webp`.
 - `Black-sand shoreline` becomes `black-sand-shoreline.webp`.
+- `Governor’s Hill` becomes `governor-s-hill.webp` (punctuation becomes a hyphen).
 
 The destination folder must use the exact destination slug from its page URL, for example `surat-city`, `dumas-beach`, or `saputara`.
 
@@ -53,7 +54,7 @@ Both Main Attraction and Nearby Attraction images for a destination go in that d
 
 For example:
 
-- Main Attraction on Surat City: `public/images/surat-city/surat-fort.webp`
+- Main Attraction on Surat City: `public/images/surat-city/surat-castle.webp` (from `Surat Castle (Old Fort)`).
 - Nearby Attraction on Surat City: `public/images/surat-city/navsari-town.webp`
 
 ## Important
