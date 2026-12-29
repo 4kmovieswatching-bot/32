@@ -113,7 +113,7 @@ export default function DumasCards({ slug, fact }) {
   );
 }
 
-export function DumasNearby({ list }) {
+export function DumasNearby({ slug, list }) {
   const { tx, t } = useLang();
   if (!list.length) return <p className="muted">{t('pendingText')}</p>;
   const cards = list.map((n) => {
