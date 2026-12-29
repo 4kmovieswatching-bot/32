@@ -69,6 +69,7 @@ export default function MyTripPage() {
     'Gujarat Travel Assistant – ' + t('myTrip') + '\n' +
     t('tDate') + ': ' + (info.date ? date(info.date) : '—') + '\n' +
     t('tTrav') + ': ' + (info.trav || '—') + '\n' +
+    t('tOrigin') + ': ' + (origin.trim() || '—') + '\n' +
     t('tDest') + ': ' + (sel.map((d) => tx(d.name)).join(' → ') || '—') +
     groups.filter((g) => g.stops.length).map((g) => '\n' + (lang === 'gu' ? g.meta.nameGu : g.meta.nameEn) + ': ' + g.stops.map((x) => (lang === 'gu' ? x.nameGu : x.name)).join(', ')).join('') +
     (route ? '\n' + route : '');
