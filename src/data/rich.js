@@ -2756,8 +2756,8 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "21 km from Surat. Nearest bus stop: City Light (about 14 km).",
-          "gu": "સુરતથી 21 કિમી. નજીકનું બસ સ્ટોપ: સિટી લાઇટ (લગભગ 14 કિમી)."
+          "en": "Dumas Beach: 21 km southwest of Surat. City Light bus stop: about 14 km.",
+          "gu": "ડુમસ બીચ: સુરતથી દક્ષિણ-પશ્ચિમમાં 21 કિમી. સિટી લાઇટ બસ સ્ટોપ: લગભગ 14 કિમી."
         }
       },
       "rail": {
@@ -2793,14 +2793,16 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Do not swim; tides and currents are dangerous.",
-          "Avoid unlit areas after dark.",
-          "The beach may close in heavy rain."
+          "Do not swim or enter the sea; currents can be dangerous.",
+          "Check tide conditions and follow warning signs.",
+          "Use designated parking; do not drive onto beach sand.",
+          "Avoid isolated or unlit areas after dark."
         ],
         "gu": [
-          "તરવું નહીં; ભરતી અને પ્રવાહ જોખમી છે.",
-          "અંધારા પછી લાઇટ વગરની જગ્યા ટાળો.",
-          "ભારે વરસાદમાં બીચ બંધ હોઈ શકે."
+          "તરશો નહીં કે દરિયામાં ઊતરશો નહીં; પાણીના પ્રવાહ જોખમી હોઈ શકે.",
+          "ભરતીની સ્થિતિ તપાસો અને ચેતવણી બોર્ડ અનુસરો.",
+          "નક્કી કરેલા પાર્કિંગમાં જ વાહન રાખો; રેતી પર વાહન ન ચલાવો.",
+          "અંધારું થયા પછી એકાંત કે લાઇટ વગરની જગ્યા ટાળો."
         ]
       }
     },
@@ -2947,8 +2949,8 @@ export const rich = {
           "en": "Are there entry fees for Dumas Beach?"
         },
         "a": {
-          "en": "The beach has no entry fee. A fee may apply at the Sea Face walkway, so confirm before you go.",
-          "gu": "બીચ પર કોઈ પ્રવેશ ફી નથી. સી ફેસ વૉકવે પર ફી લાગી શકે, તેથી જતાં પહેલાં પુષ્ટિ કરો."
+          "en": "Dumas Beach and Sea Face Zone-1 are separate areas. Entry charges have been reported for Sea Face; confirm the current rate at the gate.",
+          "gu": "ડુમસ બીચ અને સી ફેસ ઝોન-1 અલગ જગ્યાઓ છે. સી ફેસ માટે પ્રવેશ ફીના અહેવાલ છે; હાલનો દર પ્રવેશદ્વાર પર તપાસો."
         }
       },
       {
@@ -2993,25 +2995,25 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Timings: dawn to dusk",
-          "Entry fee: beach is free; a fee may apply at Sea Face walkway, confirm before you go",
-          "Parking and rides: confirm locally"
+          "Dumas Beach entry: no separate fee is listed on the District Surat page.",
+          "Sea Face Zone-1: SMC entry charges have been reported; confirm the current ticket rate at the gate.",
+          "Parking: vehicle-wise charges have been reported; confirm the current rate at the gate."
         ],
         "gu": [
-          "સમય: સવારથી સાંજ",
-          "પ્રવેશ ફી: બીચ પર કોઈ ફી નથી; સી ફેસ વૉકવે પર ફી લાગી શકે, જતાં પહેલાં પુષ્ટિ કરો",
-          "પાર્કિંગ અને રાઇડ: સ્થળ પર પૂછો"
+          "ડુમસ બીચ પ્રવેશ: જિલ્લા સુરતની સાઇટ પર અલગ પ્રવેશ ફી દર્શાવેલી નથી.",
+          "સી ફેસ ઝોન-1: SMCની પ્રવેશ ફી અંગે અહેવાલ છે; હાલનો ટિકિટ દર પ્રવેશદ્વાર પર તપાસો.",
+          "પાર્કિંગ: વાહન પ્રમાણે ચાર્જના અહેવાલ છે; હાલનો દર પ્રવેશદ્વાર પર તપાસો."
         ]
       },
       "text": {
-        "en": "Check timings before you go.",
-        "gu": "જતાં પહેલાં સમય તપાસો."
+        "en": "Beach and Sea Face are separate; check the applicable fee before entry.",
+        "gu": "બીચ અને સી ફેસ અલગ છે; પ્રવેશ પહેલાં લાગુ પડતી ફી તપાસો."
       }
     },
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Dumas Beach",
@@ -3027,6 +3029,11 @@ export const rich = {
         "label": "District Surat – Places of Interest",
         "url": "https://surat.nic.in/places-of-interest/",
         "official": true
+      },
+      {
+        "label": "Times of India – Dumas Sea Face fee update",
+        "url": "https://timesofindia.indiatimes.com/city/surat/sea-change-at-dumas-entry-fee-approved/articleshow/136062598.cms",
+        "official": false
       }
     ],
     "tagline": {
