@@ -7364,26 +7364,26 @@ export const rich = {
       }
     },
     "food": {
-      "status": "checked",
+      "status": "pending",
       "text": {
-        "gu": "પરંપરાગત ગુજરાતી નાસ્તા અને પીણાં: ગરમ ચા, બટાકા વડા, ભજિયા, દાબેલી, કુલ્ફી, મોસમી ફળો અને તાજું નાળિયેર પાણી શુક્લતીર્થ જેટી અને ટાપુના પ્રવેશ પાસેના નાના સ્ટોલ પર મળે છે.",
-        "en": "Traditional Gujarati Snacks & Refreshments: Hot tea, batata vada, bhajiya, dabeli, kulfi, seasonal fruits, and fresh coconut water available at small stalls near Shuklatirth Jetty and the island entrance."
+        "en": "Small snack stalls may operate near Shuklatirth Jetty or the island entrance, but regular meal service is not confirmed. Carry drinking water and plan a full meal in Bharuch.",
+        "gu": "શુક્લતીર્થ જેટી અથવા ટાપુના પ્રવેશ પાસે નાના નાસ્તાના સ્ટૉલ હોઈ શકે, પરંતુ નિયમિત ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પૂરું ભોજન ભરૂચમાં ગોઠવો."
       }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "Wear a life jacket and follow the boatman.",
-          "Dress modestly and keep quiet at shrines.",
-          "Do not climb, carve or damage the banyan.",
-          "Take the return boat early; boats stop after sunset (~6 PM)."
+          "Wear a life jacket and follow the boat operator’s safety instructions.",
+          "Confirm the return boat before boarding; do not assume a fixed last-boat time.",
+          "Do not climb, carve or damage the banyan tree or temple structures.",
+          "Avoid boat travel during heavy rain, high river flow or unsafe conditions."
         ],
         "gu": [
-          "લાઇફ જેકેટ પહેરો અને બોટવાળાનું માનો.",
-          "મર્યાદિત પહેરવેશ; મંદિરે શાંતિ રાખો.",
-          "વડ પર ચઢવું, કોતરવું કે નુકસાન નહીં.",
-          "વળતી બોટ વહેલી લો; સૂર્યાસ્ત (~6) પછી બંધ."
+          "લાઇફ જેકેટ પહેરો અને બોટ ઓપરેટરની સલામતી સૂચનાઓ પાળો.",
+          "બોટમાં બેસતાં પહેલાં પરત આવતી બોટની ખાતરી કરો; છેલ્લી બોટનો નિશ્ચિત સમય માની ન લો.",
+          "વડના વૃક્ષ કે મંદિરના માળખા પર ચઢશો, કોતરશો કે નુકસાન કરશો નહીં.",
+          "ભારે વરસાદ, નદીના ઊંચા પ્રવાહ અથવા અસુરક્ષિત પરિસ્થિતિમાં બોટ મુસાફરી ટાળો."
         ]
       }
     },
@@ -7486,8 +7486,8 @@ export const rich = {
           "en": "Is there an entry fee for Kabirvad?"
         },
         "a": {
-          "en": "No fee listed; open all days. Boat fare not published; confirm.",
-          "gu": "ફી નથી લખી; બધા દિવસ ખુલ્લું. બોટ ભાડું જાહેર નથી; પૂછો."
+          "en": "The official page does not publish an entry fee. Boat fare and operating times must be confirmed with the local operator.",
+          "gu": "સત્તાવાર પેજમાં પ્રવેશ ફી જાહેર નથી. બોટ ભાડું અને સંચાલન સમય સ્થાનિક ઓપરેટર પાસે પૂછો."
         }
       },
       {
@@ -7497,8 +7497,8 @@ export const rich = {
           "en": "What are the visiting hours for Kabirvad?"
         },
         "a": {
-          "en": "During boat hours, typically ~9 AM–6 PM.",
-          "gu": "બોટ ચાલે ત્યારે, સામાન્ય રીતે ~9 થી 6."
+          "en": "Access depends on the boat service and river conditions. Confirm the day’s operating hours and last return boat at Shuklatirth Jetty.",
+          "gu": "પ્રવેશ બોટ સેવા અને નદીની સ્થિતિ પર આધારિત છે. શુક્લતીર્થ જેટી પર તે દિવસનો સમય અને છેલ્લી પરત બોટ પૂછો."
         }
       },
       {
@@ -7554,21 +7554,21 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Island: free.",
-          "Boat from Shuklatirth: fare not published; ask the operator.",
-          "Sant Kabir Temple: free."
+          "The reviewed official destination page does not publish a separate island or temple entry fee.",
+          "Boat fare, operating hours and last departure are not published; confirm with the Shuklatirth boat operator on the day of travel.",
+          "Boat service may be affected by river level, weather and safety instructions."
         ],
         "gu": [
-          "ટાપુ: મફત.",
-          "શુક્લતીર્થથી બોટ: ભાડું જાહેર નથી; બોટવાળાને પૂછો.",
-          "સંત કબીર મંદિર: મફત."
+          "ચકાસેલા સત્તાવાર સ્થળ પેજમાં ટાપુ કે મંદિરની અલગ પ્રવેશ ફી જાહેર નથી.",
+          "બોટ ભાડું, સંચાલન સમય અને છેલ્લી બોટનો સમય જાહેર નથી; મુસાફરીના દિવસે શુક્લતીર્થના બોટ ઓપરેટર પાસે પૂછો.",
+          "નદીનું પાણી, હવામાન અને સલામતી સૂચનાઓને કારણે બોટ સેવા બદલાઈ શકે છે."
         ]
       }
     },
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Kabirvad",
