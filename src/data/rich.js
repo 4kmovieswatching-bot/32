@@ -16511,11 +16511,16 @@ export const rich = {
     ]
   },
   "balaram-ambaji-wildlife-sanctuary": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Balaram Ambaji Wildlife Sanctuary",
         "url": "https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Balaram Ambaji Wildlife Sanctuary (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/1682",
         "official": true
       }
     ],
@@ -16543,12 +16548,14 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Forest treks around Danta, Ambaji and Amirgadh.",
-          "Look for leopards, sloth bears and birds."
+          "Enjoy the Aravalli hills and dry deciduous forest from authorised routes.",
+          "Look for birds and wildlife from a safe distance; sightings are not guaranteed.",
+          "Trekking is possible in the Danta, Ambaji and Amirgadh hills, but confirm access and permissions locally."
         ],
         "gu": [
-          "દાંતા, અંબાજી, અમીરગઢ આસપાસ જંગલ ટ્રેક.",
-          "દીપડા, રીંછ અને પક્ષી જુઓ."
+          "અધિકૃત માર્ગ પરથી અરવલ્લીની ટેકરીઓ અને સૂકા પાનખર જંગલનો આનંદ લો.",
+          "પક્ષીઓ અને વન્યજીવોને સુરક્ષિત અંતરેથી જુઓ; દેખાશે તેની ખાતરી નથી.",
+          "દાંતા, અંબાજી અને અમીરગઢની ટેકરીઓમાં ટ્રેકિંગ શક્ય છે, પરંતુ પ્રવેશ અને પરવાનગી સ્થાનિક રીતે તપાસો."
         ]
       }
     },
@@ -16571,31 +16578,53 @@ export const rich = {
       "road": {
         "status": "checked",
         "text": {
-          "en": "Palanpur bus and rail 75 km; Ahmedabad airport 213 km. Check Google Maps.",
-          "gu": "પાલનપુર બસ-રેલ 75 કિમી; અમદાવાદ એરપોર્ટ 213 કિમી. Google Maps જુઓ."
+          "en": "Palanpur is about 75 km away and is the nearest bus access point listed by Gujarat Tourism. Ambaji and Abu Road are also access points; confirm the last-mile route locally.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ પાલનપુર આશરે 75 કિમી દૂરનું નજીકનું બસ ઍક્સેસ પોઇન્ટ છે. અંબાજી અને આબુ રોડ પણ પ્રવેશ માટેના વિકલ્પ છે; છેલ્લો માર્ગ સ્થાનિક રીતે તપાસો."
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Palanpur Railway Station is about 75 km away, according to Gujarat Tourism. Check current train connections and onward transport.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ પાલનપુર રેલવે સ્ટેશન આશરે 75 કિમી દૂર છે. હાલની ટ્રેન કનેક્શન અને આગળના વાહનની વ્યવસ્થા તપાસો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Ahmedabad Airport is about 213 km away, according to Gujarat Tourism. Check the road transfer before booking.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ અમદાવાદ એરપોર્ટ આશરે 213 કિમી દૂર છે. બુકિંગ પહેલાં રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general visit estimate. Longer forest walks or treks need additional time; organised ecotourism is not listed.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. લાંબી જંગલ-વોક કે ટ્રેક માટે વધારાનો સમય રાખો; સંગઠિત ઇકો-ટુરિઝમ સેવા દર્શાવેલી નથી."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official sanctuary information does not confirm food outlets inside the forest. Arrange meals in Palanpur, Danta or Ambaji before entering and carry sufficient drinking water.",
+        "gu": "સત્તાવાર અભયારણ્ય માહિતીમાં જંગલની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. પ્રવેશ પહેલાં પાલનપુર, દાંતા અથવા અંબાજીમાં ભોજન ગોઠવો અને પૂરતું પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "Water is limited here; carry enough."
+          "Water is limited; carry enough drinking water.",
+          "Organised ecotourism is not listed; confirm access and any permissions before trekking.",
+          "Do not feed, approach or disturb wildlife; stay on authorised routes.",
+          "Avoid entering remote forest areas alone."
         ],
         "gu": [
-          "અહીં પાણી ઓછું છે; પૂરતું સાથે રાખો."
+          "અહીં પાણી મર્યાદિત છે; પૂરતું પીવાનું પાણી સાથે રાખો.",
+          "સંગઠિત ઇકો-ટુરિઝમ સેવા દર્શાવેલી નથી; ટ્રેકિંગ પહેલાં પ્રવેશ અને પરવાનગી તપાસો.",
+          "વન્યજીવોને ખવડાવશો નહીં, નજીક જશો નહીં કે ખલેલ પહોંચાડશો નહીં; અધિકૃત માર્ગ પર રહો.",
+          "દૂરના જંગલ વિસ્તારમાં એકલા પ્રવેશશો નહીં."
         ]
       }
     },
@@ -16734,11 +16763,16 @@ export const rich = {
     ]
   },
   "polo-forest": {
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-29",
     "sources": [
       {
         "label": "Gujarat Tourism – Polo Forest, Sabarkantha",
         "url": "https://gujarattourism.com/north-zone/sabarkantha/polo-forest.html",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Polo Forest (approx. 1.25 hours)",
+        "url": "https://gujarattourism.com/tripplanner/details/82",
         "official": true
       }
     ],
@@ -16805,28 +16839,48 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The reviewed official Polo Forest page does not identify a nearest operational railway station. Confirm the best railhead and onward transport before travel.",
+          "gu": "ચકાસેલા સત્તાવાર પોળો ફોરેસ્ટ પેજમાં નજીકનું ચાલુ રેલવે સ્ટેશન દર્શાવેલું નથી. મુસાફરી પહેલાં અનુકૂળ રેલવે મથક અને આગળના વાહનની પુષ્ટિ કરો."
+        }
       },
       "air": {
-        "status": "pending"
+        "status": "pending",
+        "text": {
+          "en": "The reviewed official Polo Forest page does not identify a nearest airport. Verify the most practical airport and road transfer before booking.",
+          "gu": "ચકાસેલા સત્તાવાર પોળો ફોરેસ્ટ પેજમાં નજીકનું એરપોર્ટ દર્શાવેલું નથી. બુકિંગ પહેલાં અનુકૂળ એરપોર્ટ અને રોડ મુસાફરી તપાસો."
+        }
       }
     },
     "duration": {
-      "status": "pending"
+      "status": "estimate",
+      "text": {
+        "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours for a general visit. Add time for temple ruins, birdwatching and forest walks.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાક રાખો. મંદિરના અવશેષો, પક્ષી નિરીક્ષણ અને જંગલમાં ચાલવા માટે વધારાનો સમય રાખો."
+      }
     },
     "food": {
-      "status": "pending"
+      "status": "pending",
+      "text": {
+        "en": "The official forest page does not confirm regular food outlets inside Polo Forest. Arrange meals in Vijaynagar or at your accommodation and carry drinking water.",
+        "gu": "સત્તાવાર જંગલ પેજમાં પોળો ફોરેસ્ટની અંદર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. વિજયનગર અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+      }
     },
     "tips": {
       "status": "checked",
       "items": {
         "en": [
-          "Fruiting fig trees attract Grey Hornbills and barbets.",
-          "Visit humbly and be aware of your impact on the place and people."
+          "Visit the forest and temple ruins respectfully; do not damage structures or leave litter.",
+          "Use local guidance where paths are unclear and avoid entering the forest alone.",
+          "Birdwatch quietly; fig trees may attract Grey Hornbills and Brown-headed Barbets when fruiting.",
+          "Public transport can be unreliable; arrange the return journey in advance."
         ],
         "gu": [
-          "ફળવાળાં ઉંબરાં-વડ પર ગ્રે હોર્નબિલ અને બાર્બેટ આવે.",
-          "નમ્રતાથી જાઓ; જગ્યા અને લોકો પર તમારી અસરનું ધ્યાન રાખો."
+          "જંગલ અને મંદિરના અવશેષોનો આદર કરો; માળખાને નુકસાન ન કરો અને કચરો ન છોડો.",
+          "રસ્તા સ્પષ્ટ ન હોય ત્યાં સ્થાનિક માર્ગદર્શન લો અને જંગલમાં એકલા ન જાઓ.",
+          "શાંતિથી પક્ષી નિરીક્ષણ કરો; ફળ આવતાં ઉંબરા/વડનાં ઝાડ પર ગ્રે હોર્નબિલ અને બ્રાઉન-હેડેડ બાર્બેટ આવી શકે.",
+          "જાહેર પરિવહન અનિયમિત હોઈ શકે છે; પરત ફરવાની વ્યવસ્થા અગાઉથી કરો."
         ]
       }
     },
