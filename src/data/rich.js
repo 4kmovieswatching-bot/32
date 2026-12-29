@@ -171,95 +171,84 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "ઝરવાણી ધોધ",
-          "en": "Zarwani Waterfall"
-        },
-        "slug": "zarwani-waterfall",
-        "d": {
-          "gu": "આશરે 14 કિમી દૂર જંગલ ધોધ અને ઇકો-ટુરિઝમ કેમ્પસાઇટ.",
-          "en": "Forest waterfall and eco-tourism campsite located approx. 14 km away."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ઝરવાણી ધોધ",
+                "en": "Zarwani Waterfall"
+              },
+              "slug": "zarwani-waterfall",
+              "d": {
+                "gu": "આશરે 14 કિમી દૂર જંગલ ધોધ અને ઇકો-ટુરિઝમ કેમ્પસાઇટ.",
+                "en": "Forest waterfall and eco-tourism campsite located approx. 14 km away."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "શૂલપાણેશ્વર વન્યજીવ અભયારણ્ય",
-          "en": "Shoolpaneshwar Wildlife Sanctuary"
-        },
-        "slug": "shoolpaneshwar-sanctuary",
-        "d": {
-          "gu": "નેચર ટ્રેલ્સ અને બર્ડવૉચિંગ માટે આદર્શ ગાઢ અભયારણ્ય.",
-          "en": "Dense sanctuary ideal for nature trails and birdwatching."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "શૂલપાણેશ્વર વન્યજીવ અભયારણ્ય",
+                "en": "Shoolpaneshwar Wildlife Sanctuary"
+              },
+              "slug": "shoolpaneshwar-sanctuary",
+              "d": {
+                "gu": "નેચર ટ્રેલ્સ અને બર્ડવૉચિંગ માટે આદર્શ ગાઢ અભયારણ્ય.",
+                "en": "Dense sanctuary ideal for nature trails and birdwatching."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "પોઈચા (નીલકંઠ ધામ)",
-          "en": "Poicha (Nilkanth Dham)"
-        },
-        "d": {
-          "gu": "નર્મદા કિનારે ભવ્ય મંદિર સંકુલ, આશરે 25–28 કિમી દૂર.",
-          "en": "Majestic temple complex on the banks of Narmada, approx. 25–28 km away."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "પોઈચા (નીલકંઠ ધામ)",
+                "en": "Poicha (Nilkanth Dham)"
+              },
+              "d": {
+                "gu": "નર્મદા કિનારે ભવ્ય મંદિર સંકુલ, આશરે 25–28 કિમી દૂર.",
+                "en": "Majestic temple complex on the banks of Narmada, approx. 25–28 km away."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "રાજવંત પેલેસ, રાજપીપળા",
-          "en": "Rajvant Palace, Rajpipla"
-        },
-        "d": {
-          "gu": "આશરે 25 કિમી દૂર ઐતિહાસિક મહેલ અને હેરિટેજ સ્થળ.",
-          "en": "Historical palace and heritage site approx. 25 km away."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "રાજવંત પેલેસ, રાજપીપળા",
+                "en": "Rajvant Palace, Rajpipla"
+              },
+              "d": {
+                "gu": "આશરે 25 કિમી દૂર ઐતિહાસિક મહેલ અને હેરિટેજ સ્થળ.",
+                "en": "Historical palace and heritage site approx. 25 km away."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "કરજણ ડેમ",
-          "en": "Karjan Dam"
-        },
-        "d": {
-          "gu": "રાજપીપળા પાસે તળાવ કિનારે શાંત દૃશ્યો આપતો સિંચાઈ ડેમ.",
-          "en": "Scenic irrigation dam near Rajpipla with peaceful lakeside views."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "કરજણ ડેમ",
+                "en": "Karjan Dam"
+              },
+              "d": {
+                "gu": "રાજપીપળા પાસે તળાવ કિનારે શાંત દૃશ્યો આપતો સિંચાઈ ડેમ.",
+                "en": "Scenic irrigation dam near Rajpipla with peaceful lakeside views."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ગરુડેશ્વર દત્ત મંદિર",
-          "en": "Garudeshwar Dutt Temple"
-        },
-        "d": {
-          "gu": "આશરે 12 કિમી દૂર નદી કિનારે પ્રાચીન મંદિર અને આધ્યાત્મિક સ્થળ.",
-          "en": "Ancient riverside temple and spiritual spot approx. 12 km away."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ગરુડેશ્વર દત્ત મંદિર",
+                "en": "Garudeshwar Dutt Temple"
+              },
+              "d": {
+                "gu": "આશરે 12 કિમી દૂર નદી કિનારે પ્રાચીન મંદિર અને આધ્યાત્મિક સ્થળ.",
+                "en": "Ancient riverside temple and spiritual spot approx. 12 km away."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "નિનાઈ ધોધ",
-          "en": "Ninai Waterfall"
-        },
-        "d": {
-          "gu": "નર્મદા જિલ્લાના જંગલ વિસ્તારમાં આશરે 65 કિમી દૂર સુંદર ધોધ.",
-          "en": "Picturesque waterfall located in the forest terrain of Narmada district, approx. 65 km away."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "વિશાળ ખાડી ઇકો ટુરિઝમ",
-          "en": "Vishal Khadi Eco Tourism"
-        },
-        "d": {
-          "gu": "નદી કિનારાનાં દૃશ્યો અને વૉકિંગ ટ્રેલ્સ સાથે શાંત ઇકો-ટુરિઝમ કેમ્પ.",
-          "en": "Serene eco-tourism camp with riverfront views and walking trails."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "વિશાળ ખાડી ઇકો ટુરિઝમ",
+                "en": "Vishal Khadi Eco Tourism"
+              },
+              "d": {
+                "gu": "નદી કિનારાનાં દૃશ્યો અને વૉકિંગ ટ્રેલ્સ સાથે શાંત ઇકો-ટુરિઝમ કેમ્પ.",
+                "en": "Serene eco-tourism camp with riverfront views and walking trails."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -621,97 +610,50 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "દીવ ટાપુ (~85 કિમી, સૂચક)",
-          "en": "Diu Island (~85 km, indicative)"
-        },
-        "d": {
-          "gu": "બીચ, ઐતિહાસિક કિલ્લાઓ અને શાંત દરિયાકાંઠાનાં દૃશ્યો માટે જાણીતું કોસ્ટલ સ્થળ.",
-          "en": "Coastal getaway known for beaches, historic forts, and relaxed seaside views."
-        },
-        "status": "checked",
-        "slug": "diu"
-      },
+              "n": {
+                "gu": "ચોરવાડ બીચ",
+                "en": "Chorwad Beach"
+              },
+              "d": {
+                "gu": "બીચ અને ઐતિહાસિક રાજવી સંબંધ ધરાવતું શાંત દરિયાકાંઠાનું નગર.",
+                "en": "Quiet coastal town with a beach and historic royal connections."
+              },
+              "status": "checked",
+              "slug": "chorwad-beach"
+            },
       {
-        "n": {
-          "gu": "સાસણ ગીર નેશનલ પાર્ક (~65 કિમી, સૂચક)",
-          "en": "Sasan Gir National Park (~65 km, indicative)"
-        },
-        "d": {
-          "gu": "એશિયાટિક સિંહ, સફારી અને જંગલ ટ્રેલ્સ માટે જાણીતું પ્રસિદ્ધ વન્યજીવ અનામત.",
-          "en": "Famous wildlife reserve known for Asiatic lions, safaris, and forest trails."
-        },
-        "status": "checked",
-        "slug": "gir-national-park"
-      },
+              "n": {
+                "gu": "વેરાવળ ફિશ હાર્બર (~6 કિમી, સૂચક)",
+                "en": "Veraval Fish Harbor (~6 km, indicative)"
+              },
+              "d": {
+                "gu": "વેરાવળ નજીક સક્રિય માછીમારી બંદર અને દરિયાકાંઠાનું બંદર.",
+                "en": "Active fishing port and coastal harbour near Veraval."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ચોરવાડ બીચ",
-          "en": "Chorwad Beach"
-        },
-        "d": {
-          "gu": "બીચ અને ઐતિહાસિક રાજવી સંબંધ ધરાવતું શાંત દરિયાકાંઠાનું નગર.",
-          "en": "Quiet coastal town with a beach and historic royal connections."
-        },
-        "status": "checked",
-        "slug": "chorwad-beach"
-      },
+              "n": {
+                "gu": "પ્રભાસ સોમનાથ ગુફાઓ (~3 કિમી, સૂચક)",
+                "en": "Prabhas Somnath Caves (~3 km, indicative)"
+              },
+              "d": {
+                "gu": "મંદિર પરિસર નજીક ઐતિહાસિક ખડક-કોતરેલી ગુફાઓ.",
+                "en": "Historic rock-cut caves near the temple precinct."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "તુલસીશ્યામ (~85 કિમી, સૂચક)",
-          "en": "Tulsishyam (~85 km, indicative)"
-        },
-        "d": {
-          "gu": "કુદરતી ગરમ પાણીના ઝરા માટે જાણીતું ગીર વિસ્તારનું જંગલ મંદિર સ્થળ.",
-          "en": "Forest temple site in the Gir region known for natural hot water springs."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "વેરાવળ ફિશ હાર્બર (~6 કિમી, સૂચક)",
-          "en": "Veraval Fish Harbor (~6 km, indicative)"
-        },
-        "d": {
-          "gu": "વેરાવળ નજીક સક્રિય માછીમારી બંદર અને દરિયાકાંઠાનું બંદર.",
-          "en": "Active fishing port and coastal harbour near Veraval."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "પ્રભાસ સોમનાથ ગુફાઓ (~3 કિમી, સૂચક)",
-          "en": "Prabhas Somnath Caves (~3 km, indicative)"
-        },
-        "d": {
-          "gu": "મંદિર પરિસર નજીક ઐતિહાસિક ખડક-કોતરેલી ગુફાઓ.",
-          "en": "Historic rock-cut caves near the temple precinct."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "સૂત્રાપાડા (~16 કિમી, સૂચક)",
-          "en": "Sutrapada (~16 km, indicative)"
-        },
-        "d": {
-          "gu": "સૌરાષ્ટ્રના દરિયાકાંઠે આવેલું નજીકનું કોસ્ટલ નગર.",
-          "en": "Nearby coastal town along the Saurashtra shoreline."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "માધવપુર ઘેડ (~65 કિમી, સૂચક)",
-          "en": "Madhavpur Ghed (~65 km, indicative)"
-        },
-        "d": {
-          "gu": "બીચ અને ઐતિહાસિક મંદિર પરંપરાઓ માટે જાણીતું દરિયાકાંઠાનું ગામ.",
-          "en": "Coastal village known for its beach and historic temple traditions."
-        },
-        "status": "checked",
-        "slug": "madhavpur-ghed"
-      }
+              "n": {
+                "gu": "સૂત્રાપાડા (~16 કિમી, સૂચક)",
+                "en": "Sutrapada (~16 km, indicative)"
+              },
+              "d": {
+                "gu": "સૌરાષ્ટ્રના દરિયાકાંઠે આવેલું નજીકનું કોસ્ટલ નગર.",
+                "en": "Nearby coastal town along the Saurashtra shoreline."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -1049,98 +991,39 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "સોમનાથ જ્યોતિર્લિંગ મંદિર (~65 કિમી, સૂચક)",
-          "en": "Somnath Jyotirlinga Temple (~65 km, indicative)"
-        },
-        "d": {
-          "gu": "વેરાવળ નજીક દરિયાકાંઠાનું પ્રતિષ્ઠિત શિવમંદિર અને મુખ્ય ઐતિહાસિક યાત્રાધામ.",
-          "en": "Iconic coastal Shiva shrine and major historic pilgrimage site near Veraval."
-        },
-        "status": "checked",
-        "slug": "somnath"
-      },
+              "n": {
+                "gu": "જમજીર ધોધ (~45 કિમી, સૂચક)",
+                "en": "Jamzir Waterfall (~45 km, indicative)"
+              },
+              "d": {
+                "gu": "કોડીનાર નજીક ગીરના પરિઘ પર કુદરતી બારમાસી પગથિયાંવાળો ધોધ.",
+                "en": "Natural perennial step waterfall on the Gir periphery near Kodinar."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "જૂનાગઢ અને ગિરનાર હિલ (~60 કિમી, સૂચક)",
-          "en": "Junagadh & Girnar Hill (~60 km, indicative)"
-        },
-        "d": {
-          "gu": "ઉપરકોટ કિલ્લો, મહાબત મકબરો અને ગિરનારનાં પવિત્ર પગથિયાં ધરાવતું ઐતિહાસિક શહેર.",
-          "en": "Historic city with Uparkot Fort, Mahabat Maqbara, and the sacred stairs of Girnar."
-        },
-        "status": "checked",
-        "slug": "junagadh-girnar"
-      },
+              "n": {
+                "gu": "ચોરવાડ બીચ",
+                "en": "Chorwad Beach"
+              },
+              "d": {
+                "gu": "શાંત બીચ અને રાજવી મહેલના વારસા સાથેનું દરિયાકાંઠાનું સ્થળ.",
+                "en": "Coastal retreat with quiet beaches and royal palace heritage."
+              },
+              "status": "checked",
+              "slug": "chorwad-beach"
+            },
       {
-        "n": {
-          "gu": "તુલસીશ્યામ ગરમ પાણીના ઝરા (~60 કિમી, સૂચક)",
-          "en": "Tulsi Shyam Hot Springs (~60 km, indicative)"
-        },
-        "d": {
-          "gu": "ગીર જંગલ વિસ્તારમાં વસેલા કુદરતી ગંધક ગરમ ઝરા અને કૃષ્ણ મંદિર.",
-          "en": "Natural sulfur hot springs and Krishna temple nestled within the Gir forest area."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "દીવ ટાપુ (~85 કિમી, સૂચક)",
-          "en": "Diu Island (~85 km, indicative)"
-        },
-        "d": {
-          "gu": "બીચ, કિલ્લાઓ અને દરિયાનાં દૃશ્યો માટે જાણીતું ઐતિહાસિક પોર્ટુગીઝ દરિયાકાંઠાનું નગર.",
-          "en": "Historic Portuguese coastal town known for beaches, forts, and sea views."
-        },
-        "status": "checked",
-        "slug": "diu"
-      },
-      {
-        "n": {
-          "gu": "જમજીર ધોધ (~45 કિમી, સૂચક)",
-          "en": "Jamzir Waterfall (~45 km, indicative)"
-        },
-        "d": {
-          "gu": "કોડીનાર નજીક ગીરના પરિઘ પર કુદરતી બારમાસી પગથિયાંવાળો ધોધ.",
-          "en": "Natural perennial step waterfall on the Gir periphery near Kodinar."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "માધવપુર ઘેડ (~75 કિમી, સૂચક)",
-          "en": "Madhavpur Ghed (~75 km, indicative)"
-        },
-        "d": {
-          "gu": "રેતાળ બીચ અને ઐતિહાસિક મંદિર લોકકથાઓ સાથેનું સુંદર દરિયાકાંઠાનું ગામ.",
-          "en": "Scenic coastal village with sandy beaches and historic temple folklore."
-        },
-        "status": "checked",
-        "slug": "madhavpur-ghed"
-      },
-      {
-        "n": {
-          "gu": "ચોરવાડ બીચ",
-          "en": "Chorwad Beach"
-        },
-        "d": {
-          "gu": "શાંત બીચ અને રાજવી મહેલના વારસા સાથેનું દરિયાકાંઠાનું સ્થળ.",
-          "en": "Coastal retreat with quiet beaches and royal palace heritage."
-        },
-        "status": "checked",
-        "slug": "chorwad-beach"
-      },
-      {
-        "n": {
-          "gu": "પ્રભાસ સોમનાથ ગુફાઓ (~43 કિમી, સૂચક)",
-          "en": "Prabhas Somnath Caves (~43 km, indicative)"
-        },
-        "d": {
-          "gu": "સોમનાથ મંદિર પરિસર નજીક આવેલી ઐતિહાસિક ખડક-કોતરેલી ગુફાઓ.",
-          "en": "Historic rock-cut caves located near the Somnath temple precinct."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "પ્રભાસ સોમનાથ ગુફાઓ (~43 કિમી, સૂચક)",
+                "en": "Prabhas Somnath Caves (~43 km, indicative)"
+              },
+              "d": {
+                "gu": "સોમનાથ મંદિર પરિસર નજીક આવેલી ઐતિહાસિક ખડક-કોતરેલી ગુફાઓ.",
+                "en": "Historic rock-cut caves located near the Somnath temple precinct."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -1953,93 +1836,49 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "ઓખા પોર્ટ અને જેટી (~30 કિમી, સૂચક)",
-          "en": "Okha Port & Jetty (~30 km, indicative)"
-        },
-        "d": {
-          "gu": "બેટ દ્વારકા ટાપુ માટે ફેરી ઉપડતી હોય તેવું દરિયાકાંઠાનું બંદર નગર.",
-          "en": "Coastal port town with ferries departing for Bet Dwarka island."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ઓખા પોર્ટ અને જેટી (~30 કિમી, સૂચક)",
+                "en": "Okha Port & Jetty (~30 km, indicative)"
+              },
+              "d": {
+                "gu": "બેટ દ્વારકા ટાપુ માટે ફેરી ઉપડતી હોય તેવું દરિયાકાંઠાનું બંદર નગર.",
+                "en": "Coastal port town with ferries departing for Bet Dwarka island."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "શિવરાજપુર બીચ (~12 કિમી, સૂચક)",
-          "en": "Shivrajpur Beach (~12 km, indicative)"
-        },
-        "d": {
-          "gu": "બ્લુ ફ્લેગ પ્રમાણિત સફેદ રેતીનો બીચ, વૉટરસ્પોર્ટ્સ અને ચાલવા માટે આદર્શ.",
-          "en": "Blue Flag certified white-sand beach, ideal for watersports and walks."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "શિવરાજપુર બીચ (~12 કિમી, સૂચક)",
+                "en": "Shivrajpur Beach (~12 km, indicative)"
+              },
+              "d": {
+                "gu": "બ્લુ ફ્લેગ પ્રમાણિત સફેદ રેતીનો બીચ, વૉટરસ્પોર્ટ્સ અને ચાલવા માટે આદર્શ.",
+                "en": "Blue Flag certified white-sand beach, ideal for watersports and walks."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ડન્ની પોઇન્ટ (~32 કિમી, સૂચક)",
-          "en": "Dunny Point (~32 km, indicative)"
-        },
-        "d": {
-          "gu": "બેટ દ્વારકા નજીકનું સુંદર રેતાળ દરિયાકાંઠાનું સ્થળ, દરિયાઈ જીવોથી સમૃદ્ધ.",
-          "en": "Picturesque coastal sandy spot near Bet Dwarka, rich in marine life."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ડન્ની પોઇન્ટ (~32 કિમી, સૂચક)",
+                "en": "Dunny Point (~32 km, indicative)"
+              },
+              "d": {
+                "gu": "બેટ દ્વારકા નજીકનું સુંદર રેતાળ દરિયાકાંઠાનું સ્થળ, દરિયાઈ જીવોથી સમૃદ્ધ.",
+                "en": "Picturesque coastal sandy spot near Bet Dwarka, rich in marine life."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "પિંડારા (~45 કિમી, સૂચક)",
-          "en": "Pindara (~45 km, indicative)"
-        },
-        "d": {
-          "gu": "પિંડદાન વિધિઓ માટે જાણીતું દરિયાકાંઠાનું પ્રાચીન પવિત્ર યાત્રાધામ.",
-          "en": "Sacred ancient pilgrimage site on the coast known for pinda daan rituals."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "પોરબંદર (~105 કિમી, સૂચક)",
-          "en": "Porbandar (~105 km, indicative)"
-        },
-        "d": {
-          "gu": "મહાત્મા ગાંધીનું જન્મસ્થળ (કીર્તિ મંદિર) ધરાવતું દરિયાકાંઠાનું વારસા શહેર.",
-          "en": "Coastal heritage city, birthplace of Mahatma Gandhi (Kirti Mandir)."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "જામનગર (~130 કિમી, સૂચક)",
-          "en": "Jamnagar (~130 km, indicative)"
-        },
-        "d": {
-          "gu": "મહેલો, ખીજડિયા પક્ષી અભયારણ્ય અને પિત્તળ કામ માટે જાણીતું ઐતિહાસિક શહેર.",
-          "en": "Historic city known for palaces, Khijadiya Bird Sanctuary, and brass work."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "હર્ષદ માતા મંદિર (~65 કિમી, સૂચક)",
-          "en": "Harshad Mata Temple (~65 km, indicative)"
-        },
-        "d": {
-          "gu": "અરબી સમુદ્રને નિહાળતું ટેકરી પરનું ઐતિહાસિક દરિયાકાંઠાનું મંદિર.",
-          "en": "Historic hilltop coastal temple overlooking the Arabian Sea."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "કલ્યાણપુર અને બરડા હિલ્સ (~75 કિમી, સૂચક)",
-          "en": "Kalyanpur & Barda Hills (~75 km, indicative)"
-        },
-        "d": {
-          "gu": "વન્યજીવ અભયારણ્ય અને જંગલ ટ્રેલ્સ સાથેનો સુંદર પહાડી વિસ્તાર.",
-          "en": "Scenic hill terrain with wildlife sanctuary and forest trails."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "પિંડારા (~45 કિમી, સૂચક)",
+                "en": "Pindara (~45 km, indicative)"
+              },
+              "d": {
+                "gu": "પિંડદાન વિધિઓ માટે જાણીતું દરિયાકાંઠાનું પ્રાચીન પવિત્ર યાત્રાધામ.",
+                "en": "Sacred ancient pilgrimage site on the coast known for pinda daan rituals."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -2820,105 +2659,94 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "en": "Surat City Heritage",
-          "gu": "સુરત શહેરનો વારસો"
-        },
-        "d": {
-          "en": "Surat Castle, Dutch cemetery, Gopi Talav",
-          "gu": "સુરત કિલ્લો, ડચ કબ્રસ્તાન, ગોપી તળાવ"
-        },
-        "status": "checked",
-        "slug": "surat-city"
-      },
+              "n": {
+                "en": "Surat City Heritage",
+                "gu": "સુરત શહેરનો વારસો"
+              },
+              "d": {
+                "en": "Surat Castle, Dutch cemetery, Gopi Talav",
+                "gu": "સુરત કિલ્લો, ડચ કબ્રસ્તાન, ગોપી તળાવ"
+              },
+              "status": "checked",
+              "slug": "surat-city"
+            },
       {
-        "n": {
-          "en": "Sneh Rashmi Botanical Garden",
-          "gu": "સ્નેહ રશ્મિ બોટનિકલ ગાર્ડન"
-        },
-        "d": {
-          "en": "Botanical garden",
-          "gu": "બોટનિકલ ગાર્ડન"
-        },
-        "status": "checked"
-      },
+              "n": {
+                "en": "Sneh Rashmi Botanical Garden",
+                "gu": "સ્નેહ રશ્મિ બોટનિકલ ગાર્ડન"
+              },
+              "d": {
+                "en": "Botanical garden",
+                "gu": "બોટનિકલ ગાર્ડન"
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "સુવાલી બીચ (~28 કિમી, સૂચક)",
-          "en": "Suvali Beach (~28 km, indicative)"
-        },
-        "d": {
-          "en": "Quiet beach",
-          "gu": "શાંત દરિયાકિનારો"
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "સુવાલી બીચ (~28 કિમી, સૂચક)",
+                "en": "Suvali Beach (~28 km, indicative)"
+              },
+              "d": {
+                "en": "Quiet beach",
+                "gu": "શાંત દરિયાકિનારો"
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "હજીરા પોર્ટ અને બીચ (~25 કિમી, સૂચક)",
-          "en": "Hazira Port & Beach (~25 km, indicative)"
-        },
-        "d": {
-          "en": "Coastal stretch",
-          "gu": "દરિયાકાંઠો"
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "હજીરા પોર્ટ અને બીચ (~25 કિમી, સૂચક)",
+                "en": "Hazira Port & Beach (~25 km, indicative)"
+              },
+              "d": {
+                "en": "Coastal stretch",
+                "gu": "દરિયાકાંઠો"
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ઉભરાટ બીચ (~45 કિમી, સૂચક)",
-          "en": "Ubharat Beach (~45 km, indicative)"
-        },
-        "d": {
-          "en": "Beach in Navsari district",
-          "gu": "નવસારી જિલ્લાનો બીચ"
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ઉભરાટ બીચ (~45 કિમી, સૂચક)",
+                "en": "Ubharat Beach (~45 km, indicative)"
+              },
+              "d": {
+                "en": "Beach in Navsari district",
+                "gu": "નવસારી જિલ્લાનો બીચ"
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "સાયન્સ સેન્ટર સુરત (~13 કિમી, સૂચક)",
-          "en": "Science Centre Surat (~13 km, indicative)"
-        },
-        "d": {
-          "en": "Museum and planetarium",
-          "gu": "મ્યુઝિયમ અને પ્લેનેટેરિયમ"
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "સાયન્સ સેન્ટર સુરત (~13 કિમી, સૂચક)",
+                "en": "Science Centre Surat (~13 km, indicative)"
+              },
+              "d": {
+                "en": "Museum and planetarium",
+                "gu": "મ્યુઝિયમ અને પ્લેનેટેરિયમ"
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ચિંતામણિ જૈન મંદિર (~19 કિમી, સૂચક)",
-          "en": "Chintamani Jain Temple (~19 km, indicative)"
-        },
-        "d": {
-          "en": "Jain temple",
-          "gu": "જૈન મંદિર"
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ચિંતામણિ જૈન મંદિર (~19 કિમી, સૂચક)",
+                "en": "Chintamani Jain Temple (~19 km, indicative)"
+              },
+              "d": {
+                "en": "Jain temple",
+                "gu": "જૈન મંદિર"
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "સરથાણા નેચર પાર્ક (~26 કિમી, સૂચક)",
-          "en": "Sarthana Nature Park (~26 km, indicative)"
-        },
-        "d": {
-          "en": "Zoo and park",
-          "gu": "ઝૂ અને પાર્ક"
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "બારડોલી નગર (~50 કિમી, સૂચક)",
-          "en": "Bardoli Town (~50 km, indicative)"
-        },
-        "d": {
-          "en": "Satyagraha heritage town",
-          "gu": "સત્યાગ્રહ સાથે જોડાયેલું નગર"
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "સરથાણા નેચર પાર્ક (~26 કિમી, સૂચક)",
+                "en": "Sarthana Nature Park (~26 km, indicative)"
+              },
+              "d": {
+                "en": "Zoo and park",
+                "gu": "ઝૂ અને પાર્ક"
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -4948,97 +4776,50 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "ડુમસ બીચ (~18 કિમી, સૂચક)",
-          "en": "Dumas Beach (~18 km, indicative)"
-        },
-        "d": {
-          "gu": "સૂર્યાસ્તનાં દૃશ્યો અને ફૂડ સ્ટોલ માટે જાણીતો સુરતની દક્ષિણ-પશ્ચિમે આવેલો લોકપ્રિય કાળી રેતીનો દરિયાકિનારો.",
-          "en": "Popular black-sand coastal beach southwest of Surat known for sunset views and food stalls."
-        },
-        "status": "checked",
-        "slug": "dumas-beach"
-      },
+              "n": {
+                "gu": "ડુમસ બીચ (~18 કિમી, સૂચક)",
+                "en": "Dumas Beach (~18 km, indicative)"
+              },
+              "d": {
+                "gu": "સૂર્યાસ્તનાં દૃશ્યો અને ફૂડ સ્ટોલ માટે જાણીતો સુરતની દક્ષિણ-પશ્ચિમે આવેલો લોકપ્રિય કાળી રેતીનો દરિયાકિનારો.",
+                "en": "Popular black-sand coastal beach southwest of Surat known for sunset views and food stalls."
+              },
+              "status": "checked",
+              "slug": "dumas-beach"
+            },
       {
-        "n": {
-          "gu": "સુવાલી બીચ (~28 કિમી, સૂચક)",
-          "en": "Suvali Beach (~28 km, indicative)"
-        },
-        "d": {
-          "gu": "અરબી સમુદ્ર કિનારે સુરતની ઉત્તરે આવેલો શાંત દરિયાકિનારો.",
-          "en": "Quiet coastal beach north of Surat along the Arabian Sea."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "સુવાલી બીચ (~28 કિમી, સૂચક)",
+                "en": "Suvali Beach (~28 km, indicative)"
+              },
+              "d": {
+                "gu": "અરબી સમુદ્ર કિનારે સુરતની ઉત્તરે આવેલો શાંત દરિયાકિનારો.",
+                "en": "Quiet coastal beach north of Surat along the Arabian Sea."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ઉભરાટ બીચ (~45 કિમી, સૂચક)",
-          "en": "Ubharat Beach (~45 km, indicative)"
-        },
-        "d": {
-          "gu": "દરિયાકાંઠાનાં વૃક્ષોથી ઘેરાયેલો નવસારી જિલ્લાનો શાંત દરિયાકિનારો.",
-          "en": "Serene coastal beach in Navsari district lined with coastal trees."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ઉભરાટ બીચ (~45 કિમી, સૂચક)",
+                "en": "Ubharat Beach (~45 km, indicative)"
+              },
+              "d": {
+                "gu": "દરિયાકાંઠાનાં વૃક્ષોથી ઘેરાયેલો નવસારી જિલ્લાનો શાંત દરિયાકિનારો.",
+                "en": "Serene coastal beach in Navsari district lined with coastal trees."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "બારડોલી નગર (~50 કિમી, સૂચક)",
-          "en": "Bardoli Town (~50 km, indicative)"
-        },
-        "d": {
-          "gu": "બારડોલી સત્યાગ્રહ અને વારસા મ્યુઝિયમ સાથે જોડાયેલું સુરત જિલ્લાનું ઐતિહાસિક નગર.",
-          "en": "Historic town in Surat district associated with the Bardoli Satyagraha and heritage museum."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "નવસારી નગર (~35 કિમી, સૂચક)",
-          "en": "Navsari Town (~35 km, indicative)"
-        },
-        "d": {
-          "gu": "NH 48 પર રેલ અને રસ્તા દ્વારા જોડાયેલું સુરતની દક્ષિણે આવેલું ઐતિહાસિક નગર.",
-          "en": "Historic town south of Surat connected by rail and road along NH 48."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "ઉકાઈ ડેમ (~90 કિમી, સૂચક)",
-          "en": "Ukai Dam (~90 km, indicative)"
-        },
-        "d": {
-          "gu": "તાપી જિલ્લામાં તાપી નદી પરનો ગુજરાતનો બીજો સૌથી મોટો ડેમ અને જળાશય.",
-          "en": "Second-largest dam and reservoir in Gujarat on the Tapi River in Tapi district."
-        },
-        "status": "checked",
-        "slug": "ukai-dam"
-      },
-      {
-        "n": {
-          "gu": "વાંસદા નેશનલ પાર્ક (~100 કિમી, સૂચક)",
-          "en": "Vansda National Park (~100 km, indicative)"
-        },
-        "d": {
-          "gu": "હરિયાળી અને જૈવવિવિધતા માટે જાણીતું દક્ષિણ ગુજરાતનું સંરક્ષિત જંગલ અનામત.",
-          "en": "Protected forest reserve in South Gujarat known for greenery and biodiversity."
-        },
-        "status": "checked",
-        "slug": "vansda-national-park"
-      },
-      {
-        "n": {
-          "gu": "ધરમપુર અને વિલ્સન હિલ્સ (~125 કિમી, સૂચક)",
-          "en": "Dharampur & Wilson Hills (~125 km, indicative)"
-        },
-        "d": {
-          "gu": "વલસાડ જિલ્લાનું સુંદર હિલ સ્ટેશન અને ઐતિહાસિક નગર.",
-          "en": "Scenic hill station and historic town in Valsad district."
-        },
-        "status": "checked",
-        "slug": "wilson-hills"
-      }
+              "n": {
+                "gu": "નવસારી નગર (~35 કિમી, સૂચક)",
+                "en": "Navsari Town (~35 km, indicative)"
+              },
+              "d": {
+                "gu": "NH 48 પર રેલ અને રસ્તા દ્વારા જોડાયેલું સુરતની દક્ષિણે આવેલું ઐતિહાસિક નગર.",
+                "en": "Historic town south of Surat connected by rail and road along NH 48."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -6986,97 +6767,74 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "સોનગઢ કિલ્લો (~15 કિમી, સૂચક)",
-          "en": "Songadh Fort (~15 km, indicative)"
-        },
-        "d": {
-          "gu": "આસપાસના પ્રદેશનાં વિશાળ દૃશ્યો સાથે સોનગઢ નજીક ટેકરી પરનો ઐતિહાસિક કિલ્લો.",
-          "en": "Historic hilltop fort near Songadh with wide views over the surrounding region."
-        },
-        "status": "checked",
-        "slug": "songadh-fort"
-      },
+              "n": {
+                "gu": "સોનગઢ કિલ્લો (~15 કિમી, સૂચક)",
+                "en": "Songadh Fort (~15 km, indicative)"
+              },
+              "d": {
+                "gu": "આસપાસના પ્રદેશનાં વિશાળ દૃશ્યો સાથે સોનગઢ નજીક ટેકરી પરનો ઐતિહાસિક કિલ્લો.",
+                "en": "Historic hilltop fort near Songadh with wide views over the surrounding region."
+              },
+              "status": "checked",
+              "slug": "songadh-fort"
+            },
       {
-        "n": {
-          "gu": "ડોસવાડા ડેમ (~22 કિમી, સૂચક)",
-          "en": "Dosvada Dam (~22 km, indicative)"
-        },
-        "d": {
-          "gu": "શાંત સહેલ માટે લોકપ્રિય શાંત ચણતરનો ડેમ અને જંગલ સ્થળ.",
-          "en": "Quiet masonry dam and forest spot popular for calm outings."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ડોસવાડા ડેમ (~22 કિમી, સૂચક)",
+                "en": "Dosvada Dam (~22 km, indicative)"
+              },
+              "d": {
+                "gu": "શાંત સહેલ માટે લોકપ્રિય શાંત ચણતરનો ડેમ અને જંગલ સ્થળ.",
+                "en": "Quiet masonry dam and forest spot popular for calm outings."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "વ્યારા નગર (~25 કિમી, સૂચક)",
-          "en": "Vyara Town (~25 km, indicative)"
-        },
-        "d": {
-          "gu": "સ્થાનિક બજારો અને રસ્તાના જોડાણ સાથે તાપીનું જિલ્લા મુખ્યમથક.",
-          "en": "District headquarters of Tapi with local markets and road links."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "વ્યારા નગર (~25 કિમી, સૂચક)",
+                "en": "Vyara Town (~25 km, indicative)"
+              },
+              "d": {
+                "gu": "સ્થાનિક બજારો અને રસ્તાના જોડાણ સાથે તાપીનું જિલ્લા મુખ્યમથક.",
+                "en": "District headquarters of Tapi with local markets and road links."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ગૌમુખ મંદિર (~18 કિમી, સૂચક)",
-          "en": "Gaumukh Temple (~18 km, indicative)"
-        },
-        "d": {
-          "gu": "લીલોતરીથી ઘેરાયેલું સોનગઢ નજીકનું ટેકરી પરનું મંદિર.",
-          "en": "Hillside temple near Songadh surrounded by green cover."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ગૌમુખ મંદિર (~18 કિમી, સૂચક)",
+                "en": "Gaumukh Temple (~18 km, indicative)"
+              },
+              "d": {
+                "gu": "લીલોતરીથી ઘેરાયેલું સોનગઢ નજીકનું ટેકરી પરનું મંદિર.",
+                "en": "Hillside temple near Songadh surrounded by green cover."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "પદમ ડુંગરી ઇકો કેમ્પસાઇટ (~45 કિમી, સૂચક)",
-          "en": "Padam Dungri Eco Campsite (~45 km, indicative)"
-        },
-        "d": {
-          "gu": "નેચર ટ્રેલ્સ અને રોકાણ સાથે જંગલ અને નદી કિનારાનું ઇકો-ટુરિઝમ સ્થળ.",
-          "en": "Forest and riverfront eco-tourism site with nature trails and stays."
-        },
-        "status": "checked",
-        "slug": "padam-dungri-eco-tourism"
-      },
+              "n": {
+                "gu": "પદમ ડુંગરી ઇકો કેમ્પસાઇટ (~45 કિમી, સૂચક)",
+                "en": "Padam Dungri Eco Campsite (~45 km, indicative)"
+              },
+              "d": {
+                "gu": "નેચર ટ્રેલ્સ અને રોકાણ સાથે જંગલ અને નદી કિનારાનું ઇકો-ટુરિઝમ સ્થળ.",
+                "en": "Forest and riverfront eco-tourism site with nature trails and stays."
+              },
+              "status": "checked",
+              "slug": "padam-dungri-eco-tourism"
+            },
       {
-        "n": {
-          "gu": "ઉનાઈ ગરમ પાણીના ઝરા",
-          "en": "Unai Hot Springs"
-        },
-        "d": {
-          "gu": "દક્ષિણ ગુજરાતમાં મંદિર સાથેના કુદરતી ગરમ પાણીના ઝરા.",
-          "en": "Natural hot water springs with a temple setting in South Gujarat."
-        },
-        "status": "checked",
-        "slug": "unai-hot-springs"
-      },
-      {
-        "n": {
-          "gu": "બારડોલી નગર (~55 કિમી, સૂચક)",
-          "en": "Bardoli Town (~55 km, indicative)"
-        },
-        "d": {
-          "gu": "વારસા અને મ્યુઝિયમ માટે જાણીતું સુરત જિલ્લાનું ઐતિહાસિક નગર.",
-          "en": "Historic town in Surat district known for its heritage and museums."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "વાંસદા નેશનલ પાર્ક (~60 કિમી, સૂચક)",
-          "en": "Vansda National Park (~60 km, indicative)"
-        },
-        "d": {
-          "gu": "ગાઢ હરિયાળી, વાંસ અને વન્યજીવ માટે જાણીતું સંરક્ષિત જંગલ અનામત.",
-          "en": "Protected forest reserve known for dense greenery, bamboo, and wildlife."
-        },
-        "status": "checked",
-        "slug": "vansda-national-park"
-      }
+              "n": {
+                "gu": "ઉનાઈ ગરમ પાણીના ઝરા",
+                "en": "Unai Hot Springs"
+              },
+              "d": {
+                "gu": "દક્ષિણ ગુજરાતમાં મંદિર સાથેના કુદરતી ગરમ પાણીના ઝરા.",
+                "en": "Natural hot water springs with a temple setting in South Gujarat."
+              },
+              "status": "checked",
+              "slug": "unai-hot-springs"
+            }
     ],
     "faq": [
       {
@@ -7386,83 +7144,60 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "ભરૂચ ઐતિહાસિક નગર (~16 કિમી, સૂચક)",
-          "en": "Bharuch Historic Town (~16 km, indicative)"
-        },
-        "d": {
-          "gu": "ભૃગુ ઋષિ મંદિર અને રિવરફ્રન્ટ વારસા માટે જાણીતું નર્મદાનું ઐતિહાસિક બંદર નગર.",
-          "en": "Historic Narmada port town known for Bhrigu Rishi Temple and riverfront heritage."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ભરૂચ ઐતિહાસિક નગર (~16 કિમી, સૂચક)",
+                "en": "Bharuch Historic Town (~16 km, indicative)"
+              },
+              "d": {
+                "gu": "ભૃગુ ઋષિ મંદિર અને રિવરફ્રન્ટ વારસા માટે જાણીતું નર્મદાનું ઐતિહાસિક બંદર નગર.",
+                "en": "Historic Narmada port town known for Bhrigu Rishi Temple and riverfront heritage."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "શુક્લતીર્થ મંદિર અને ઘાટ (~2 કિમી, સૂચક)",
-          "en": "Shuklatirth Temple & Ghats (~2 km, indicative)"
-        },
-        "d": {
-          "gu": "બોટ જેટી નજીક નર્મદા કિનારે આવેલું પવિત્ર નદી કિનારાનું ગામ અને ઘાટ.",
-          "en": "Sacred riverside village and ghats along the Narmada near the boat jetty."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "શુક્લતીર્થ મંદિર અને ઘાટ (~2 કિમી, સૂચક)",
+                "en": "Shuklatirth Temple & Ghats (~2 km, indicative)"
+              },
+              "d": {
+                "gu": "બોટ જેટી નજીક નર્મદા કિનારે આવેલું પવિત્ર નદી કિનારાનું ગામ અને ઘાટ.",
+                "en": "Sacred riverside village and ghats along the Narmada near the boat jetty."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ગોલ્ડન બ્રિજ (~18 કિમી, સૂચક)",
-          "en": "Golden Bridge (~18 km, indicative)"
-        },
-        "d": {
-          "gu": "ભરૂચ નજીક નર્મદા નદી પર ફેલાયેલો ઐતિહાસિક લોખંડનો પુલ.",
-          "en": "Historic iron bridge spanning the Narmada River near Bharuch."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ગોલ્ડન બ્રિજ (~18 કિમી, સૂચક)",
+                "en": "Golden Bridge (~18 km, indicative)"
+              },
+              "d": {
+                "gu": "ભરૂચ નજીક નર્મદા નદી પર ફેલાયેલો ઐતિહાસિક લોખંડનો પુલ.",
+                "en": "Historic iron bridge spanning the Narmada River near Bharuch."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "નીલકંઠેશ્વર મહાદેવ (~13 કિમી, સૂચક)",
-          "en": "Neelkantheshwar Mahadev (~13 km, indicative)"
-        },
-        "d": {
-          "gu": "શાંત વાતાવરણમાં નદી કિનારે આવેલું શિવ મંદિર.",
-          "en": "Riverside Shiva temple set in peaceful surroundings."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "નીલકંઠેશ્વર મહાદેવ (~13 કિમી, સૂચક)",
+                "en": "Neelkantheshwar Mahadev (~13 km, indicative)"
+              },
+              "d": {
+                "gu": "શાંત વાતાવરણમાં નદી કિનારે આવેલું શિવ મંદિર.",
+                "en": "Riverside Shiva temple set in peaceful surroundings."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "અંકલેશ્વર નગર (~25 કિમી, સૂચક)",
-          "en": "Ankleshwar Town (~25 km, indicative)"
-        },
-        "d": {
-          "gu": "રસ્તા અને રેલ જોડાણ સાથે ભરૂચની દક્ષિણે આવેલું ઔદ્યોગિક અને વ્યાપારી કેન્દ્ર.",
-          "en": "Industrial and commercial hub south of Bharuch with road and rail access."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "સ્ટેચ્યુ ઓફ યુનિટી (~85 કિમી, સૂચક)",
-          "en": "Statue of Unity (~85 km, indicative)"
-        },
-        "d": {
-          "gu": "કેવડિયા (એકતા નગર) ખાતે સરદાર વલ્લભભાઈ પટેલને સ્મારક અંજલિ.",
-          "en": "Monumental tribute to Sardar Vallabhbhai Patel at Kevadia (Ekta Nagar)."
-        },
-        "status": "checked",
-        "slug": "statue-of-unity"
-      },
-      {
-        "n": {
-          "gu": "પોઈચા નીલકંઠ ધામ (~75 કિમી, સૂચક)",
-          "en": "Poicha Nilkanth Dham (~75 km, indicative)"
-        },
-        "d": {
-          "gu": "નર્મદા નદી કિનારે આવેલું વિશાળ મંદિર સંકુલ.",
-          "en": "Large temple complex situated along the Narmada riverbanks."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "અંકલેશ્વર નગર (~25 કિમી, સૂચક)",
+                "en": "Ankleshwar Town (~25 km, indicative)"
+              },
+              "d": {
+                "gu": "રસ્તા અને રેલ જોડાણ સાથે ભરૂચની દક્ષિણે આવેલું ઔદ્યોગિક અને વ્યાપારી કેન્દ્ર.",
+                "en": "Industrial and commercial hub south of Bharuch with road and rail access."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -9342,29 +9077,17 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "ગીર નેશનલ પાર્ક (~45 કિમી, સૂચક)",
-          "en": "Gir National Park (~45 km, indicative)"
-        },
-        "d": {
-          "gu": "એશિયાઈ સિંહ માટે જાણીતું; તુલસીશ્યામ મંદિર પણ નજીક છે.",
-          "en": "Known for Asiatic lions; Tulsishyam Mandir is also nearby."
-        },
-        "status": "checked",
-        "slug": "gir-national-park"
-      },
-      {
-        "n": {
-          "gu": "સોમનાથ મંદિર (~85 કિમી, સૂચક)",
-          "en": "Somnath Temple (~85 km, indicative)"
-        },
-        "d": {
-          "gu": "દીવથી પશ્ચિમે આશરે 85 કિમી દૂર.",
-          "en": "Around 85 km to the west of Diu."
-        },
-        "status": "checked",
-        "slug": "somnath"
-      }
+              "n": {
+                "gu": "ગીર નેશનલ પાર્ક (~45 કિમી, સૂચક)",
+                "en": "Gir National Park (~45 km, indicative)"
+              },
+              "d": {
+                "gu": "એશિયાઈ સિંહ માટે જાણીતું; તુલસીશ્યામ મંદિર પણ નજીક છે.",
+                "en": "Known for Asiatic lions; Tulsishyam Mandir is also nearby."
+              },
+              "status": "checked",
+              "slug": "gir-national-park"
+            }
     ],
     "faq": [
       {
@@ -10073,53 +9796,41 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "મોઢેરા સૂર્ય મંદિર",
-          "en": "Modhera Sun Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ સૂર્ય મંદિર.",
-          "en": "Sun temple listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "slug": "modhera-sun-temple"
-      },
+              "n": {
+                "gu": "મોઢેરા સૂર્ય મંદિર",
+                "en": "Modhera Sun Temple"
+              },
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ સૂર્ય મંદિર.",
+                "en": "Sun temple listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "slug": "modhera-sun-temple"
+            },
       {
-        "n": {
-          "gu": "પાટણ પટોળા હેરિટેજ મ્યુઝિયમ",
-          "en": "Patan Patola Heritage Museum"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patan+Patola+Heritage+Museum%2C+Patan"
-      },
+              "n": {
+                "gu": "પાટણ પટોળા હેરિટેજ મ્યુઝિયમ",
+                "en": "Patan Patola Heritage Museum"
+              },
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Patan+Patola+Heritage+Museum%2C+Patan"
+            },
       {
-        "n": {
-          "gu": "પંચાસરા પાર્શ્વનાથ જૈન દેરાસર",
-          "en": "Panchasara Parshwanath Jain Derasar"
-        },
-        "d": {
-          "gu": "પાટણમાં આવેલું જૈન દેરાસર, નજીકના આકર્ષણ તરીકે.",
-          "en": "Jain derasar in Patan, listed as a nearby attraction."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panchasara+Parshwanath+Jain+Derasar%2C+Patan"
-      },
-      {
-        "n": {
-          "gu": "અમદાવાદ (એરપોર્ટ ~125 કિમી)",
-          "en": "Ahmedabad (airport ~125 km)"
-        },
-        "d": {
-          "gu": "સૌથી નજીકનું એરપોર્ટ અમદાવાદમાં છે.",
-          "en": "The nearest airport is in Ahmedabad."
-        },
-        "status": "checked",
-        "slug": "ahmedabad"
-      }
+              "n": {
+                "gu": "પંચાસરા પાર્શ્વનાથ જૈન દેરાસર",
+                "en": "Panchasara Parshwanath Jain Derasar"
+              },
+              "d": {
+                "gu": "પાટણમાં આવેલું જૈન દેરાસર, નજીકના આકર્ષણ તરીકે.",
+                "en": "Jain derasar in Patan, listed as a nearby attraction."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panchasara+Parshwanath+Jain+Derasar%2C+Patan"
+            }
     ],
     "faq": [
       {
@@ -10413,65 +10124,53 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "રાણકી વાવ (પાટણ)",
-          "en": "Rani ki Vav (Patan)"
-        },
-        "d": {
-          "gu": "યુનેસ્કો વર્લ્ડ હેરિટેજ વાવ, સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે.",
-          "en": "UNESCO World Heritage stepwell, listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "slug": "rani-ki-vav"
-      },
+              "n": {
+                "gu": "રાણકી વાવ (પાટણ)",
+                "en": "Rani ki Vav (Patan)"
+              },
+              "d": {
+                "gu": "યુનેસ્કો વર્લ્ડ હેરિટેજ વાવ, સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે.",
+                "en": "UNESCO World Heritage stepwell, listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "slug": "rani-ki-vav"
+            },
       {
-        "n": {
-          "gu": "બહુચર માતા મંદિર, બેચરાજી",
-          "en": "Bahuchar Mata Temple, Becharaji"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bahuchar+Mata+Temple%2C+Becharaji"
-      },
+              "n": {
+                "gu": "બહુચર માતા મંદિર, બેચરાજી",
+                "en": "Bahuchar Mata Temple, Becharaji"
+              },
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bahuchar+Mata+Temple%2C+Becharaji"
+            },
       {
-        "n": {
-          "gu": "પંચાસરા પાર્શ્વનાથ જૈન દેરાસર (પાટણ)",
-          "en": "Panchasara Parshwanath Jain Derasar (Patan)"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panchasara+Parshwanath+Jain+Derasar%2C+Patan"
-      },
+              "n": {
+                "gu": "પંચાસરા પાર્શ્વનાથ જૈન દેરાસર (પાટણ)",
+                "en": "Panchasara Parshwanath Jain Derasar (Patan)"
+              },
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panchasara+Parshwanath+Jain+Derasar%2C+Patan"
+            },
       {
-        "n": {
-          "gu": "મહેસાણા (~26 કિમી, સૂચક)",
-          "en": "Mehsana (~26 km, indicative)"
-        },
-        "d": {
-          "gu": "નજીકનું શહેર અને રેલવે જંક્શન.",
-          "en": "Nearby city and railway junction."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mehsana%2C+Gujarat"
-      },
-      {
-        "n": {
-          "gu": "અમદાવાદ (~99 કિમી, સૂચક)",
-          "en": "Ahmedabad (~99 km, indicative)"
-        },
-        "d": {
-          "gu": "સૌથી નજીકનું એરપોર્ટ અમદાવાદમાં છે.",
-          "en": "The nearest airport is in Ahmedabad."
-        },
-        "status": "checked",
-        "slug": "ahmedabad"
-      }
+              "n": {
+                "gu": "મહેસાણા (~26 કિમી, સૂચક)",
+                "en": "Mehsana (~26 km, indicative)"
+              },
+              "d": {
+                "gu": "નજીકનું શહેર અને રેલવે જંક્શન.",
+                "en": "Nearby city and railway junction."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mehsana%2C+Gujarat"
+            }
     ],
     "faq": [
       {
@@ -11451,67 +11150,17 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "ગ્રેટ રણ ઓફ કચ્છ",
-          "en": "Great Rann of Kutch"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "slug": "rann-of-kutch"
-      },
-      {
-        "n": {
-          "gu": "નારાયણ સરોવર",
-          "en": "Narayan Sarovar"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Narayan+Sarovar%2C+Kutch",
-        "slug": "narayan-sarovar"
-      },
-      {
-        "n": {
-          "gu": "નળિયા ગ્રેટ ઇન્ડિયન બસ્ટર્ડ અભયારણ્ય",
-          "en": "Naliya Great Indian Bustard Sanctuary"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Naliya+Great+Indian+Bustard+Sanctuary%2C+Kutch"
-      },
-      {
-        "n": {
-          "gu": "લોથલ",
-          "en": "Lothal"
-        },
-        "d": {
-          "gu": "બીજી મુખ્ય સિંધુ સંસ્કૃતિ સાઇટ (અમદાવાદ જિલ્લો).",
-          "en": "The other major Indus Valley site (Ahmedabad district)."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lothal%2C+Gujarat",
-        "slug": "lothal"
-      },
-      {
-        "n": {
-          "gu": "સુરકોટડા",
-          "en": "Surkotada"
-        },
-        "d": {
-          "gu": "કચ્છમાં સિંધુ સંસ્કૃતિની સાઇટ.",
-          "en": "Indus Valley Civilization site in Kutch."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surkotada%2C+Kutch"
-      }
+              "n": {
+                "gu": "ગ્રેટ રણ ઓફ કચ્છ",
+                "en": "Great Rann of Kutch"
+              },
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "slug": "rann-of-kutch"
+            }
     ],
     "faq": [
       {
@@ -11828,53 +11477,29 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "ગીર નેશનલ પાર્ક",
-          "en": "Gir National Park"
-        },
-        "d": {
-          "gu": "જૂનાગઢ પેજ પર “જંગલ સફારી” તરીકે દર્શાવેલ.",
-          "en": "Listed as “Jungle Safari” on the Junagadh page."
-        },
-        "status": "checked",
-        "slug": "gir-national-park"
-      },
+              "n": {
+                "gu": "ગીર નેશનલ પાર્ક",
+                "en": "Gir National Park"
+              },
+              "d": {
+                "gu": "જૂનાગઢ પેજ પર “જંગલ સફારી” તરીકે દર્શાવેલ.",
+                "en": "Listed as “Jungle Safari” on the Junagadh page."
+              },
+              "status": "checked",
+              "slug": "gir-national-park"
+            },
       {
-        "n": {
-          "gu": "ઉપરકોટ કિલ્લો",
-          "en": "Uparkot Fort"
-        },
-        "d": {
-          "gu": "ગિરનાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the Girnar page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Uparkot+Fort%2C+Junagadh"
-      },
-      {
-        "n": {
-          "gu": "દામોદર કુંડ",
-          "en": "Damodar Kund"
-        },
-        "d": {
-          "gu": "ગિરનાર ચઢાણના માર્ગ પરનું સ્થળ.",
-          "en": "A place on the Girnar trek route."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Damodar+Kund%2C+Junagadh"
-      },
-      {
-        "n": {
-          "gu": "સોમનાથ મંદિર",
-          "en": "Somnath Temple"
-        },
-        "d": {
-          "gu": "સૌરાષ્ટ્રનું જાણીતું જ્યોતિર્લિંગ.",
-          "en": "A well-known Jyotirlinga of Saurashtra."
-        },
-        "status": "checked",
-        "slug": "somnath"
-      }
+              "n": {
+                "gu": "સોમનાથ મંદિર",
+                "en": "Somnath Temple"
+              },
+              "d": {
+                "gu": "સૌરાષ્ટ્રનું જાણીતું જ્યોતિર્લિંગ.",
+                "en": "A well-known Jyotirlinga of Saurashtra."
+              },
+              "status": "checked",
+              "slug": "somnath"
+            }
     ],
     "faq": [
       {
@@ -12159,41 +11784,17 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "તખ્તેશ્વર મંદિર",
-          "en": "Takhteshwar Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Takhteshwar+Temple%2C+Bhavnagar"
-      },
-      {
-        "n": {
-          "gu": "વેળાવદર બ્લેકબક નેશનલ પાર્ક",
-          "en": "Velavadar Blackbuck National Park"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blackbuck+National+Park%2C+Velavadar%2C+Bhavnagar"
-      },
-      {
-        "n": {
-          "gu": "ખોડિયાર મંદિર",
-          "en": "Khodiyar Mandir"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khodiyar+Mandir%2C+Bhavnagar"
-      }
+              "n": {
+                "gu": "ખોડિયાર મંદિર",
+                "en": "Khodiyar Mandir"
+              },
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khodiyar+Mandir%2C+Bhavnagar"
+            }
     ],
     "faq": [
       {
@@ -13740,65 +13341,17 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "સાબરમતી આશ્રમ",
-          "en": "Sabarmati Ashram"
-        },
-        "d": {
-          "gu": "સત્તાવાર લોથલ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ (અમદાવાદ).",
-          "en": "Listed as a nearby attraction on the official Lothal page (Ahmedabad)."
-        },
-        "status": "checked",
-        "slug": "ahmedabad"
-      },
-      {
-        "n": {
-          "gu": "નળસરોવર બર્ડ સેન્ક્ચ્યુઅરી",
-          "en": "Nalsarovar Bird Sanctuary"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nalsarovar+Bird+Sanctuary%2C+Gujarat"
-      },
-      {
-        "n": {
-          "gu": "થોળ લેક સેન્ક્ચ્યુઅરી",
-          "en": "Thol Lake Sanctuary"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thol+Lake+Bird+Sanctuary%2C+Gujarat"
-      },
-      {
-        "n": {
-          "gu": "ધોળાવીરા",
-          "en": "Dholavira"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર સંબંધિત સિંધુ સંસ્કૃતિ સ્થળ (કચ્છ).",
-          "en": "Listed as a related Indus Valley site on the official page (Kutch)."
-        },
-        "status": "checked",
-        "slug": "dholavira"
-      },
-      {
-        "n": {
-          "gu": "સુરકોટડા",
-          "en": "Surkotada"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર સંબંધિત સિંધુ સંસ્કૃતિ સ્થળ (કચ્છ).",
-          "en": "Listed as a related Indus Valley site on the official page (Kutch)."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Surkotada%2C+Kutch"
-      }
+              "n": {
+                "gu": "નળસરોવર બર્ડ સેન્ક્ચ્યુઅરી",
+                "en": "Nalsarovar Bird Sanctuary"
+              },
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nalsarovar+Bird+Sanctuary%2C+Gujarat"
+            }
     ],
     "faq": [
       {
@@ -14092,54 +13645,18 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "કોટેશ્વર મહાદેવ મંદિર",
-          "en": "Koteshwar Mahadev Temple"
-        },
-        "d": {
-          "gu": "કોટેશ્વર પેજ મુજબ નારાયણ સરોવરથી 2 કિમી, દરિયા કિનારે.",
-          "en": "Per the Koteshwar page, 2 km from Narayan Sarovar, on the coast."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koteshwar+Mahadev+Temple%2C+Kutch"
-      },
-      {
-        "n": {
-          "gu": "લખપત કિલ્લો",
-          "en": "Lakhpat Fort"
-        },
-        "slug": "lakhpat-fort",
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lakhpat+Fort%2C+Kutch"
-      },
-      {
-        "n": {
-          "gu": "આઈના મહેલ (ભુજ)",
-          "en": "Aina Mahal (Bhuj)"
-        },
-        "d": {
-          "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official page."
-        },
-        "status": "checked",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aina+Mahal%2C+Bhuj"
-      },
-      {
-        "n": {
-          "gu": "ગ્રેટ રણ ઓફ કચ્છ",
-          "en": "Great Rann of Kutch"
-        },
-        "d": {
-          "gu": "કચ્છનો વિસ્તાર; ધોળાવીરા પેજ પર બંને નજીકનાં આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Same Kutch region; the Dholavira page lists both as nearby attractions."
-        },
-        "status": "checked",
-        "slug": "rann-of-kutch"
-      }
+              "n": {
+                "gu": "લખપત કિલ્લો",
+                "en": "Lakhpat Fort"
+              },
+              "slug": "lakhpat-fort",
+              "d": {
+                "gu": "સત્તાવાર પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official page."
+              },
+              "status": "checked",
+              "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lakhpat+Fort%2C+Kutch"
+            }
     ],
     "faq": [
       {
@@ -16012,8 +15529,7 @@ export const rich = {
   },
   "sarangpur-swaminarayan-mandir": {
     "lastChecked": "2026-12-29",
-    "sources": [
-      {
+    "sources": [{
         "label": "Gujarat Tourism – BAPS Swaminarayan Mandir, Sarangpur",
         "url": "https://gujarattourism.com/saurashtra/botad/baps-shri-swaminarayan-mandir--sarangpur.html",
         "official": true
@@ -16042,6 +15558,11 @@ export const rich = {
         "label": "Gujarat Tourism Trip Planner – Shree Kashtabhanjan Dev Hanumanji Mandir, Sarangpur (approx. 1 hour)",
         "url": "https://gujarattourism.com/tripplanner/details/1750",
         "official": true
+      },
+      {
+        "label": "Ministry of Tourism – BAPS Sarangpur",
+        "url": "https://utsav.gov.in/public/view-darshan/baps-shri-swaminarayan-mandir-sarangpur-1",
+        "official": true
       }
     ],
     "overview": {
@@ -16055,13 +15576,15 @@ export const rich = {
       "status": "checked",
       "items": {
         "gu": [
-          "BAPS સ્વામિનારાયણ મંદિર, સારંગપુર (1916, 108 ફૂટ ઊંચું)",
-          "શ્રી કષ્ટભંજન હનુમાનજી મંદિર (સારંગપુરમાં)"
-        ],
+  "BAPS સ્વામિનારાયણ મંદિર, સારંગપુર (1916, 108 ફૂટ ઊંચું)",
+  "શ્રી કષ્ટભંજન હનુમાનજી મંદિર (સારંગપુરમાં)",
+  "પ્રમુખ સ્વામી બાપા સ્મૃતિ મંદિર (BAPS સંકુલમાં)"
+],
         "en": [
-          "BAPS Swaminarayan Mandir, Sarangpur (built 1916, 108 feet tall)",
-          "Shri Kashtabhanjan Hanumanji temple (in Sarangpur)"
-        ]
+  "BAPS Swaminarayan Mandir, Sarangpur (built 1916, 108 feet tall)",
+  "Shri Kashtabhanjan Hanumanji temple (in Sarangpur)",
+  "Pramukh Swami Bapa Smruti Mandir (within the BAPS complex)"
+]
       }
     },
     "todo": {
@@ -16155,38 +15678,27 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "તખ્તેશ્વર મંદિર",
-          "en": "Takhteshwar Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "તખ્તેશ્વર મંદિર",
+                "en": "Takhteshwar Temple"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "વેળાવદર કાળિયાર નેશનલ પાર્ક",
-          "en": "Velavadar Blackbuck National Park"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "શ્રી કષ્ટભંજન દેવ હનુમાનજી મંદિર",
-          "en": "Shree Kashtabhanjan Dev Hanumanji Mandir"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "વેળાવદર કાળિયાર નેશનલ પાર્ક",
+                "en": "Velavadar Blackbuck National Park"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -16282,8 +15794,7 @@ export const rich = {
   },
   "dakor-ranchhodraiji-temple": {
     "lastChecked": "2026-12-29",
-    "sources": [
-      {
+    "sources": [{
         "label": "Gujarat Tourism – Shri Ranchhodraiji Maharaj Temple, Dakor",
         "url": "https://gujarattourism.com/central-zone/kheda/ranchhodrai-temple.html",
         "official": true
@@ -16291,6 +15802,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism Trip Planner – Ranchhodrai Temple, Dakor (approx. 1 hour)",
         "url": "https://gujarattourism.com/tripplanner/details/192",
+        "official": true
+      },
+      {
+        "label": "Kheda District – Places of Interest",
+        "url": "https://kheda.nic.in/places-of-interest/",
         "official": true
       }
     ],
@@ -16305,15 +15821,19 @@ export const rich = {
       "status": "checked",
       "items": {
         "gu": [
-          "રણછોડરાયજી મંદિર, ડાકોર (27 મીટર ઊંચો ગુંબજ)",
-          "ગોમતી તળાવ (નજીક)",
-          "દરવાજા પરથી દર ત્રણ કલાકે શરણાઈ અને ઢોલ"
-        ],
+  "રણછોડરાયજી મંદિર, ડાકોર (27 મીટર ઊંચો ગુંબજ)",
+  "ગોમતી તળાવ (નજીક)",
+  "દરવાજા પરથી દર ત્રણ કલાકે શરણાઈ અને ઢોલ",
+  "ગોમતી તળાવ અને ઘાટ",
+  "શ્રી લક્ષ્મીજી મંદિર, રાધાકુંડ અને ગોમતી ઘાટ"
+],
         "en": [
-          "Ranchhodraiji Temple, Dakor (27 m dome)",
-          "Gomti lake (nearby)",
-          "Shehnai and drums from the gate every three hours"
-        ]
+  "Ranchhodraiji Temple, Dakor (27 m dome)",
+  "Gomti lake (nearby)",
+  "Shehnai and drums from the gate every three hours",
+  "Gomti Lake & Ghats",
+  "Sri Lakshmiji Temple, Radhakunda and Gomtighat"
+]
       }
     },
     "todo": {
@@ -16407,38 +15927,16 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "સયાજી બાગ",
-          "en": "Sayaji Baug"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "ગળતેશ્વર મહાદેવ મંદિર",
-          "en": "Galteshwar Mahadev Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "લક્ષ્મી વિલાસ પૅલેસ",
-          "en": "Laxmi Vilas Palace"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "ગળતેશ્વર મહાદેવ મંદિર",
+                "en": "Galteshwar Mahadev Temple"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -16659,38 +16157,16 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "જેસોર રીંછ અભયારણ્ય",
-          "en": "Jessore Sloth Bear Sanctuary"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "અંબાજી મંદિર",
-          "en": "Ambaji Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "સીમા દર્શન – નડા બેટ",
-          "en": "Seema Darshan – Nada Bet"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "જેસોર રીંછ અભયારણ્ય",
+                "en": "Jessore Sloth Bear Sanctuary"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -18020,52 +17496,41 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "દ્વારકાધીશ મંદિર",
-          "en": "Dwarkadhish Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked",
-        "slug": "dwarka"
-      },
+              "n": {
+                "gu": "દ્વારકાધીશ મંદિર",
+                "en": "Dwarkadhish Temple"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked",
+              "slug": "dwarka"
+            },
       {
-        "n": {
-          "gu": "બેટ દ્વારકા",
-          "en": "Beyt Dwarka"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked",
-        "slug": "bet-dwarka"
-      },
+              "n": {
+                "gu": "બેટ દ્વારકા",
+                "en": "Beyt Dwarka"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked",
+              "slug": "bet-dwarka"
+            },
       {
-        "n": {
-          "gu": "રુક્મિણી દેવી મંદિર",
-          "en": "Rukmini Devi Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked",
-        "slug": "rukmini-temple"
-      },
-      {
-        "n": {
-          "gu": "ગોપી તળાવ તીર્થ",
-          "en": "Gopi Talav Tirth"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ મુજબ મંદિરની નજીક આવેલું તળાવ.",
-          "en": "Described on the official Gujarat Tourism page as a lake close to the temple."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "રુક્મિણી દેવી મંદિર",
+                "en": "Rukmini Devi Temple"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked",
+              "slug": "rukmini-temple"
+            }
     ],
     "faq": [
       {
@@ -18974,8 +18439,7 @@ export const rich = {
   },
   "amul-dairy-museum": {
     "lastChecked": "2026-12-29",
-    "sources": [
-      {
+    "sources": [{
         "label": "Gujarat Tourism – Dairy Museum and Amul Dairy Factory",
         "url": "https://gujarattourism.com/central-zone/anand/dairy-museum---amul-dairy-factory.html",
         "official": true
@@ -18983,6 +18447,11 @@ export const rich = {
       {
         "label": "Anand District – Amul Dairy",
         "url": "https://anand.nic.in/tourist-place/amul-dairy/",
+        "official": true
+      },
+      {
+        "label": "Gujarat Tourism – BAPS Shri Swaminarayan Mandir, Anand",
+        "url": "https://gujarattourism.com/central-zone/anand/baps-shri-swaminarayan-mandir--anand.html",
         "official": true
       }
     ],
@@ -19101,38 +18570,38 @@ export const rich = {
     },
     "nearby": [
       {
-        "n": {
-          "gu": "રેજૂ – ધ હીલિંગ સ્પા એન્ડ નેચરોપેથી",
-          "en": "Rejou – The Healing Spa & Naturopathy"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "રેજૂ – ધ હીલિંગ સ્પા એન્ડ નેચરોપેથી",
+                "en": "Rejou – The Healing Spa & Naturopathy"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "ફ્લો ગૅલેરી",
-          "en": "Flo Gallery"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
+              "n": {
+                "gu": "ફ્લો ગૅલેરી",
+                "en": "Flo Gallery"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked"
+            },
       {
-        "n": {
-          "gu": "કુતુબુદ્દીન હજીરો",
-          "en": "Qutubuddin Hajiro"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      }
+              "n": {
+                "gu": "કુતુબુદ્દીન હજીરો",
+                "en": "Qutubuddin Hajiro"
+              },
+              "d": {
+                "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
+                "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
+              },
+              "status": "checked"
+            }
     ],
     "faq": [
       {
@@ -19481,8 +18950,7 @@ export const rich = {
   },
   "shamlaji-temple": {
     "lastChecked": "2026-12-29",
-    "sources": [
-      {
+    "sources": [{
         "label": "Gujarat Tourism – Shamlaji Temple",
         "url": "https://gujarattourism.com/north-zone/aravalli/shamlaji-temple.html",
         "official": true
@@ -19500,6 +18968,11 @@ export const rich = {
       {
         "label": "Gujarat Tourism Trip Planner – Shamlaji Temple (approx. 1 hour)",
         "url": "https://gujarattourism.com/tripplanner/details/1747",
+        "official": true
+      },
+      {
+        "label": "Aravalli District – Devni Mori",
+        "url": "https://arvalli.nic.in/tourist-place/devni-mori/",
         "official": true
       }
     ],
@@ -19615,42 +19088,7 @@ export const rich = {
       }
     },
     "nearby": [
-      {
-        "n": {
-          "gu": "દ્વારકાધીશ મંદિર",
-          "en": "Dwarkadhish Temple"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked",
-        "slug": "dwarka"
-      },
-      {
-        "n": {
-          "gu": "ભાલકા તીર્થ",
-          "en": "Bhalka Teerth"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "રણછોડરાય મંદિર, ડાકોર",
-          "en": "Ranchhodrai Temple, Dakor"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked",
-        "slug": "dakor-ranchhodraiji-temple"
-      }
-    ],
+],
     "faq": [
       {
         "q": {
@@ -19745,8 +19183,7 @@ export const rich = {
   },
   "morbi-heritage": {
     "lastChecked": "2026-12-29",
-    "sources": [
-      {
+    "sources": [{
         "label": "Gujarat Tourism – Morbi (Hanging Bridge page)",
         "url": "https://gtbooking.gujarattourism.com/saurashtra/morbi/hanging-bridge.html",
         "official": true
@@ -19759,6 +19196,11 @@ export const rich = {
       {
         "label": "PIB – Morbi mishap, 31 October 2022",
         "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1872471",
+        "official": true
+      },
+      {
+        "label": "Morbi District – Green Chowk",
+        "url": "https://morbi.nic.in/tourist-place/green-chowk/",
         "official": true
       }
     ],
@@ -19773,19 +19215,21 @@ export const rich = {
       "status": "checked",
       "items": {
         "gu": [
-          "દરબારગઢ",
-          "મણિ મંદિર",
-          "વેલિંગ્ટન સચિવાલય",
-          "આર્ટ ડેકો પેલેસ",
-          "ઝૂલતો પુલ (2022 માં તૂટ્યો; હાલની સ્થિતિની પુષ્ટિ નથી)"
-        ],
+  "દરબારગઢ",
+  "મણિ મંદિર",
+  "વેલિંગ્ટન સચિવાલય",
+  "આર્ટ ડેકો પેલેસ",
+  "ઝૂલતો પુલ (2022 માં તૂટ્યો; હાલની સ્થિતિની પુષ્ટિ નથી)",
+  "ગ્રીન ચોક (નેહરુ ગેટ ચોક)"
+],
         "en": [
-          "Darbargarh",
-          "Mani Mandir",
-          "Wellington Secretariat",
-          "Art Deco Palace",
-          "Suspension bridge (collapsed in 2022; status not confirmed)"
-        ]
+  "Darbargarh",
+  "Mani Mandir",
+  "Wellington Secretariat",
+  "Art Deco Palace",
+  "Suspension bridge (collapsed in 2022; status not confirmed)",
+  "Green Chowk (Nehru Gate square)"
+]
       }
     },
     "todo": {
@@ -19878,62 +19322,7 @@ export const rich = {
       }
     },
     "nearby": [
-      {
-        "n": {
-          "gu": "દરબારગઢ",
-          "en": "Darbargarh"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "મણિ મંદિર",
-          "en": "Mani Mandir"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "વેલિંગ્ટન સચિવાલય",
-          "en": "Wellington Secretariat"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "આર્ટ ડેકો પૅલેસ",
-          "en": "Art Deco Palace"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      },
-      {
-        "n": {
-          "gu": "ગ્રીન ચોક",
-          "en": "Green Chowk"
-        },
-        "d": {
-          "gu": "સત્તાવાર ગુજરાત ટુરિઝમ પેજ પર નજીકના આકર્ષણ તરીકે દર્શાવેલ.",
-          "en": "Listed as a nearby attraction on the official Gujarat Tourism page."
-        },
-        "status": "checked"
-      }
-    ],
+],
     "faq": [
       {
         "q": {
