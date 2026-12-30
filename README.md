@@ -115,7 +115,7 @@ The AI Assistant page is an integration-ready placeholder only. To enable it, im
 
 ## Build verification
 
-GitHub Actions CI runs `npm ci` and `npm run build` with Node.js 20 on pushes and pull requests to `main`. The latest audited `main` commit (`c2a521d`) completed that CI workflow successfully: [GitHub Actions run](https://github.com/4kmovieswatching-bot/32/actions/runs/52719093322).
+GitHub Actions CI runs `npm ci` and `npm run build` with Node.js 20 on pushes and pull requests to `main`. Check the [GitHub Actions workflow runs](https://github.com/4kmovieswatching-bot/32/actions/workflows/ci.yml) for the latest build result.
 
 A successful CI build confirms installation and production compilation; it does **not** replace browser-level visual and interaction testing. Test all routes and interactions at 320, 375, 425, 768, 1024 and 1440 CSS pixels before release.
 
