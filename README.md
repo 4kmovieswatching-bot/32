@@ -134,3 +134,8 @@ Use git or GitHub Desktop instead of dragging folders into the GitHub web page (
     git push -u origin main
 
 `.gitignore` keeps `node_modules`, `.next` and `.env` files out of the repository.
+
+
+## Image uploads
+
+See [IMAGE-UPLOAD-MASTER-GUIDE.md](./IMAGE-UPLOAD-MASTER-GUIDE.md) for the safe upload paths and naming rules for all 61 Destination pages and 30 City Explorer pages. Keep Destination images and City stop images separate; do not delete or move existing files in `public/images/` without a coordinated code migration.
