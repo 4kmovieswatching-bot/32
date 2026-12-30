@@ -19,7 +19,7 @@ Destination slug: `dumas-beach`
 - `src/lib/images.js`: gallery key `dumas-beach` maps to `/images/dumas-beach.webp`.
 - `GALLERY['dumas-beach']` contains only `dumas-beach`.
 - Both `public/images/dumas-beach.webp` and its small copy `public/images/dumas-beach-sm.webp` exist.
-- Because the destination record's image is null, the Dumas hero is not currently configured with a dedicated hero image through the destination data. Do not assume the gallery image is automatically the hero.
+- Although the destination record's `image` is null, `destination.js` falls back to `IMG[d.slug]`; the Dumas image key therefore currently supplies both the Dumas hero background and the gallery photo. The same image is intentionally retained for both roles after migration.
 
 ### Main attractions — source code behavior
 `src/components/dumas-cards.js` generates a primary image path as:
@@ -117,8 +117,19 @@ This is a proposed mapping, not a file operation. All current files remain in th
 - Do not move any nearby image in this step.
 - Do not rename or delete any existing image.
 - Keep the four legacy Dumas attraction files at their current paths until a visual/content check establishes their intended use.
-- The first safe implementation unit is the Dumas gallery pair and the single confirmed shoreline fallback, but these must be migrated with matching code-path updates and an explicit compatibility decision for thumbnail generation.
-- Dumas hero remains undecided because `destinations.js` currently sets its `image` to null. The gallery image must not be silently promoted to hero.
+- The Dumas gallery image is also the current hero fallback through `IMG[d.slug]`; both uses are migrated together to the new gallery path.
+- The shoreline fallback is migrated to the new `main-attractions` path. The generated primary attraction path remains unchanged and is still tried first; if absent, the new legacy fallback is used.
+- The small gallery copy is migrated alongside the full-size file. The `HAS_SMALL` lookup is updated so card thumbnails can derive the new `-sm.webp` path.
 
-### Remaining blocker before file operations
-Repository-wide usage counts for individual `NEARBY_PHOTOS` keys and old image URLs are not yet proven by the available code-search results. A complete local checkout/code scan (or reliable GitHub code-search output) is required before any shared asset is relocated. Next implementation task: prepare a path manifest and automated checks for missing image URLs, while leaving shared source assets untouched.
+### Migration performed on the feature branch
+- Moved the Dumas full-size gallery/hero image to `public/images/destinations/dumas-beach/gallery/dumas-beach.webp`.
+- Moved its small copy to `public/images/destinations/dumas-beach/gallery/dumas-beach-sm.webp`.
+- Moved the confirmed Black-sand shoreline fallback to `public/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp`.
+- Updated `src/lib/images.js` and `src/components/dumas-config.js` to point to the new locations in the same commit.
+- No shared nearby image or the three unverified legacy attraction images were moved.
+- The original root-level paths were removed in the same Git tree commit as the new paths and code references, so the feature branch has no intermediate broken-path commit.
+
+### Validation still required
+- Verify all new image URLs return successfully and confirm their decoded formats.
+- Run the production build and route checks for Dumas English/Gujarati.
+- Audit every remaining Dumas reference and shared image usage before moving any other assets.

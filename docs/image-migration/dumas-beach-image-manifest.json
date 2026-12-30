@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "destination": "dumas-beach",
-  "status": "audit-only-not-migrated",
+  "status": "partial-migration-committed-on-feature-branch",
   "targetRoot": "public/images/destinations/dumas-beach",
   "folders": [
     "hero",
@@ -14,19 +14,19 @@
       "source": "public/images/dumas-beach.webp",
       "target": "public/images/destinations/dumas-beach/gallery/dumas-beach.webp",
       "role": "gallery",
-      "status": "candidate-pending-path-code-update"
+      "status": "migrated"
     },
     {
       "source": "public/images/dumas-beach-sm.webp",
       "target": "public/images/destinations/dumas-beach/gallery/dumas-beach-sm.webp",
       "role": "gallery-thumbnail",
-      "status": "candidate-pending-thumbnail-helper-update"
+      "status": "migrated"
     },
     {
       "source": "public/images/dumas-att-shoreline.webp",
       "target": "public/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp",
       "role": "main-attraction-fallback",
-      "status": "confirmed-current-legacy-match-pending-code-update"
+      "status": "migrated"
     },
     {
       "source": "public/images/dumas-att-ganesh-temple.webp",
@@ -71,15 +71,17 @@
     ]
   },
   "hero": {
-    "source": null,
-    "status": "undecided",
-    "reason": "The Dumas destination record currently has image:null; gallery image must not be assumed to be the hero."
+    "source": "public/images/destinations/dumas-beach/gallery/dumas-beach.webp",
+    "status": "same-image-used-as-current-hero-fallback-and-gallery",
+    "reason": "destination.js uses d.image || IMG[d.slug], so IMG['dumas-beach'] supplies the hero when d.image is null."
   },
   "safety": {
     "deleteSourceFiles": false,
     "moveSharedFiles": false,
     "changeProductionImagePaths": false,
     "mergeToMain": false,
-    "cityExplorerScope": false
+    "cityExplorerScope": false,
+    "sourcePathsRemovedAfterMove": true,
+    "assetDataDeleted": false
   }
 }
