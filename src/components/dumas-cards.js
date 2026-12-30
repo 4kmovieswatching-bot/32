@@ -111,11 +111,14 @@ export default function DumasCards({ slug, fact }) {
     const englishName = fact.items.en[i];
     const automaticPhoto = attractionPhoto(slug, englishName, 'att');
     const legacyPhoto = (Object.entries(page.cards || {}).find(([start]) => englishName.startsWith(start)) || [])[1];
+    const isDumas = slug === 'dumas-beach';
     return {
       label: tp(name),
-      icon: (slug === 'dumas-beach' ? DUMAS_ICONS : ICONS)[i % 4],
-      photo: automaticPhoto || legacyPhoto,
-      fallback: automaticPhoto ? legacyPhoto : null,
+      icon: (isDumas ? DUMAS_ICONS : ICONS)[i % 4],
+      // Dumas' dedicated primary uploads are not present yet. Use its verified,
+      // migrated folder assets directly instead of requesting missing URLs first.
+      photo: isDumas ? legacyPhoto : (automaticPhoto || legacyPhoto),
+      fallback: !isDumas && automaticPhoto ? legacyPhoto : null,
       href: (fact.mapsUrl && fact.mapsUrl[i]) || mapsSearch(englishName + ', ' + page.near),
     };
   });
