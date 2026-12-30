@@ -140,3 +140,39 @@ This is a proposed mapping, not a file operation. All current files remain in th
 - The image blob SHAs at the new paths match the original blobs, confirming the binary assets were moved without recompression or content loss.
 - Important pre-existing file-format mismatch discovered: `dumas-beach.webp` begins with the PNG signature (`iVBORw0KGgo`), while the small copy and shoreline image have WebP signatures. The large image has been preserved byte-for-byte to avoid altering the user's photo, but its extension/MIME behavior must be tested in a browser. Prefer converting it to genuine WebP or renaming it to `.png` with matching references in a later explicit asset-format cleanup.
 - No GitHub Actions workflow run was triggered for this commit; the repository workflow endpoint was unavailable and the commit has no associated push workflow runs. Production build, browser rendering, and English/Gujarati route tests remain unverified and must not be treated as passed.
+
+
+## Dumas pilot — test results and verified fallback mapping (2026-12-30)
+
+> This section supersedes the earlier "proposed mapping" and "validation still required" status notes above. Those sections are retained as the historical pre-migration baseline.
+
+### Production build on the first pilot commit
+- Draft PR #27 was opened only to trigger CI and Vercel preview; it is not merged.
+- GitHub Actions run 52700005470 completed successfully: `npm ci` passed (107 packages; 0 reported vulnerabilities), and `npm run build` passed with Next.js 16.5.1.
+- The build generated 311 static pages, including `/destinations/dumas-beach` and `/gu/destinations/dumas-beach`.
+- The first preview deployment was Ready at `https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app`.
+- This build result applies to commit `3fb0497c7a50351a6b849ee6b2f7c91e2877fd17`. A later verified-fallback mapping commit was added after that build, so CI must run again before the latest code is called build-verified.
+
+### Visual inspection of existing Dumas images
+- Gallery thumbnail `dumas-beach-sm.webp`: sunset shoreline image with a Dumas Beach sign.
+- `dumas-att-ganesh-temple.webp`: Dariya Ganesh Temple; retained at the root because it is not one of the current five Dumas attraction labels.
+- `dumas-att-seafront.webp`: visually confirmed seafront promenade; moved to `destinations/dumas-beach/main-attractions/seafront-promenade.webp`.
+- `dumas-att-snack-stalls.webp`: visually confirmed Dumas food-court/snack stalls; moved to `destinations/dumas-beach/main-attractions/local-snack-stalls.webp`.
+- Shared `dumas-near-suvali.webp`: visually confirmed Suvali Beach; retained at its shared root path and used as the Suvali attraction fallback.
+
+### Fallback mapping correction
+The previous legacy keys did not match the actual five Dumas attraction labels. `src/components/dumas-config.js` now maps the current English labels exactly:
+- Black-sand shoreline → dedicated Dumas main-attraction shoreline image.
+- Sunset views → existing Dumas gallery/hero sunset image until a dedicated sunset upload is supplied.
+- A walk along the shore → dedicated seafront-promenade image.
+- Dumas village and local snacks → dedicated local-snack-stalls image.
+- Suvali Beach → shared Suvali photo; shared asset was not moved.
+
+The generated primary URLs remain first choice. These paths are fallbacks if a generated primary file is not present. The dedicated new primary image files for each attraction are still part of the later upload checklist.
+
+### Current validation boundary
+- Latest code commit: `47b3651fc273f511a0ff7f8db670917944e56c5a`; manifest documentation update follows it.
+- The first pilot commit's production build passed, but the latest fallback-mapping changes require a fresh CI build.
+- Vercel preview of the first pilot commit reached Ready. Browser rendering of the Dumas English/Gujarati pages and images has not yet been independently confirmed in this session.
+- The full-size gallery asset remains a PNG-signature file with a `.webp` extension; do not claim the format issue is resolved. The small thumbnail and moved attraction photos are genuine WebP files.
+- No merge to `main`; City Explorer remains excluded.
