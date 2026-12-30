@@ -107,7 +107,7 @@ export default function DumasHero({ d, image, tag, position, checked, onExplore 
     <div className="dhx" style={image ? { backgroundImage: `url(${image})`, backgroundPosition: position } : undefined}>
       <div className="wrap">
         <div className="dhx-top">
-          <nav className="crumb" aria-label="Breadcrumb">
+          <nav className="crumb" aria-label={tx({ en: 'Breadcrumb', gu: 'બ્રેડક્રમ્બ' })}>
             <Link href={paths.home}>{t('nHome')}</Link> › <Link href={paths.destinations}>{t('nDest')}</Link> › {tp(tx(d.name))}
           </nav>
           <Search />
