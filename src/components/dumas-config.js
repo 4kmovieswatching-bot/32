@@ -36,7 +36,7 @@ export const LAYOUT = {
     tagline: { en: 'Black sand, sea breeze and Surat snacks', gu: 'કાળી રેતી, દરિયાઈ પવન અને સુરતી નાસ્તા' },
     cards: {
       'Black-sand': '/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp',
-      'Sunset views': '/images/destinations/dumas-beach/gallery/dumas-beach.webp',
+      'Sunset views': '/images/destinations/dumas-beach/gallery/dumas-beach.png',
       'A walk along the shore': '/images/destinations/dumas-beach/main-attractions/seafront-promenade.webp',
       'Dumas village and local snacks': '/images/destinations/dumas-beach/main-attractions/local-snack-stalls.webp',
       'Suvali Beach': img('dumas-near-suvali'),
