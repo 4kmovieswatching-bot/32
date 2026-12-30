@@ -2877,8 +2877,8 @@ export const rich = {
       }
     ],
     "tagline": {
-      "gu": "કુદરત અને સ્થાનિક અનુભવ",
-      "en": "Nature and local experiences"
+      "gu": "વારસો, રિવરફ્રન્ટ અને સુરતી ખાણીપીણી",
+      "en": "Heritage, riverfront and Surti food"
     },
     "budgetNote": {
       "gu": "આ અંદાજ સાઇટના માલિકની તપાસ મુજબ છે, સત્તાવાર ભાવ નથી. વાસ્તવિક ખર્ચ બદલાય છે.",
@@ -5008,12 +5008,15 @@ export const rich = {
     "clean": true,
     "quick": [
       {
-        "icon": "⛰️",
+        "icon": "💎",
         "label": {
-          "gu": "ઊંચાઈ",
-          "en": "Altitude"
+          "gu": "જાણીતું શેના માટે",
+          "en": "Known for"
         },
-        "value": "~13 m",
+        "value": {
+          "gu": "હીરા, કાપડ અને સુરતી ખાણીપીણી",
+          "en": "Diamonds, textiles and Surti food"
+        },
         "status": "checked"
       },
       {
@@ -5043,12 +5046,12 @@ export const rich = {
       {
         "icon": "🕒",
         "label": {
-          "gu": "મુલાકાત સમય",
-          "en": "Visit time"
+          "gu": "સૂચિત પ્રવાસ સમય",
+          "en": "Suggested duration"
         },
         "value": {
-          "gu": "સવારે 8:00 – રાત્રે 9:00 (સ્થળ મુજબ બદલાય)",
-          "en": "8:00 AM – 9:00 PM (varies by spot)"
+          "gu": "2–3 દિવસ",
+          "en": "2–3 days"
         },
         "status": "checked"
       }
