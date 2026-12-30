@@ -96,3 +96,29 @@ This is a proposed mapping, not a file operation. All current files remain in th
 - Do not modify the 30 City Explorer pages or `public/images/cities/`.
 - Do not bulk-move the other 60 destinations until the Dumas pilot is validated.
 - Do not delete old files before all old and new references are verified.
+
+
+## Dumas pilot — second source-code trace (2026-12-30)
+
+### Confirmed shared-component behavior
+- `src/components/destination.js` renders `DumasNearby` for every destination marked `isNew`, not only Dumas Beach.
+- `DumasNearby` in `src/components/dumas-cards.js` first tries a destination-specific generated path (`/images/<slug>-near-<normalized-name>.webp`) and then falls back to the shared `NEARBY_PHOTOS[English name]` map.
+- `NEARBY_PHOTOS` is declared once in `src/components/dumas-config.js`; its entries include Dumas, Navsari, Surat-area places, Gira Waterfall, Somnath and Gir.
+- This proves the nearby-photo map is shared by a reusable destination component. A photo in that map must not be moved into the Dumas-only folder unless every page that can request that English name has a replacement path or a retained shared copy.
+- Dumas itself still has `nearby: []`; therefore these nearby fallback images are not currently displayed on Dumas.
+
+### Main-attraction fallback behavior
+- The generated attraction URL is selected first, even if that file is missing.
+- The legacy `LAYOUT[slug].cards` photo is stored as `data-fallback` and used only after the browser reports an image error.
+- For Dumas, only `Black-sand shoreline` matches the legacy `Black-sand` key. The keys `Dariya`, `Seafront`, and `Local snack` do not match the other current Dumas attraction labels.
+- Therefore the four legacy files cannot all be treated as active Dumas card images. The three unmatched files need subject verification before reassignment.
+
+### Pilot decision
+- Do not move any nearby image in this step.
+- Do not rename or delete any existing image.
+- Keep the four legacy Dumas attraction files at their current paths until a visual/content check establishes their intended use.
+- The first safe implementation unit is the Dumas gallery pair and the single confirmed shoreline fallback, but these must be migrated with matching code-path updates and an explicit compatibility decision for thumbnail generation.
+- Dumas hero remains undecided because `destinations.js` currently sets its `image` to null. The gallery image must not be silently promoted to hero.
+
+### Remaining blocker before file operations
+Repository-wide usage counts for individual `NEARBY_PHOTOS` keys and old image URLs are not yet proven by the available code-search results. A complete local checkout/code scan (or reliable GitHub code-search output) is required before any shared asset is relocated. Next implementation task: prepare a path manifest and automated checks for missing image URLs, while leaving shared source assets untouched.
