@@ -176,3 +176,11 @@ The generated primary URLs remain first choice. These paths are fallbacks if a g
 - Vercel preview of the first pilot commit reached Ready. Browser rendering of the Dumas English/Gujarati pages and images has not yet been independently confirmed in this session.
 - The full-size gallery asset remains a PNG-signature file with a `.webp` extension; do not claim the format issue is resolved. The small thumbnail and moved attraction photos are genuine WebP files.
 - No merge to `main`; City Explorer remains excluded.
+
+
+### Latest Dumas pilot verification update
+- The verified fallback mapping and image-folder moves are included in commit `47b3651fc273f511a0ff7f8db670917944e56c5a`.
+- GitHub Actions run [52700333707](https://github.com/4kmovieswatching-bot/32/actions/runs/52700333707) passed on branch commit `4f1e7376e10b60a6123ba080f76dbd9f3b9b3b58`. That commit includes the Dumas code and only adds audit documentation after the code change; the successful build therefore validates the current Dumas code.
+- The manifest was then updated to record the passing build. That final manifest-only documentation commit does not change application code.
+- Vercel reports the feature-branch preview deployment Ready. The preview URL is `https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app`.
+- The preview page itself has not been visually inspected through an interactive browser in this session. Therefore hero/gallery image decoding and on-page card rendering remain pending manual browser confirmation.
