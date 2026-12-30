@@ -192,3 +192,15 @@ The generated primary URLs remain first choice. These paths are fallbacks if a g
 - Updated `src/lib/images.js` and `src/components/dumas-config.js` to use the `.png` path. The small thumbnail remains a genuine WebP.
 - The latest code change now requires its own production build; earlier successful build runs predate this extension correction.
 - Browser rendering is still not independently verified in this session. Preview URL remains the feature-branch deployment; verify hero/gallery and attraction images before treating the pilot as fully browser-tested.
+
+### Latest reconciliation — 2026-12-30
+- Latest branch head before this documentation reconciliation was `447b0dba3084f089310a3876bdd9328009411437`.
+- GitHub Actions run [52700512758](https://github.com/4kmovieswatching-bot/32/actions/runs/52700512758) completed successfully on that latest branch commit. Its `Install and production build` job and all steps completed with conclusion `success`.
+- The latest Dumas application code, including the corrected `.png` path in `src/lib/images.js` and `src/components/dumas-config.js`, is therefore production-build validated.
+- The image manifest has been reconciled to remove stale contradictory statuses and paths. It now records the full-size PNG target as `gallery/dumas-beach.png`, records the latest passing workflow, and separates missing optional primary attraction photos from their working fallback mappings.
+- Dumas still has no configured nearby-attraction data (`richOf(d).nearby` is empty). The nearby component consequently displays the site's pending-text message rather than nearby cards. This is a content/data gap, not a failed image migration. Do not invent nearby entries; add them only after names, Gujarati translations, distances, and map destinations are verified.
+- The five generated main-attraction primary WebP files are not uploaded yet. Current fallback mappings exist for all five labels, so the page has fallback images available; dedicated primary uploads remain an image-content enhancement, not a blocker to the production build.
+- The full-size gallery/hero PNG is now referenced with a matching `.png` extension. Its original bytes were preserved. The small thumbnail and the three migrated attraction assets are WebP.
+- Vercel Preview was previously reported Ready at [the Dumas preview](https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app/destinations/dumas-beach). An interactive browser session was not available to independently confirm visual rendering or network image responses. Manual visual confirmation of English and Gujarati pages remains outstanding.
+- No merge to `main`; no City Explorer files changed.
+
