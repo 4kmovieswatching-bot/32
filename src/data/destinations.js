@@ -205,7 +205,7 @@ export const destinations = [
       "gu": "સહ્યાદ્રિની પહાડીઓમાં ગુજરાતનું જાણીતું હિલ સ્ટેશન.",
       "en": "Gujarat's best-known hill station, in the Sahyadri hills."
     },
-    "image": "/images/saputara-sunset-viewpoint.webp",
+    "image": "/images/destinations/saputara/hero/saputara-sunset-viewpoint.webp",
     "facts": {
       "overview": {
         "status": "checked",
@@ -824,7 +824,7 @@ export const destinations = [
       "gu": "કેવડિયા ખાતે સરદાર વલ્લભભાઈ પટેલની 182 મીટર ઊંચી પ્રતિમા, જે નર્મદા નદી અને સરદાર સરોવર ડેમને નિહાળે છે.",
       "en": "A 182 m statue of Sardar Vallabhbhai Patel at Kevadia, overlooking the Narmada river and the Sardar Sarovar Dam."
     },
-    "image": "/images/statue-of-unity.webp",
+    "image": "/images/destinations/statue-of-unity/hero/statue-of-unity.webp",
     "bonus": true,
     "facts": {
       "overview": {
@@ -1189,7 +1189,7 @@ export const destinations = [
       "gu": "ભગવાન કૃષ્ણની પ્રાચીન નગરી અને ચાર ધામમાંનું એક.",
       "en": "The ancient city of Lord Krishna and one of the Char Dham."
     },
-    "image": "/images/dwarka-temple-by-sea.webp",
+    "image": "/images/destinations/dwarka/hero/dwarka-temple-by-sea.webp",
     "facts": {
       "overview": {
         "status": "draft",
