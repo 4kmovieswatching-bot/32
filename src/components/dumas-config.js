@@ -62,7 +62,7 @@ export const LAYOUT = {
     cards: { 'White Desert': img('rann-of-kutch'), 'Kalo Dungar': img('rann-kala-dungar-sunset'), 'Rann Utsav Tent': img('rann-moonlit-cultural-camp'), 'Sunset & Sunrise': img('rann-sunset-camel-ride') },
   },
   // Other destination pages. Weather is for the town named (approximate).
-  'surat-city': { place: { en: 'Surat', gu: 'સુરત' }, lat: 21.17, lon: 72.83, near: 'Surat, Gujarat', cards: { 'Surat Castle': img('surat-att-castle'), 'Gopi Talav': img('surat-att-gopi-talav'), 'Dutch': img('surat-att-cemetery'), 'Chintamani': img('surat-att-chintamani'), 'Science Centre': img('surat-att-science-centre'), 'Sardar Vallabhbhai': img('surat-att-patel-museum'), 'Tapi': img('surat-att-riverfront'), 'Sarthana': img('surat-att-sarthana') } },
+  'surat-city': { place: { en: 'Surat', gu: 'સુરત' }, lat: 21.17, lon: 72.83, near: 'Surat, Gujarat', cards: { 'Surat Castle': '/images/destinations/surat-city/main-attractions/surat-castle-old-fort.webp', 'Gopi Talav': '/images/destinations/surat-city/main-attractions/gopi-talav-and-lakefront.webp', 'Dutch': '/images/destinations/surat-city/main-attractions/dutch-and-armenian-cemeteries.webp', 'Chintamani': '/images/destinations/surat-city/main-attractions/chintamani-jain-temple.webp', 'Science Centre': '/images/destinations/surat-city/main-attractions/science-centre-surat-and-planetarium.webp', 'Sardar Vallabhbhai': '/images/destinations/surat-city/main-attractions/sardar-vallabhbhai-patel-museum-at-science-centre.webp', 'Tapi': '/images/destinations/surat-city/main-attractions/tapi-riverfront-and-cable-stayed-bridge.webp', 'Sarthana': '/images/destinations/surat-city/main-attractions/sarthana-nature-park.webp' } },
   'gira-waterfall': { place: { en: 'Waghai', gu: 'વઘઈ' }, lat: 20.77, lon: 73.5, near: 'Waghai, Gujarat', cards: { 'Gira Waterfall Viewpoint': img('gira-att-viewpoint'), 'Ambika': img('gira-att-ambika'), 'Tribal Bamboo': img('gira-att-bamboo'), 'Waghai Botanical': img('gira-att-garden'), 'Kilad': img('gira-att-kilad'), 'Waghai Narrow': img('gira-att-station') } },
   'dang-region': { place: { en: 'Ahwa', gu: 'આહવા' }, lat: 20.76, lon: 73.69, near: 'Ahwa, Gujarat', cards: { 'Saputara Hill': img('dang-att-saputara'), 'Shabari': img('dang-att-shabari-dham'), 'Don Hill': img('dang-att-don'), 'Vansda': img('dang-att-vansda'), 'Gira': img('dang-att-gira'), 'Purna': img('dang-att-purna'), 'Mahal': img('dang-att-mahal'), 'Girmal': img('dang-att-girmal') } },
   'wilson-hills': { place: { en: 'Dharampur', gu: 'ધરમપુર' }, lat: 20.54, lon: 73.18, near: 'Dharampur, Gujarat', cards: { 'Marble': img('wilson-att-chhatri'), 'Shankar': img('wilson-att-shankar'), 'Lady Wilson': img('wilson-att-museum'), 'Sunrise': img('wilson-att-sunrise'), 'Sunset': img('wilson-att-sunset'), 'Pangarbari': img('wilson-att-pangarbari') } },
@@ -113,7 +113,7 @@ export const LAYOUT = {
 };
 
 export const NEARBY_PHOTOS = {
-  'Dumas Beach': img('dumas-beach'),
+  'Dumas Beach': '/images/destinations/dumas-beach/gallery/dumas-beach.png',
   'Navsari Town': img('navsari-city'),
   'Surat City Heritage': img('dumas-near-castle'),
   'Sneh Rashmi Botanical Garden': img('dumas-near-sneh'),
