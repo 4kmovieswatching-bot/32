@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "destination": "dumas-beach",
-  "status": "partial-migration-committed-on-feature-branch",
+  "status": "pilot-migration-build-passed-browser-validation-pending",
   "targetRoot": "public/images/destinations/dumas-beach",
   "folders": [
     "hero",
@@ -92,9 +92,20 @@
   "validation": {
     "gitTreePathsVerified": true,
     "blobContentsPreserved": true,
-    "productionBuild": "not-run",
-    "browserRendering": "not-run",
-    "englishGujaratiRoutes": "not-run",
-    "githubActionsRuns": 0
+    "productionBuild": "passed-github-actions-run-52700005470",
+    "browserRendering": "not-run-preview-deployed-for-manual-visual-check",
+    "englishGujaratiRoutes": "both-dumas-routes-generated-in-production-build",
+    "githubActionsRuns": 1,
+    "npmCi": "passed-107-packages-zero-vulnerabilities",
+    "vercelPreview": "ready-https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app"
+  },
+  "visualInspection": {
+    "galleryThumbnail": "visually-inspected-sunset-beach-scene-with-Dumas-Beach-sign",
+    "legacyAssets": {
+      "public/images/dumas-att-ganesh-temple.webp": "visually-confirmed-Dariya-Ganesh-Temple",
+      "public/images/dumas-att-seafront.webp": "visually-confirmed-seafront-promenade",
+      "public/images/dumas-att-snack-stalls.webp": "visually-confirmed-local-snack-stalls-and-food-court"
+    },
+    "fullGallery": "not-visually-inspected-full-resolution-file-signature-remains-PNG-despite-webp-extension"
   }
 }
