@@ -141,7 +141,7 @@
     "productionBuild": "passed-for-latest-application-code; subsequent-commits-are-documentation-only",
     "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build",
     "vercelPreview": "https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
-    "vercelPreviewStatus": "latest-preview-deployment-was-building-at-last-check; prior deployment was Ready",
+    "vercelPreviewStatus": "latest Vercel preview deployment reported Ready by Vercel bot after the latest documentation commit",
     "browserRendering": "not-independently-verified; interactive browser inspection unavailable",
     "imageUrlHttpChecks": "not-independently-verified",
     "latestGithubActionsCommit": "ce40a404d9a84f845c25128f69c57f02eda9b582"
