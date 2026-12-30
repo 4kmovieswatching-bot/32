@@ -109,7 +109,7 @@ export function Header() {
           {/* plain <img>: the logo is a small file with transparency */}
           <img src={IMG.logo} alt="Gujarat Travel Assistant" width="200" height="50" />
         </Link>
-        <nav className="links" id="nav" aria-label="Main">
+        <nav className="links" id="nav" aria-label={tx({ en: 'Main navigation', gu: 'મુખ્ય નેવિગેશન' })}>
           {items.map((n) =>
             n.kids ? (
               <div className={'dd' + (openDropdown === n.id ? ' dropdown-open' : '') + (closedDd === n.id ? ' dd-closed' : '')} key={n.id} onMouseLeave={() => { if (closedDd === n.id) setClosedDd(''); }}>
@@ -169,7 +169,7 @@ export function Footer() {
   );
   return (
     <footer id="ft">
-      <div className="fbanner" id="fbn" role="img" aria-label="Gujarat – A Journey of Endless Beauty" style={{ backgroundImage: `url(${IMG.fbanner})` }} />
+      <div className="fbanner" id="fbn" role="img" aria-label={tx({ en: 'Gujarat – A Journey of Endless Beauty', gu: 'ગુજરાત – અનંત સૌંદર્યની સફર' })} style={{ backgroundImage: `url(${IMG.fbanner})` }} />
       <div className="wrap" id="foot">
         <div className="fgrid">
           <div className="fbrand">

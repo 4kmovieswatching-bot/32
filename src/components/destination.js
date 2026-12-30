@@ -289,7 +289,7 @@ export default function DestinationPage({ slug }) {
       ) : (
         <div className="dhero" style={im ? { backgroundImage: `url(${im})`, backgroundPosition: HERO_POS[d.slug] || 'center 35%' } : undefined}>
           <div className="wrap">
-            <nav className="crumb" aria-label="Breadcrumb">
+            <nav className="crumb" aria-label={tx({ en: 'Breadcrumb', gu: 'બ્રેડક્રમ્બ' })}>
               <Link href={paths.home}>{t('nHome')}</Link> › <Link href={paths.destinations}>{t('nDest')}</Link> › {tp(name)}
             </nav>
             <div className="dtitle">
@@ -304,7 +304,7 @@ export default function DestinationPage({ slug }) {
       )}
 
       <div className="wrap" style={{ paddingBottom: 20 }}>
-        <div className="tabs" role="group" aria-label="Sections">
+        <div className="tabs" role="group" aria-label={tx({ en: 'Sections', gu: 'વિભાગો' })}>
           {tabs.filter(([id]) => !(isNew && id === 'x-gallery')).map(([id, label]) => (
             <button key={id} type="button" className={tab === id ? 'on' : ''} onClick={() => goTo(id)}>
               {tp(label)}

@@ -56,7 +56,7 @@ There is **no backend, database or login**.
 | `/botad` | Botad Explorer (early version): many fields Verification Pending; last checked 2026-12-26 |
 | `/amreli` | Amreli Explorer (early version): many fields Verification Pending; last checked 2026-12-26 |
 
-"My trip" and the search date/travellers are saved in the visitor’s browser (localStorage). The language choice lasts only for the tab session, so a new visit opens in English.
+"My trip" and the search date/travellers are saved in the visitor’s browser (localStorage). Language is encoded in the URL: English is the default for non-`/gu` paths, while Gujarati pages use `/gu/...`.
 
 ## Where to change things
 
@@ -68,7 +68,10 @@ There is **no backend, database or login**.
 | Any interface text (Gujarati + English) | `src/data/ui.js` |
 | Home tiles, popular cards, trust items | `src/data/home.js` |
 | Food categories, facility types, emergency numbers | `src/data/food-facilities.js` |
-| Photos, gallery, focal points | files in `public/images/` and `src/lib/images.js` (`IMG`, `GALLERY`, `IMG_POS`, `HERO_POS`, `CARD_IMG`, `CARD_STYLE`) |
+| Destination hero/gallery photos | existing paths in `public/images/` and `src/lib/images.js` (`IMG`, `GALLERY`, focal points and thumbnails) |
+| Destination main/nearby attraction photos | `public/images/destinations/<destination-slug>/main-attractions/` or `nearby-attractions/`; see `dumas-cards.js` and the image guide |
+| City Explorer stop photos | `public/images/cities/<city-slug>/<stop-id>.webp`; see the City image guide |
+| City cover photos | existing root-level files in `public/images/` |
 | Colours, spacing, fonts | `src/app/globals.css` (colours are variables at the top) |
 | Header / footer | `src/components/layout.js` |
 | Destination page layout | `src/components/destination.js` |
@@ -115,7 +118,7 @@ The AI Assistant page is an integration-ready placeholder only. To enable it, im
 
 ## Build verification
 
-GitHub Actions CI runs `npm ci` and `npm run build` with Node.js 20 on pushes and pull requests to `main`. The latest audited `main` commit (`c2a521d`) completed that CI workflow successfully: [GitHub Actions run](https://github.com/4kmovieswatching-bot/32/actions/runs/52719093322).
+GitHub Actions CI runs `npm ci` and `npm run build` with Node.js 20 on pushes and pull requests to `main`. Check the [GitHub Actions workflow runs](https://github.com/4kmovieswatching-bot/32/actions/workflows/ci.yml) for the latest build result.
 
 A successful CI build confirms installation and production compilation; it does **not** replace browser-level visual and interaction testing. Test all routes and interactions at 320, 375, 425, 768, 1024 and 1440 CSS pixels before release.
 
