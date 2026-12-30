@@ -110,10 +110,10 @@ export const destinations = [
       "en": "Surat"
     },
     "summary": {
-      "gu": "તાપી કિનારે વસેલા સુરત શહેરમાં એક દિવસનું સાઇટસીઇંગ.",
-      "en": "One-day sightseeing in Surat, the city on the Tapi river."
+      "gu": "તાપી કિનારે વસેલા સુરત શહેરનો વારસો, સાંસ્કૃતિક સ્થળો, રિવરફ્રન્ટ અને સુરતી ખાણીપીણી માણવા 2–3 દિવસનો પ્રવાસ.",
+      "en": "A 2–3 day city break to explore Surat’s Tapi-side heritage, cultural attractions, riverfront and famous local food."
     },
-    "image": "/images/surat-city.webp",
+    "image": "/images/destinations/surat-city/hero/surat-city.webp",
     "facts": {
       "overview": {
         "status": "checked",
