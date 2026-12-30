@@ -101,12 +101,12 @@ nav.links>a[aria-current="page"]{background:var(--org);color:#fff}
 @media(max-width:760px){.sbar{color-scheme:light;border-radius:20px;flex-direction:column;align-items:stretch;padding:12px}.sbar .seg{border:0;border-bottom:1px solid #eee}}
 .category-carousel{position:relative;overflow:hidden;margin:22px 0 26px;padding:2px 2px 10px;}
 /* Nearby attraction cards: show four on desktop and allow manual horizontal scrolling. */
-.category-carousel.manual-carousel{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:thin;-webkit-overflow-scrolling:touch;touch-action:pan-x;}
-.category-carousel.manual-carousel .category-track{width:100%;animation:none;will-change:auto;}
-.category-carousel.manual-carousel .category-set{width:100%;padding-right:0;gap:18px;}
+.category-carousel.manual-carousel{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;cursor:grab;}
+.category-carousel.manual-carousel .category-track{width:max-content;min-width:100%;animation:none;will-change:auto;}
+.category-carousel.manual-carousel .category-set{width:max-content;min-width:100%;flex-wrap:nowrap;padding-right:0;gap:18px;}
 .category-carousel.manual-carousel .tile{flex:0 0 calc((100% - 54px)/4);scroll-snap-align:start;}
 @media(max-width:760px){
-  .category-carousel.manual-carousel .category-set{width:max-content;gap:14px;padding-right:14px;}
+  .category-carousel.manual-carousel .category-set{width:max-content;min-width:0;flex-wrap:nowrap;gap:14px;padding-right:14px;}
   .category-carousel.manual-carousel .tile{flex-basis:clamp(205px,72vw,250px);}
 }
 
