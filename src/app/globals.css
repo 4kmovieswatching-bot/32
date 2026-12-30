@@ -100,6 +100,16 @@ nav.links>a[aria-current="page"]{background:var(--org);color:#fff}
 .sbar button{background:#0b2350;color:#fff;border:0;border-radius:99px;padding:13px 26px;font:700 15px var(--font-poppins),var(--font-gujarati),sans-serif;cursor:pointer;white-space:nowrap}
 @media(max-width:760px){.sbar{color-scheme:light;border-radius:20px;flex-direction:column;align-items:stretch;padding:12px}.sbar .seg{border:0;border-bottom:1px solid #eee}}
 .category-carousel{position:relative;overflow:hidden;margin:22px 0 26px;padding:2px 2px 10px;}
+/* Nearby attraction cards: show four on desktop and allow manual horizontal scrolling. */
+.category-carousel.manual-carousel{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:thin;-webkit-overflow-scrolling:touch;touch-action:pan-x;}
+.category-carousel.manual-carousel .category-track{width:100%;animation:none;will-change:auto;}
+.category-carousel.manual-carousel .category-set{width:100%;padding-right:0;gap:18px;}
+.category-carousel.manual-carousel .tile{flex:0 0 calc((100% - 54px)/4);scroll-snap-align:start;}
+@media(max-width:760px){
+  .category-carousel.manual-carousel .category-set{width:max-content;gap:14px;padding-right:14px;}
+  .category-carousel.manual-carousel .tile{flex-basis:clamp(205px,72vw,250px);}
+}
+
 .category-track{display:flex;width:max-content;animation:category-marquee 38s linear infinite;will-change:transform;}
 .category-set{display:flex;flex:none;gap:18px;padding-right:18px;box-sizing:border-box;}
 .category-carousel.is-paused .category-track,.category-carousel:focus-within .category-track{animation-play-state:paused;}
