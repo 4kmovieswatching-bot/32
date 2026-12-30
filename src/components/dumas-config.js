@@ -124,7 +124,7 @@ export const LAYOUT = {
 };
 
 export const NEARBY_PHOTOS = {
-  'Dumas Beach': '/images/destinations/dumas-beach/gallery/dumas-beach.png',
+  'Dumas Beach': '/images/destinations/dumas-beach/hero/dumas-beach.png',
   'Navsari Town': img('navsari-city'),
   'Surat City Heritage': img('dumas-near-castle'),
   'Sneh Rashmi Botanical Garden': img('dumas-near-sneh'),
