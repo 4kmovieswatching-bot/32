@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "destination": "dumas-beach",
-  "status": "verified-fallbacks-mapped-latest-code-build-pending",
+  "status": "pilot-code-build-passed-manual-browser-check-pending",
   "targetRoot": "public/images/destinations/dumas-beach",
   "folders": [
     "hero",
@@ -112,12 +112,14 @@
   "validation": {
     "gitTreePathsVerified": true,
     "blobContentsPreserved": true,
-    "productionBuild": "previous-code-commit-3fb0497-passed-latest-code-commit-47b3651-pending",
-    "browserRendering": "not-run-preview-of-latest-commit-pending",
-    "englishGujaratiRoutes": "both-dumas-routes-generated-in-production-build",
-    "githubActionsRuns": 1,
+    "productionBuild": "passed-latest-branch-commit-4f1e7376-run-52700333707",
+    "browserRendering": "not-independently-rendered-in-this-session-preview-deployed-user-visible",
+    "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build",
+    "githubActionsRuns": 3,
     "npmCi": "passed-107-packages-zero-vulnerabilities",
-    "vercelPreview": "previous-preview-ready-for-commit-3fb0497-latest-preview-pending"
+    "vercelPreview": "ready-https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
+    "latestBuildRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52700333707",
+    "latestBuildConclusion": "success"
   },
   "visualInspection": {
     "galleryThumbnail": "visually-inspected-sunset-beach-scene-with-Dumas-Beach-sign",
