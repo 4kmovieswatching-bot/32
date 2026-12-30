@@ -4,11 +4,10 @@ import { cats } from '../data/home';
 import { districts } from '../data/districts';
 import { rich } from '../data/rich';
 import { paths, destPath, planPath, catPath } from '../lib/paths';
+import { SITE_URL } from '../lib/seo';
 
-// Set NEXT_PUBLIC_SITE_URL to the canonical production origin before deployment.
 export default function sitemap() {
-  const base = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '');
-  if (!base) return [];
+  const base = SITE_URL;
   const staticPaths = [
     paths.home, paths.destinations, paths.plans, paths.trip, paths.budget,
     paths.food, paths.facilities, paths.safety, paths.blog, paths.about,
