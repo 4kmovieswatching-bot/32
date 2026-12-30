@@ -22,13 +22,13 @@ export const siteMetadata = {
     type: 'website',
     locale: 'en_IN',
     siteName: 'Gujarat Travel Assistant',
-    images: [{ url: '/images/og-default.jpg', width: 1200, height: 630, alt: 'Gujarat Travel Assistant' }],
+    images: [{ url: '/images/common/og-default.jpg', width: 1200, height: 630, alt: 'Gujarat Travel Assistant' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Gujarat Travel Assistant',
     description: 'Travel information with sources, destinations and trip plans across Gujarat.',
-    images: ['/images/og-default.jpg'],
+    images: ['/images/common/og-default.jpg'],
   },
 };
 

@@ -11,9 +11,9 @@ export const metadata = {
     ...(pageUrls('/').url ? { url: '/' } : {}),
     locale: 'en_IN',
     type: 'website',
-    images: [{ url: '/images/hero.webp', width: 1600, height: 900, alt: 'Explore Gujarat with Gujarat Travel Assistant' }],
+    images: [{ url: '/images/common/hero.webp', width: 1600, height: 900, alt: 'Explore Gujarat with Gujarat Travel Assistant' }],
   },
-  twitter: { card: 'summary_large_image', title: 'Gujarat Travel Assistant – Explore Gujarat', description: 'Explore Gujarat destinations, build trip plans, estimate budgets and find practical travel guidance in English and Gujarati.', images: ['/images/hero.webp'] },
+  twitter: { card: 'summary_large_image', title: 'Gujarat Travel Assistant – Explore Gujarat', description: 'Explore Gujarat destinations, build trip plans, estimate budgets and find practical travel guidance in English and Gujarati.', images: ['/images/common/hero.webp'] },
 };
 import HomePage from '../../components/home';
 
