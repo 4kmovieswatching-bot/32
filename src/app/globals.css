@@ -885,3 +885,28 @@ body:has(.dhx) header.nav{background:color-mix(in srgb,var(--card) 58%,transpare
 :root[data-theme="dark"] :is(.maplink, .dcards .lb .maplink) {color:#8ec5ff !important}
 /* Budget total stays readable on the navy box. */
 .res .tot { color:#ffb85c !important }
+
+/* City Explorer: keep the two PDF actions focused on the requested output. */
+@media print {
+  .explorer-root[data-print="itinerary"] [data-print-budget] {
+    display: none !important;
+  }
+
+  .explorer-root[data-print="budget"] > .min-h-screen > :not(main) {
+    display: none !important;
+  }
+
+  .explorer-root[data-print="budget"] main {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .explorer-root[data-print="budget"] main > .grid {
+    display: block !important;
+  }
+
+  .explorer-root[data-print="budget"] main > .grid > div:first-child > :not([data-print-budget]),
+  .explorer-root[data-print="budget"] main > .grid > div:last-child {
+    display: none !important;
+  }
+}
