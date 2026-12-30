@@ -184,3 +184,11 @@ The generated primary URLs remain first choice. These paths are fallbacks if a g
 - The manifest was then updated to record the passing build. That final manifest-only documentation commit does not change application code.
 - Vercel reports the feature-branch preview deployment Ready. The preview URL is `https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app`.
 - The preview page itself has not been visually inspected through an interactive browser in this session. Therefore hero/gallery image decoding and on-page card rendering remain pending manual browser confirmation.
+
+
+### Final file-format correction
+- The full-size Dumas gallery/hero image was verified to contain PNG bytes despite the former `.webp` extension.
+- The asset was not recompressed or altered. Its exact Git blob was retained and renamed to `public/images/destinations/dumas-beach/gallery/dumas-beach.png`.
+- Updated `src/lib/images.js` and `src/components/dumas-config.js` to use the `.png` path. The small thumbnail remains a genuine WebP.
+- The latest code change now requires its own production build; earlier successful build runs predate this extension correction.
+- Browser rendering is still not independently verified in this session. Preview URL remains the feature-branch deployment; verify hero/gallery and attraction images before treating the pilot as fully browser-tested.
