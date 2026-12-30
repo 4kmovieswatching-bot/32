@@ -133,3 +133,10 @@ This is a proposed mapping, not a file operation. All current files remain in th
 - Verify all new image URLs return successfully and confirm their decoded formats.
 - Run the production build and route checks for Dumas English/Gujarati.
 - Audit every remaining Dumas reference and shared image usage before moving any other assets.
+
+
+### Post-migration verification (2026-12-30)
+- Git tree inspection confirms all three target files exist and the three old root-level paths no longer exist.
+- The image blob SHAs at the new paths match the original blobs, confirming the binary assets were moved without recompression or content loss.
+- Important pre-existing file-format mismatch discovered: `dumas-beach.webp` begins with the PNG signature (`iVBORw0KGgo`), while the small copy and shoreline image have WebP signatures. The large image has been preserved byte-for-byte to avoid altering the user's photo, but its extension/MIME behavior must be tested in a browser. Prefer converting it to genuine WebP or renaming it to `.png` with matching references in a later explicit asset-format cleanup.
+- No GitHub Actions workflow run was triggered for this commit; the repository workflow endpoint was unavailable and the commit has no associated push workflow runs. Production build, browser rendering, and English/Gujarati route tests remain unverified and must not be treated as passed.
