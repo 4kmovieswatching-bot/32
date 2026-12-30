@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "destination": "dumas-beach",
+  "status": "audit-only-not-migrated",
+  "targetRoot": "public/images/destinations/dumas-beach",
+  "folders": [
+    "hero",
+    "main-attractions",
+    "nearby-attractions",
+    "gallery"
+  ],
+  "assets": [
+    {
+      "source": "public/images/dumas-beach.webp",
+      "target": "public/images/destinations/dumas-beach/gallery/dumas-beach.webp",
+      "role": "gallery",
+      "status": "candidate-pending-path-code-update"
+    },
+    {
+      "source": "public/images/dumas-beach-sm.webp",
+      "target": "public/images/destinations/dumas-beach/gallery/dumas-beach-sm.webp",
+      "role": "gallery-thumbnail",
+      "status": "candidate-pending-thumbnail-helper-update"
+    },
+    {
+      "source": "public/images/dumas-att-shoreline.webp",
+      "target": "public/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp",
+      "role": "main-attraction-fallback",
+      "status": "confirmed-current-legacy-match-pending-code-update"
+    },
+    {
+      "source": "public/images/dumas-att-ganesh-temple.webp",
+      "target": null,
+      "role": "legacy-attraction-image",
+      "status": "hold-subject-and-usage-verification-required"
+    },
+    {
+      "source": "public/images/dumas-att-seafront.webp",
+      "target": null,
+      "role": "legacy-attraction-image",
+      "status": "hold-subject-and-usage-verification-required"
+    },
+    {
+      "source": "public/images/dumas-att-snack-stalls.webp",
+      "target": null,
+      "role": "legacy-attraction-image",
+      "status": "hold-subject-and-usage-verification-required"
+    }
+  ],
+  "missingGeneratedMainAttractionFiles": [
+    "public/images/dumas-beach-att-black-sand-shoreline.webp",
+    "public/images/dumas-beach-att-sunset-views.webp",
+    "public/images/dumas-beach-att-a-walk-along-the-shore.webp",
+    "public/images/dumas-beach-att-dumas-village-and-local-snacks.webp",
+    "public/images/dumas-beach-att-suvali-beach-nearby-coastal-stop.webp"
+  ],
+  "sharedNearbyAssets": {
+    "status": "do-not-move",
+    "reason": "DumasNearby is a shared component rendered for multiple new-layout destination pages and falls back to the shared NEARBY_PHOTOS map.",
+    "files": [
+      "public/images/dumas-near-castle.webp",
+      "public/images/dumas-near-sneh.webp",
+      "public/images/dumas-near-suvali.webp",
+      "public/images/dumas-near-hazira.webp",
+      "public/images/dumas-near-ubharat.webp",
+      "public/images/dumas-near-science.webp",
+      "public/images/dumas-near-chintamani.webp",
+      "public/images/dumas-near-sarthana.webp",
+      "public/images/dumas-near-bardoli.webp",
+      "public/images/navsari-city.webp"
+    ]
+  },
+  "hero": {
+    "source": null,
+    "status": "undecided",
+    "reason": "The Dumas destination record currently has image:null; gallery image must not be assumed to be the hero."
+  },
+  "safety": {
+    "deleteSourceFiles": false,
+    "moveSharedFiles": false,
+    "changeProductionImagePaths": false,
+    "mergeToMain": false,
+    "cityExplorerScope": false
+  }
+}
