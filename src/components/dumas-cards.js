@@ -13,7 +13,7 @@ const DUMAS_ICONS = ['🏖️', '🛕', '🌅', '🍽️'];
 // Icon for each nearby place, matched by the start of the English name.
 const NEARBY = [['Surat City', '🏰'], ['Sneh Rashmi', '🌳'], ['Suvali', '🏖️'], ['Hazira', '⚓'], ['Ubharat', '🌴'], ['Science', '🔭'], ['Chintamani', '🛕'], ['Sarthana', '🦌'], ['Bardoli', '🏛️']];
 
-// Build a predictable filename inside the destination's own image folder.
+// Build the agreed flat filename inside public/images/. Destination images stay separate from City Explorer folders.
 function imageSlug(value) {
   return String(value || '')
     .replace(/\s*\([^)]*\)\s*/g, ' ')
@@ -25,9 +25,9 @@ function imageSlug(value) {
     .replace(/^-+|-+$/g, '');
 }
 
-function attractionPhoto(destination, name) {
+function attractionPhoto(destination, name, type) {
   const attraction = imageSlug(name);
-  return attraction ? `/images/${destination}/${attraction}.webp` : null;
+  return attraction ? `/images/${destination}-${type}-${attraction}.webp` : null;
 }
 
 // The moving row of cards. cards: [{ label, sub, icon, photo, href, internal }]. Without a photo a card shows only icon and name.
@@ -109,7 +109,7 @@ export default function DumasCards({ slug, fact }) {
   if (!fact.items) return null;
   const cards = txs(fact.items).map((name, i) => {
     const englishName = fact.items.en[i];
-    const automaticPhoto = attractionPhoto(slug, englishName);
+    const automaticPhoto = attractionPhoto(slug, englishName, 'att');
     const legacyPhoto = (Object.entries(page.cards || {}).find(([start]) => englishName.startsWith(start)) || [])[1];
     return {
       label: tp(name),
@@ -143,8 +143,8 @@ export function DumasNearby({ slug, list }) {
       label: tp(name),
       sub: dist ? tp(dist) : '',
       icon: found[1],
-      photo: attractionPhoto(slug, en) || NEARBY_PHOTOS[en],
-      fallback: attractionPhoto(slug, en) ? NEARBY_PHOTOS[en] : null,
+      photo: attractionPhoto(slug, en, 'near') || NEARBY_PHOTOS[en],
+      fallback: attractionPhoto(slug, en, 'near') ? NEARBY_PHOTOS[en] : null,
       // Every card opens Google Maps; the Surat City card shows the castle, so it points there.
       href: mapsSearch((en === 'Surat City Heritage' ? 'Surat Castle, Surat' : en) + ', Gujarat, India'),
     };
