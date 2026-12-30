@@ -7,6 +7,7 @@ const img = (n) => {
     : n.startsWith('gira-att-') ? 'destinations/gira-waterfall/attractions'
     : n.startsWith('saputara-att-') ? 'destinations/saputara/attractions'
     : n.startsWith('wilson-att-') ? 'destinations/wilson-hills/attractions'
+    : n === 'statue-of-unity-sm' ? 'destinations/statue-of-unity/hero'
     : n.startsWith('statue-of-unity-') ? 'destinations/statue-of-unity/attractions'
     : null;
   return prefix ? `/images/${prefix}/${n}.webp` : `/images/${n}.webp`;
