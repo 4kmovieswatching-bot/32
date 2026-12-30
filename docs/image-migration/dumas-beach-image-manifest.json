@@ -14,19 +14,24 @@
       "source": "public/images/dumas-beach.webp",
       "target": "public/images/destinations/dumas-beach/gallery/dumas-beach.webp",
       "role": "gallery",
-      "status": "migrated"
+      "status": "migrated",
+      "detectedFileSignature": "PNG",
+      "extension": "webp",
+      "formatStatus": "mismatch-preserved-byte-for-byte-needs-browser-validation-or-conversion"
     },
     {
       "source": "public/images/dumas-beach-sm.webp",
       "target": "public/images/destinations/dumas-beach/gallery/dumas-beach-sm.webp",
       "role": "gallery-thumbnail",
-      "status": "migrated"
+      "status": "migrated",
+      "detectedFileSignature": "WebP"
     },
     {
       "source": "public/images/dumas-att-shoreline.webp",
       "target": "public/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp",
       "role": "main-attraction-fallback",
-      "status": "migrated"
+      "status": "migrated",
+      "detectedFileSignature": "WebP"
     },
     {
       "source": "public/images/dumas-att-ganesh-temple.webp",
@@ -83,5 +88,13 @@
     "cityExplorerScope": false,
     "sourcePathsRemovedAfterMove": true,
     "assetDataDeleted": false
+  },
+  "validation": {
+    "gitTreePathsVerified": true,
+    "blobContentsPreserved": true,
+    "productionBuild": "not-run",
+    "browserRendering": "not-run",
+    "englishGujaratiRoutes": "not-run",
+    "githubActionsRuns": 0
   }
 }
