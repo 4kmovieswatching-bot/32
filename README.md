@@ -56,7 +56,7 @@ There is **no backend, database or login**.
 | `/botad` | Botad Explorer (early version): many fields Verification Pending; last checked 2026-12-26 |
 | `/amreli` | Amreli Explorer (early version): many fields Verification Pending; last checked 2026-12-26 |
 
-"My trip" and the search date/travellers are saved in the visitor’s browser (localStorage). The language choice lasts only for the tab session, so a new visit opens in English.
+"My trip" and the search date/travellers are saved in the visitor’s browser (localStorage). Language is encoded in the URL: English is the default for non-`/gu` paths, while Gujarati pages use `/gu/...`.
 
 ## Where to change things
 
