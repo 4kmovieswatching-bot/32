@@ -64,7 +64,7 @@ There is **no backend, database or login**.
 |---|---|
 | Destination facts, sources, "last verified" dates | `src/data/destinations.js` and `src/data/rich.js` |
 | Trip plans | `src/data/trip-plans.js` |
-| A new city guide | new `src/data/<city>Data.js` + `src/components/<City>Explorer.jsx` + `src/app/<city>/page.jsx` + `src/app/gu/<city>/page.js`, then one entry in `src/components/cities.js` |
+| A new city guide | new `src/data/<city>Data.js` + `src/components/<City>Explorer.jsx` + `src/app/(en)/<city>/page.jsx` + `src/app/(gu)/gu/<city>/page.js`, then one entry in `src/components/cities.js` and one loader in `src/lib/cityRegistry.js` |
 | Any interface text (Gujarati + English) | `src/data/ui.js` |
 | Home tiles, popular cards, trust items | `src/data/home.js` |
 | Food categories, facility types, emergency numbers | `src/data/food-facilities.js` |
