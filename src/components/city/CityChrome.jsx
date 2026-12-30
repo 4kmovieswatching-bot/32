@@ -186,9 +186,10 @@ export function CityHero({ t, copied, onAddAll, onCopy, onShare }) {
 // Sticky five-tab bar. The active tab follows the section that is on screen.
 export function QuickTabs({ t, activeTab, onTab }) {
   const { TABS } = useCity();
+  const { tx } = useLang();
   return (
     <div className="bg-white border-b border-navy/10 sticky top-16 z-30 shadow-sm print:hidden">
-      <nav className="max-w-[1240px] mx-auto px-4 py-2.5 flex items-center gap-2 overflow-x-auto" aria-label="Sections">
+      <nav className="max-w-[1240px] mx-auto px-4 py-2.5 flex items-center gap-2 overflow-x-auto" aria-label={tx({ en: 'Sections', gu: 'વિભાગો' })}>
         {TABS.map((tab) => (
           <button
             key={tab.id}
