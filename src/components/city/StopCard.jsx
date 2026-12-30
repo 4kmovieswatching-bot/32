@@ -1,14 +1,20 @@
 'use client';
 
 import SafeImage from './SafeImage';
+import { useCity } from './CityContext';
 import { MapPin, Clock, Ticket, Navigation, Bookmark, BookmarkCheck, Utensils, ExternalLink } from 'lucide-react';
 
 // One stop of an itinerary. Pure display: all state and handlers come in as props.
 export default function StopCard({ stop, lang, t, isSaved, onToggleSave, mapUrl, onOpenFood }) {
+  const { CITY_META } = useCity();
   const gu = lang === 'gu';
   const name = gu ? stop.nameGu : stop.name;
   const notes = gu ? stop.notesGu : stop.notes;
   const badgeText = stop.isOptional ? (gu ? 'વૈકલ્પિક' : 'Optional') : `${t('stopNo')}${stop.stopNumber}`;
+  // City images are isolated from Destination images under /images/cities/<city>/<stop-id>.webp.
+  const cityImage = CITY_META?.slug && stop?.id
+    ? `/images/cities/${CITY_META.slug}/${stop.id}.webp`
+    : '';
 
   return (
     <article
@@ -17,7 +23,8 @@ export default function StopCard({ stop, lang, t, isSaved, onToggleSave, mapUrl,
     >
       <div className="sm:w-52 md:w-56 shrink-0 relative bg-navy-light print:hidden">
         <SafeImage
-          src={stop.image}
+          src={cityImage}
+          fallbackSrc={stop.image}
           alt={name}
           className="block w-full h-48 sm:h-full object-cover"
           fallback={
