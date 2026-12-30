@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "destination": "dumas-beach",
-  "status": "png-extension-corrected-latest-build-pending",
+  "status": "production-build-passed-browser-visual-check-pending",
   "targetRoot": "public/images/destinations/dumas-beach",
   "folders": [
     "hero",
@@ -13,11 +13,11 @@
     {
       "source": "public/images/dumas-beach.webp",
       "target": "public/images/destinations/dumas-beach/gallery/dumas-beach.png",
-      "role": "gallery",
-      "status": "moved-with-correct-png-extension",
+      "role": "gallery-and-current-hero-fallback",
+      "status": "migrated",
       "detectedFileSignature": "PNG",
-      "extension": "webp",
-      "formatStatus": "mismatch-preserved-byte-for-byte-needs-browser-validation-or-conversion",
+      "targetExtension": "png",
+      "formatStatus": "extension-corrected-with-original-bytes-preserved",
       "sourcePathsRemovedAfterMove": true
     },
     {
@@ -25,39 +25,21 @@
       "target": "public/images/destinations/dumas-beach/gallery/dumas-beach-sm.webp",
       "role": "gallery-thumbnail",
       "status": "migrated",
-      "detectedFileSignature": "WebP"
+      "detectedFileSignature": "WebP",
+      "sourcePathsRemovedAfterMove": true
     },
     {
       "source": "public/images/dumas-att-shoreline.webp",
       "target": "public/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp",
-      "role": "main-attraction-fallback",
+      "role": "black-sand-shoreline-fallback",
       "status": "migrated",
-      "detectedFileSignature": "WebP"
-    },
-    {
-      "source": "public/images/dumas-att-ganesh-temple.webp",
-      "target": null,
-      "role": "legacy-attraction-image",
-      "status": "hold-subject-and-usage-verification-required"
-    },
-    {
-      "source": "public/images/dumas-att-seafront.webp",
-      "target": null,
-      "role": "legacy-attraction-image",
-      "status": "hold-subject-and-usage-verification-required",
-      "sourcePathsRemovedAfterMove": true
-    },
-    {
-      "source": "public/images/dumas-att-snack-stalls.webp",
-      "target": null,
-      "role": "legacy-attraction-image",
-      "status": "hold-subject-and-usage-verification-required",
+      "detectedFileSignature": "WebP",
       "sourcePathsRemovedAfterMove": true
     },
     {
       "source": "public/images/dumas-att-seafront.webp",
       "target": "public/images/destinations/dumas-beach/main-attractions/seafront-promenade.webp",
-      "role": "main-attraction-fallback-walk-along-shore",
+      "role": "walk-along-shore-fallback",
       "status": "migrated",
       "detectedFileSignature": "WebP",
       "visualSubject": "seafront-promenade",
@@ -66,71 +48,89 @@
     {
       "source": "public/images/dumas-att-snack-stalls.webp",
       "target": "public/images/destinations/dumas-beach/main-attractions/local-snack-stalls.webp",
-      "role": "main-attraction-fallback-village-and-local-snacks",
+      "role": "village-and-local-snacks-fallback",
       "status": "migrated",
       "detectedFileSignature": "WebP",
       "visualSubject": "local-snack-stalls-and-food-court",
       "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-att-ganesh-temple.webp",
+      "target": "public/images/dumas-att-ganesh-temple.webp",
+      "role": "legacy-dariya-ganesh-temple-image",
+      "status": "retained-at-shared-root-pending-reference-audit",
+      "detectedFileSignature": "WebP",
+      "visualSubject": "Dariya Ganesh Temple",
+      "sourcePathsRemovedAfterMove": false
     }
   ],
-  "missingGeneratedMainAttractionFiles": [
-    "public/images/dumas-beach-att-black-sand-shoreline.webp",
-    "public/images/dumas-beach-att-sunset-views.webp",
-    "public/images/dumas-beach-att-a-walk-along-the-shore.webp",
-    "public/images/dumas-beach-att-dumas-village-and-local-snacks.webp",
-    "public/images/dumas-beach-att-suvali-beach-nearby-coastal-stop.webp"
+  "generatedMainAttractionPrimaryFiles": [
+    {
+      "path": "public/images/dumas-beach-att-black-sand-shoreline.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-sunset-views.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-a-walk-along-the-shore.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-dumas-village-and-local-snacks.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-suvali-beach-nearby-coastal-stop.webp",
+      "status": "not-uploaded-fallback-available"
+    }
   ],
   "sharedNearbyAssets": {
-    "status": "do-not-move",
-    "reason": "DumasNearby is a shared component rendered for multiple new-layout destination pages and falls back to the shared NEARBY_PHOTOS map.",
+    "status": "retain-at-shared-root-do-not-move",
+    "reason": "The shared DumasNearby component can render on multiple destination pages and uses NEARBY_PHOTOS as a fallback.",
     "files": [
-      "public/images/dumas-near-castle.webp",
-      "public/images/dumas-near-sneh.webp",
-      "public/images/dumas-near-suvali.webp",
-      "public/images/dumas-near-hazira.webp",
-      "public/images/dumas-near-ubharat.webp",
-      "public/images/dumas-near-science.webp",
-      "public/images/dumas-near-chintamani.webp",
-      "public/images/dumas-near-sarthana.webp",
-      "public/images/dumas-near-bardoli.webp",
-      "public/images/navsari-city.webp"
+      "dumas-near-castle.webp",
+      "dumas-near-sneh.webp",
+      "dumas-near-suvali.webp",
+      "dumas-near-hazira.webp",
+      "dumas-near-ubharat.webp",
+      "dumas-near-science.webp",
+      "dumas-near-chintamani.webp",
+      "dumas-near-sarthana.webp",
+      "dumas-near-bardoli.webp",
+      "navsari-city.webp"
     ]
   },
   "hero": {
-    "source": "public/images/destinations/dumas-beach/gallery/dumas-beach.webp",
-    "status": "same-image-used-as-current-hero-fallback-and-gallery",
-    "reason": "destination.js uses d.image || IMG[d.slug], so IMG['dumas-beach'] supplies the hero when d.image is null."
+    "path": "public/images/destinations/dumas-beach/gallery/dumas-beach.png",
+    "status": "same-PNG-image-used-by-IMG-fallback-for-hero-and-gallery",
+    "reason": "destination.js uses d.image || IMG[d.slug], and IMG['dumas-beach'] resolves to the corrected .png path."
+  },
+  "nearbyContent": {
+    "status": "no-Dumas-nearby-attraction-data-configured",
+    "renderedBehavior": "DumasNearby receives an empty list and shows the pending-text message; no nearby attraction cards currently render.",
+    "note": "Do not invent nearby entries. Add only after the attraction list and bilingual names/distances/maps are verified."
   },
   "safety": {
-    "deleteSourceFiles": false,
-    "moveSharedFiles": false,
-    "changeProductionImagePaths": false,
-    "mergeToMain": false,
+    "mainBranchModified": false,
+    "mergedToMain": false,
     "cityExplorerScope": false,
-    "sourcePathsRemovedAfterMove": true,
-    "assetDataDeleted": false
+    "sharedNearbyAssetsMoved": false,
+    "unverifiedLegacyImageDeleted": false
   },
   "validation": {
-    "gitTreePathsVerified": true,
-    "blobContentsPreserved": true,
-    "productionBuild": "previous-fallback-build-passed; latest-correct-png-path-build-pending",
-    "browserRendering": "not-independently-verified",
-    "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build",
-    "githubActionsRuns": 3,
-    "npmCi": "passed-107-packages-zero-vulnerabilities",
-    "vercelPreview": "ready-https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
-    "latestBuildRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52700333707",
-    "latestBuildConclusion": "success",
-    "fullSizeImageFormat": "corrected-by-using-.png-extension; original-bytes-preserved"
-  },
-  "visualInspection": {
-    "galleryThumbnail": "visually-inspected-sunset-beach-scene-with-Dumas-Beach-sign",
-    "legacyAssets": {
-      "public/images/dumas-att-ganesh-temple.webp": "visually-confirmed-Dariya-Ganesh-Temple",
-      "public/images/dumas-att-seafront.webp": "visually-confirmed-seafront-promenade-migrated-to-main-attractions",
-      "public/images/dumas-att-snack-stalls.webp": "visually-confirmed-local-snack-stalls-migrated-to-main-attractions"
-    },
-    "fullGallery": "not-visually-inspected-full-resolution-file-signature-remains-PNG-despite-webp-extension"
+    "latestCommit": "447b0dba3084f089310a3876bdd9328009411437",
+    "latestGithubActionsRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52700512758",
+    "latestGithubActionsConclusion": "success",
+    "latestBuildJob": "Install and production build",
+    "npmCi": "passed",
+    "productionBuild": "passed-on-latest-branch-commit",
+    "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build-on-code-equivalent-commit; latest run also passed",
+    "vercelPreview": "https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
+    "vercelPreviewStatus": "previously-reported-ready",
+    "browserRendering": "not-independently-verified; manual visual confirmation still required",
+    "imageUrlHttpChecks": "not-run"
   },
   "fallbackMappings": {
     "Black-sand shoreline": "main-attractions/black-sand-shoreline.webp",
