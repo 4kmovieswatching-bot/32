@@ -214,3 +214,15 @@ The generated primary URLs remain first choice. These paths are fallbacks if a g
 - PR #27 remains open and Draft. Its description explicitly says it is a validation-only PR and must not be merged. No merge has been performed.
 - Interactive visual inspection of the English and Gujarati preview pages could not be completed in this session: the preview URLs were not accessible through the available page-inspection route. Therefore browser rendering and live image HTTP responses remain the only technical validation items not independently confirmed here.
 - Five optional generated primary attraction photos remain for the user's later upload; current fallback mappings exist for all five and the production build passes without them.
+
+
+### Final post-merge audit — 2026-12-30
+
+- Dumas Beach migration PR #27 was merged into `main` successfully. Merge commit: `0a86cf38c4a8d65b50abc5b041035d2cbc305fc4`.
+- The final pre-merge application-code commit `7ac158237b86a3bf0925d279ffcca95613980118` passed GitHub Actions run [52703215151](https://github.com/4kmovieswatching-bot/32/actions/runs/52703215151). The `Install and production build` job completed successfully, including dependency installation and the production build.
+- The merged commit's Vercel status check is successful.
+- The manifest now records the actual merge state and latest verified build details. Historical notes above are retained as audit history; this section supersedes their earlier statements that the PR was unmerged.
+- Per the user's instruction, interactive browser visual testing of the English and Gujarati Dumas pages is intentionally left outstanding. Image URL HTTP checks are also not represented as passed.
+- Five optional dedicated attraction-primary images remain unuploaded. Existing fallback mappings are present for the current attraction cards, so these are content enhancements and not production-build blockers.
+- The Dariya Ganesh Temple image and shared nearby images remain at their existing root paths intentionally; they have not been deleted or moved as part of this pilot.
+- Scope remained limited to the Dumas Beach migration; City Explorer was not included.
