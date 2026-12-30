@@ -134,16 +134,16 @@
   },
   "validation": {
     "latestCommit": "5ed74e79bbff38256eff5ab20465feaa5a8f9177",
-    "latestGithubActionsRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52701559598",
+    "latestGithubActionsRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52701844466",
     "latestGithubActionsConclusion": "success",
     "latestBuildJob": "Install and production build",
     "npmCi": "passed",
-    "productionBuild": "passed-on-latest-code-commit",
-    "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build-on-code-equivalent-commit; latest run also passed",
+    "productionBuild": "passed-on-latest-branch-head",
+    "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build",
     "vercelPreview": "https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
-    "vercelPreviewStatus": "previously-reported-ready",
-    "browserRendering": "not-independently-verified; user-visible manual visual check remains",
-    "imageUrlHttpChecks": "not-run"
+    "vercelPreviewStatus": "Vercel commit status success; latest preview previously reported Ready",
+    "browserRendering": "not-independently-verified; interactive browser inspection unavailable",
+    "imageUrlHttpChecks": "not-independently-verified"
   },
   "fallbackMappings": {
     "Black-sand shoreline": "main-attractions/black-sand-shoreline.webp",
