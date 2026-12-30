@@ -125,7 +125,7 @@ export default function DumasCards({ slug, fact }) {
       // Dumas already has explicit folder mappings; other destinations prefer
       // the folder convention and fall back to their existing flat /images files.
       photo: isDumas ? legacyPhoto : (automaticPhoto || legacyPhoto || legacyAutomaticPhoto),
-      fallback: !isDumas ? (legacyPhoto || legacyAutomaticPhoto) : null,
+      fallback: !isDumas && slug !== 'surat-city' ? (legacyPhoto || legacyAutomaticPhoto) : null,
       href: (fact.mapsUrl && fact.mapsUrl[i]) || mapsSearch(englishName + ', ' + page.near),
     };
   });
