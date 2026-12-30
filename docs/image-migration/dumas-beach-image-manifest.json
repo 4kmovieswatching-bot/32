@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "destination": "dumas-beach",
-  "status": "pilot-code-build-passed-manual-browser-check-pending",
+  "status": "png-extension-corrected-latest-build-pending",
   "targetRoot": "public/images/destinations/dumas-beach",
   "folders": [
     "hero",
@@ -12,12 +12,13 @@
   "assets": [
     {
       "source": "public/images/dumas-beach.webp",
-      "target": "public/images/destinations/dumas-beach/gallery/dumas-beach.webp",
+      "target": "public/images/destinations/dumas-beach/gallery/dumas-beach.png",
       "role": "gallery",
-      "status": "migrated",
+      "status": "moved-with-correct-png-extension",
       "detectedFileSignature": "PNG",
       "extension": "webp",
-      "formatStatus": "mismatch-preserved-byte-for-byte-needs-browser-validation-or-conversion"
+      "formatStatus": "mismatch-preserved-byte-for-byte-needs-browser-validation-or-conversion",
+      "sourcePathsRemovedAfterMove": true
     },
     {
       "source": "public/images/dumas-beach-sm.webp",
@@ -112,14 +113,15 @@
   "validation": {
     "gitTreePathsVerified": true,
     "blobContentsPreserved": true,
-    "productionBuild": "passed-latest-branch-commit-4f1e7376-run-52700333707",
-    "browserRendering": "not-independently-rendered-in-this-session-preview-deployed-user-visible",
+    "productionBuild": "previous-fallback-build-passed; latest-correct-png-path-build-pending",
+    "browserRendering": "not-independently-verified",
     "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build",
     "githubActionsRuns": 3,
     "npmCi": "passed-107-packages-zero-vulnerabilities",
     "vercelPreview": "ready-https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
     "latestBuildRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52700333707",
-    "latestBuildConclusion": "success"
+    "latestBuildConclusion": "success",
+    "fullSizeImageFormat": "corrected-by-using-.png-extension; original-bytes-preserved"
   },
   "visualInspection": {
     "galleryThumbnail": "visually-inspected-sunset-beach-scene-with-Dumas-Beach-sign",
@@ -132,7 +134,7 @@
   },
   "fallbackMappings": {
     "Black-sand shoreline": "main-attractions/black-sand-shoreline.webp",
-    "Sunset views": "gallery/dumas-beach.webp",
+    "Sunset views": "gallery/dumas-beach.png",
     "A walk along the shore": "main-attractions/seafront-promenade.webp",
     "Dumas village and local snacks": "main-attractions/local-snack-stalls.webp",
     "Suvali Beach (nearby coastal stop)": "shared-root:/images/dumas-near-suvali.webp"
