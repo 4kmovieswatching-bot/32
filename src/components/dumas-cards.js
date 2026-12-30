@@ -13,7 +13,7 @@ const DUMAS_ICONS = ['🏖️', '🛕', '🌅', '🍽️'];
 // Icon for each nearby place, matched by the start of the English name.
 const NEARBY = [['Surat City', '🏰'], ['Sneh Rashmi', '🌳'], ['Suvali', '🏖️'], ['Hazira', '⚓'], ['Ubharat', '🌴'], ['Science', '🔭'], ['Chintamani', '🛕'], ['Sarthana', '🦌'], ['Bardoli', '🏛️']];
 
-// Build a predictable filename from an English attraction name. Existing explicit mappings take priority.
+// Build the agreed flat filename inside public/images/. Destination images stay separate from City Explorer folders.
 function imageSlug(value) {
   return String(value || '')
     .replace(/\s*\([^)]*\)\s*/g, ' ')
@@ -54,11 +54,19 @@ function CardRow({ cards }) {
           <div className="im">
             <img
               src={c.photo}
+              data-fallback={c.fallback || undefined}
               alt=""
               loading="lazy"
               onError={(event) => {
-                const tileElement = event.currentTarget.closest('.tile');
-                event.currentTarget.parentElement?.remove();
+                const image = event.currentTarget;
+                const fallback = image.dataset.fallback;
+                if (fallback && image.src !== new URL(fallback, window.location.href).href) {
+                  image.dataset.fallback = '';
+                  image.src = fallback;
+                  return;
+                }
+                const tileElement = image.closest('.tile');
+                image.parentElement?.remove();
                 tileElement?.classList.add('plain');
               }}
             />
@@ -99,12 +107,18 @@ export default function DumasCards({ slug, fact }) {
   const page = LAYOUT[slug];
   const { tx, txs } = useLang();
   if (!fact.items) return null;
-  const cards = txs(fact.items).map((name, i) => ({
-    label: tp(name),
-    icon: (slug === 'dumas-beach' ? DUMAS_ICONS : ICONS)[i % 4],
-    photo: (Object.entries(page.cards || {}).find(([start]) => fact.items.en[i].startsWith(start)) || [])[1] || attractionPhoto(slug, fact.items.en[i], 'att'),
-    href: (fact.mapsUrl && fact.mapsUrl[i]) || mapsSearch(fact.items.en[i] + ', ' + page.near),
-  }));
+  const cards = txs(fact.items).map((name, i) => {
+    const englishName = fact.items.en[i];
+    const automaticPhoto = attractionPhoto(slug, englishName, 'att');
+    const legacyPhoto = (Object.entries(page.cards || {}).find(([start]) => englishName.startsWith(start)) || [])[1];
+    return {
+      label: tp(name),
+      icon: (slug === 'dumas-beach' ? DUMAS_ICONS : ICONS)[i % 4],
+      photo: automaticPhoto || legacyPhoto,
+      fallback: automaticPhoto ? legacyPhoto : null,
+      href: (fact.mapsUrl && fact.mapsUrl[i]) || mapsSearch(englishName + ', ' + page.near),
+    };
+  });
   return (
     <section id="x-attractions" className="dcards">
       <h2>⭐ {tx({ en: 'Main attractions', gu: 'મુખ્ય આકર્ષણો' })}</h2>
@@ -129,7 +143,8 @@ export function DumasNearby({ slug, list }) {
       label: tp(name),
       sub: dist ? tp(dist) : '',
       icon: found[1],
-      photo: NEARBY_PHOTOS[en] || attractionPhoto(slug, en, 'near'),
+      photo: attractionPhoto(slug, en, 'near') || NEARBY_PHOTOS[en],
+      fallback: attractionPhoto(slug, en, 'near') ? NEARBY_PHOTOS[en] : null,
       // Every card opens Google Maps; the Surat City card shows the castle, so it points there.
       href: mapsSearch((en === 'Surat City Heritage' ? 'Surat Castle, Surat' : en) + ', Gujarat, India'),
     };

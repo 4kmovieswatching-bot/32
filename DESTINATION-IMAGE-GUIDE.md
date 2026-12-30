@@ -2,55 +2,59 @@
 
 This guide applies to the 61 Destination detail pages. It does not change City Explorer pages.
 
-## Folder
+## Folder structure
 
-Put destination attraction photos in:
+Keep Destination attraction images directly inside:
 
 `public/images/`
 
-Use WebP files (`.webp`) and keep filenames lowercase.
+Do not create a separate subfolder for each Destination. The filename itself identifies the destination and attraction.
 
-## Main Attraction images
+## How to name an image
 
-Use this filename pattern:
+Use the destination URL slug, the image type, and the attraction's English name shown on the page:
 
-`<destination-slug>-att-<attraction-slug>.webp`
+- Main Attraction: `<destination-slug>-att-<attraction-slug>.webp`
+- Nearby Attraction: `<destination-slug>-near-<attraction-slug>.webp`
 
-Examples:
-
-- `dumas-beach-att-black-sand-shoreline.webp`
-- `surat-city-att-dumas-castle.webp`
-- `saputara-att-saputara-lake.webp`
-
-## Nearby Attraction images
-
-Use this filename pattern:
-
-`<destination-slug>-near-<nearby-place-slug>.webp`
-
-Examples:
-
-- `surat-city-near-dumas-beach.webp`
-- `surat-city-near-navsari-town.webp`
-- `dumas-beach-near-suvali-beach.webp`
-
-## How names are converted
-
-Start with the attraction's English name shown on the page:
+For the attraction part:
 
 - Convert letters to lowercase.
 - Replace spaces and punctuation with hyphens.
 - Convert `&` to `and`.
-- Ignore text in parentheses, such as `(nearby stop)`.
+- Ignore text in parentheses, such as a distance or nearby-stop note.
 
-For example, `Black-sand shoreline` becomes `black-sand-shoreline`.
+Examples:
 
-The destination part must use the exact destination slug from the page URL, for example `surat-city` or `dumas-beach`.
+- Main Attraction, Surat City — Surat Castle: `surat-city-att-surat-castle.webp`
+- Nearby Attraction, Surat City — Navsari Town: `surat-city-near-navsari-town.webp`
+- Main Attraction, Somnath — Somnath Jyotirlinga Temple: `somnath-att-somnath-jyotirlinga-temple.webp`
+- Nearby Attraction, Saputara — Sunrise Point: `saputara-near-sunrise-point.webp`
 
-## Important
+Full paths:
 
-- Do not rename the destination slug.
-- Keep the existing image mappings; they take priority over the automatic filename pattern. To replace an already mapped photo, upload the replacement using its current filename. Use the patterns above for new or currently unmapped attraction photos.
-- If an image file is not present, its card falls back to the existing icon/name style. A broken image should not remain visible.
-- Uploading a correctly named file into `public/images/` is enough for the automatic filename pattern; no per-page code edit is required.
-- This guide covers Main Attractions and Nearby Attractions. Hero and Gallery images continue using their existing mappings.
+- `public/images/surat-city-att-surat-castle.webp`
+- `public/images/surat-city-near-navsari-town.webp`
+- `public/images/somnath-att-somnath-jyotirlinga-temple.webp`
+
+## Image priority and fallback
+
+- The correctly named automatic image is checked first.
+- If it is missing or fails to load, the site tries the existing explicitly mapped image.
+- If both images are unavailable, the card falls back to its icon/name style; a broken image should not remain visible.
+- Hero and Gallery images keep their existing mappings.
+- Do not rename or delete existing image files as part of this change.
+
+## Keep City Explorer separate
+
+City Explorer images use a different folder and naming rule:
+
+`public/images/cities/<city-slug>/<stop-id>.webp`
+
+For example: `public/images/cities/surat/surat-fort.webp`.
+
+Do not put City Explorer images in the Destination root folder, and do not put Destination images in `public/images/cities/`.
+
+## File format
+
+Use real WebP image files. Do not simply rename JPG or PNG files to `.webp`; convert them to WebP first.
