@@ -1,6 +1,16 @@
 // Pages that use the Dumas Beach layout.
 // place/lat/lon: live weather. near: added to card map searches. cards: picture for an attraction, by the start of its English name.
-const img = (n) => `/images/${n}.webp`;
+const img = (n) => {
+  const prefix = n.startsWith('dumas-att-') ? 'destinations/dumas-beach/attractions'
+    : n.startsWith('dumas-near-') ? 'destinations/dumas-beach/nearby-attractions'
+    : n.startsWith('dang-att-') ? 'destinations/dang-region/attractions'
+    : n.startsWith('gira-att-') ? 'destinations/gira-waterfall/attractions'
+    : n.startsWith('saputara-att-') ? 'destinations/saputara/attractions'
+    : n.startsWith('wilson-att-') ? 'destinations/wilson-hills/attractions'
+    : n.startsWith('statue-of-unity-') ? 'destinations/statue-of-unity/attractions'
+    : null;
+  return prefix ? `/images/${prefix}/${n}.webp` : `/images/${n}.webp`;
+};
 
 export const LAYOUT = {
   'mandvi-beach': {

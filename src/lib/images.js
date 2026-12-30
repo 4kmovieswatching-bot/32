@@ -19,16 +19,16 @@ export const IMG = {
   "gir-national-park-lion": "/images/destinations/gir-national-park/hero/gir-national-park-lion.webp",
   "gir-national-park": "/images/destinations/gir-national-park/hero/gir-national-park-lion.webp",
   "gira-waterfall": "/images/destinations/gira-waterfall/hero/gira-waterfall.webp",
-  "statue-of-unity-valley-of-flowers": "/images/statue-of-unity-valley-of-flowers.webp",
-  "statue-of-unity-arogya-van": "/images/statue-of-unity-arogya-van.webp",
-  "statue-of-unity-butterfly-garden": "/images/statue-of-unity-butterfly-garden.webp",
-  "statue-of-unity-cactus-garden": "/images/statue-of-unity-cactus-garden.webp",
-  "statue-of-unity-ekta-nursery": "/images/statue-of-unity-ekta-nursery.webp",
-  "statue-of-unity-jungle-safari": "/images/statue-of-unity-jungle-safari.webp",
-  "statue-of-unity-vishwa-van": "/images/statue-of-unity-vishwa-van.webp",
-  "statue-of-unity-ekta-mall": "/images/statue-of-unity-ekta-mall.webp",
-  "statue-of-unity-sardar-sarovar-dam": "/images/statue-of-unity-sardar-sarovar-dam.webp",
-  "statue-of-unity-laser-light-sound-show": "/images/statue-of-unity-laser-light-sound-show.webp",
+  "statue-of-unity-valley-of-flowers": "/images/destinations/statue-of-unity/attractions/statue-of-unity-valley-of-flowers.webp",
+  "statue-of-unity-arogya-van": "/images/destinations/statue-of-unity/attractions/statue-of-unity-arogya-van.webp",
+  "statue-of-unity-butterfly-garden": "/images/destinations/statue-of-unity/attractions/statue-of-unity-butterfly-garden.webp",
+  "statue-of-unity-cactus-garden": "/images/destinations/statue-of-unity/attractions/statue-of-unity-cactus-garden.webp",
+  "statue-of-unity-ekta-nursery": "/images/destinations/statue-of-unity/attractions/statue-of-unity-ekta-nursery.webp",
+  "statue-of-unity-jungle-safari": "/images/destinations/statue-of-unity/attractions/statue-of-unity-jungle-safari.webp",
+  "statue-of-unity-vishwa-van": "/images/destinations/statue-of-unity/attractions/statue-of-unity-vishwa-van.webp",
+  "statue-of-unity-ekta-mall": "/images/destinations/statue-of-unity/attractions/statue-of-unity-ekta-mall.webp",
+  "statue-of-unity-sardar-sarovar-dam": "/images/destinations/statue-of-unity/attractions/statue-of-unity-sardar-sarovar-dam.webp",
+  "statue-of-unity-laser-light-sound-show": "/images/destinations/statue-of-unity/attractions/statue-of-unity-laser-light-sound-show.webp",
   "statue-of-unity-named": "/images/destinations/statue-of-unity/hero/statue-of-unity.webp",
   "rann-sign": "/images/destinations/rann-of-kutch/gallery/rann-of-kutch.webp",
   "hero": "/images/hero.webp",
@@ -98,4 +98,4 @@ const SMALL_IMAGE_PATHS = {
 export const thumb = (url) => (url ? (SMALL_IMAGE_PATHS[url] || (HAS_SMALL.has(url) ? url.replace('.webp', '-sm.webp') : url)) : url);
 
 // Illustration images (not real photographs) – shown with a label in the gallery
-export const ILLUSTRATION = new Set(['/images/statue-of-unity-valley-of-flowers.webp', '/images/statue-of-unity-arogya-van.webp', '/images/statue-of-unity-butterfly-garden.webp', '/images/statue-of-unity-cactus-garden.webp', '/images/statue-of-unity-ekta-nursery.webp', '/images/statue-of-unity-jungle-safari.webp', '/images/statue-of-unity-vishwa-van.webp', '/images/statue-of-unity-ekta-mall.webp', '/images/statue-of-unity-sardar-sarovar-dam.webp', '/images/statue-of-unity-laser-light-sound-show.webp']);
+export const ILLUSTRATION = new Set(['/images/destinations/statue-of-unity/attractions/statue-of-unity-valley-of-flowers.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-arogya-van.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-butterfly-garden.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-cactus-garden.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-ekta-nursery.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-jungle-safari.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-vishwa-van.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-ekta-mall.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-sardar-sarovar-dam.webp', '/images/destinations/statue-of-unity/attractions/statue-of-unity-laser-light-sound-show.webp']);
