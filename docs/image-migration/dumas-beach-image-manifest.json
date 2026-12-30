@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "destination": "dumas-beach",
-  "status": "pilot-migration-build-passed-browser-validation-pending",
+  "status": "verified-fallbacks-mapped-latest-code-build-pending",
   "targetRoot": "public/images/destinations/dumas-beach",
   "folders": [
     "hero",
@@ -43,13 +43,33 @@
       "source": "public/images/dumas-att-seafront.webp",
       "target": null,
       "role": "legacy-attraction-image",
-      "status": "hold-subject-and-usage-verification-required"
+      "status": "hold-subject-and-usage-verification-required",
+      "sourcePathsRemovedAfterMove": true
     },
     {
       "source": "public/images/dumas-att-snack-stalls.webp",
       "target": null,
       "role": "legacy-attraction-image",
-      "status": "hold-subject-and-usage-verification-required"
+      "status": "hold-subject-and-usage-verification-required",
+      "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-att-seafront.webp",
+      "target": "public/images/destinations/dumas-beach/main-attractions/seafront-promenade.webp",
+      "role": "main-attraction-fallback-walk-along-shore",
+      "status": "migrated",
+      "detectedFileSignature": "WebP",
+      "visualSubject": "seafront-promenade",
+      "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-att-snack-stalls.webp",
+      "target": "public/images/destinations/dumas-beach/main-attractions/local-snack-stalls.webp",
+      "role": "main-attraction-fallback-village-and-local-snacks",
+      "status": "migrated",
+      "detectedFileSignature": "WebP",
+      "visualSubject": "local-snack-stalls-and-food-court",
+      "sourcePathsRemovedAfterMove": true
     }
   ],
   "missingGeneratedMainAttractionFiles": [
@@ -92,20 +112,27 @@
   "validation": {
     "gitTreePathsVerified": true,
     "blobContentsPreserved": true,
-    "productionBuild": "passed-github-actions-run-52700005470",
-    "browserRendering": "not-run-preview-deployed-for-manual-visual-check",
+    "productionBuild": "previous-code-commit-3fb0497-passed-latest-code-commit-47b3651-pending",
+    "browserRendering": "not-run-preview-of-latest-commit-pending",
     "englishGujaratiRoutes": "both-dumas-routes-generated-in-production-build",
     "githubActionsRuns": 1,
     "npmCi": "passed-107-packages-zero-vulnerabilities",
-    "vercelPreview": "ready-https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app"
+    "vercelPreview": "previous-preview-ready-for-commit-3fb0497-latest-preview-pending"
   },
   "visualInspection": {
     "galleryThumbnail": "visually-inspected-sunset-beach-scene-with-Dumas-Beach-sign",
     "legacyAssets": {
       "public/images/dumas-att-ganesh-temple.webp": "visually-confirmed-Dariya-Ganesh-Temple",
-      "public/images/dumas-att-seafront.webp": "visually-confirmed-seafront-promenade",
-      "public/images/dumas-att-snack-stalls.webp": "visually-confirmed-local-snack-stalls-and-food-court"
+      "public/images/dumas-att-seafront.webp": "visually-confirmed-seafront-promenade-migrated-to-main-attractions",
+      "public/images/dumas-att-snack-stalls.webp": "visually-confirmed-local-snack-stalls-migrated-to-main-attractions"
     },
     "fullGallery": "not-visually-inspected-full-resolution-file-signature-remains-PNG-despite-webp-extension"
+  },
+  "fallbackMappings": {
+    "Black-sand shoreline": "main-attractions/black-sand-shoreline.webp",
+    "Sunset views": "gallery/dumas-beach.webp",
+    "A walk along the shore": "main-attractions/seafront-promenade.webp",
+    "Dumas village and local snacks": "main-attractions/local-snack-stalls.webp",
+    "Suvali Beach (nearby coastal stop)": "shared-root:/images/dumas-near-suvali.webp"
   }
 }
