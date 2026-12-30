@@ -10,6 +10,19 @@ import { LAYOUT, NEARBY_PHOTOS } from './dumas-config';
 const ICONS = ['📍', '🏞️', '🌅', '⭐'];
 const DUMAS_ICONS = ['🏖️', '🛕', '🌅', '🍽️'];
 
+// Surat's supplied filenames use descriptive "and" wording, so keep explicit
+// exact mappings rather than relying on the generic title-to-slug conversion.
+const SURAT_CITY_PHOTOS = {
+  'Surat Castle (Old Fort)': 'surat-castle-old-fort.webp',
+  'Gopi Talav & Lakefront': 'gopi-talav-and-lakefront.webp',
+  'Dutch & Armenian Cemeteries': 'dutch-and-armenian-cemeteries.webp',
+  'Chintamani Jain Temple': 'chintamani-jain-temple.webp',
+  'Science Centre Surat & Planetarium': 'science-centre-surat-and-planetarium.webp',
+  'Sardar Vallabhbhai Patel Museum (at Science Centre)': 'sardar-vallabhbhai-patel-museum-at-science-centre.webp',
+  'Tapi Riverfront & Cable-Stayed Bridge': 'tapi-riverfront-and-cable-stayed-bridge.webp',
+  'Sarthana Nature Park': 'sarthana-nature-park.webp',
+};
+
 // Icon for each nearby place, matched by the start of the English name.
 const NEARBY = [['Surat City', '🏰'], ['Sneh Rashmi', '🌳'], ['Suvali', '🏖️'], ['Hazira', '⚓'], ['Ubharat', '🌴'], ['Science', '🔭'], ['Chintamani', '🛕'], ['Sarthana', '🦌'], ['Bardoli', '🏛️']];
 
@@ -115,7 +128,10 @@ export default function DumasCards({ slug, fact }) {
   if (!fact.items) return null;
   const cards = txs(fact.items).map((name, i) => {
     const englishName = fact.items.en[i];
-    const automaticPhoto = attractionPhoto(slug, englishName, 'att');
+    const suratPhoto = slug === 'surat-city' ? SURAT_CITY_PHOTOS[englishName] : null;
+    const automaticPhoto = suratPhoto
+      ? `/images/destinations/surat-city/main-attractions/${suratPhoto}`
+      : attractionPhoto(slug, englishName, 'att');
     const legacyAutomaticPhoto = legacyAttractionPhoto(slug, englishName, 'att');
     const legacyPhoto = (Object.entries(page.cards || {}).find(([start]) => englishName.startsWith(start)) || [])[1];
     const isDumas = slug === 'dumas-beach';
@@ -140,7 +156,7 @@ export default function DumasCards({ slug, fact }) {
 export function DumasNearby({ slug, list }) {
   const { tx, t } = useLang();
   if (!list.length) return <p className="muted">{t('pendingText')}</p>;
-  const cards = list.map((n) => {
+  const makeCards = (items) => items.map((n) => {
     // "Suvali Beach (~28 km, indicative)" -> name on top, distance on the small line.
     const split = (v) => {
       const m = v.match(/^(.*?)\s*\((.*)\)\s*$/);
@@ -159,9 +175,17 @@ export function DumasNearby({ slug, list }) {
       href: mapsSearch((en === 'Surat City Heritage' ? 'Surat Castle, Surat' : en) + ', Gujarat, India'),
     };
   });
+  const nearbyCards = makeCards(list.filter((n) => n.group !== 'extended'));
+  const extendedCards = makeCards(list.filter((n) => n.group === 'extended'));
   return (
     <div className="dcards dnear">
-      <CardRow cards={cards} />
+      {nearbyCards.length ? <CardRow cards={nearbyCards} /> : null}
+      {extendedCards.length ? (
+        <>
+          <h3>{tx({ en: 'Extended nearby', gu: 'થોડાં વધુ દૂરનાં સ્થળો' })}</h3>
+          <CardRow cards={extendedCards} />
+        </>
+      ) : null}
     </div>
   );
 }

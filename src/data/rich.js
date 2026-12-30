@@ -4827,6 +4827,43 @@ export const rich = {
               "status": "checked"
             }
     ],
+      {
+        "n": {
+          "gu": "ઉકાઈ ડેમ (~92 કિમી, સૂચક)",
+          "en": "Ukai Dam (~92 km, indicative)"
+        },
+        "d": {
+          "gu": "તાપી નદી પર આવેલો મોટો ડેમ અને જળાશય; સુરતથી રસ્તે આશરે 92 કિમી.",
+          "en": "Major dam and reservoir on the Tapi River, approximately 92 km by road from Surat."
+        },
+        "status": "estimate",
+        "group": "extended"
+      },
+      {
+        "n": {
+          "gu": "વાંસદા રાષ્ટ્રીય ઉદ્યાન (~106 કિમી, સૂચક)",
+          "en": "Vansda National Park (~106 km, indicative)"
+        },
+        "d": {
+          "gu": "દક્ષિણ ગુજરાતનું જૈવવિવિધ્યસભર જંગલ અને રાષ્ટ્રીય ઉદ્યાન; ગુજરાત ટુરિઝમ મુજબ સુરતથી આશરે 106 કિમી.",
+          "en": "Biodiverse forest and national park in South Gujarat; Gujarat Tourism lists it at approximately 106 km from Surat."
+        },
+        "status": "estimate",
+        "group": "extended"
+      },
+      {
+        "n": {
+          "gu": "ધરમપુર વિલ્સન હિલ્સ (~121 કિમી, સૂચક)",
+          "en": "Dharampur Wilson Hills (~121 km, indicative)"
+        },
+        "d": {
+          "gu": "ધરમપુર નજીકનું ઊંચાઈવાળું હિલ સ્ટેશન; સુરતથી રસ્તે આશરે 121 કિમી.",
+          "en": "Hill station near Dharampur, approximately 121 km by road from Surat."
+        },
+        "status": "estimate",
+        "group": "extended"
+      }
+    ],
     "faq": [
       {
         "status": "checked",
