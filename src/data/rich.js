@@ -4826,7 +4826,7 @@ export const rich = {
               },
               "status": "checked"
             }
-    ],
+    ,
       {
         "n": {
           "gu": "ઉકાઈ ડેમ (~92 કિમી, સૂચક)",
