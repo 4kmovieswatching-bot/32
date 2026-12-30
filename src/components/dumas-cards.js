@@ -160,7 +160,7 @@ export default function DumasCards({ slug, fact }) {
   return (
     <section id="x-attractions" className="dcards">
       <h2>⭐ {tx({ en: 'Main attractions', gu: 'મુખ્ય આકર્ષણો' })}</h2>
-      <CardRow cards={cards} />
+      <CardRow cards={cards} manual={slug === 'surat-city'} />
     </section>
   );
 }
