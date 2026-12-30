@@ -108,9 +108,22 @@
     "reason": "destination.js uses d.image || IMG[d.slug], and IMG['dumas-beach'] resolves to the corrected .png path."
   },
   "nearbyContent": {
-    "status": "no-Dumas-nearby-attraction-data-configured",
-    "renderedBehavior": "DumasNearby receives an empty list and shows the pending-text message; no nearby attraction cards currently render.",
-    "note": "Do not invent nearby entries. Add only after the attraction list and bilingual names/distances/maps are verified."
+    "status": "configured-in-rich-data",
+    "count": 8,
+    "source": "src/data/rich.js -> rich['dumas-beach'].nearby",
+    "rendering": "destination.js richOf(d) passes nearby list to DumasNearby; cards render with destination-specific generated image paths, shared NEARBY_PHOTOS fallbacks, and Google Maps search links.",
+    "distanceCaveat": "Displayed distances are explicitly indicative where shown; verify route and current conditions before travel.",
+    "items": [
+      "Surat City Heritage",
+      "Sneh Rashmi Botanical Garden",
+      "Suvali Beach (~28 km, indicative)",
+      "Hazira Port & Beach (~25 km, indicative)",
+      "Ubharat Beach (~45 km, indicative)",
+      "Science Centre Surat (~13 km, indicative)",
+      "Chintamani Jain Temple (~19 km, indicative)",
+      "Sarthana Nature Park (~26 km, indicative)"
+    ],
+    "noNearbyDataClaim": false
   },
   "safety": {
     "mainBranchModified": false,
@@ -120,16 +133,16 @@
     "unverifiedLegacyImageDeleted": false
   },
   "validation": {
-    "latestCommit": "447b0dba3084f089310a3876bdd9328009411437",
-    "latestGithubActionsRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52700512758",
+    "latestCommit": "5ed74e79bbff38256eff5ab20465feaa5a8f9177",
+    "latestGithubActionsRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52701559598",
     "latestGithubActionsConclusion": "success",
     "latestBuildJob": "Install and production build",
     "npmCi": "passed",
-    "productionBuild": "passed-on-latest-branch-commit",
+    "productionBuild": "passed-on-latest-code-commit",
     "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build-on-code-equivalent-commit; latest run also passed",
     "vercelPreview": "https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
     "vercelPreviewStatus": "previously-reported-ready",
-    "browserRendering": "not-independently-verified; manual visual confirmation still required",
+    "browserRendering": "not-independently-verified; user-visible manual visual check remains",
     "imageUrlHttpChecks": "not-run"
   },
   "fallbackMappings": {
