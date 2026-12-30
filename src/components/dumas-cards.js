@@ -27,6 +27,12 @@ function imageSlug(value) {
 
 function attractionPhoto(destination, name, type) {
   const attraction = imageSlug(name);
+  const folder = type === 'att' ? 'main-attractions' : 'nearby-attractions';
+  return attraction ? `/images/destinations/${destination}/${folder}/${attraction}.webp` : null;
+}
+
+function legacyAttractionPhoto(destination, name, type) {
+  const attraction = imageSlug(name);
   return attraction ? `/images/${destination}-${type}-${attraction}.webp` : null;
 }
 
@@ -110,15 +116,16 @@ export default function DumasCards({ slug, fact }) {
   const cards = txs(fact.items).map((name, i) => {
     const englishName = fact.items.en[i];
     const automaticPhoto = attractionPhoto(slug, englishName, 'att');
+    const legacyAutomaticPhoto = legacyAttractionPhoto(slug, englishName, 'att');
     const legacyPhoto = (Object.entries(page.cards || {}).find(([start]) => englishName.startsWith(start)) || [])[1];
     const isDumas = slug === 'dumas-beach';
     return {
       label: tp(name),
       icon: (isDumas ? DUMAS_ICONS : ICONS)[i % 4],
-      // Dumas' dedicated primary uploads are not present yet. Use its verified,
-      // migrated folder assets directly instead of requesting missing URLs first.
-      photo: isDumas ? legacyPhoto : (automaticPhoto || legacyPhoto),
-      fallback: !isDumas && automaticPhoto ? legacyPhoto : null,
+      // Dumas already has explicit folder mappings; other destinations prefer
+      // the folder convention and fall back to their existing flat /images files.
+      photo: isDumas ? legacyPhoto : (automaticPhoto || legacyPhoto || legacyAutomaticPhoto),
+      fallback: !isDumas ? (legacyPhoto || legacyAutomaticPhoto) : null,
       href: (fact.mapsUrl && fact.mapsUrl[i]) || mapsSearch(englishName + ', ' + page.near),
     };
   });
@@ -146,8 +153,8 @@ export function DumasNearby({ slug, list }) {
       label: tp(name),
       sub: dist ? tp(dist) : '',
       icon: found[1],
-      photo: attractionPhoto(slug, en, 'near') || NEARBY_PHOTOS[en],
-      fallback: attractionPhoto(slug, en, 'near') ? NEARBY_PHOTOS[en] : null,
+      photo: attractionPhoto(slug, en, 'near') || legacyAttractionPhoto(slug, en, 'near') || NEARBY_PHOTOS[en],
+      fallback: legacyAttractionPhoto(slug, en, 'near') || NEARBY_PHOTOS[en] || null,
       // Every card opens Google Maps; the Surat City card shows the castle, so it points there.
       href: mapsSearch((en === 'Surat City Heritage' ? 'Surat Castle, Surat' : en) + ', Gujarat, India'),
     };
