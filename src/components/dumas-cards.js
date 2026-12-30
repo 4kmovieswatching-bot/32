@@ -50,7 +50,7 @@ function legacyAttractionPhoto(destination, name, type) {
 }
 
 // The moving row of cards. cards: [{ label, sub, icon, photo, href, internal }]. Without a photo a card shows only icon and name.
-function CardRow({ cards }) {
+function CardRow({ cards, manual = false }) {
   const [paused, setPaused] = useState(false);
   const { tx } = useLang();
   // Up to 4 cards fit on one screen: show each once, without moving.
@@ -100,6 +100,18 @@ function CardRow({ cards }) {
       </Tag>
     );
   };
+
+  if (manual) {
+    return (
+      <div className="category-carousel manual-carousel">
+        <div className="category-track">
+          <div className="category-set">
+            {cards.map((c, n) => tile(c, n, false))}
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   if (!slide) return <div className="cardgrid">{cards.map((c, n) => tile(c, n, false))}</div>;
 
@@ -180,7 +192,7 @@ export function DumasNearby({ slug, list }) {
   const allNearbyCards = [...nearbyCards, ...extendedCards];
   return (
     <div className="dcards dnear">
-      {allNearbyCards.length ? <CardRow cards={allNearbyCards} /> : null}
+      {allNearbyCards.length ? <CardRow cards={allNearbyCards} manual /> : null}
     </div>
   );
 }
