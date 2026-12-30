@@ -7,55 +7,64 @@ Scope: 61 Destination pages only. City Explorer (30 pages) is explicitly out of 
 ## Safety status
 - No existing image files have been deleted, renamed, or moved.
 - No production image paths have been changed.
-- The migration is being staged destination-by-destination so existing pages keep working.
-- Do not merge this branch until the complete reference audit and production build pass.
+- This is a source inventory and migration plan only; do not treat it as a completed migration.
+- Do not merge until all references are migrated and the production build passes.
 
-## Dumas Beach — first-pass source inventory
+## Dumas Beach — verified first-pass inventory
 
 Destination slug: `dumas-beach`
 
-### Existing hero/gallery source
-- Destination data currently has `image: null`.
-- `src/lib/images.js` maps gallery key `dumas-beach` to `/images/dumas-beach.webp`.
-- `GALLERY['dumas-beach']` currently contains only `dumas-beach`.
-- Therefore `/images/dumas-beach.webp` is the existing gallery image; it is not yet a separately configured hero image.
+### Hero and gallery
+- `src/data/destinations.js`: Dumas record currently has `image: null`.
+- `src/lib/images.js`: gallery key `dumas-beach` maps to `/images/dumas-beach.webp`.
+- `GALLERY['dumas-beach']` contains only `dumas-beach`.
+- Both `public/images/dumas-beach.webp` and its small copy `public/images/dumas-beach-sm.webp` exist.
+- Because the destination record's image is null, the Dumas hero is not currently configured with a dedicated hero image through the destination data. Do not assume the gallery image is automatically the hero.
 
-### Main attraction cards
-The current data in `src/data/destinations.js` lists these English attraction labels. `src/components/dumas-cards.js` builds the primary image path from the destination slug and a normalized attraction label using the `att` category.
+### Main attractions — source code behavior
+`src/components/dumas-cards.js` generates a primary image path as:
+`/images/<destination-slug>-att-<normalized-English-attraction-name>.webp`
 
-| Existing attraction label | Current generated image path |
-|---|---|
-| Black-sand shoreline | `/images/dumas-beach-att-black-sand-shoreline.webp` |
-| Sunset views | `/images/dumas-beach-att-sunset-views.webp` |
-| A walk along the shore | `/images/dumas-beach-att-a-walk-along-the-shore.webp` |
-| Dumas village and local snacks | `/images/dumas-beach-att-dumas-village-and-local-snacks.webp` |
-| Suvali Beach (nearby coastal stop) | `/images/dumas-beach-att-suvali-beach-nearby-coastal-stop.webp` |
+Current Dumas attraction labels and generated paths:
 
-Legacy fallback images in `src/components/dumas-config.js`:
-- Black-sand shoreline → `/images/dumas-att-shoreline.webp` (prefix match: `Black-sand`)
-- Other four labels do not currently match a legacy card key by prefix, so no legacy card fallback is selected for them.
+| Existing attraction label | Generated primary path | File currently present? | Legacy fallback |
+|---|---|---:|---|
+| Black-sand shoreline | `/images/dumas-beach-att-black-sand-shoreline.webp` | No | `/images/dumas-att-shoreline.webp` exists |
+| Sunset views | `/images/dumas-beach-att-sunset-views.webp` | No | None matched |
+| A walk along the shore | `/images/dumas-beach-att-a-walk-along-the-shore.webp` | No | None matched |
+| Dumas village and local snacks | `/images/dumas-beach-att-dumas-village-and-local-snacks.webp` | No | None matched |
+| Suvali Beach (nearby coastal stop) | `/images/dumas-beach-att-suvali-beach-nearby-coastal-stop.webp` | No | None matched |
 
-### Nearby card image sources
-`src/components/dumas-cards.js` builds nearby-card paths as:
-`/images/dumas-beach-near-<normalized-nearby-name>.webp`
-and falls back to the exact-name entries in `NEARBY_PHOTOS` from `src/components/dumas-config.js`.
+Existing legacy Dumas attraction files confirmed in `public/images/`:
+- `dumas-att-shoreline.webp`
+- `dumas-att-ganesh-temple.webp`
+- `dumas-att-seafront.webp`
+- `dumas-att-snack-stalls.webp`
 
-The currently defined shared nearby-photo keys relevant to the Dumas/South Gujarat area include:
-- Dumas Beach → `/images/dumas-beach.webp`
-- Navsari Town → `/images/navsari-city.webp`
-- Surat City Heritage → `/images/dumas-near-castle.webp`
-- Sneh Rashmi Botanical Garden → `/images/dumas-near-sneh.webp`
-- Suvali Beach → `/images/dumas-near-suvali.webp`
-- Hazira Port & Beach → `/images/dumas-near-hazira.webp`
-- Ubharat Beach → `/images/dumas-near-ubharat.webp`
-- Science Centre Surat → `/images/dumas-near-science.webp`
-- Chintamani Jain Temple → `/images/dumas-near-chintamani.webp`
-- Sarthana Nature Park → `/images/dumas-near-sarthana.webp`
-- Bardoli Town → `/images/dumas-near-bardoli.webp`
+Important: the current card code only chooses a legacy fallback when the English attraction label starts with a key in `LAYOUT['dumas-beach'].cards`. The only current label that matches is `Black-sand shoreline` → `dumas-att-shoreline.webp`. The other three legacy files are not currently selected by the present five attraction labels. Do not silently reassign them to unrelated attractions.
 
-The actual Dumas nearby list must be reconciled against the destination detail/override data before finalizing the folder manifest. Do not assume every shared nearby key is used on Dumas.
+### Nearby attractions
+- `src/components/destination.js`: `baseOf(d)` uses `rich[d.slug]` if present; otherwise it creates `nearby: []`.
+- `src/data/rich.js` has no `dumas-beach` rich-data entry.
+- `src/data/overrides.json` has no Dumas override.
+- Therefore Dumas currently has no nearby attraction cards rendered from its data.
+- `NEARBY_PHOTOS` in `src/components/dumas-config.js` defines shared nearby-photo mappings, and the corresponding image files exist, but these are not currently used by Dumas because its nearby list is empty. Keep these shared files in place; do not move them into Dumas' folder without confirming their other references.
 
-## Proposed Dumas folder mapping (pending full reference reconciliation)
+Existing shared nearby image files confirmed:
+- `dumas-near-castle.webp`
+- `dumas-near-sneh.webp`
+- `dumas-near-suvali.webp`
+- `dumas-near-hazira.webp`
+- `dumas-near-ubharat.webp`
+- `dumas-near-science.webp`
+- `dumas-near-chintamani.webp`
+- `dumas-near-sarthana.webp`
+- `dumas-near-bardoli.webp`
+- `navsari-city.webp`
+
+These are shared lookup entries, not evidence that Dumas currently displays those cards.
+
+## Proposed Dumas folder structure
 
 ```
 public/images/destinations/dumas-beach/
@@ -65,23 +74,25 @@ public/images/destinations/dumas-beach/
   gallery/
 ```
 
-Candidate mapping for the current main attraction image keys:
-- `dumas-beach-att-black-sand-shoreline.webp` → `main-attractions/black-sand-shoreline.webp`
-- `dumas-beach-att-sunset-views.webp` → `main-attractions/sunset-views.webp`
-- `dumas-beach-att-a-walk-along-the-shore.webp` → `main-attractions/walk-along-the-shore.webp`
-- `dumas-beach-att-dumas-village-and-local-snacks.webp` → `main-attractions/dumas-village-local-snacks.webp`
-- `dumas-beach-att-suvali-beach-nearby-coastal-stop.webp` → `main-attractions/suvali-beach.webp`
+### Candidate file mapping — pending final reference audit
+- `public/images/dumas-beach.webp` → `gallery/dumas-beach.webp`
+- `public/images/dumas-beach-sm.webp` → retain as the gallery thumbnail only if the small-image helper remains in use; otherwise document its new thumbnail path.
+- `public/images/dumas-att-shoreline.webp` → `main-attractions/black-sand-shoreline.webp` (only current matched legacy card fallback).
+- The remaining three legacy attraction images require content/key confirmation before assigning them.
+- No current Dumas nearby files should be moved yet: Dumas nearby list is empty and the shared photo map may be used by other destination pages.
 
-These are mappings of existing code-generated keys, not confirmation that all five files currently exist. Verify repository file existence before moving anything. Suvali may be more correctly classified as a nearby attraction; confirm the page content semantics before final placement.
+This is a proposed mapping, not a file operation. All current files remain in their original locations.
 
-## Next required audit steps
-1. Read the complete Dumas nearby list and any slug-specific overrides.
-2. Enumerate every Dumas image reference, including CSS/background and fallback references.
-3. Check the exact files currently present under `public/images/`.
-4. Produce the final Dumas manifest with source path, destination path, use, and reference count.
-5. Only then update code paths and move/copy files in one reversible change.
-6. Run image-reference checks, Dumas English/Gujarati route checks, and a production build.
+## Required before changing code or moving assets
+1. Trace all usages of the shared `NEARBY_PHOTOS` map and each image filename across the repository.
+2. Verify whether the generated Dumas main-attraction filenames are referenced by other code or are simply missing assets.
+3. Decide whether Dumas should receive a dedicated hero image or intentionally continue without one.
+4. Confirm the intended subjects for the three currently unused legacy attraction files.
+5. Produce a final source-path → destination-path manifest with reference counts.
+6. Migrate paths and files together in a reversible commit; preserve compatibility for every other destination using shared image files.
+7. Run image-reference checks, Dumas English/Gujarati route checks, and a production build.
 
 ## Explicit exclusions
 - Do not modify the 30 City Explorer pages or `public/images/cities/`.
 - Do not bulk-move the other 60 destinations until the Dumas pilot is validated.
+- Do not delete old files before all old and new references are verified.
