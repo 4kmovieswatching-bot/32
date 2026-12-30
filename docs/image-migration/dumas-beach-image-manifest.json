@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "destination": "dumas-beach",
+  "status": "production-build-passed-browser-visual-check-pending",
+  "targetRoot": "public/images/destinations/dumas-beach",
+  "folders": [
+    "hero",
+    "main-attractions",
+    "nearby-attractions",
+    "gallery"
+  ],
+  "assets": [
+    {
+      "source": "public/images/dumas-beach.webp",
+      "target": "public/images/destinations/dumas-beach/gallery/dumas-beach.png",
+      "role": "gallery-and-current-hero-fallback",
+      "status": "migrated",
+      "detectedFileSignature": "PNG",
+      "targetExtension": "png",
+      "formatStatus": "extension-corrected-with-original-bytes-preserved",
+      "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-beach-sm.webp",
+      "target": "public/images/destinations/dumas-beach/gallery/dumas-beach-sm.webp",
+      "role": "gallery-thumbnail",
+      "status": "migrated",
+      "detectedFileSignature": "WebP",
+      "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-att-shoreline.webp",
+      "target": "public/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp",
+      "role": "black-sand-shoreline-fallback",
+      "status": "migrated",
+      "detectedFileSignature": "WebP",
+      "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-att-seafront.webp",
+      "target": "public/images/destinations/dumas-beach/main-attractions/seafront-promenade.webp",
+      "role": "walk-along-shore-fallback",
+      "status": "migrated",
+      "detectedFileSignature": "WebP",
+      "visualSubject": "seafront-promenade",
+      "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-att-snack-stalls.webp",
+      "target": "public/images/destinations/dumas-beach/main-attractions/local-snack-stalls.webp",
+      "role": "village-and-local-snacks-fallback",
+      "status": "migrated",
+      "detectedFileSignature": "WebP",
+      "visualSubject": "local-snack-stalls-and-food-court",
+      "sourcePathsRemovedAfterMove": true
+    },
+    {
+      "source": "public/images/dumas-att-ganesh-temple.webp",
+      "target": "public/images/dumas-att-ganesh-temple.webp",
+      "role": "legacy-dariya-ganesh-temple-image",
+      "status": "retained-at-shared-root-pending-reference-audit",
+      "detectedFileSignature": "WebP",
+      "visualSubject": "Dariya Ganesh Temple",
+      "sourcePathsRemovedAfterMove": false
+    }
+  ],
+  "generatedMainAttractionPrimaryFiles": [
+    {
+      "path": "public/images/dumas-beach-att-black-sand-shoreline.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-sunset-views.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-a-walk-along-the-shore.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-dumas-village-and-local-snacks.webp",
+      "status": "not-uploaded-fallback-available"
+    },
+    {
+      "path": "public/images/dumas-beach-att-suvali-beach-nearby-coastal-stop.webp",
+      "status": "not-uploaded-fallback-available"
+    }
+  ],
+  "sharedNearbyAssets": {
+    "status": "retain-at-shared-root-do-not-move",
+    "reason": "The shared DumasNearby component can render on multiple destination pages and uses NEARBY_PHOTOS as a fallback.",
+    "files": [
+      "dumas-near-castle.webp",
+      "dumas-near-sneh.webp",
+      "dumas-near-suvali.webp",
+      "dumas-near-hazira.webp",
+      "dumas-near-ubharat.webp",
+      "dumas-near-science.webp",
+      "dumas-near-chintamani.webp",
+      "dumas-near-sarthana.webp",
+      "dumas-near-bardoli.webp",
+      "navsari-city.webp"
+    ]
+  },
+  "hero": {
+    "path": "public/images/destinations/dumas-beach/gallery/dumas-beach.png",
+    "status": "same-PNG-image-used-by-IMG-fallback-for-hero-and-gallery",
+    "reason": "destination.js uses d.image || IMG[d.slug], and IMG['dumas-beach'] resolves to the corrected .png path."
+  },
+  "nearbyContent": {
+    "status": "configured-in-rich-data",
+    "count": 8,
+    "source": "src/data/rich.js -> rich['dumas-beach'].nearby",
+    "rendering": "destination.js richOf(d) passes nearby list to DumasNearby; cards render with destination-specific generated image paths, shared NEARBY_PHOTOS fallbacks, and Google Maps search links.",
+    "distanceCaveat": "Displayed distances are explicitly indicative where shown; verify route and current conditions before travel.",
+    "items": [
+      "Surat City Heritage",
+      "Sneh Rashmi Botanical Garden",
+      "Suvali Beach (~28 km, indicative)",
+      "Hazira Port & Beach (~25 km, indicative)",
+      "Ubharat Beach (~45 km, indicative)",
+      "Science Centre Surat (~13 km, indicative)",
+      "Chintamani Jain Temple (~19 km, indicative)",
+      "Sarthana Nature Park (~26 km, indicative)"
+    ],
+    "noNearbyDataClaim": false
+  },
+  "safety": {
+    "mainBranchModified": false,
+    "mergedToMain": false,
+    "cityExplorerScope": false,
+    "sharedNearbyAssetsMoved": false,
+    "unverifiedLegacyImageDeleted": false
+  },
+  "validation": {
+    "latestCommit": "5ed74e79bbff38256eff5ab20465feaa5a8f9177",
+    "latestGithubActionsRun": "https://github.com/4kmovieswatching-bot/32/actions/runs/52701844466",
+    "latestGithubActionsConclusion": "success",
+    "latestBuildJob": "Install and production build",
+    "npmCi": "passed",
+    "productionBuild": "passed-for-latest-application-code; subsequent-commits-are-documentation-only",
+    "englishGujaratiRoutes": "both-Dumas-routes-included-in-successful-static-production-build",
+    "vercelPreview": "https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app",
+    "vercelPreviewStatus": "latest Vercel preview deployment reported Ready by Vercel bot after the latest documentation commit",
+    "browserRendering": "not-independently-verified; interactive browser inspection unavailable",
+    "imageUrlHttpChecks": "not-independently-verified",
+    "latestGithubActionsCommit": "ce40a404d9a84f845c25128f69c57f02eda9b582"
+  },
+  "fallbackMappings": {
+    "Black-sand shoreline": "main-attractions/black-sand-shoreline.webp",
+    "Sunset views": "gallery/dumas-beach.png",
+    "A walk along the shore": "main-attractions/seafront-promenade.webp",
+    "Dumas village and local snacks": "main-attractions/local-snack-stalls.webp",
+    "Suvali Beach (nearby coastal stop)": "shared-root:/images/dumas-near-suvali.webp"
+  }
+}
