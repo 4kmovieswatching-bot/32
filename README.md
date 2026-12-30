@@ -68,7 +68,10 @@ There is **no backend, database or login**.
 | Any interface text (Gujarati + English) | `src/data/ui.js` |
 | Home tiles, popular cards, trust items | `src/data/home.js` |
 | Food categories, facility types, emergency numbers | `src/data/food-facilities.js` |
-| Photos, gallery, focal points | files in `public/images/` and `src/lib/images.js` (`IMG`, `GALLERY`, `IMG_POS`, `HERO_POS`, `CARD_IMG`, `CARD_STYLE`) |
+| Destination hero/gallery photos | existing paths in `public/images/` and `src/lib/images.js` (`IMG`, `GALLERY`, focal points and thumbnails) |
+| Destination main/nearby attraction photos | `public/images/destinations/<destination-slug>/main-attractions/` or `nearby-attractions/`; see `dumas-cards.js` and the image guide |
+| City Explorer stop photos | `public/images/cities/<city-slug>/<stop-id>.webp`; see the City image guide |
+| City cover photos | existing root-level files in `public/images/` |
 | Colours, spacing, fonts | `src/app/globals.css` (colours are variables at the top) |
 | Header / footer | `src/components/layout.js` |
 | Destination page layout | `src/components/destination.js` |
