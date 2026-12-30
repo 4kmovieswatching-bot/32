@@ -18,10 +18,10 @@ export default function StopCard({ stop, lang, t, isSaved, onToggleSave, mapUrl,
       <div className="sm:w-52 md:w-56 shrink-0 relative bg-navy-light print:hidden">
         <SafeImage
           src={stop.image}
-          alt={stop.name}
+          alt={name}
           className="block w-full h-48 sm:h-full object-cover"
           fallback={
-            <div className="w-full h-48 sm:h-full min-h-[8rem] flex items-center justify-center text-gold" role="img" aria-label={stop.name}>
+            <div className="w-full h-48 sm:h-full min-h-[8rem] flex items-center justify-center text-gold" role="img" aria-label={name}>
               <MapPin className="w-10 h-10" aria-hidden="true" />
             </div>
           }

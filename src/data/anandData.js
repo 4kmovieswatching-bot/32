@@ -26,12 +26,13 @@ export const DAY_STOPS = {
       approxDuration: pendingEn,
       ticketPrice: pendingEn,
       ticketPriceGu: pendingGu,
-      openingHours: pendingEn,
-      openingHoursGu: pendingGu,
+      openingHours: "2:00 PM–4:00 PM (Gujarat Tourism); fee and weekly closure are not stated, confirm before visiting.",
+      openingHoursGu: "બપોરે 2:00–4:00 (ગુજરાત ટુરિઝમ); ફી અને સાપ્તાહિક રજા દર્શાવેલ નથી, મુલાકાત પહેલાં ખાતરી કરો.",
       notes:
-        "Gujarat Tourism lists \"Dairy Museum & Amul Dairy Factory\" for Anand. Museum timings, fee and weekly closure are not stated there; confirm locally.",
+        "Gujarat Tourism lists museum visiting hours as 2:00–4:00 PM. The entry fee and weekly closure are not stated; confirm locally. This is separate from the two-hour guided plant visit, which requires checking the Amul booking portal.",
       notesGu:
-        "ગુજરાત ટુરિઝમ આણંદ માટે \"ડેરી મ્યુઝિયમ અને અમૂલ ડેરી ફેક્ટરી\" દર્શાવે છે. મ્યુઝિયમનો સમય, ફી અને સાપ્તાહિક બંધી ત્યાં દર્શાવ્યા નથી; સ્થળ પર ચકાસો.",
+        "ગુજરાત ટુરિઝમ મ્યુઝિયમનો મુલાકાત સમય બપોરે 2:00–4:00 દર્શાવે છે. પ્રવેશ ફી અને સાપ્તાહિક રજા દર્શાવેલી નથી; સ્થળ પર ખાતરી કરો. આ બે કલાકની ગાઇડેડ પ્લાન્ટ મુલાકાતથી અલગ છે, જેના માટે અમૂલ બુકિંગ પોર્ટલ તપાસવું જરૂરી છે.",
+      sourceUrl: "https://gujarattourism.com/central-zone/anand/dairy-museum---amul-dairy-factory.html",
       mapQuery: "Amul Dairy Museum, Anand, Gujarat",
       image: "",
     },
