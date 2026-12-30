@@ -34,7 +34,13 @@ export const LAYOUT = {
   'dumas-beach': {
     place: { en: 'Dumas', gu: 'ડુમસ' }, lat: 21.08, lon: 72.71, near: 'Dumas, Surat, Gujarat',
     tagline: { en: 'Black sand, sea breeze and Surat snacks', gu: 'કાળી રેતી, દરિયાઈ પવન અને સુરતી નાસ્તા' },
-    cards: { 'Black-sand': '/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp', Dariya: img('dumas-att-ganesh-temple'), Seafront: img('dumas-att-seafront'), 'Local snack': img('dumas-att-snack-stalls') },
+    cards: {
+      'Black-sand': '/images/destinations/dumas-beach/main-attractions/black-sand-shoreline.webp',
+      'Sunset views': '/images/destinations/dumas-beach/gallery/dumas-beach.webp',
+      'A walk along the shore': '/images/destinations/dumas-beach/main-attractions/seafront-promenade.webp',
+      'Dumas village and local snacks': '/images/destinations/dumas-beach/main-attractions/local-snack-stalls.webp',
+      'Suvali Beach': img('dumas-near-suvali'),
+    },
   },
   saputara: {
     place: { en: 'Saputara', gu: 'સાપુતારા' }, lat: 20.575, lon: 73.748, near: 'Saputara, Gujarat',
