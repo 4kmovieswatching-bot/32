@@ -204,3 +204,13 @@ The generated primary URLs remain first choice. These paths are fallbacks if a g
 - Vercel Preview was previously reported Ready at [the Dumas preview](https://32-git-feature-destination-image-folders-oo-0a3e.vercel.app/destinations/dumas-beach). An interactive browser session was not available to independently confirm visual rendering or network image responses. Manual visual confirmation of English and Gujarati pages remains outstanding.
 - No merge to `main`; no City Explorer files changed.
 
+
+
+### Final branch-head verification update (2026-12-30)
+- Latest branch head CI run: [52701844466](https://github.com/4kmovieswatching-bot/32/actions/runs/52701844466) — completed successfully.
+- The `Install and production build` job passed all steps, including dependency installation and `npm run build`, on the latest branch head.
+- GitHub combined commit status for the latest branch head reports Vercel: success. The Vercel preview had also previously been reported Ready.
+- Branch comparison against `main`: 24 commits ahead, 0 behind; 11 changed files. The changed-file list is limited to the Dumas pilot's image assets, Dumas image configuration, and migration audit/manifest documentation. No City Explorer files are included.
+- PR #27 remains open and Draft. Its description explicitly says it is a validation-only PR and must not be merged. No merge has been performed.
+- Interactive visual inspection of the English and Gujarati preview pages could not be completed in this session: the preview URLs were not accessible through the available page-inspection route. Therefore browser rendering and live image HTTP responses remain the only technical validation items not independently confirmed here.
+- Five optional generated primary attraction photos remain for the user's later upload; current fallback mappings exist for all five and the production build passes without them.
