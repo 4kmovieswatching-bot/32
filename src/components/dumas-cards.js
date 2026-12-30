@@ -177,15 +177,10 @@ export function DumasNearby({ slug, list }) {
   });
   const nearbyCards = makeCards(list.filter((n) => n.group !== 'extended'));
   const extendedCards = makeCards(list.filter((n) => n.group === 'extended'));
+  const allNearbyCards = [...nearbyCards, ...extendedCards];
   return (
     <div className="dcards dnear">
-      {nearbyCards.length ? <CardRow cards={nearbyCards} /> : null}
-      {extendedCards.length ? (
-        <>
-          <h3>{tx({ en: 'Extended nearby', gu: 'થોડાં વધુ દૂરનાં સ્થળો' })}</h3>
-          <CardRow cards={extendedCards} />
-        </>
-      ) : null}
+      {allNearbyCards.length ? <CardRow cards={allNearbyCards} /> : null}
     </div>
   );
 }
