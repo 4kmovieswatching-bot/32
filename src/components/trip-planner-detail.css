@@ -97,3 +97,9 @@
  .tp-detail-day{padding:16px;grid-template-columns:42px minmax(0,1fr);gap:10px}
  .tp-detail-day-main h3{font-size:21px}
 }
+
+
+/* Contrast correction: gold labels on light cards use a darker gold-brown. */
+.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#8b6a35}
+.tp-detail-kicker{color:#f0d7a5}
+.tp-detail-day,.tp-detail-info,.tp-detail-map-panel{background:#fffdf8;border-color:#e5dfd4}
