@@ -1,4 +1,4 @@
-// Trip Plans page: 22 compact cards. Only the suggested ORDER of places is shown.
+// Trip Plans page: compact regional route cards covering all 61 destination pages. Only the suggested ORDER of places is shown.
 // Warnings and the Gir permit price come from official pages already used elsewhere on this site
 // (Gir forest department, Gujarat Tourism, Incredible India). Nothing else is added here.
 import { getTripPlan } from './trip-plans';
@@ -27,31 +27,38 @@ const P = (id, region, gu, en, stops, extra = {}) => ({ id, region, route: { gu,
 export const planCards = [
   // South Gujarat (9)
   P('saputara-weekend', 'south', ['સાપુતારા', 'ગીરા ધોધ', 'પદમ ડુંગરી'], ['Saputara', 'Gira Waterfall', 'Padam Dungri'], ['saputara', 'gira-waterfall', 'padam-dungri-eco-tourism'], { detail: 'saputara-weekend' }),
-  P('dang-circuit', 'south', ['વઘઈ', 'ગીરા', 'ગિરમાળ', 'મહાલ', 'પૂર્ણા', 'સાપુતારા'], ['Waghai', 'Gira', 'Girmal', 'Mahal', 'Purna', 'Saputara'], ['waghai-botanical-garden', 'gira-waterfall', 'girmal-waterfall', 'mahal-eco-campsite', 'purna-wildlife-sanctuary', 'saputara']),
-  P('waghai-vansda', 'south', ['વઘઈ', 'વાંસદા નેશનલ પાર્ક'], ['Waghai', 'Vansda National Park'], ['waghai-botanical-garden', 'vansda-national-park']),
+  P('dang-circuit', 'south', ['ડાંગ', 'વઘઈ', 'ગીરા', 'ગિરમાળ', 'મહાલ', 'પૂર્ણા', 'સાપુતારા'], ['Dang', 'Waghai', 'Gira', 'Girmal', 'Mahal', 'Purna', 'Saputara'], ['dang-region', 'waghai-botanical-garden', 'gira-waterfall', 'girmal-waterfall', 'mahal-eco-campsite', 'purna-wildlife-sanctuary', 'saputara'], { detail: 'dang-circuit' }),
+  P('waghai-vansda', 'south', ['ઉનાઈ', 'વાંસદા નેશનલ પાર્ક', 'વઘઈ'], ['Unai', 'Vansda National Park', 'Waghai'], ['unai-hot-springs', 'vansda-national-park', 'waghai-botanical-garden']),
   P('saputara-padam-unai', 'south', ['સાપુતારા', 'પદમ ડુંગરી', 'ઉનાઈ'], ['Saputara', 'Padam Dungri', 'Unai'], ['saputara', 'padam-dungri-eco-tourism', 'unai-hot-springs']),
   P('ukai-songadh', 'south', ['ઉકાઈ ડેમ', 'સોનગઢ કિલ્લો'], ['Ukai Dam', 'Songadh Fort'], ['ukai-dam', 'songadh-fort']),
   P('surat-dumas', 'south', ['સુરત', 'ડુમસ બીચ'], ['Surat', 'Dumas Beach'], ['surat-city', 'dumas-beach']),
   P('saputara-surat', 'south', ['સુરત', 'સાપુતારા'], ['Surat', 'Saputara'], ['surat-city', 'saputara']),
-  P('tithal-wilson-hills', 'south', ['તિથલ બીચ', 'પદમ ડુંગરી', 'પૂર્ણા', 'વિલ્સન હિલ્સ'], ['Tithal Beach', 'Padam Dungri', 'Purna', 'Wilson Hills'], ['tithal-beach', 'padam-dungri-eco-tourism', 'purna-wildlife-sanctuary', 'wilson-hills']),
-  P('valsad-tithal-parnera', 'south', ['તિથલ બીચ', 'પારનેરા ટેકરી'], ['Tithal Beach', 'Parnera Hill'], ['tithal-beach', 'parnera-hill']),
+  P('tithal-wilson-hills', 'south', ['તિથલ બીચ', 'પારનેરા ટેકરી', 'વિલ્સન હિલ્સ'], ['Tithal Beach', 'Parnera Hill', 'Wilson Hills'], ['tithal-beach', 'parnera-hill', 'wilson-hills']),
   // Central Gujarat (4)
   P('statue-of-unity-champaner', 'central', ['વડોદરા', 'ચાંપાનેર-પાવાગઢ', 'સ્ટેચ્યુ ઓફ યુનિટી'], ['Vadodara', 'Champaner-Pavagadh', 'Statue of Unity'], ['vadodara', 'champaner-pavagadh', 'statue-of-unity'], { detail: 'statue-of-unity-champaner', warn: SOU_WARN }),
-  P('narmada-heritage', 'central', ['કબીરવડ', 'સ્ટેચ્યુ ઓફ યુનિટી'], ['Kabirvad', 'Statue of Unity'], ['kabirvad', 'statue-of-unity'], { warn: SOU_WARN }),
+  P('narmada-heritage', 'central', ['કબીરવડ', 'સ્ટેચ્યુ ઓફ યુનિટી', 'ઝરવાણી ધોધ', 'શૂલપાણેશ્વર'], ['Kabirvad', 'Statue of Unity', 'Zarwani Waterfall', 'Shoolpaneshwar'], ['kabirvad', 'statue-of-unity', 'zarwani-waterfall', 'shoolpaneshwar-sanctuary'], { detail: 'narmada-eco-circuit', warn: SOU_WARN }),
   P('ahmedabad-lothal', 'central', ['અમદાવાદ', 'લોથલ'], ['Ahmedabad', 'Lothal'], ['ahmedabad', 'lothal']),
   P('anand-dakor', 'central', ['આણંદ', 'ડાકોર'], ['Anand', 'Dakor'], ['amul-dairy-museum', 'dakor-ranchhodraiji-temple']),
-  // North Gujarat (1)
+  // North Gujarat (4)
   P('north-gujarat-heritage', 'north', ['અડાલજ', 'રાણકી વાવ', 'મોઢેરા'], ['Adalaj', 'Rani ki Vav', 'Modhera'], ['adalaj-ni-vav', 'rani-ki-vav', 'modhera-sun-temple'], { detail: 'north-gujarat-heritage' }),
-  // Saurashtra (7)
+  P('balaram-ambaji-nature', 'north', ['બાલારામ અંબાજી અભયારણ્ય'], ['Balaram Ambaji Sanctuary'], ['balaram-ambaji-wildlife-sanctuary'], { detail: 'balaram-ambaji-nature' }),
+  P('shamlaji-polo-forest', 'north', ['શામળાજી મંદિર', 'પોળો ફોરેસ્ટ'], ['Shamlaji Temple', 'Polo Forest'], ['shamlaji-temple', 'polo-forest'], { detail: 'shamlaji-polo-forest' }),
+  P('ratanmahal-sanctuary', 'north', ['રતનમહાલ અભયારણ્ય'], ['Ratanmahal Sanctuary'], ['ratanmahal-sloth-bear-sanctuary'], { detail: 'ratanmahal-sanctuary' }),
+  // Saurashtra (11)
   P('saurashtra-darshan', 'saurashtra', ['દ્વારકા', 'સોમનાથ', 'ગીર', 'જૂનાગઢ'], ['Dwarka', 'Somnath', 'Gir', 'Junagadh'], ['dwarka', 'somnath', 'gir-national-park', 'junagadh-girnar'], { detail: 'saurashtra-somnath-gir-dwarka', warn: GIR_WARN, price: GIR_PRICE }),
+  P('dwarka-temple-circuit', 'saurashtra', ['દ્વારકા', 'રુક્મિણી', 'નાગેશ્વર', 'બેટ દ્વારકા'], ['Dwarka', 'Rukmini', 'Nageshwar', 'Bet Dwarka'], ['dwarka', 'rukmini-temple', 'nageshwar-jyotirlinga', 'bet-dwarka'], { detail: 'dwarka-temple-circuit' }),
+  P('marine-national-park-jamnagar', 'saurashtra', ['જામનગર મરીન નેશનલ પાર્ક'], ['Jamnagar Marine National Park'], ['marine-national-park'], { detail: 'marine-national-park-jamnagar' }),
+  P('palitana-shatrunjaya', 'saurashtra', ['પાલિતાણા શત્રુંજય'], ['Palitana Shatrunjaya'], ['palitana'], { detail: 'palitana-shatrunjaya' }),
+  P('sarangpur-temple', 'saurashtra', ['સારંગપુર મંદિર'], ['Sarangpur Temple'], ['sarangpur-swaminarayan-mandir'], { detail: 'sarangpur-temple' }),
   P('diu-gir-somnath', 'saurashtra', ['દીવ', 'ગીર', 'સોમનાથ'], ['Diu', 'Gir', 'Somnath'], ['diu', 'gir-national-park', 'somnath'], { warn: GIR_WARN, price: GIR_PRICE }),
   P('junagadh-gir', 'saurashtra', ['જૂનાગઢ', 'ગીર'], ['Junagadh', 'Gir'], ['junagadh-girnar', 'gir-national-park'], { warn: GIR_WARN, price: GIR_PRICE }),
   P('somnath-area', 'saurashtra', ['પ્રભાસ પાટણ મ્યુઝિયમ', 'સોમનાથ', 'ચોરવાડ'], ['Prabhas Patan Museum', 'Somnath', 'Chorwad'], ['prabhas-patan-museum', 'somnath', 'chorwad-beach'], { warn: { gu: 'ચોરવાડ બીચ દરિયામાં તરવા માટે સલામત નથી.', en: 'Chorwad Beach is unsafe for swimming.' } }),
   P('somnath-madhavpur', 'saurashtra', ['પોરબંદર', 'માધવપુર', 'સોમનાથ'], ['Porbandar', 'Madhavpur', 'Somnath'], ['kirti-mandir', 'madhavpur-ghed', 'somnath']),
   P('rajkot-morbi-little-rann', 'saurashtra', ['રાજકોટ', 'મોરબી', 'નાનું રણ'], ['Rajkot', 'Morbi', 'Little Rann'], ['watson-museum', 'morbi-heritage', 'little-rann-wild-ass-sanctuary'], { warn: { gu: 'નાનું રણ અભયારણ્ય ફક્ત 16 ઓક્ટોબરથી 15 જૂન સુધી ખુલ્લું.', en: 'Little Rann sanctuary is open only 16 October–15 June.' } }),
   P('ambardi-somnath', 'saurashtra', ['આંબરડી સફારી પાર્ક', 'સોમનાથ'], ['Ambardi Safari Park', 'Somnath'], ['ambardi-safari-park', 'somnath'], { warn: { gu: 'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ.', en: 'Ambardi Safari Park is closed every Tuesday.' } }),
-  // Kutch (1)
+  // Kutch (2)
   P('kutch-dholavira', 'kutch', ['ગ્રેટ રણ', 'ધોળાવીરા', 'નારાયણ સરોવર'], ['Great Rann', 'Dholavira', 'Narayan Sarovar'], ['rann-of-kutch', 'dholavira', 'narayan-sarovar'], { detail: 'kutch-rann-dholavira' }),
+  P('kutch-west-circuit', 'kutch', ['માંડવી', 'વિજય વિલાસ', 'માતાનો મઢ', 'લખપત', 'કોટેશ્વર'], ['Mandvi', 'Vijay Vilas', 'Mata no Madh', 'Lakhpat', 'Koteshwar'], ['mandvi-beach', 'vijay-vilas-palace', 'mata-no-madh', 'lakhpat-fort', 'koteshwar-temple'], { detail: 'kutch-west-circuit' }),
 ];
 
 // Check at build time: a detail page named here must exist.
