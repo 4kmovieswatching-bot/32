@@ -1307,6 +1307,16 @@ export const CITY_META = {
   mapsQuerySuffix: "Surat Gujarat",
   brandHeader: "SURAT EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "surat",
+  // Reuse verified local destination images where the subject matches the stop.
+  // Stops without a matching local image continue to use their data fallback image.
+  stopImages: {
+    "surat-fort": "/images/destinations/surat-city/main-attractions/surat-castle-old-fort.webp",
+    "chintamani-jain-temple": "/images/destinations/surat-city/main-attractions/chintamani-jain-temple.webp",
+    "gopi-talav": "/images/destinations/surat-city/main-attractions/gopi-talav-and-lakefront.webp",
+    "dutch-garden": "/images/destinations/surat-city/main-attractions/dutch-and-armenian-cemeteries.webp",
+    "science-centre": "/images/destinations/surat-city/main-attractions/science-centre-surat-and-planetarium.webp",
+    "sarthana-nature-park": "/images/destinations/surat-city/main-attractions/sarthana-nature-park.webp",
+  },
 };
 
 // Ticket checkboxes in the budget estimator. Each id needs an entry in RATES (Power of Play is for children only).

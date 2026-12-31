@@ -11,10 +11,9 @@ export default function StopCard({ stop, lang, t, isSaved, onToggleSave, mapUrl,
   const name = gu ? stop.nameGu : stop.name;
   const notes = gu ? stop.notesGu : stop.notes;
   const badgeText = stop.isOptional ? (gu ? 'વૈકલ્પિક' : 'Optional') : `${t('stopNo')}${stop.stopNumber}`;
-  // City images are isolated from Destination images under /images/cities/<city>/<stop-id>.webp.
-  const cityImage = CITY_META?.slug && stop?.id
-    ? `/images/cities/${CITY_META.slug}/${stop.id}.webp`
-    : '';
+  // Use a local image only when the city data explicitly maps this stop to a real asset.
+  // Other stops use their data-provided fallback image instead of requesting a missing file.
+  const cityImage = CITY_META?.stopImages?.[stop?.id] || '';
 
   return (
     <article

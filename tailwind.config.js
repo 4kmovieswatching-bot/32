@@ -1,4 +1,4 @@
-/** Tailwind v3 config for the city explorer pages (Surat, Ahmedabad) only. */
+/** Legacy Tailwind config loaded explicitly by the City Explorer CSS (Tailwind v4). */
 module.exports = {
   // Every class becomes ".explorer-root .class", so nothing outside the explorer pages is touched.
   important: '.explorer-root',
@@ -58,8 +58,6 @@ module.exports = {
     './src/components/PatanExplorer.jsx',
     './src/components/SurendranagarExplorer.jsx',
   ],
-  // Keep the rest of the site's styles (globals.css) as they are.
-  corePlugins: { preflight: false },
   theme: {
     extend: {
       colors: {
