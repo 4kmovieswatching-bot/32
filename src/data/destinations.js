@@ -340,7 +340,7 @@ export const destinations = [
           "gu": "આ સામાન્ય પર્વતીય માર્ગ સલામતી માર્ગદર્શન છે; સ્થાનિક પોલીસ અને હવામાનની સૂચનાઓને પ્રાથમિકતા આપો.",
           "en": "This is general hill-road safety guidance; follow local police and weather advisories first."
         }
-      },
+      }
     },
     "sources": [
       {
@@ -462,7 +462,7 @@ export const destinations = [
           "gu": "આ સામાન્ય ધોધ-સ્થળ સલામતી માર્ગદર્શન છે; સ્થળ પરના વન વિભાગ/સ્થાનિક સૂચનોને પ્રાથમિકતા આપો.",
           "en": "This is general waterfall-site safety guidance; follow Forest Department and local on-site instructions first."
         }
-      },
+      }
     },
     "sources": [
       {
