@@ -23,9 +23,9 @@ export function DestinationsPage() {
     <>
       <Banner title={t('destPageTitle')} subtitle={t('destPageSub')} />
       <div className="wrap" style={{ padding: '30px 16px' }}>
-        <ul className="grid">
+        <ul className="grid destinations-grid">
           {destinations.map((d) => (
-            <DestCard key={d.slug} d={d} />
+            <DestCard key={d.slug} d={d} alignDetail />
           ))}
         </ul>
       </div>
