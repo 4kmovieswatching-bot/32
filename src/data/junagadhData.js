@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Junagadh Gujarat",
   brandHeader: "JUNAGADH EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "junagadh",
-  heroImage: "/images/junagadh-city.webp",
+  heroImage: "/images/cities/junagadh/hero/junagadh-city.webp",
   heroImageAlt: 'AI-generated illustration of Junagadh city landmarks',
 };
 
