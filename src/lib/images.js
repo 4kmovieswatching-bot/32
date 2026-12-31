@@ -64,6 +64,10 @@ export const IMG = {
   "tithal-beach": "/images/destinations/tithal-beach/hero/tithal-beach.webp",
   "ukai-dam": "/images/destinations/ukai-dam/hero/ukai-dam.webp",
   "wilson-hills": "/images/destinations/wilson-hills/hero/wilson-hills.webp"
+  "wilson-hills": "/images/destinations/wilson-hills/hero/wilson-hills.webp",
+  "rukmini-temple": "/images/destinations/rukmini-temple/hero/Rukmini-Devi-Temple.webp",
+  "nageshwar-jyotirlinga": "/images/destinations/nageshwar-jyotirlinga/hero/Nageshwar-Temple.webp",
+  "bet-dwarka": "/images/destinations/bet-dwarka/hero/Bet-Dwarka-Temple.webp"
 };
 
 // Photos shown in a destination's gallery (first = big photo, others = thumbnails).
@@ -91,6 +95,9 @@ export const CARD_IMG = { 'gir-national-park': 'gir-national-park-lion' }; // sm
 export const CARD_STYLE = {
   'gir-national-park': { backgroundPosition: '80% center' },
   'gira-waterfall': { backgroundSize: 'auto 150%', backgroundPosition: '35% 100%' },
+  '/images/destinations/rukmini-temple/hero/Rukmini-Devi-Temple.webp',
+  '/images/destinations/nageshwar-jyotirlinga/hero/Nageshwar-Temple.webp',
+  '/images/destinations/bet-dwarka/hero/Bet-Dwarka-Temple.webp',
 };
 
 // Smaller copies (900 px wide) used only on cards; the originals are still used for galleries, banners and sharing.
