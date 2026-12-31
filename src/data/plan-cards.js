@@ -51,7 +51,7 @@ export const planCards = [
   P('rajkot-morbi-little-rann', 'saurashtra', ['રાજકોટ', 'મોરબી', 'નાનું રણ'], ['Rajkot', 'Morbi', 'Little Rann'], ['watson-museum', 'morbi-heritage', 'little-rann-wild-ass-sanctuary'], { warn: { gu: 'નાનું રણ અભયારણ્ય ફક્ત 16 ઓક્ટોબરથી 15 જૂન સુધી ખુલ્લું.', en: 'Little Rann sanctuary is open only 16 October–15 June.' } }),
   P('ambardi-somnath', 'saurashtra', ['આંબરડી સફારી પાર્ક', 'સોમનાથ'], ['Ambardi Safari Park', 'Somnath'], ['ambardi-safari-park', 'somnath'], { warn: { gu: 'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ.', en: 'Ambardi Safari Park is closed every Tuesday.' } }),
   // Kutch (1)
-  P('kutch-dholavira', 'kutch', ['ગ્રેટ રણ', 'ધોળાવીરા', 'નારાયણ સરોવર'], ['Great Rann', 'Dholavira', 'Narayan Sarovar'], ['rann-of-kutch', 'dholavira', 'narayan-sarovar'], { detail: 'kutch-rann-dholavira' }),,
+  P('kutch-dholavira', 'kutch', ['ગ્રેટ રણ', 'ધોળાવીરા', 'નારાયણ સરોવર'], ['Great Rann', 'Dholavira', 'Narayan Sarovar'], ['rann-of-kutch', 'dholavira', 'narayan-sarovar'], { detail: 'kutch-rann-dholavira' }),
 
   // Added regional circuits: detail pages cover the remaining destination pages.
   P('surat-city-coast', 'south', ['સુરત શહેર', 'ડુમસ બીચ'], ['Surat City', 'Dumas Beach'], ['surat-city', 'dumas-beach'], { detail: 'surat-city-coast' }),
