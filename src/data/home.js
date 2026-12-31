@@ -163,7 +163,7 @@ export const cats = [
   {
     "id": "roads",
     "href": "/road-trips",
-    "img": "cat-weekend",
+    "img": "cat-road-trips",
     "icon": "🚗",
     "label": {
       "gu": "રોડ ટ્રિપ",
