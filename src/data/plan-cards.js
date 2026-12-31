@@ -42,7 +42,7 @@ export const planCards = [
   // North Gujarat (1)
   P('north-gujarat-heritage', 'north', ['અડાલજ', 'રાણકી વાવ', 'મોઢેરા'], ['Adalaj', 'Rani ki Vav', 'Modhera'], ['adalaj-ni-vav', 'rani-ki-vav', 'modhera-sun-temple'], { detail: 'north-gujarat-heritage' }),
   // Saurashtra (7)
-  P('saurashtra-darshan', 'saurashtra', ['દ્વારકા', 'સોમનાથ', 'ગીર', 'જૂનાગઢ'], ['Dwarka', 'Somnath', 'Gir', 'Junagadh'], ['dwarka', 'somnath', 'gir-national-park', 'junagadh-girnar'], { detail: 'saurashtra-somnath-gir-dwarka', warn: GIR_WARN, price: GIR_PRICE }),
+  P('saurashtra-darshan', 'saurashtra', ['દ્વારકા', 'સોમનાથ', 'ગીર', 'આંબરડી', 'જૂનાગઢ'], ['Dwarka', 'Somnath', 'Gir', 'Ambardi', 'Junagadh'], ['dwarka', 'somnath', 'gir-national-park', 'ambardi-safari-park', 'junagadh-girnar'], { detail: 'saurashtra-somnath-gir-dwarka', warn: GIR_WARN, price: GIR_PRICE }),
   P('diu-gir-somnath', 'saurashtra', ['દીવ', 'ગીર', 'સોમનાથ'], ['Diu', 'Gir', 'Somnath'], ['diu', 'gir-national-park', 'somnath'], { warn: GIR_WARN, price: GIR_PRICE }),
   P('junagadh-gir', 'saurashtra', ['જૂનાગઢ', 'ગીર'], ['Junagadh', 'Gir'], ['junagadh-girnar', 'gir-national-park'], { warn: GIR_WARN, price: GIR_PRICE }),
   P('somnath-area', 'saurashtra', ['પ્રભાસ પાટણ મ્યુઝિયમ', 'સોમનાથ', 'ચોરવાડ'], ['Prabhas Patan Museum', 'Somnath', 'Chorwad'], ['prabhas-patan-museum', 'somnath', 'chorwad-beach'], { warn: { gu: 'ચોરવાડ બીચ દરિયામાં તરવા માટે સલામત નથી.', en: 'Chorwad Beach is unsafe for swimming.' } }),
