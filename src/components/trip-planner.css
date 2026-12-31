@@ -154,3 +154,25 @@
 .tp-builder-controls select,.tp-place-search input{font-size:14px}
 .tp-generated-day{font-size:13px}
 .tp-route-count span{line-height:1.6}
+
+/* Final approved Trip Planner palette: deep navy, warm cream and restrained gold. */
+.tp-experience{
+  --tp-ink:#172942;--tp-muted:#667386;--tp-cream:#f8f4ea;--tp-paper:#fffdf8;
+  --tp-line:#e5dfd4;--tp-gold:#d9b36c;--tp-teal:#17304f;
+  background:var(--tp-cream);color:var(--tp-ink)
+}
+.tp-hero{background:#14243a}
+.tp-hero-shade{background:linear-gradient(90deg,rgba(12,27,47,.96) 0%,rgba(20,36,58,.86) 38%,rgba(20,36,58,.32) 72%,rgba(20,36,58,.1) 100%),linear-gradient(0deg,rgba(8,18,32,.48),transparent 45%)}
+.tp-eyebrow,.tp-kicker,.tp-route-count b,.tp-builder-top>b,.tp-day-label{color:#e3bd79}
+.tp-button-light{background:#e3bd79;color:#172942}
+.tp-button-navy,.tp-search-go,.tp-region-filters button.active,.tp-bottom-cta{background:#172942;color:#fff}
+.tp-search-icon{background:#eee7d9;color:#172942}
+.tp-search-meta b,.tp-section-heading h2,.tp-build-intro h2,.tp-bottom-cta h2{color:#172942}
+.tp-text-button,.tp-card-footer a,.tp-route-links>a,.tp-build-note{color:#314d6b}
+.tp-trip-card,.tp-route-card,.tp-builder{border-color:#e5dfd4}
+.tp-region-filters button.active{border-color:#172942}
+.tp-place-option.selected{border-color:#526b88;background:#f0f2f5}
+.tp-place-option.selected .tp-place-check{background:#314d6b;border-color:#314d6b}
+.tp-generated{background:#f1eee7}
+.tp-bottom-cta>div>span,.tp-card-index{color:#e3bd79}
+.tp-builder-cta .tp-button-outline{border-color:#cfc5b2;background:#fffdf8;color:#172942}
