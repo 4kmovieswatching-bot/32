@@ -920,3 +920,18 @@ body:has(.dhx) header.nav{background:color-mix(in srgb,var(--card) 58%,transpare
     display: none !important;
   }
 }
+
+/* Dark-mode contrast fixes: keep button labels readable despite the global link colour. */
+body:not(:has(.explorer-root)) a.btn{color:#fff}
+body:not(:has(.explorer-root)) a.btn.alt{color:var(--teal)}
+body:not(:has(.explorer-root)) a.btn.out{color:var(--orgD)}
+body:not(:has(.explorer-root)) a.btn.ghost{color:var(--teal)}
+
+/* The home search bar stays white in dark mode, so its controls must keep dark text. */
+body:not(:has(.explorer-root)) .sbar select,
+body:not(:has(.explorer-root)) .sbar input{
+  color:#0b2350;
+  background:transparent;
+  border:0;
+  color-scheme:light;
+}
