@@ -1,4 +1,4 @@
-/** Tailwind v3 config for the city explorer pages (Surat, Ahmedabad) only. */
+/** Legacy Tailwind config loaded explicitly by the City Explorer CSS (Tailwind v4). */
 module.exports = {
   // Every class becomes ".explorer-root .class", so nothing outside the explorer pages is touched.
   important: '.explorer-root',
@@ -31,43 +31,4 @@ module.exports = {
     './src/app/**/bharuch/**/*.{js,jsx}',
     './src/app/**/godhra/**/*.{js,jsx}',
     './src/app/**/palanpur/**/*.{js,jsx}',
-    './src/app/**/mahesana/**/*.{js,jsx}',
-    './src/app/**/patan/**/*.{js,jsx}',
-    './src/app/**/surendranagar/**/*.{js,jsx}',
-    './src/components/city/**/*.{js,jsx}',
-    './src/components/SuratExplorer.jsx',
-    './src/components/AhmedabadExplorer.jsx',
-    './src/components/VadodaraExplorer.jsx',
-    './src/components/RajkotExplorer.jsx',
-    './src/components/JamnagarExplorer.jsx',
-    './src/components/BhavnagarExplorer.jsx',
-    './src/components/GandhinagarExplorer.jsx',
-    './src/components/SomnathExplorer.jsx',
-    './src/components/JunagadhExplorer.jsx',
-    './src/components/AnandExplorer.jsx',
-    './src/components/NadiadExplorer.jsx',
-    './src/components/NavsariExplorer.jsx',
-    './src/components/MorbiExplorer.jsx',
-    './src/components/DwarkaExplorer.jsx',
-    './src/components/BhujExplorer.jsx',
-    './src/components/GandhidhamExplorer.jsx',
-    './src/components/BharuchExplorer.jsx',
-    './src/components/GodhraExplorer.jsx',
-    './src/components/PalanpurExplorer.jsx',
-    './src/components/MahesanaExplorer.jsx',
-    './src/components/PatanExplorer.jsx',
-    './src/components/SurendranagarExplorer.jsx',
-  ],
-  // Keep the rest of the site's styles (globals.css) as they are.
-  corePlugins: { preflight: false },
-  theme: {
-    extend: {
-      colors: {
-        navy: { deep: '#0b2350', DEFAULT: '#1b3a7a', light: '#24478f' },
-        gold: { DEFAULT: '#f28c1b', hover: '#d9730a' },
-        cream: '#fdf1dc',
-      },
-    },
-  },
-  plugins: [],
-};
+    './src/app/**¶»§q«^
