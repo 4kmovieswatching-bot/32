@@ -88,7 +88,24 @@ export const planCards = basePlanCards.map((card) => {
   };
 });
 
-// Check at build time: a detail page named here must exist.
+// Validate every route card at build time so broken cards cannot silently lose stops.
+const knownRegions = new Set(PLAN_REGIONS.map((region) => region.id));
+const seenCardIds = new Set();
 planCards.forEach((c) => {
+  if (seenCardIds.has(c.id)) throw new Error('plan-cards: duplicate card id ' + c.id);
+  seenCardIds.add(c.id);
+
+  if (!knownRegions.has(c.region)) throw new Error('plan-cards: unknown region ' + c.region + ' on ' + c.id);
+  if (!Array.isArray(c.stops) || c.stops.length === 0) throw new Error('plan-cards: route has no stops: ' + c.id);
+
+  const unknownStops = c.stops.filter((slug) => !destinationBySlug.has(slug));
+  if (unknownStops.length) throw new Error('plan-cards: unknown destination(s) on ' + c.id + ': ' + unknownStops.join(', '));
+
+  for (const language of ['gu', 'en']) {
+    if (!Array.isArray(c.route?.[language]) || c.route[language].length !== c.stops.length) {
+      throw new Error('plan-cards: ' + language + ' route labels do not match stops on ' + c.id);
+    }
+  }
+
   if (c.detail && !getTripPlan(c.detail)) throw new Error('plan-cards: missing detail plan ' + c.detail);
 });
