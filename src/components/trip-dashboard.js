@@ -79,7 +79,7 @@ export default function TripDashboardPage() {
               <h3>{tx({ en: 'Make every travel day count.', gu: 'પ્રવાસનો દરેક દિવસ ઉપયોગી બનાવો.' })}</h3>
               <p>{tx({ en: 'Build a balanced route with main attractions, nearby discoveries and optional stops — without rushing.', gu: 'મુખ્ય આકર્ષણો, નજીકનાં સ્થળો અને વૈકલ્પિક સ્ટોપ સાથે સંતુલિત રૂટ બનાવો.' })}</p>
               <div className="td-coverage-list"><span><i className="td-dot td-dot-main"></i>{tx({ en: 'Main destinations', gu: 'મુખ્ય સ્થળો' })}</span><span><i className="td-dot td-dot-near"></i>{tx({ en: 'Nearby places', gu: 'નજીકનાં સ્થળો' })}</span><span><i className="td-dot td-dot-optional"></i>{tx({ en: 'Optional stops', gu: 'વૈકલ્પિક સ્થળો' })}</span></div>
-              <a className="td-text-link" href={paths.plans}>{tx({ en: 'Explore destinations', gu: 'સ્થળો શોધો' })} <ArrowUpRight size={14}/></a>
+              <Link className="td-text-link" href={paths.plans}>{tx({ en: 'Explore destinations', gu: 'સ્થળો શોધો' })} <ArrowUpRight size={14}/></Link>
             </article>
           </div>
         </section>
