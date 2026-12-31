@@ -132,6 +132,168 @@ const plans = [
     budget: { items: [{ gu: 'રણ પરમિટ ફી: સત્તાવાર પોર્ટલ પર તપાસો. બીજા દર: બાકી.', en: 'Rann permit fee: check the official portal. Other rates: pending.' }] },
     note: NOT_OFFICIAL,
   },
+
+  {
+    slug: 'dang-circuit',
+    region: { gu: 'દક્ષિણ ગુજરાત', en: 'South Gujarat' },
+    title: { gu: 'ડાંગ નેચર સર્કિટ', en: 'Dang Nature Circuit' },
+    summary: { gu: 'ડાંગ પ્રદેશ, વઘઈ, ગીરા અને ગિરમાળ ધોધ, મહાલ, પૂર્ણા અને સાપુતારા માટે ત્રણ દિવસનું સૂચિત આયોજન.', en: 'A suggested three-day nature itinerary covering the Dang region, Waghai, Gira and Girmal waterfalls, Mahal, Purna and Saputara.' },
+    days: 3,
+    destinations: ['dang-region', 'waghai-botanical-garden', 'gira-waterfall', 'girmal-waterfall', 'mahal-eco-campsite', 'purna-wildlife-sanctuary', 'saputara'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – ડાંગ અને વઘઈ વિસ્તાર', en: 'Day 1 – Dang and Waghai area' }, ['dang-region', 'waghai-botanical-garden', 'gira-waterfall']),
+      day({ gu: 'દિવસ 2 – ગિરમાળ અને મહાલ', en: 'Day 2 – Girmal and Mahal' }, ['girmal-waterfall', 'mahal-eco-campsite']),
+      day({ gu: 'દિવસ 3 – પૂર્ણા અને સાપુતારા', en: 'Day 3 – Purna and Saputara' }, ['purna-wildlife-sanctuary', 'saputara'], {
+        notes: [{ gu: 'આ દિવસનો રોડ રૂટ લાંબો થઈ શકે છે. નીકળતાં પહેલાં Google Maps પર લાઇવ રૂટ તપાસો; જરૂર પડે તો સાપુતારા માટે અલગ દિવસ રાખો.', en: 'This day may involve a long drive. Check the live route in Google Maps before departure; consider a separate day for Saputara if needed.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'dwarka-temple-circuit',
+    region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
+    title: { gu: 'દ્વારકા મંદિર સર્કિટ', en: 'Dwarka Temple Circuit' },
+    summary: { gu: 'દ્વારકાધીશ, રુક્મિણી દેવી, નાગેશ્વર અને બેટ દ્વારકાને જોડતો બે દિવસનો પ્લાન.', en: 'A two-day plan linking Dwarkadhish, Rukmini Devi, Nageshwar and Bet Dwarka.' },
+    days: 2,
+    destinations: ['dwarka', 'rukmini-temple', 'nageshwar-jyotirlinga', 'bet-dwarka'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – દ્વારકા અને રુક્મિણી મંદિર', en: 'Day 1 – Dwarka and Rukmini Temple' }, ['dwarka', 'rukmini-temple']),
+      day({ gu: 'દિવસ 2 – નાગેશ્વર અને બેટ દ્વારકા', en: 'Day 2 – Nageshwar and Bet Dwarka' }, ['nageshwar-jyotirlinga', 'bet-dwarka'], {
+        notes: [{ gu: 'બેટ દ્વારકા જવા માટેની ફેરી/બોટ સેવા, સમય અને ઉપલબ્ધતા પ્રવાસ પહેલાં સ્થાનિક અથવા સત્તાવાર સ્ત્રોતથી ચકાસો.', en: 'Check ferry/boat service, timings and availability for Bet Dwarka with local or official sources before travelling.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'marine-national-park-jamnagar',
+    region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
+    title: { gu: 'જામનગર મરીન નેશનલ પાર્ક', en: 'Jamnagar Marine National Park' },
+    summary: { gu: 'જામનગરના મરીન નેશનલ પાર્ક માટે એક દિવસનું આયોજન; ટાઇડ અને પરમિટની તપાસ જરૂરી.', en: 'A one-day plan for Jamnagar Marine National Park; tide and permit checks are essential.' },
+    days: 1,
+    destinations: ['marine-national-park'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – મરીન નેશનલ પાર્ક', en: 'Day 1 – Marine National Park' }, ['marine-national-park'], {
+        notes: [{ gu: 'દરિયાઈ વિસ્તારની મુલાકાત ટાઇડ, પરમિટ, હવામાન અને અધિકૃત બોટ/ગાઇડની ઉપલબ્ધતા પર આધારિત હોઈ શકે છે. જતાં પહેલાં વન વિભાગની સૂચના તપાસો.', en: 'Access to the marine area may depend on tides, permits, weather and authorized boat/guide availability. Check Forest Department guidance before visiting.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'balaram-ambaji-nature',
+    region: { gu: 'ઉત્તર ગુજરાત', en: 'North Gujarat' },
+    title: { gu: 'બાલારામ–અંબાજી નેચર ટ્રિપ', en: 'Balaram–Ambaji Nature Trip' },
+    summary: { gu: 'બાલારામ અંબાજી વન્યજીવ અભયારણ્ય માટેનો અલગ નેચર રૂટ.', en: 'A dedicated nature route for Balaram Ambaji Wildlife Sanctuary.' },
+    days: 1,
+    destinations: ['balaram-ambaji-wildlife-sanctuary'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – બાલારામ અંબાજી અભયારણ્ય', en: 'Day 1 – Balaram Ambaji Sanctuary' }, ['balaram-ambaji-wildlife-sanctuary'], {
+        notes: [{ gu: 'વન્યજીવ અભયારણ્યમાં પ્રવેશ, માર્ગની સ્થિતિ અને પરવાનગી અંગે જતાં પહેલાં વન વિભાગ પાસે ખાતરી કરો.', en: 'Confirm sanctuary access, road conditions and any permissions with the Forest Department before travelling.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'shamlaji-polo-forest',
+    region: { gu: 'ઉત્તર ગુજરાત', en: 'North Gujarat' },
+    title: { gu: 'શામળાજી અને પોળો ફોરેસ્ટ', en: 'Shamlaji and Polo Forest' },
+    summary: { gu: 'શામળાજી મંદિર અને પોળો ફોરેસ્ટ માટે બે દિવસનો હેરિટેજ અને નેચર રૂટ.', en: 'A two-day heritage and nature route for Shamlaji Temple and Polo Forest.' },
+    days: 2,
+    destinations: ['shamlaji-temple', 'polo-forest'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – શામળાજી મંદિર', en: 'Day 1 – Shamlaji Temple' }, ['shamlaji-temple']),
+      day({ gu: 'દિવસ 2 – પોળો ફોરેસ્ટ', en: 'Day 2 – Polo Forest' }, ['polo-forest'], {
+        notes: [{ gu: 'પોળો ફોરેસ્ટમાં જતાં પહેલાં હવામાન, રસ્તાની સ્થિતિ અને સ્થાનિક પ્રવેશ/ગાઇડની માહિતી તપાસો.', en: 'Check weather, road conditions and local access/guide information before visiting Polo Forest.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'ratanmahal-sanctuary',
+    region: { gu: 'મધ્ય ગુજરાત', en: 'Central Gujarat' },
+    title: { gu: 'રતનમહાલ વન્યજીવ સફર', en: 'Ratanmahal Wildlife Escape' },
+    summary: { gu: 'રતનમહાલ સ્લોથ બેર અભયારણ્ય માટેનો અલગ નેચર પ્રવાસ.', en: 'A dedicated nature trip to Ratanmahal Sloth Bear Sanctuary.' },
+    days: 1,
+    destinations: ['ratanmahal-sloth-bear-sanctuary'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – રતનમહાલ અભયારણ્ય', en: 'Day 1 – Ratanmahal Sanctuary' }, ['ratanmahal-sloth-bear-sanctuary'], {
+        notes: [{ gu: 'દૂરના જંગલ વિસ્તાર માટે રસ્તો, પ્રવેશ અને સ્થાનિક માર્ગદર્શક અંગે અગાઉથી ખાતરી કરો.', en: 'For this remote forest area, confirm road access, entry and local guide arrangements in advance.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'palitana-shatrunjaya',
+    region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
+    title: { gu: 'પાલિતાણા શત્રુંજય યાત્રા', en: 'Palitana Shatrunjaya Pilgrimage' },
+    summary: { gu: 'પાલિતાણા અને શત્રુંજય ટેકરી માટે એક દિવસનું યાત્રા આયોજન.', en: 'A one-day pilgrimage plan for Palitana and Shatrunjaya Hill.' },
+    days: 1,
+    destinations: ['palitana'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – પાલિતાણા શત્રુંજય', en: 'Day 1 – Palitana Shatrunjaya' }, ['palitana'], {
+        notes: [{ gu: 'ટેકરી ચઢાણ માટે મંદિર/યાત્રા સંચાલનના હાલના નિયમો, સમય અને શારીરિક તૈયારી અગાઉથી તપાસો.', en: 'Check current temple/pilgrimage rules, timings and the physical demands of the hill climb in advance.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'sarangpur-temple',
+    region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
+    title: { gu: 'સારંગપુર હનુમાન મંદિર યાત્રા', en: 'Sarangpur Hanuman Temple Visit' },
+    summary: { gu: 'સારંગપુર BAPS સ્વામિનારાયણ મંદિર માટેનો અલગ યાત્રા રૂટ.', en: 'A dedicated visit plan for BAPS Swaminarayan Mandir, Sarangpur.' },
+    days: 1,
+    destinations: ['sarangpur-swaminarayan-mandir'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – સારંગપુર મંદિર', en: 'Day 1 – Sarangpur Temple' }, ['sarangpur-swaminarayan-mandir'], {
+        notes: [{ gu: 'દર્શન, આરતી અને મુલાકાતીઓ માટેના હાલના નિયમો મંદિરની સત્તાવાર માહિતી પરથી તપાસો.', en: 'Check current darshan, aarti and visitor rules through the temple’s official information.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'kutch-west-circuit',
+    region: { gu: 'કચ્છ', en: 'Kutch' },
+    title: { gu: 'પશ્ચિમ કચ્છ સર્કિટ', en: 'West Kutch Circuit' },
+    summary: { gu: 'માંડવી, વિજય વિલાસ પેલેસ, માતાનો મઢ, લખપત અને કોટેશ્વર માટે ત્રણ દિવસનો રૂટ.', en: 'A three-day route for Mandvi, Vijay Vilas Palace, Mata no Madh, Lakhpat and Koteshwar.' },
+    days: 3,
+    destinations: ['mandvi-beach', 'vijay-vilas-palace', 'mata-no-madh', 'lakhpat-fort', 'koteshwar-temple'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – માંડવી અને વિજય વિલાસ પેલેસ', en: 'Day 1 – Mandvi and Vijay Vilas Palace' }, ['mandvi-beach', 'vijay-vilas-palace']),
+      day({ gu: 'દિવસ 2 – માતાનો મઢ', en: 'Day 2 – Mata no Madh' }, ['mata-no-madh']),
+      day({ gu: 'દિવસ 3 – લખપત અને કોટેશ્વર', en: 'Day 3 – Lakhpat and Koteshwar' }, ['lakhpat-fort', 'koteshwar-temple'], {
+        notes: [{ gu: 'પશ્ચિમ કચ્છમાં અંતર લાંબું હોઈ શકે છે. રસ્તાની સ્થિતિ અને પરત ફરવાનો સમય લાઇવ Maps પર તપાસો; જરૂર પડે તો એક વધારાનો દિવસ રાખો.', en: 'Distances in western Kutch can be long. Check live Maps routes and return time; add an extra day if needed.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'narmada-eco-circuit',
+    region: { gu: 'મધ્ય ગુજરાત', en: 'Central Gujarat' },
+    title: { gu: 'નર્મદા નેચર અને હેરિટેજ સર્કિટ', en: 'Narmada Nature and Heritage Circuit' },
+    summary: { gu: 'કબીરવડ, સ્ટેચ્યુ ઓફ યુનિટી, ઝરવાણી ધોધ અને શૂલપાણેશ્વર માટે ત્રણ દિવસનું આયોજન.', en: 'A three-day plan for Kabirvad, the Statue of Unity, Zarwani Waterfall and Shoolpaneshwar.' },
+    days: 3,
+    destinations: ['kabirvad', 'statue-of-unity', 'zarwani-waterfall', 'shoolpaneshwar-sanctuary'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – કબીરવડ', en: 'Day 1 – Kabirvad' }, ['kabirvad']),
+      day({ gu: 'દિવસ 2 – સ્ટેચ્યુ ઓફ યુનિટી અને ઝરવાણી', en: 'Day 2 – Statue of Unity and Zarwani' }, ['statue-of-unity', 'zarwani-waterfall'], {
+        notes: [{ gu: 'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે; મુલાકાતની તારીખ તે મુજબ પસંદ કરો.', en: 'The Statue of Unity is closed on Mondays; plan the visit date accordingly.' }],
+      }),
+      day({ gu: 'દિવસ 3 – શૂલપાણેશ્વર અભયારણ્ય', en: 'Day 3 – Shoolpaneshwar Sanctuary' }, ['shoolpaneshwar-sanctuary'], {
+        notes: [{ gu: 'અભયારણ્યમાં પ્રવેશ અને રસ્તાની સ્થિતિ અંગે વન વિભાગ પાસે અગાઉથી ખાતરી કરો.', en: 'Confirm sanctuary access and road conditions with the Forest Department in advance.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+
 ];
 
 // Route fields used by the "open route in Google Maps" button: the places in suggested order.
