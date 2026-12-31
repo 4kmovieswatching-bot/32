@@ -18,6 +18,10 @@ npm start          # run the production build
 Deploy: push the folder to GitHub and import it in Vercel (free plan is enough), or run `npm run build && npm start` on any Node host.
 There is **no backend, database or login**.
 
+## Security
+
+The current site has no login, user accounts, backend database, or authenticated API. My Trip data is stored locally in the visitor's browser and is not an authentication credential. See [SECURITY.md](./SECURITY.md) for the current security model, credential-handling rules, and requirements before adding login, admin features, or private APIs.
+
 ## Pages
 
 | URL | What it is |
