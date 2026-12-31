@@ -131,8 +131,7 @@ const plans = [
     ],
     budget: { items: [{ gu: 'રણ પરમિટ ફી: સત્તાવાર પોર્ટલ પર તપાસો. બીજા દર: બાકી.', en: 'Rann permit fee: check the official portal. Other rates: pending.' }] },
     note: NOT_OFFICIAL,
-  },,
-
+  },
   {
     slug: 'surat-city-coast',
     region: { gu: 'દક્ષિણ ગુજરાત', en: 'South Gujarat' },
