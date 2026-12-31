@@ -2854,7 +2854,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દીવ જિલ્લા વહીવટીતંત્ર મુજબ દીવનું હવામાન સામાન્ય રીતે આખું વર્ષ સુખદ રહે છે; ચોમાસું જૂનથી સપ્ટેમ્બર છે. બીચ અને બહારની પ્રવૃત્તિઓ માટે ચોમાસા પછીનો સમય પસંદ કરવો સરળ રહે છે, પરંતુ સત્તાવાર પેજ કોઈ એક શ્રેષ્ઠ મહિનો નક્કી કરતું નથી.",
+          "en": "Diu District Administration says the climate is generally pleasant throughout the year, with monsoon from June to September. The post-monsoon period is more convenient for beaches and outdoor activities, but the official page does not nominate one single best month."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2881,6 +2885,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Diu District Administration – Climate",
+        "url": "https://diu.gov.in/climate/"
+      },
       {
         "label": "Official district/visitor transport information – diu",
         "url": "https://diu.gov.in/how-to-reach/"
