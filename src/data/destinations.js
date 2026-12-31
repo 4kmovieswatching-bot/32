@@ -2773,7 +2773,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દીવ જિલ્લા વહીવટીતંત્ર મુજબ દીવમાં નાગોઆ એરપોર્ટ છે. નજીકનું મુખ્ય રેલવે જંક્શન વેરાવળ (આશરે 90 કિમી) છે; ડેલવાડા મીટર-ગેજ સ્ટેશન આશરે 8 કિમી દૂર છે. અમદાવાદથી રોડ અંતર આશરે 370 કિમી છે અને રાજ્ય/ખાનગી બસો ચાલે છે. ફ્લાઇટ અને ટ્રેનનું હાલનું સમયપત્રક બુકિંગ પહેલાં તપાસો.",
+          "en": "Diu District Administration lists Nagoa Airport in Diu. The nearest major rail junction is Veraval (about 90 km); Delwada metre-gauge station is about 8 km away. Ahmedabad is approximately 370 km by road, with state and private buses serving the route. Check current flight and train schedules before booking."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -2793,6 +2797,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official district/visitor transport information – diu",
+        "url": "https://diu.gov.in/how-to-reach/"
+      },
       {
         "label": "Diu Administration – Tourist Places",
         "url": "https://diu.gov.in/tourist-places/"
@@ -3773,7 +3781,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નવસારી જિલ્લા વહીવટીતંત્ર મુજબ નજીકનું એરપોર્ટ સુરત (આશરે 90 કિમી) છે. નવસારી રેલવે સ્ટેશન આશરે 60 કિમી અને સુરત રેલવે સ્ટેશન આશરે 85 કિમી દૂર છે. નવસારીથી રાજ્ય પરિવહનની બસો ઉપલબ્ધ છે.",
+          "en": "Navsari District Administration lists Surat Airport as the nearest airport (about 90 km). Navsari railway station is about 60 km away and Surat railway station about 85 km away. State Transport buses are available from Navsari."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3793,6 +3805,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official district/visitor transport information – unai-hot-springs",
+        "url": "https://navsari.nic.in/tourist-place/unai-mata-temple/"
+      },
       {
         "label": "Navsari District – Unai Mata Temple",
         "url": "https://navsari.nic.in/tourist-place/unai-mata-temple/"
@@ -5193,7 +5209,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "કચ્છ જિલ્લા વહીવટીતંત્ર મુજબ નલિયા નજીકનું શહેર, રેલવે સ્ટેશન અને એરપોર્ટ તરીકે દર્શાવ્યું છે. જાહેર પરિવહન અને ફ્લાઇટ ઉપલબ્ધતા બદલાઈ શકે છે; પ્રવાસ પહેલાં હાલની સેવા તપાસો.",
+          "en": "Kachchh District Administration lists Naliya as the nearest town, railway station and airport for Mata Na Madh. Public transport and flight availability can change; verify current services before travelling."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -5213,6 +5233,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official district/visitor transport information – mata-no-madh",
+        "url": "https://kachchh.nic.in/tourist-place/mata-na-madh/"
+      },
       {
         "label": "Kutch District – Mata Na Madh",
         "url": "https://kachchh.nic.in/tourist-place/mata-na-madh/"
@@ -5265,8 +5289,8 @@ export const destinations = [
       "howToReach": {
         "status": "checked",
         "text": {
-          "gu": "નજીકનું રેલ અને હવાઈ મથક: વડોદરા, આશરે 90 કિમી.",
-          "en": "Nearest rail and air hub: Vadodara, about 90 km."
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ઝરવાણી ધોધ માટે નજીકનું મોટું રેલવે અને એર નોડ વડોદરા છે (આશરે 90 કિમી). વડોદરા NH8 મારફતે રોડથી જોડાયેલું છે; શૂલપાણેશ્વર અભયારણ્યમાં પ્રવેશ પહેલાં વન વિભાગની માર્ગ/પરમિટ સૂચનાઓ તપાસો.",
+          "en": "Gujarat Tourism lists Vadodara as the nearest major rail and air hub for Zarwani Waterfall (about 90 km). Vadodara is connected by road via NH8; check Forest Department road and permit guidance before entering Shoolpaneshwar Wildlife Sanctuary."
         }
       },
       "ticketTiming": {
@@ -5295,6 +5319,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official district/visitor transport information – zarwani-waterfall",
+        "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html"
+      },
       {
         "label": "Gujarat Tourism – Zarwani Waterfall",
         "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html"
