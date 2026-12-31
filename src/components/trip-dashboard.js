@@ -5,12 +5,11 @@ import Link from './L';
 import MyTripPage from './mytrip';
 import { useLang } from '../lib/i18n';
 import { useTrip } from '../lib/trip';
-import { destinations, getDestination } from '../data/destinations';
+import { getDestination } from '../data/destinations';
 import { IMG, CARD_IMG, thumb } from '../lib/images';
 import { paths, destPath } from '../lib/paths';
 import { tripRouteSegments } from '../lib/format';
 import { MapPin, CalendarDays, Users, Compass, ArrowUpRight, Plus, Route, Sparkles } from 'lucide-react';
-import './trip-dashboard.css';
 
 export default function TripDashboardPage() {
   const { tx, lang, date } = useLang();
@@ -67,10 +66,10 @@ export default function TripDashboardPage() {
                 <span className="td-map-pin td-pin-one"><MapPin size={19}/></span>
                 <span className="td-map-pin td-pin-two"><MapPin size={19}/></span>
                 <span className="td-map-pin td-pin-three"><MapPin size={19}/></span>
-                <div className="td-map-label"><Route size={15}/> {tx({ en: 'YOUR ROUTE', gu: 'તમારો રૂટ' })}</div>
+                <div className="td-map-label"><Route size={15}/> {tx({ en: 'ROUTE OVERVIEW', gu: 'તમારો રૂટ' })}</div>
               </div>
               <div className="td-map-content">
-                <div><h3>{tx({ en: 'Trip map & directions', gu: 'ટ્રિપ મેપ અને દિશાઓ' })}</h3><p>{selected.length ? tx({ en: `${selected.length} destination places selected. Open the route to review the journey in Google Maps.`, gu: `${selected.length} સ્થળો પસંદ કર્યાં છે. Google Maps માં તમારો રૂટ જુઓ.` }) : tx({ en: 'Add destinations to build your route. Your saved City Explorer stops remain available below.', gu: 'રૂટ બનાવવા સ્થળો ઉમેરો. City Explorer માં સેવ કરેલાં સ્થળો પણ નીચે ઉપલબ્ધ રહેશે.' })}</p></div>
+                <div><h3>{tx({ en: 'Trip map & directions', gu: 'ટ્રિપ મેપ અને દિશાઓ' })}</h3><p>{selected.length ? tx({ en: `${selected.length} destination places selected. Open Google Maps for actual directions; the preview above is illustrative.`, gu: `${selected.length} સ્થળો પસંદ કર્યાં છે. Google Maps માં તમારો રૂટ જુઓ.` }) : tx({ en: 'Add destinations to build your route. Your saved City Explorer stops remain available below.', gu: 'રૂટ બનાવવા સ્થળો ઉમેરો. City Explorer માં સેવ કરેલાં સ્થળો પણ નીચે ઉપલબ્ધ રહેશે.' })}</p></div>
                 {routeSegments.length ? <div className="td-route-links">{routeSegments.map((leg, i) => <a key={i} href={leg.url} target="_blank" rel="noopener noreferrer">{routeSegments.length > 1 ? `Open route · ${i + 1}/${routeSegments.length}` : tx({ en: 'Open in Google Maps', gu: 'Google Maps માં ખોલો' })} <ArrowUpRight size={14}/></a>)}</div> : <a className="td-text-link" href={paths.plans}>{tx({ en: 'Choose destinations', gu: 'સ્થળો પસંદ કરો' })} <ArrowUpRight size={14}/></a>}
               </div>
             </article>
