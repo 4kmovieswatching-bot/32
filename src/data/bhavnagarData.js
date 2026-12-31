@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Bhavnagar Gujarat",
   brandHeader: "BHAVNAGAR EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "bhavnagar",
-  heroImage: "/images/bhavnagar-city.webp",
+  heroImage: "/images/cities/bhavnagar/hero/bhavnagar-city.webp",
   heroImageAlt: 'AI-generated illustration of Bhavnagar city landmarks',
 };
 
