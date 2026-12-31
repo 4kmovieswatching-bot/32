@@ -922,7 +922,7 @@ body:has(.dhx) header.nav{background:color-mix(in srgb,var(--card) 58%,transpare
 }
 
 /* Dark-mode contrast fixes: keep button labels readable despite the global link colour. */
-body:not(:has(.explorer-root)) a.btn{color:#fff}
+body:not(:has(.explorer-root)) a.btn{color:#0b2350}
 body:not(:has(.explorer-root)) a.btn.alt{color:var(--teal)}
 body:not(:has(.explorer-root)) a.btn.out{color:var(--orgD)}
 body:not(:has(.explorer-root)) a.btn.ghost{color:var(--teal)}
