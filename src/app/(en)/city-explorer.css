@@ -64,4 +64,70 @@
   font-weight: inherit;
 }
 .explorer-root label input,
-.explorer-r¶»§q«^
+.explorer-root label select {
+  margin-top: 0;
+}
+.explorer-root input,
+.explorer-root select {
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid rgba(27, 58, 122, 0.25);
+  border-radius: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  width: 100%;
+}
+.explorer-root input[type='checkbox'] {
+  width: 1rem;
+  height: 1rem;
+  padding: 0;
+}
+.explorer-root footer {
+  background: none;
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+}
+.explorer-root footer ul {
+  display: block;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+.explorer-root img {
+  max-width: 100%;
+}
+html:has(.explorer-root) {
+  scroll-padding-top: 0;
+}
+
+@media print {
+  .explorer-root {
+    background: #fff !important;
+  }
+  .explorer-root [class*='sticky'] {
+    position: static !important;
+  }
+  .explorer-root[data-print='itinerary'] [data-print-budget] {
+    display: none !important;
+  }
+  .explorer-root a[href]::after {
+    content: none !important;
+  }
+  .explorer-root article,
+  .explorer-root section {
+    break-inside: avoid-page;
+  }
+  .explorer-root h2,
+  .explorer-root h3 {
+    break-after: avoid;
+  }
+  @page {
+    margin: 12mm;
+  }
+}
+
+body:has(.explorer-root) > header.nav,
+body:has(.explorer-root) .top { display: none; }
+body:has(.explorer-root) > footer { margin-top: 0 !important; }
