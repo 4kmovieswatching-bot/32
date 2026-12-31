@@ -191,10 +191,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – Surat accommodation listings",
         "url": "https://gujarattourism.com/tripplanner/details/100"
@@ -544,10 +556,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official transport guidance – dang-region",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
@@ -652,10 +676,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – wilson-hills",
         "url": "https://gujarattourism.com/south-zone/valsad/wilson-hills.html"
@@ -754,10 +790,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+      },
       {
         "label": "Official transport guidance – tithal-beach",
         "url": "https://valsad.nic.in/tourist-place/tithal/"
@@ -860,10 +908,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access information – ukai-dam",
         "url": "https://tapi.nic.in/history/"
@@ -962,10 +1022,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – kabirvad (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/180"
@@ -1083,10 +1155,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – accommodation and food information – statue-of-unity",
         "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
@@ -1219,10 +1303,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – accommodation and food information – somnath",
         "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html"
@@ -1477,10 +1573,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – accommodation and food information – rann-of-kutch",
         "url": "https://gujarattourism.com/kutch-zone/kutch/great-rann-of-kutch.html"
@@ -1609,10 +1717,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – accommodation and food information – dwarka",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
@@ -1719,10 +1839,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+      },
       {
         "label": "Gujarat Tourism – stay and food guidance – bet-dwarka",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/bet-dwarka.html"
@@ -1817,10 +1949,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – stay and food guidance – nageshwar-jyotirlinga",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html"
@@ -1911,10 +2055,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – rukmini-temple",
         "url": "https://gujarattourism.com/tripplanner/details/307"
@@ -1997,10 +2153,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – stay and food guidance – kirti-mandir",
         "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
@@ -2087,10 +2255,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – stay and food guidance – adalaj-ni-vav",
         "url": "https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html"
@@ -2175,10 +2355,22 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – stay and food guidance – watson-museum",
         "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
@@ -2349,16 +2541,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Ambardi Safari Park",
         "url": "https://gujarattourism.com/saurashtra/amreli/ambardi-safari-park.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ambardi Safari Park, Dhari, Amreli"
   },
   {
@@ -2421,16 +2625,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – BAPS Swaminarayan Mandir, Sarangpur",
         "url": "https://gujarattourism.com/saurashtra/botad/baps-shri-swaminarayan-mandir--sarangpur.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "BAPS Swaminarayan Mandir, Sarangpur, Botad"
   },
   {
@@ -2503,10 +2719,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Morbi (Hanging Bridge page)",
         "url": "https://gtbooking.gujarattourism.com/saurashtra/morbi/hanging-bridge.html"
@@ -2581,16 +2809,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Wild Ass Sanctuary, Little Rann of Kutch",
         "url": "https://gujarattourism.com/saurashtra/surendranagar/wild-ass-sanctuary-in-little-rann-of-kutch.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Wild Ass Sanctuary, Little Rann of Kutch, Surendranagar"
   },
   {
@@ -2769,10 +3009,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Official visitor access information – padam-dungri-eco-tourism",
         "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
@@ -2855,10 +3107,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Official transport guidance – girmal-waterfall",
         "url": "https://gujarattourism.com/south-zone/dang/gimal-waterfalls.html"
@@ -2941,10 +3205,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Official visitor access and transport – waghai-botanical-garden",
         "url": "https://gujarattourism.com/tripplanner/details/133"
@@ -3041,10 +3317,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+      },
       {
         "label": "Diu District Administration – Climate",
         "url": "https://diu.gov.in/climate/"
@@ -3139,10 +3427,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "District Administration – How to Reach ahmedabad",
         "url": "https://ahmedabad.nic.in/how-to-reach/"
@@ -3257,10 +3557,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – rani-ki-vav (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/61"
@@ -3347,10 +3659,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – modhera-sun-temple",
         "url": "https://gujarattourism.com/tripplanner/details/58"
@@ -3447,10 +3771,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official transport guidance – champaner-pavagadh",
         "url": "https://gujarattourism.com/central-zone/panchmahal/champaner---pavagadh.html"
@@ -3545,10 +3881,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "District Administration – How to Reach vadodara",
         "url": "https://vadodara.nic.in/how-to-reach/"
@@ -3641,10 +3989,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – dholavira (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/339"
@@ -3745,10 +4105,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – junagadh-girnar",
         "url": "https://gujarattourism.com/saurashtra/junagadh/girnar-hill.html"
@@ -3843,10 +4215,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – palitana",
         "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
@@ -4117,10 +4501,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official district/visitor transport information – unai-hot-springs",
         "url": "https://navsari.nic.in/tourist-place/unai-mata-temple/"
@@ -4205,10 +4601,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access information – songadh-fort",
         "url": "https://tapi.nic.in/public-utility/songadhnp/"
@@ -4295,10 +4703,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – lothal",
         "url": "https://gujarattourism.com/central-zone/ahmedabad/lothal.html"
@@ -4381,10 +4801,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – narayan-sarovar",
         "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
@@ -4475,10 +4907,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – madhavpur-ghed",
         "url": "https://gujarattourism.com/saurashtra/porbandar/madhavpur-beach.html"
@@ -4655,10 +5099,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – parnera-hill",
         "url": "https://valsad.nic.in/tourist-place/parnera-hills/"
@@ -4741,10 +5197,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – prabhas-patan-museum",
         "url": "https://gujarattourism.com/saurashtra/gir-somnath/prabhas-patan-museum.html"
@@ -4827,16 +5295,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Dairy Museum and Amul Dairy Factory",
         "url": "https://gujarattourism.com/central-zone/anand/dairy-museum---amul-dairy-factory.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Amul Dairy Museum, Anand"
   },
   {
@@ -4901,16 +5381,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Shri Ranchhodraiji Maharaj Temple, Dakor",
         "url": "https://gujarattourism.com/central-zone/kheda/ranchhodrai-temple.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ranchhodraiji Temple, Dakor"
   },
   {
@@ -4979,10 +5471,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Adventure tourism guide (Ratanmahal season)",
         "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf#page=12"
@@ -5055,16 +5559,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Balaram Ambaji Wildlife Sanctuary",
         "url": "https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Balaram Ambaji Wildlife Sanctuary, Banaskantha"
   },
   {
@@ -5137,10 +5653,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Polo Forest, Sabarkantha",
         "url": "https://gujarattourism.com/north-zone/sabarkantha/polo-forest.html"
@@ -5211,16 +5739,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Shamlaji Temple",
         "url": "https://gujarattourism.com/north-zone/aravalli/shamlaji-temple.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Shamlaji Temple, Aravalli"
   },
   {
@@ -5297,10 +5837,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+      },
       {
         "label": "Gujarat Tourism – Mandvi Beach",
         "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html"
@@ -5371,16 +5923,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Vijay Vilas Palace",
         "url": "https://gujarattourism.com/kutch-zone/kutch/vijay-vilas-palace.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Vijay Vilas Palace, Mandvi"
   },
   {
@@ -5443,16 +6007,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Lakhpat Fort and Gurudwara",
         "url": "https://gujarattourism.com/kutch-zone/kutch/lakhpat-fort-and-gurudwara.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Lakhpat Fort, Kutch"
   },
   {
@@ -5515,16 +6091,28 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Koteshwar Mahadev Temple",
         "url": "https://gujarattourism.com/kutch-zone/kutch/koteshwar-mahadev-temple.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Koteshwar Mahadev Temple, Kutch"
   },
   {
@@ -5585,10 +6173,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official district/visitor transport information – mata-no-madh",
         "url": "https://kachchh.nic.in/tourist-place/mata-na-madh/"
@@ -5753,10 +6353,22 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Forest Department – Shoolpaneshwar Sanctuary",
         "url": "https://forests.gujarat.gov.in/shoolpaneshwar-sanctuary.htm"
@@ -5766,7 +6378,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/central-zone/narmada/shoolpaneshwar-wildlife-sanctuary.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Shoolpaneshwar Wildlife Sanctuary, Narmada"
   }
 ];
