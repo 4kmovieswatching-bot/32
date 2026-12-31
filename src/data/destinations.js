@@ -2261,6 +2261,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
         "label": "Gujarat Tourism – Kirti Mandir, Porbandar",
         "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
       },
@@ -2370,6 +2374,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -2482,6 +2490,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
       {
         "label": "Gujarat Tourism – Watson Museum",
         "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
@@ -2910,6 +2922,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -3849,6 +3865,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
       },
@@ -3966,6 +3986,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
       {
         "label": "Gujarat Tourism – accommodation and dining guidance – modhera-sun-temple",
         "url": "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html"
@@ -4090,6 +4114,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -5123,6 +5151,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
       },
@@ -5240,6 +5272,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
       {
         "label": "Gujarat Tourism – accommodation and dining guidance – narayan-sarovar",
         "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
@@ -6507,6 +6543,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
       },
@@ -6602,6 +6642,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
       {
         "label": "Gujarat Tourism – timeNeeded – lakhpat-fort",
         "url": "https://gujarattourism.com/tripplanner/details/1712"
