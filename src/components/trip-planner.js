@@ -8,7 +8,6 @@ import { planCards, PLAN_REGIONS } from '../data/trip-planner-plan-cards';
 import { tripPlans } from '../data/trip-planner-trips';
 import { destinations } from '../data/destinations';
 import { IMG, CARD_IMG, thumb } from '../lib/images';
-import { planPath } from '../lib/paths';
 
 const COPY = {
   eyebrow: { en: 'THE ART OF TRAVELLING GUJARAT', gu: 'ગુજરાતની સફર, તમારી રીતે' },
@@ -55,6 +54,7 @@ const routeUrl = (queries) => {
   return 'https://www.google.com/maps/dir/?' + params.toString();
 };
 const destinationBySlug = new Map(destinations.map((d) => [d.slug, d]));
+const plannerPath = (slug) => '/trip-planner/' + slug;
 
 export function TripPlannerPage() {
   const { lang, lp } = useLang();
@@ -127,7 +127,7 @@ export function TripPlannerPage() {
               const title = tx(p.title);
               return (
                 <article className={'tp-trip-card ' + (index === 0 ? 'tp-trip-featured' : '')} key={p.slug}>
-                  <Link href={lp(planPath(p.slug))} className="tp-card-image-link">
+                  <Link href={lp(plannerPath(p.slug))} className="tp-card-image-link">
                     <div className="tp-card-image" style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}>
                       <span className="tp-card-index">{String(index + 1).padStart(2, '0')}</span>
                       <span className="tp-card-tag">{tx(COPY.detail)}</span>
@@ -135,9 +135,9 @@ export function TripPlannerPage() {
                   </Link>
                   <div className="tp-trip-card-body">
                     <div className="tp-card-meta"><span><CalendarDays size={14}/>{p.days} {tx(COPY.daysWord)}</span><span><MapPin size={14}/>{p.destinations.length} {tx(COPY.places)}</span></div>
-                    <h3><Link href={lp(planPath(p.slug))}>{title}</Link></h3>
+                    <h3><Link href={lp(plannerPath(p.slug))}>{title}</Link></h3>
                     <p>{tx(p.summary)}</p>
-                    <div className="tp-card-footer"><span>{tx(p.region)}</span><Link href={lp(planPath(p.slug))}>{tx(COPY.viewPlan)} <ArrowUpRight size={15}/></Link></div>
+                    <div className="tp-card-footer"><span>{tx(p.region)}</span><Link href={lp(plannerPath(p.slug))}>{tx(COPY.viewPlan)} <ArrowUpRight size={15}/></Link></div>
                   </div>
                 </article>
               );
@@ -164,7 +164,7 @@ export function TripPlannerPage() {
               const image = IMG[CARD_IMG[first] || first] || destinationBySlug.get(first)?.image;
               const names = (c.route?.[lang] || c.route?.en || []);
               const stopNames = names.join('  ·  ');
-              const detailHref = c.detail ? lp(planPath(c.detail)) : null;
+              const detailHref = c.detail ? lp(plannerPath(c.detail)) : null;
               return (
                 <article className="tp-route-card" key={c.id}>
                   <div className="tp-route-image" style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}>
