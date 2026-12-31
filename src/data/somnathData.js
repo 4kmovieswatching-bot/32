@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Somnath Gujarat",
   brandHeader: "SOMNATH – VERAVAL EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "somnath",
-  heroImage: "/images/somnath-city.webp",
+  heroImage: "/images/cities/somnath/hero/somnath-city.webp",
   heroImageAlt: 'AI-generated illustration of Somnath – Veraval city landmarks',
 };
 
