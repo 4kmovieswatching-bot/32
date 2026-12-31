@@ -16,6 +16,7 @@ import { destinations, getDestination } from '../data/destinations';
 import { tripPlans, getTripPlan } from '../data/trip-plans';
 import { cats } from '../data/home';
 import { Badge, Banner, DestCard, Section, Note } from './ui';
+import { IMG, CARD_IMG, thumb } from '../lib/images';
 
 export function DestinationsPage() {
   const { t } = useLang();
@@ -73,49 +74,72 @@ const PLAN_NAMES = {
 };
 
 function PlanCard({ c }) {
-  const { t, tx, lp } = useLang();
+  const { t, tx } = useLang();
   const { has, toggle } = useTrip();
   const ds = c.stops.map((s) => getDestination(s)).filter(Boolean);
   const [open, setOpen] = useState(false);
-  const label = PLAN_REGIONS.find((r) => r.id === c.region).label;
+  const label = PLAN_REGIONS.find((r) => r.id === c.region)?.label;
+  const detail = c.detail ? getTripPlan(c.detail) : null;
   const route = tx(c.route).join(' → ');
   const name = PLAN_NAMES[c.id];
+  const title = detail?.title ? tx(detail.title) : name ? tx(name) : route;
+  const summary = detail?.summary ? tx(detail.summary) : '';
+  const hero = ds.map((d) => thumb(IMG[CARD_IMG[d.slug] || d.slug])).find(Boolean);
   const allIn = ds.length > 0 && ds.every((d) => has(d.slug));
   const addAll = () => ds.forEach((d) => toggle(d.slug, true));
   const hasGir = c.stops.includes('gir-national-park');
+  const duration = detail?.days
+    ? tx({ gu: `${detail.days} દિવસ`, en: `${detail.days} ${detail.days === 1 ? 'day' : 'days'}` })
+    : null;
   return (
-    <li className="card go plan-card" data-region={c.region}>
-      <span className="dist">{tx(label)} · {tx({ gu: `${ds.length} સ્થળો`, en: `${ds.length} places` })}</span>
-      <h3>
-        {c.detail ? <Link href={planPath(c.detail)}>{name ? tx(name) : route}</Link> : name ? tx(name) : route}
-      </h3>
-      {name ? <p className="pc-route">{route}</p> : null}
-      {c.warn ? <p className="pc-warn"><AlertTriangle size={15} aria-hidden="true" /> <span>{tx(c.warn)}</span></p> : null}
-      {c.price ? <p className="pc-price">{tx(c.price)}</p> : null}
-      <div className="pc-actions">
-        <a className="btn out" target="_blank" rel="noopener noreferrer" href={circuitRoute(ds.map((d) => d.mapsQuery))}>
-          <MapPin size={15} aria-hidden="true" /> {tx({ gu: 'નકશો', en: 'Map' })}
-        </a>
-        <button type="button" className="btn out" onClick={addAll} disabled={allIn} aria-live="polite">
-          {allIn ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />} {allIn ? tx({ gu: 'ઉમેર્યું', en: 'Added' }) : tx({ gu: 'મારી ટ્રિપમાં ઉમેરો', en: 'Add to My Trip' })}
-        </button>
+    <li className="card go plan-card">
+      <div className="pc-hero" aria-hidden="true" style={hero ? { backgroundImage: `linear-gradient(180deg, rgba(5,18,38,.06) 12%, rgba(5,18,38,.76) 100%), url("${hero}")` } : undefined}>
+        <span className="pc-region">{label ? tx(label) : ''}</span>
+        <span className="pc-hero-meta">
+          {duration ? <span>{duration}</span> : null}
+          <span>{tx({ gu: `${ds.length} સ્થળો`, en: `${ds.length} places` })}</span>
+        </span>
       </div>
-      <button type="button" className="pc-src-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
-        {tx({ gu: 'સ્ત્રોતો', en: 'Sources' })}
-      </button>
-      {open ? (
-        <div className="pc-src">
-          <span>{tx({ gu: 'દરેક સ્થળ પેજ પર સત્તાવાર સ્ત્રોત અને છેલ્લી તપાસની તારીખ છે:', en: 'Each place page shows its official sources and last-checked date:' })}</span>
-          <ul>
-            {ds.map((d) => (
-              <li key={d.slug}><Link href={destPath(d.slug)}>{tp(tx(d.name))}</Link></li>
-            ))}
-            {hasGir ? (
-              <li><a href="https://girlion.gujarat.gov.in" target="_blank" rel="noopener noreferrer">girlion.gujarat.gov.in</a> ({tx({ gu: 'ગીર વન વિભાગ, સત્તાવાર', en: 'Gir forest department, official' })})</li>
-            ) : null}
-          </ul>
+      <div className="pc-card-body">
+        <h3>
+          {detail ? <Link href={planPath(c.detail)}>{title}</Link> : title}
+        </h3>
+        {summary ? <p className="pc-summary">{summary}</p> : null}
+        <p className="pc-route">{route}</p>
+        {c.warn ? <p className="pc-warn"><AlertTriangle size={15} aria-hidden="true" /> <span>{tx(c.warn)}</span></p> : null}
+        {c.price ? <p className="pc-price">{tx(c.price)}</p> : null}
+        <div className="pc-actions">
+          {detail ? (
+            <Link className="btn pc-primary" href={planPath(c.detail)}>{tx({ gu: 'પૂર્ણ પ્લાન જુઓ', en: 'View full plan' })} →</Link>
+          ) : (
+            <a className="btn pc-primary" target="_blank" rel="noopener noreferrer" href={circuitRoute(ds.map((d) => d.mapsQuery))}>
+              {tx({ gu: 'રૂટ જુઓ', en: 'View route' })} →
+            </a>
+          )}
+          <a className="btn out" target="_blank" rel="noopener noreferrer" href={circuitRoute(ds.map((d) => d.mapsQuery))}>
+            <MapPin size={15} aria-hidden="true" /> {tx({ gu: 'નકશો', en: 'Map' })}
+          </a>
+          <button type="button" className="btn out" onClick={addAll} disabled={allIn} aria-live="polite">
+            {allIn ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />} {allIn ? tx({ gu: 'ઉમેર્યું', en: 'Added' }) : tx({ gu: 'મારી ટ્રિપમાં ઉમેરો', en: 'Add to My Trip' })}
+          </button>
         </div>
-      ) : null}
+        <button type="button" className="pc-src-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
+          {tx({ gu: 'સ્થળો અને સ્ત્રોતો', en: 'Places & sources' })}
+        </button>
+        {open ? (
+          <div className="pc-src">
+            <span>{tx({ gu: 'દરેક સ્થળ પેજ પર સત્તાવાર સ્ત્રોત અને છેલ્લી તપાસની તારીખ છે:', en: 'Each place page shows its official sources and last-checked date:' })}</span>
+            <ul>
+              {ds.map((d) => (
+                <li key={d.slug}><Link href={destPath(d.slug)}>{tp(tx(d.name))}</Link></li>
+              ))}
+              {hasGir ? (
+                <li><a href="https://girlion.gujarat.gov.in" target="_blank" rel="noopener noreferrer">girlion.gujarat.gov.in</a> ({tx({ gu: 'ગીર વન વિભાગ, સત્તાવાર', en: 'Gir forest department, official' })})</li>
+              ) : null}
+            </ul>
+          </div>
+        ) : null}
+      </div>
     </li>
   );
 }
