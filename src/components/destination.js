@@ -20,6 +20,7 @@ import { cards } from '../data/home';
 import { circuits } from '../data/circuits';
 import { tripPlans } from '../data/trip-plans';
 import { CityGuideLink } from './cities';
+import { DestinationMap } from './destination-map';
 import DumasHero from './dumas-hero';
 import DumasCards, { DumasNearby } from './dumas-cards';
 import { LAYOUT, NEARBY_PHOTOS } from './dumas-config';
@@ -375,6 +376,8 @@ export default function DestinationPage({ slug }) {
             </div>
           </section>
         </div>
+
+        <DestinationMap query={d.mapsQuery} name={d.name} />
 
         <div className="four">
           {isNew ? null : (

@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Gandhinagar Gujarat",
   brandHeader: "GANDHINAGAR EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "gandhinagar",
-  heroImage: "/images/gandhinagar-city.webp",
+  heroImage: "/images/cities/gandhinagar/hero/gandhinagar-city.webp",
   heroImageAlt: 'AI-generated illustration of Gandhinagar city landmarks',
 };
 

@@ -1,0 +1,77 @@
+
+.tp-detail{background:#f6f3ed;color:#172942;min-height:70vh;padding-bottom:70px}
+.tp-detail-shell{width:min(1040px,calc(100% - 40px));margin:0 auto}
+.tp-detail-hero{background:#192e47;color:#fff;padding:48px 0 62px}
+.tp-detail-back{display:inline-flex;align-items:center;gap:8px;color:#e6c99e;text-decoration:none;font-size:12px;margin-bottom:48px}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span{display:block;color:#c49a5a;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.tp-detail-hero h1{font:400 clamp(38px,6vw,66px)/1.08 Georgia,serif;max-width:850px;margin:16px 0}
+.tp-detail-hero>div>p{max-width:680px;color:rgba(255,255,255,.76);line-height:1.8;font-size:15px}
+.tp-detail-meta{display:flex;gap:22px;flex-wrap:wrap;margin:25px 0;color:#e7d7c2;font-size:12px}
+.tp-detail-meta span{display:flex;align-items:center;gap:7px}
+.tp-detail-primary{display:inline-flex;align-items:center;gap:10px;background:#e7c99f;color:#172942;text-decoration:none;padding:13px 18px;font-size:12px;font-weight:700;border-radius:3px}
+.tp-detail-content{padding-top:58px}
+.tp-detail-section-heading h2{font:400 clamp(30px,4vw,42px) Georgia,serif;margin:10px 0 28px}
+.tp-detail-days{display:grid;gap:18px}
+.tp-detail-day{display:grid;grid-template-columns:64px 1fr;gap:18px;background:#fffdfa;border:1px solid #e8e2d8;padding:24px}
+.tp-detail-day-number{font:30px Georgia,serif;color:#bd9864}
+.tp-detail-day-main h3{font:400 24px Georgia,serif;margin:2px 0 18px}
+.tp-detail-stops{display:grid;gap:0}
+.tp-detail-stop{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-top:1px solid #eee9e1}
+.tp-detail-stop-dot{width:25px;height:25px;border:1px solid #d8c6a9;border-radius:50%;display:grid;place-items:center;color:#8c714e;font-size:11px}
+.tp-detail-stop-copy h4{font:400 17px Georgia,serif;margin:0 0 5px}
+.tp-detail-stop-copy p{font-size:12px;line-height:1.65;color:#707b88;margin:5px 0}
+.tp-detail-stop-copy a{display:inline-flex;align-items:center;gap:4px;color:#557b78;text-decoration:none;font-size:11px;font-weight:700;margin-top:7px}
+.tp-detail-small-note{padding:9px 12px;background:#f7f4ee;border-left:2px solid #c49a5a}
+.tp-detail-notes{margin-top:12px;padding:12px 15px;background:#f6f3ed;color:#64716d;font-size:12px;line-height:1.65}
+.tp-detail-notes p{margin:0 0 6px}.tp-detail-notes p:last-child{margin-bottom:0}
+.tp-detail-map-link{display:inline-flex;align-items:center;gap:8px;color:#557b78;text-decoration:none;font-size:12px;font-weight:700;margin-top:16px}
+.tp-detail-info{background:#fffdfa;border:1px solid #e8e2d8;padding:22px 25px;margin-top:18px}
+.tp-detail-info ul{padding-left:20px;margin:12px 0 0;color:#64717c;font-size:13px;line-height:1.8}
+.tp-detail-info p{color:#64717c;font-size:13px;line-height:1.8;margin:12px 0 0}
+.tp-detail-disclaimer{font-size:11px;line-height:1.7;color:#7d8781;margin:24px 0}
+.tp-detail-back-bottom{display:inline-flex;align-items:center;gap:8px;color:#557b78;text-decoration:none;font-size:12px;font-weight:700}
+@media(max-width:620px){.tp-detail-shell{width:calc(100% - 30px)}.tp-detail-hero{padding:30px 0 42px}.tp-detail-back{margin-bottom:35px}.tp-detail-day{grid-template-columns:38px 1fr;gap:10px;padding:16px}.tp-detail-day-number{font-size:24px}.tp-detail-day-main h3{font-size:21px}.tp-detail-info{padding:18px}}
+
+.tp-detail-hero-actions{display:flex;gap:10px;flex-wrap:wrap}.tp-detail-secondary{display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border:1px solid rgba(255,255,255,.38);color:#fff;text-decoration:none;font-size:12px;font-weight:700;border-radius:3px}
+
+.tp-detail-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,.88fr);gap:24px;align-items:start}
+.tp-detail-map-panel{position:sticky;top:24px;background:#fffdfa;border:1px solid #e8e2d8;padding:18px;box-shadow:0 14px 36px rgba(28,43,57,.07)}
+.tp-detail-map-heading>span{display:block;color:#bd9864;font-size:10px;font-weight:700;letter-spacing:.16em}
+.tp-detail-map-heading h3{font:400 22px/1.25 Georgia,serif;color:#172942;margin:9px 0 5px}
+.tp-detail-map-heading p{font-size:11px;color:#78817e;margin:0 0 14px}
+.tp-detail-map-frame{height:390px;overflow:hidden;background:#e8e6df;border:1px solid #e8e2d8}
+.tp-detail-map-frame iframe{display:block;width:100%;height:100%;border:0}
+.tp-detail-map-hint{font-size:11px;line-height:1.65;color:#737e80;margin:13px 0}
+.tp-detail-map-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:#192e47;color:#fff;text-decoration:none;padding:12px 14px;font-size:11px;font-weight:700;border-radius:3px}
+@media(max-width:900px){.tp-detail-layout{grid-template-columns:minmax(0,1fr) minmax(280px,.82fr);gap:16px}.tp-detail-map-panel{padding:13px}.tp-detail-map-frame{height:330px}}
+@media(max-width:700px){.tp-detail-layout{grid-template-columns:1fr}.tp-detail-map-panel{position:static;grid-row:1}.tp-detail-map-frame{height:300px}}
+
+/* Gujarat palette and readable type scale for itinerary details. */
+.tp-detail{background:#f8f4ea;color:#25312c}
+.tp-detail-hero{background:#173f35}
+.tp-detail-back,.tp-detail-secondary{color:#f2d69e}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#d39b3b}
+.tp-detail-primary{background:#e9b85b;color:#25312c}
+.tp-detail-section-heading h2,.tp-detail-day-main h3,.tp-detail-stop-copy h4,.tp-detail-map-heading h3{color:#173f35}
+.tp-detail-stop-copy a,.tp-detail-map-link,.tp-detail-back-bottom{color:#315f4d}
+.tp-detail-map-cta{background:#173f35}
+.tp-detail-back,.tp-detail-meta,.tp-detail-primary,.tp-detail-secondary,.tp-detail-map-link,.tp-detail-back-bottom{font-size:14px}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{font-size:12px}
+.tp-detail-hero>div>p{font-size:16px}
+.tp-detail-meta{line-height:1.6}
+.tp-detail-stop-copy p,.tp-detail-info ul,.tp-detail-info p{font-size:14px;line-height:1.8}
+.tp-detail-stop-copy a{font-size:13px}
+.tp-detail-small-note,.tp-detail-notes,.tp-detail-map-hint,.tp-detail-disclaimer{font-size:13px;line-height:1.75}
+.tp-detail-map-heading p,.tp-detail-map-cta{font-size:13px}
+.tp-detail-stop-dot{font-size:12px}
+
+/* Final approved Trip Planner palette: match discovery and builder pages. */
+.tp-detail{background:#f8f4ea;color:#172942}
+.tp-detail-hero{background:#14243a}
+.tp-detail-back,.tp-detail-secondary{color:#f0d7a5}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#e3bd79}
+.tp-detail-primary{background:#e3bd79;color:#172942}
+.tp-detail-section-heading h2,.tp-detail-day-main h3,.tp-detail-stop-copy h4,.tp-detail-map-heading h3{color:#172942}
+.tp-detail-stop-copy a,.tp-detail-map-link,.tp-detail-back-bottom{color:#314d6b}
+.tp-detail-map-cta{background:#172942;color:#fff}
+.tp-detail-day,.tp-detail-info,.tp-detail-map-panel{border-color:#e5dfd4}

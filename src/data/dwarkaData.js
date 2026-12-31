@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Dwarka Gujarat",
   brandHeader: "DWARKA EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "dwarka",
-  heroImage: "/images/dwarka-city.webp",
+  heroImage: "/images/cities/dwarka/hero/dwarka-city.webp",
   heroImageAlt: 'AI-generated illustration of Dwarka city landmarks',
 };
 

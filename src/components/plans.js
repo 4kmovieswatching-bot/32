@@ -16,6 +16,7 @@ import { destinations, getDestination } from '../data/destinations';
 import { tripPlans, getTripPlan } from '../data/trip-plans';
 import { cats } from '../data/home';
 import { Badge, Banner, DestCard, Section, Note } from './ui';
+import { IMG, CARD_IMG, thumb } from '../lib/images';
 
 export function DestinationsPage() {
   const { t } = useLang();
@@ -23,9 +24,9 @@ export function DestinationsPage() {
     <>
       <Banner title={t('destPageTitle')} subtitle={t('destPageSub')} />
       <div className="wrap" style={{ padding: '30px 16px' }}>
-        <ul className="grid">
+        <ul className="grid destinations-grid">
           {destinations.map((d) => (
-            <DestCard key={d.slug} d={d} />
+            <DestCard key={d.slug} d={d} alignDetail />
           ))}
         </ul>
       </div>
@@ -72,50 +73,93 @@ const PLAN_NAMES = {
   'dang-circuit': { gu: 'ડાંગ', en: 'Dang' },
 };
 
+// Reuse the site's existing category photography when a route has no mapped place hero.
+const REGION_HERO_IMAGES = {
+  south: 'cat-weekend',
+  central: 'cat-heritage',
+  north: 'cat-heritage',
+  saurashtra: 'cat-spiritual',
+  kutch: 'cat-road-trips',
+};
+
 function PlanCard({ c }) {
-  const { t, tx, lp } = useLang();
+  const { t, tx } = useLang();
   const { has, toggle } = useTrip();
   const ds = c.stops.map((s) => getDestination(s)).filter(Boolean);
   const [open, setOpen] = useState(false);
-  const label = PLAN_REGIONS.find((r) => r.id === c.region).label;
+  const label = PLAN_REGIONS.find((r) => r.id === c.region)?.label;
+  const detail = c.detail ? getTripPlan(c.detail) : null;
   const route = tx(c.route).join(' → ');
   const name = PLAN_NAMES[c.id];
+  const title = detail?.title ? tx(detail.title) : name ? tx(name) : route;
+  const summary = detail?.summary ? tx(detail.summary) : '';
+  const hero = ds.map((d) => thumb(IMG[CARD_IMG[d.slug] || d.slug])).find(Boolean) || thumb(IMG[REGION_HERO_IMAGES[c.region]]);
   const allIn = ds.length > 0 && ds.every((d) => has(d.slug));
   const addAll = () => ds.forEach((d) => toggle(d.slug, true));
   const hasGir = c.stops.includes('gir-national-park');
+  const duration = detail?.days
+    ? tx({ gu: `${detail.days} દિવસ`, en: `${detail.days} ${detail.days === 1 ? 'day' : 'days'}` })
+    : null;
   return (
-    <li className="card go plan-card" data-region={c.region}>
-      <span className="dist">{tx(label)} · {tx({ gu: `${ds.length} સ્થળો`, en: `${ds.length} places` })}</span>
-      <h3>
-        {c.detail ? <Link href={planPath(c.detail)}>{name ? tx(name) : route}</Link> : name ? tx(name) : route}
-      </h3>
-      {name ? <p className="pc-route">{route}</p> : null}
-      {c.warn ? <p className="pc-warn"><AlertTriangle size={15} aria-hidden="true" /> <span>{tx(c.warn)}</span></p> : null}
-      {c.price ? <p className="pc-price">{tx(c.price)}</p> : null}
-      <div className="pc-actions">
-        <a className="btn out" target="_blank" rel="noopener noreferrer" href={circuitRoute(ds.map((d) => d.mapsQuery))}>
-          <MapPin size={15} aria-hidden="true" /> {tx({ gu: 'નકશો', en: 'Map' })}
-        </a>
-        <button type="button" className="btn out" onClick={addAll} disabled={allIn} aria-live="polite">
-          {allIn ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />} {allIn ? tx({ gu: 'ઉમેર્યું', en: 'Added' }) : tx({ gu: 'મારી ટ્રિપમાં ઉમેરો', en: 'Add to My Trip' })}
-        </button>
+    <li className="card go plan-card">
+      <div className="pc-hero" aria-hidden="true" style={hero ? { backgroundImage: `linear-gradient(180deg, rgba(5,18,38,.06) 12%, rgba(5,18,38,.76) 100%), url("${hero}")` } : undefined}>
+        <span className="pc-region">{label ? tx(label) : ''}</span>
+        <span className="pc-hero-meta">
+          {duration ? <span>{duration}</span> : null}
+          <span>{tx({ gu: `${ds.length} સ્થળો`, en: `${ds.length} places` })}</span>
+        </span>
       </div>
-      <button type="button" className="pc-src-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
-        {tx({ gu: 'સ્ત્રોતો', en: 'Sources' })}
-      </button>
-      {open ? (
-        <div className="pc-src">
-          <span>{tx({ gu: 'દરેક સ્થળ પેજ પર સત્તાવાર સ્ત્રોત અને છેલ્લી તપાસની તારીખ છે:', en: 'Each place page shows its official sources and last-checked date:' })}</span>
-          <ul>
-            {ds.map((d) => (
-              <li key={d.slug}><Link href={destPath(d.slug)}>{tp(tx(d.name))}</Link></li>
-            ))}
-            {hasGir ? (
-              <li><a href="https://girlion.gujarat.gov.in" target="_blank" rel="noopener noreferrer">girlion.gujarat.gov.in</a> ({tx({ gu: 'ગીર વન વિભાગ, સત્તાવાર', en: 'Gir forest department, official' })})</li>
-            ) : null}
-          </ul>
+      <div className="pc-card-body">
+        <p className="pc-plan-type">
+          {detail
+            ? tx({ gu: 'વિગતવાર દિવસવાર પ્રવાસ', en: 'Detailed day-by-day itinerary' })
+            : tx({ gu: 'સૂચિત પ્રાદેશિક રૂટ', en: 'Suggested regional route' })}
+        </p>
+        <h3>
+          {detail ? <Link href={planPath(c.detail)}>{title}</Link> : title}
+        </h3>
+        {summary ? <p className="pc-summary">{summary}</p> : null}
+        <p className="pc-route">{route}</p>
+        {c.warn ? <p className="pc-warn"><AlertTriangle size={15} aria-hidden="true" /> <span>{tx(c.warn)}</span></p> : null}
+        {c.price ? <p className="pc-price">{tx(c.price)}</p> : null}
+        <div className="pc-actions">
+          {detail ? (
+            <Link className="btn pc-primary" href={planPath(c.detail)}>{tx({ gu: 'પૂર્ણ પ્લાન જુઓ', en: 'View full plan' })} →</Link>
+          ) : (
+            <a className="btn pc-primary" target="_blank" rel="noopener noreferrer" href={circuitRoute(ds.map((d) => d.mapsQuery))}>
+              {tx({ gu: 'રૂટ જુઓ', en: 'View route' })} →
+            </a>
+          )}
+          <a className="btn out" target="_blank" rel="noopener noreferrer" href={circuitRoute(ds.map((d) => d.mapsQuery))}>
+            <MapPin size={15} aria-hidden="true" /> {tx({ gu: 'નકશો', en: 'Map' })}
+          </a>
+          <button type="button" className="btn out" onClick={addAll} disabled={allIn} aria-live="polite">
+            {allIn ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />} {allIn ? tx({ gu: 'ઉમેર્યું', en: 'Added' }) : tx({ gu: 'મારી ટ્રિપમાં ઉમેરો', en: 'Add to My Trip' })}
+          </button>
         </div>
-      ) : null}
+        <button
+          type="button"
+          className="pc-src-btn"
+          aria-expanded={open}
+          aria-controls={`plan-sources-${c.id}`}
+          onClick={() => setOpen(!open)}
+        >
+          {tx({ gu: 'સ્થળો અને સ્ત્રોતો', en: 'Places & sources' })}
+        </button>
+        {open ? (
+          <div className="pc-src" id={`plan-sources-${c.id}`}>
+            <span>{tx({ gu: 'દરેક સ્થળ પેજ પર સત્તાવાર સ્ત્રોત અને છેલ્લી તપાસની તારીખ છે:', en: 'Each place page shows its official sources and last-checked date:' })}</span>
+            <ul>
+              {ds.map((d) => (
+                <li key={d.slug}><Link href={destPath(d.slug)}>{tp(tx(d.name))}</Link></li>
+              ))}
+              {hasGir ? (
+                <li><a href="https://girlion.gujarat.gov.in" target="_blank" rel="noopener noreferrer">girlion.gujarat.gov.in</a> ({tx({ gu: 'ગીર વન વિભાગ, સત્તાવાર', en: 'Gir forest department, official' })})</li>
+              ) : null}
+            </ul>
+          </div>
+        ) : null}
+      </div>
     </li>
   );
 }
@@ -123,12 +167,63 @@ function PlanCard({ c }) {
 export function PlansPage() {
   const { t, tx } = useLang();
   const [region, setRegion] = useState('all');
+  const plansHeroImage = thumb(IMG[CARD_IMG['statue-of-unity'] || 'statue-of-unity']) || thumb(IMG[REGION_HERO_IMAGES.south]);
+  const plansHeroStyle = plansHeroImage
+    ? { backgroundImage: `linear-gradient(90deg, rgba(9,24,43,.92) 0%, rgba(9,24,43,.76) 48%, rgba(9,24,43,.28) 100%), url("${plansHeroImage}")` }
+    : undefined;
+  const [search, setSearch] = useState('');
   const list = region === 'all' ? planCards : planCards.filter((c) => c.region === region);
+  const term = search.trim().toLocaleLowerCase();
+  const visible = term ? list.filter((c) => {
+    const detail = c.detail ? getTripPlan(c.detail) : null;
+    const regionLabel = PLAN_REGIONS.find((r) => r.id === c.region)?.label;
+    const searchable = [
+      tx(c.route).join(' '),
+      detail?.title ? tx(detail.title) : '',
+      detail?.summary ? tx(detail.summary) : '',
+      regionLabel ? tx(regionLabel) : '',
+    ].join(' ').toLocaleLowerCase();
+    return searchable.includes(term);
+  }) : list;
   return (
     <>
-      <Banner title={t('tpPageTitle')} subtitle={t('tpPageSub')} />
-      <div className="wrap pg-plans" style={{ padding: '30px 16px' }}>
+      <section className="plans-luxury-hero" style={plansHeroStyle} aria-labelledby="plans-luxury-title">
+        <div className="plans-luxury-inner">
+          <div className="plans-luxury-copy">
+            <span className="plans-eyebrow">{tx({ gu: 'ગુજરાતની ક્યુરેટેડ મુસાફરી', en: 'CURATED JOURNEYS THROUGH GUJARAT' })}</span>
+            <h1 id="plans-luxury-title">{tx({ gu: 'ગુજરાતને અનુભવો, તમારી રીતે.', en: 'Discover Gujarat, beautifully.' })}</h1>
+            <p>{tx({ gu: 'વિચારપૂર્વક તૈયાર કરેલા રૂટ, યાદગાર સ્થળો અને સરળ ટ્રિપ પ્લાનિંગ—તમારી આગામી સફર અહીંથી શરૂ થાય છે.', en: 'Thoughtfully curated routes, remarkable places and effortless trip planning—your next Gujarat escape starts here.' })}</p>
+            <a className="plans-hero-cta" href="#trip-routes">{tx({ gu: 'પ્રવાસના પ્લાન જુઓ', en: 'Explore trip plans' })} <span aria-hidden="true">↗</span></a>
+          </div>
+          <aside className="plans-concierge-card" aria-label={tx({ gu: 'ટ્રિપ પ્લાનની માહિતી', en: 'Trip planning highlights' })}>
+            <span className="plans-concierge-kicker">{tx({ gu: 'તમારી આગામી સફર', en: 'THE JOURNEY AWAITS' })}</span>
+            <strong>{tx({ gu: 'એક રાજ્ય. અનેક યાદગાર સફરો.', en: 'One state. Countless stories.' })}</strong>
+            <div className="plans-concierge-stats">
+              <span><b>{destinations.length}</b><small>{tx({ gu: 'સ્થળો', en: 'destinations' })}</small></span>
+              <span><b>{tripPlans.length}</b><small>{tx({ gu: 'વિગતવાર પ્લાન', en: 'full itineraries' })}</small></span>
+              <span><b>{planCards.length}</b><small>{tx({ gu: 'રૂટ્સ', en: 'curated routes' })}</small></span>
+            </div>
+            <div className="plans-concierge-foot"><span aria-hidden="true">✦</span> {tx({ gu: 'ગુજરાતી અને અંગ્રેજી બંનેમાં', en: 'Available in English & Gujarati' })}</div>
+          </aside>
+        </div>
+        <div className="plans-hero-bottom"><span>{tx({ gu: 'સંસ્કૃતિ · પ્રકૃતિ · વારસો · દરિયાકિનારો', en: 'CULTURE  ·  NATURE  ·  HERITAGE  ·  COAST' })}</span><span>{tx({ gu: 'તમારી સફર અહીંથી શરૂ થાય છે', en: 'YOUR JOURNEY BEGINS HERE' })}</span></div>
+      </section>
+      <div className="wrap pg-plans" style={{ padding: '38px 16px' }}>
+        <div className="plans-section-heading" id="trip-routes">
+          <div><span>{tx({ gu: 'તમારી સફર પસંદ કરો', en: 'FIND YOUR JOURNEY' })}</span><h2>{tx({ gu: 'ગુજરાતના ટ્રિપ પ્લાન', en: 'Explore curated trips' })}</h2></div>
+          <p>{tx({ gu: 'તમારા સમય અને રસ પ્રમાણે યોગ્ય રૂટ શોધો.', en: 'Find a route that matches your time and interests.' })}</p>
+        </div>
         <p className="note pc-note" style={{ marginTop: 0 }}>{tx({ gu: 'જતા પહેલાં ભાવ અને સમયની ખાતરી કરો.', en: 'Confirm prices and timings before you go.' })}</p>
+        <label className="pc-search">
+          <span>{tx({ gu: 'Trip Plan શોધો', en: 'Search trip plans' })}</span>
+          <input
+            type="search"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder={tx({ gu: 'સ્થળ, વિસ્તાર અથવા રૂટનું નામ લખો…', en: 'Search a place, region or route…' })}
+            aria-label={tx({ gu: 'ટ્રિપ પ્લાન શોધો', en: 'Search trip plans' })}
+          />
+        </label>
         <div className="pc-filters" role="group" aria-label={tx({ gu: 'વિસ્તાર પ્રમાણે ફિલ્ટર', en: 'Filter by region' })}>
           {[{ id: 'all', label: { gu: 'બધા', en: 'All' } }, ...PLAN_REGIONS].map((r) => (
             <button key={r.id} type="button" className={'pc-filter' + (region === r.id ? ' on' : '')} aria-pressed={region === r.id} onClick={() => setRegion(r.id)}>
@@ -136,11 +231,24 @@ export function PlansPage() {
             </button>
           ))}
         </div>
-        <ul className="grid plans-grid">
-          {list.map((c) => (
-            <PlanCard key={c.id} c={c} />
-          ))}
-        </ul>
+        <p className="pc-count" aria-live="polite">
+          {tx({ gu: `કુલ ${visible.length} પ્લાન`, en: `${visible.length} trip plans` })}
+        </p>
+        {visible.length ? (
+          <ul className="grid plans-grid">
+            {visible.map((c) => (
+              <PlanCard key={c.id} c={c} />
+            ))}
+          </ul>
+        ) : (
+          <div className="pc-empty">
+            <strong>{tx({ gu: 'કોઈ પ્લાન મળ્યો નથી', en: 'No trip plans found' })}</strong>
+            <p>{tx({ gu: 'બીજું સ્થળ અથવા વિસ્તાર શોધો.', en: 'Try another place or region.' })}</p>
+            <button type="button" className="btn out" onClick={() => { setSearch(''); setRegion('all'); }}>
+              {tx({ gu: 'ફિલ્ટર સાફ કરો', en: 'Clear filters' })}
+            </button>
+          </div>
+        )}
       </div>
     </>
   );

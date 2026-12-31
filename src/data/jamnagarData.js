@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Jamnagar Gujarat",
   brandHeader: "JAMNAGAR EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "jamnagar",
-  heroImage: "/images/jamnagar2-city.webp",
+  heroImage: "/images/cities/jamnagar/hero/jamnagar2-city.webp",
   heroImageAlt: 'AI-generated illustration of Jamnagar city landmarks',
 };
 

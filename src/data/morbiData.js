@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Morbi Gujarat",
   brandHeader: "MORBI EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "morbi",
-  heroImage: "/images/morbi-city.webp",
+  heroImage: "/images/cities/morbi/hero/morbi-city.webp",
   heroImageAlt: 'AI-generated illustration of Morbi city landmarks',
 };
 

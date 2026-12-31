@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Anand Gujarat",
   brandHeader: "ANAND EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "anand",
-  heroImage: "/images/anand-city.webp",
+  heroImage: "/images/cities/anand/hero/anand-city.webp",
   heroImageAlt: 'AI-generated illustration of Anand city landmarks',
 };
 

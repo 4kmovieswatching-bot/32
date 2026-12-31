@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Gandhidham Gujarat",
   brandHeader: "GANDHIDHAM EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "gandhidham",
-  heroImage: "/images/gandhidham-city.webp",
+  heroImage: "/images/cities/gandhidham/hero/gandhidham-city.webp",
   heroImageAlt: 'AI-generated illustration of Gandhidham city landmarks',
 };
 
