@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Nadiad Gujarat",
   brandHeader: "NADIAD EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "nadiad",
-  heroImage: "/images/nadiad-city.webp",
+  heroImage: "/images/cities/nadiad/hero/nadiad-city.webp",
   heroImageAlt: 'AI-generated illustration of Nadiad city landmarks',
 };
 
