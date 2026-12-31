@@ -2915,7 +2915,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "અમદાવાદમાં સરદાર વલ્લભભાઈ પટેલ આંતરરાષ્ટ્રીય એરપોર્ટ શહેરના કેન્દ્રથી આશરે 9 કિમી દૂર છે. મુખ્ય રેલવે સ્ટેશન અમદાવાદ જંક્શન/કાલુપુર છે; ગીતા મંદિર GSRTC બસ પોર્ટ અને પાલડીથી રાજ્ય તથા ખાનગી બસો મળે છે.",
+          "en": "Sardar Vallabhbhai Patel International Airport is about 9 km north of central Ahmedabad. The main railway station is Ahmedabad Junction/Kalupur; state and private buses serve the city from the Gita Mandir GSRTC Bus Port and Paldi."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -2939,6 +2943,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "District Administration – How to Reach ahmedabad",
+        "url": "https://ahmedabad.nic.in/how-to-reach/"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – ahmedabad",
         "url": "https://www.gujarattourism.com/tripplanner/details/1769"
@@ -3313,7 +3321,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વડોદરા એરપોર્ટથી દેશના મુખ્ય શહેરોની ફ્લાઇટ મળે છે. વડોદરા પશ્ચિમ રેલવેનું મોટું જંક્શન છે. શહેર અમદાવાદથી આશરે 112 કિમી અને મુંબઈથી 420 કિમી દૂર NH8 પર આવેલું છે; રાજ્ય પરિવહન અને ખાનગી કોચ ઉપલબ્ધ છે.",
+          "en": "Vadodara Airport has domestic connections to major cities. Vadodara is a major Western Railway junction. The city is about 112 km from Ahmedabad and 420 km from Mumbai on NH8; state buses and private coaches serve the route."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3333,6 +3345,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "District Administration – How to Reach vadodara",
+        "url": "https://vadodara.nic.in/how-to-reach/"
+      },
       {
         "label": "Gujarat Tourism – Vadodara",
         "url": "https://gujarattourism.com/central-zone/vadodara.html"
