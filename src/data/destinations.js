@@ -169,7 +169,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ શહેર માટે એક નિશ્ચિત મુલાકાત સમય આપતું નથી. સાયન્સ સેન્ટર, કિલ્લો, બગીચા, ધાર્મિક સ્થળો અને બીચમાંથી તમે કેટલાં સ્થળો પસંદ કરો છો તેના આધારે સમય નક્કી કરો.",
+          "en": "Gujarat Tourism does not publish one standard visit duration for the city. Plan according to how many attractions you choose among the Science Centre, fort, gardens, religious sites and beaches."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -494,7 +498,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ડાંગ સમગ્ર પ્રદેશ માટે એક નિશ્ચિત સમય પૂરતો નથી. ધોધ, જંગલ, અભયારણ્ય અને કેમ્પસાઇટ અલગ-અલગ વિસ્તારોમાં છે; એક દિવસની મુલાકાત અને બહુ-દિવસીય પ્રવાસ માટે સમય અલગ રાખો.",
+          "en": "There is no single visit duration for the Dang region as a whole. Waterfalls, forests, sanctuaries and campsites are spread across different areas; allow different time for a day trip versus a multi-day itinerary."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -598,7 +606,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ કોઈ નિશ્ચિત મુલાકાત સમય આપતું નથી. રસ્તા, વ્યૂપોઇન્ટ અને ટ્રેઇલની સંખ્યા પ્રમાણે સમય બદલાય છે; એકથી વધુ વ્યૂપોઇન્ટ જોવા માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism does not publish a fixed visit duration. Time varies with the road, viewpoints and trails you choose; allow extra time if visiting more than one viewpoint."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -802,7 +814,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ઉકાઈ ડેમ માટે પ્રવાસીઓનો સત્તાવાર મુલાકાત સમય અથવા નિશ્ચિત સમયગાળો પ્રકાશિત નથી. પ્રવેશની મંજૂરી અને સ્થાનિક વ્યવસ્થા પર આધાર રાખીને સમય નક્કી કરો; પહેલાં સંબંધિત વિભાગને પૂછો.",
+          "en": "No official visitor duration or standard tour time is published for Ukai Dam. The visit depends on access permission and local arrangements; confirm with the relevant authority before travelling."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2125,7 +2141,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મરીન નેશનલ પાર્કની મુલાકાત બોટ, ભરતી-ઓટ, પરમિટ અને હવામાન પર આધારિત છે; સત્તાવાર સ્ત્રોત એક નિશ્ચિત સમય આપતો નથી. બોટ ઓપરેટર અને વન વિભાગ સાથે સમય અગાઉથી ખાતરી કરો.",
+          "en": "A Marine National Park visit depends on boat availability, tides, permits and weather; official sources do not publish one standard duration. Confirm the schedule with the boat operator and Forest Department in advance."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2148,7 +2168,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat/jamnagar/marine-national-park"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Marine National Park, Jamnagar"
   },
   {
@@ -2357,7 +2377,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મોરબી હેરિટેજ વિસ્તારમાં અનેક મહેલો, પુલો અને ઐતિહાસિક સ્થળો છે; સત્તાવાર સ્ત્રોત આખા વિસ્તાર માટે એક નિશ્ચિત મુલાકાત સમય આપતો નથી. પસંદ કરેલા સ્થળો અને અંદરના પ્રવાસ પ્રમાણે સમય નક્કી કરો.",
+          "en": "Morbi’s heritage area includes several palaces, bridges and historic sites; official sources do not publish one duration for the entire area. Plan according to the sites selected and travel between them."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2372,7 +2396,7 @@ export const destinations = [
         "url": "https://gtbooking.gujarattourism.com/saurashtra/morbi/hanging-bridge.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Morbi, Gujarat"
   },
   {
@@ -2891,7 +2915,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દીવમાં કિલ્લો, ચર્ચ, મ્યુઝિયમ અને અનેક બીચ છે; સત્તાવાર સ્ત્રોત આખા દીવ માટે એક જ મુલાકાત સમય આપતો નથી. પસંદ કરેલા સ્થળો પ્રમાણે અડધો દિવસ કે વધુ સમયનું આયોજન કરો.",
+          "en": "Diu has a fort, churches, museums and several beaches; official sources do not publish one duration for the whole island. Plan according to the attractions you select, from a half-day visit to longer."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -3391,7 +3419,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વડોદરા શહેર માટે એક નિશ્ચિત મુલાકાત સમય નથી. લક્ષ્મી વિલાસ પેલેસ, મ્યુઝિયમ, બગીચા અને અન્ય સ્થળોની સંખ્યા પ્રમાણે પ્રવાસનો સમય નક્કી કરો.",
+          "en": "There is no single visit duration for Vadodara. Plan according to the number of places you choose, such as Laxmi Vilas Palace, museums, gardens and other attractions."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -3587,7 +3619,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "જૂનાગઢ અને ગિરનાર માટે એક જ સમયગાળો લાગુ પડતો નથી. શહેરના સ્મારકો, ગિરનાર પગપાળા ચઢાણ અને રોપવે અલગ અનુભવ છે; તમારી પસંદગી પ્રમાણે સમય રાખો અને ચઢાણ માટે વધારાનો સમય રાખો.",
+          "en": "One duration does not cover Junagadh and Girnar. City monuments, the Girnar climb and the ropeway are separate experiences; plan according to your choices and allow extra time for the climb."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -4967,7 +5003,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "પોળો ફોરેસ્ટમાં મંદિરો, જંગલ ટ્રેઇલ અને નદીકિનારા જેવા અલગ અનુભવ છે; સત્તાવાર સ્ત્રોત એક નિશ્ચિત મુલાકાત સમય આપતો નથી. ટૂંકી મુલાકાત કે ટ્રેકિંગ/કેમ્પિંગ પ્રમાણે સમય નક્કી કરો.",
+          "en": "Polo Forest offers separate experiences such as temples, forest trails and riverbanks; official sources do not publish one standard duration. Plan according to whether you want a short visit, trekking or camping."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -4982,7 +5022,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/north-zone/sabarkantha/polo-forest.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Polo Forest, Vijaynagar, Sabarkantha"
   },
   {
@@ -5123,7 +5163,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંડવી બીચ માટે ગુજરાત ટુરિઝમ મુલાકાતનો સમય સૂર્યોદયથી સૂર્યાસ્ત બતાવે છે, પરંતુ બીચ પર કેટલો સમય રહેવું તેની કોઈ નિશ્ચિત ભલામણ નથી. પાણીની પ્રવૃત્તિઓ અને પવનચક્કી વિસ્તાર ઉમેરશો તો વધુ સમય રાખો.",
+          "en": "Gujarat Tourism lists Mandvi Beach visiting hours as dawn to dusk but does not prescribe a fixed visit duration. Allow more time if you plan water activities or to explore the windmill area."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -5138,7 +5182,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Mandvi Beach, Kutch"
   },
   {
