@@ -1,4 +1,4 @@
-// Trip Plans page: 22 compact cards. Only the suggested ORDER of places is shown.
+// Trip Plans page: regional route cards covering all 61 destination pages. Only the suggested ORDER of places is shown.
 // Warnings and the Gir permit price come from official pages already used elsewhere on this site
 // (Gir forest department, Gujarat Tourism, Incredible India). Nothing else is added here.
 import { getTripPlan } from './trip-plans';
@@ -51,7 +51,23 @@ export const planCards = [
   P('rajkot-morbi-little-rann', 'saurashtra', ['રાજકોટ', 'મોરબી', 'નાનું રણ'], ['Rajkot', 'Morbi', 'Little Rann'], ['watson-museum', 'morbi-heritage', 'little-rann-wild-ass-sanctuary'], { warn: { gu: 'નાનું રણ અભયારણ્ય ફક્ત 16 ઓક્ટોબરથી 15 જૂન સુધી ખુલ્લું.', en: 'Little Rann sanctuary is open only 16 October–15 June.' } }),
   P('ambardi-somnath', 'saurashtra', ['આંબરડી સફારી પાર્ક', 'સોમનાથ'], ['Ambardi Safari Park', 'Somnath'], ['ambardi-safari-park', 'somnath'], { warn: { gu: 'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ.', en: 'Ambardi Safari Park is closed every Tuesday.' } }),
   // Kutch (1)
-  P('kutch-dholavira', 'kutch', ['ગ્રેટ રણ', 'ધોળાવીરા', 'નારાયણ સરોવર'], ['Great Rann', 'Dholavira', 'Narayan Sarovar'], ['rann-of-kutch', 'dholavira', 'narayan-sarovar'], { detail: 'kutch-rann-dholavira' }),
+  P('kutch-dholavira', 'kutch', ['ગ્રેટ રણ', 'ધોળાવીરા', 'નારાયણ સરોવર'], ['Great Rann', 'Dholavira', 'Narayan Sarovar'], ['rann-of-kutch', 'dholavira', 'narayan-sarovar'], { detail: 'kutch-rann-dholavira' }),,
+
+  // Added regional circuits: detail pages cover the remaining destination pages.
+  P('surat-city-coast', 'south', ['સુરત શહેર', 'ડુમસ બીચ'], ['Surat City', 'Dumas Beach'], ['surat-city', 'dumas-beach'], { detail: 'surat-city-coast' }),
+  P('valsad-coast-hills', 'south', ['તિથલ બીચ', 'પરનેરા હિલ', 'વિલ્સન હિલ્સ'], ['Tithal Beach', 'Parnera Hill', 'Wilson Hills'], ['tithal-beach', 'parnera-hill', 'wilson-hills'], { detail: 'valsad-coast-hills' }),
+  P('navsari-vansda-unai', 'south', ['વાંસદા નેશનલ પાર્ક', 'ઉનાઈ'], ['Vansda National Park', 'Unai Hot Springs'], ['vansda-national-park', 'unai-hot-springs'], { detail: 'navsari-vansda-unai' }),
+  P('dang-wilderness', 'south', ['ડાંગ', 'વઘઈ', 'ગિરમાળ', 'પૂર્ણા', 'મહાલ'], ['Dang', 'Waghai', 'Girmal', 'Purna', 'Mahal'], ['dang-region', 'waghai-botanical-garden', 'girmal-waterfall', 'purna-wildlife-sanctuary', 'mahal-eco-campsite'], { detail: 'dang-wilderness' }),
+  P('tapi-heritage', 'south', ['સોનગઢ કિલ્લો', 'ઉકાઈ ડેમ'], ['Songadh Fort', 'Ukai Dam'], ['songadh-fort', 'ukai-dam'], { detail: 'tapi-heritage' }),
+  P('bharuch-narmada-nature', 'central', ['કબીરવડ', 'ઝરવાણી ધોધ', 'શૂલપાણેશ્વર'], ['Kabirvad', 'Zarwani Waterfall', 'Shoolpaneshwar'], ['kabirvad', 'zarwani-waterfall', 'shoolpaneshwar-sanctuary'], { detail: 'bharuch-narmada-nature' }),
+  P('ahmedabad-lothal', 'central', ['અમદાવાદ', 'લોથલ'], ['Ahmedabad', 'Lothal'], ['ahmedabad', 'lothal'], { detail: 'ahmedabad-lothal' }),
+  P('central-gujarat-culture', 'central', ['અમૂલ ડેરી', 'ડાકોર', 'રતનમહાલ'], ['Amul Dairy', 'Dakor', 'Ratanmahal'], ['amul-dairy-museum', 'dakor-ranchhodraiji-temple', 'ratanmahal-sloth-bear-sanctuary'], { detail: 'central-gujarat-culture' }),
+  P('north-gujarat-forests', 'north', ['બાલારામ-અંબાજી', 'શામળાજી', 'પોલો ફોરેસ્ટ'], ['Balaram-Ambaji', 'Shamlaji', 'Polo Forest'], ['balaram-ambaji-wildlife-sanctuary', 'shamlaji-temple', 'polo-forest'], { detail: 'north-gujarat-forests' }),
+  P('little-rann-wild-ass', 'north', ['લિટલ રણ જંગલી ગધેડા અભયારણ્ય'], ['Little Rann Wild Ass Sanctuary'], ['little-rann-wild-ass-sanctuary'], { detail: 'little-rann-wild-ass' }),
+  P('dwarka-jamnagar-rajkot', 'saurashtra', ['બેટ દ્વારકા', 'નાગેશ્વર', 'રુક્મિણી', 'મરીન પાર્ક', 'મોરબી', 'રાજકોટ'], ['Bet Dwarka', 'Nageshwar', 'Rukmini', 'Marine Park', 'Morbi', 'Rajkot'], ['bet-dwarka', 'nageshwar-jyotirlinga', 'rukmini-temple', 'marine-national-park', 'morbi-heritage', 'watson-museum'], { detail: 'dwarka-jamnagar-rajkot' }),
+  P('saurashtra-coast-diu', 'saurashtra', ['પોરબંદર', 'માધવપુર', 'ચોરવાડ', 'પ્રભાસ પાટણ', 'દીવ', 'આંબરડી'], ['Porbandar', 'Madhavpur', 'Chorwad', 'Prabhas Patan', 'Diu', 'Ambardi'], ['kirti-mandir', 'madhavpur-ghed', 'chorwad-beach', 'prabhas-patan-museum', 'diu', 'ambardi-safari-park'], { detail: 'saurashtra-coast-diu' }),
+  P('palitana-sarangpur-pilgrimage', 'saurashtra', ['પાલિતાણા', 'સારંગપુર'], ['Palitana', 'Sarangpur'], ['palitana', 'sarangpur-swaminarayan-mandir'], { detail: 'palitana-sarangpur-pilgrimage' }),
+  P('kutch-western-coast', 'kutch', ['માંડવી', 'વિજય વિલાસ', 'માતાના મઢ', 'કોટેશ્વર', 'લખપત'], ['Mandvi', 'Vijay Vilas', 'Mata no Madh', 'Koteshwar', 'Lakhpat'], ['mandvi-beach', 'vijay-vilas-palace', 'mata-no-madh', 'koteshwar-temple', 'lakhpat-fort'], { detail: 'kutch-western-coast' }),
 ];
 
 // Check at build time: a detail page named here must exist.
