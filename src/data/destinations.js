@@ -1065,7 +1065,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ સોમનાથ મંદિર માટે આશરે 2 કલાક રાખો. દર્શન, આરતી અને સાંજના સાઉન્ડ-એન્ડ-લાઇટ શો માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 2 hours for Somnath Temple. Allow extra time for darshan, aarti and the evening sound-and-light show."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1075,6 +1079,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – somnath",
+        "url": "https://gujarattourism.com/tripplanner/details/262"
+      },
       {
         "label": "Shree Somnath Trust – FAQ (darshan, aarti, show and free entry)",
         "url": "https://somnath.org/faq/"
@@ -1375,7 +1383,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ દ્વારકાધીશ મંદિર માટે આશરે 2 કલાક રાખો. ભીડ અને આરતીના સમય પ્રમાણે વધુ સમય લાગી શકે છે.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 2 hours for Dwarkadhish Temple. Crowds and aarti schedules may require additional time."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1385,6 +1397,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – dwarka",
+        "url": "https://gujarattourism.com/tripplanner/details/305"
+      },
       {
         "label": "Gujarat Tourism – Dwarkadhish Temple",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
@@ -1461,7 +1477,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ બેટ દ્વારકા માટે આશરે 1.5 કલાક રાખો. ઓખાથી ફેરી/પુલનો પ્રવાસ, કતાર અને મંદિર દર્શન માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 1.5 hours for Bet Dwarka. Allow additional time for travel from Okha, queues and temple darshan."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1472,6 +1492,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism Trip Planner – bet-dwarka",
+        "url": "https://gujarattourism.com/tripplanner/details/313"
+      },
+      {
         "label": "Gujarat Tourism – Bet Dwarka",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/bet-dwarka.html"
       },
@@ -1480,7 +1504,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/beyt-dwarka"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Bet Dwarka, Devbhumi Dwarka"
   },
   {
@@ -1543,7 +1567,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ નાગેશ્વર જ્યોતિર્લિંગ માટે આશરે 1 કલાક રાખો. શિવરાત્રી અને તહેવારોમાં ભીડને કારણે વધુ સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 1 hour for Nageshwar Jyotirlinga. Allow more time during Shivratri and festivals because of crowds."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1554,6 +1582,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism Trip Planner – nageshwar-jyotirlinga",
+        "url": "https://gujarattourism.com/tripplanner/details/312"
+      },
+      {
         "label": "Gujarat Tourism – Nageshwar Jyotirlinga",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html"
       },
@@ -1562,7 +1594,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/nageshwar-jyotirlinga"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Nageshwar Jyotirlinga Temple, Dwarka"
   },
   {
@@ -1625,7 +1657,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ રુક્મિણી દેવી મંદિર માટે આશરે 2 કલાક રાખો. દ્વારકાથી આવવા-જવાનો સમય અલગથી ઉમેરો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 2 hours for Rukmini Devi Temple. Add travel time to and from Dwarka separately."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1636,6 +1672,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism Trip Planner – rukmini-temple",
+        "url": "https://gujarattourism.com/tripplanner/details/307"
+      },
+      {
         "label": "Gujarat Tourism – Rukmini Devi Temple",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/rukmini-temple.html"
       },
@@ -1644,7 +1684,7 @@ export const destinations = [
         "url": "https://incredibleindia.gov.in/en/gujarat/dwarka/rukmini-devi-temple"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Rukmini Devi Temple, Dwarka"
   },
   {
