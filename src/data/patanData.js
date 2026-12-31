@@ -21,9 +21,9 @@ const RAW_DAY_STOPS = {
       category: "UNESCO Heritage",
       categoryGu: "યુનેસ્કો વારસો",
       distanceFromPrev: "Starting Point (Patan City; verify station drive time)",
-      approxDuration: pendingEn,
-      ticketPrice: "ASI fee not stated on the official pages checked; 3D show ₹30 per person (Gujarat Tourism)",
-      ticketPriceGu: "તપાસેલા સત્તાવાર પેજ પર ASI ફી દર્શાવી નથી; 3D શો ₹30 પ્રતિ વ્યક્તિ (ગુજરાત ટુરિઝમ)",
+      approxDuration: "About 2 hours (Gujarat Tourism Trip Planner)",
+      ticketPrice: "ASI entry ticket: check the current rate on the official ASI booking portal. Separate 3D projection show: ₹30 per person (Gujarat Tourism).",
+      ticketPriceGu: "ASI પ્રવેશ ટિકિટ: હાલનો દર સત્તાવાર ASI બુકિંગ પોર્ટલ પર તપાસો. અલગ 3D પ્રોજેક્શન શો: ₹30 પ્રતિ વ્યક્તિ (ગુજરાત ટુરિઝમ).",
       openingHours: "Monument: 8:00 AM–6:00 PM daily (Gujarat Tourism brochure). The 3D projection show is a separate evening activity; Gujarat Tourism lists winter show slots 6:30–7:00 PM and 7:00–7:30 PM. Do not confuse show slots with daytime monument hours.",
       openingHoursGu: "સ્મારક: દરરોજ સવારે 8:00–સાંજે 6:00 (ગુજરાત ટુરિઝમ બ્રોશર). 3D પ્રોજેક્શન શો અલગ સાંજની પ્રવૃત્તિ છે; ગુજરાત ટુરિઝમ શિયાળામાં 6:30–7:00 અને 7:00–7:30 ના બે સ્લોટ દર્શાવે છે. શોના સમયને દિવસના સ્મારક સમય સાથે ગૂંચવશો નહીં.",
       notes: "UNESCO World Heritage Site (inscribed 2014). Confirm ASI timings, fee and photography rules locally.",
@@ -352,7 +352,7 @@ export const TICKET_ITEMS = [
 // 0 means the fee is not stated (NOT free entry; not counted in totals).
 export const RATES = {
   raniKiVavEntry: { adult: 0, child: 0, senior: 0 },
-  raniKiVav3dShow: { adult: 0, child: 0, senior: 0 },
+  raniKiVav3dShow: { adult: 30, child: 30, senior: 30 },
   patolaMuseumVisit: { adult: 0, child: 0, senior: 0 },
   modheraEntry: { adult: 0, child: 0, senior: 0 },
 };
@@ -393,6 +393,8 @@ export const SOURCES = [
   { en: "Patan District – Places of Interest", gu: "પાટણ જિલ્લો – જોવાલાયક સ્થળો", href: "https://patan.nic.in/places-of-interest/" },
   { en: "Patan District – Sahastra Ling Talav", gu: "પાટણ જિલ્લો – સહસ્ત્રલિંગ તળાવ", href: "https://patan.nic.in/tourist-place/sahastra-ling-talav/" },
   { en: "Gujarat Tourism – Rani ki Vav", gu: "ગુજરાત ટુરિઝમ – રાણી કી વાવ", href: "https://www.gujarattourism.com/north-zone/patan/rani-ki-vav.html" },
+  { en: "Gujarat Tourism Trip Planner – Rani Ki Vav (2-hour visit estimate)", gu: "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર – રાણી કી વાવ (2 કલાકનો અંદાજ)", href: "https://gujarattourism.com/tripplanner/details/61" },
+  { en: "Archaeological Survey of India – Rani ki Vav ticket booking", gu: "ભારતીય પુરાતત્વ સર્વેક્ષણ – રાણી કી વાવ ટિકિટ બુકિંગ", href: "https://asi.nic.in/pages/m_category/isTicketed/monument/HQ?p=2" },
   { en: "UNESCO World Heritage – Rani-ki-Vav", gu: "UNESCO વર્લ્ડ હેરિટેજ – રાણી કી વાવ", href: "https://whc.unesco.org/en/list/922" },
   { en: "Gujarat Tourism – Patola Heritage Museum", gu: "ગુજરાત ટુરિઝમ – પટોળા હેરિટેજ મ્યુઝિયમ", href: "https://gujarattourism.com/north-zone/patan/patan-patola-heritage-museum.html" },
   { en: "Gujarat Tourism – Panchasara Parshwanath Jain Derasar", gu: "ગુજરાત ટુરિઝમ – પંચાસરા પાર્શ્વનાથ જૈન દેરાસર", href: "https://gujarattourism.com/north-zone/patan/panchasara-parshwanath-jain-derasar.html" },
