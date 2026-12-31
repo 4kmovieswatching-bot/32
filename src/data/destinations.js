@@ -1263,10 +1263,18 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગીર સફારી દરમિયાન વાહનમાંથી નીચે ન ઉતરો, વન માર્ગદર્શકની સૂચનાઓ પાળો અને પ્રાણીઓને ખવડાવશો કે નજીક જશો નહીં. અવાજ, ફ્લેશ ફોટોગ્રાફી અને કચરો ટાળો; પરમિટમાં દર્શાવેલી સફારી શરતોનું પાલન કરો.",
+          "en": "During Gir safari, remain inside the vehicle, follow the forest guide’s instructions, and never feed or approach wildlife. Avoid loud noise, flash photography and littering; follow all conditions on your safari permit."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance – gir-national-park",
+        "url": "https://girlion.gujarat.gov.in/TermsConditions.aspx"
+      },
       {
         "label": "Official transport guidance – gir-national-park",
         "url": "https://girlion.gujarat.gov.in/AboutGir.aspx"
@@ -2505,10 +2513,18 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન વિસ્તારમાં ધૂમ્રપાન, ફ્લેશ/અડચણરૂપ ફોટોગ્રાફી, મ્યુઝિક સિસ્ટમ, પાળેલાં પ્રાણી, કચરો અને શિકારનાં સાધનો મનાઈ છે. છોડ/જીવાતો ન ઉપાડો અને જંગલી પ્રાણીઓથી અંતર રાખો; વન વિભાગની સૂચનાઓ પાળો.",
+          "en": "Smoking, flash/intrusive photography, music systems, pets, littering and hunting equipment are prohibited in the forest area. Do not remove plants or insects, keep away from wildlife and follow Forest Department instructions."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance – vansda-national-park",
+        "url": "https://gujarattourism.com/south-zone/dang/vansda-national-park.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – vansda-national-park (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/131"
@@ -3737,10 +3753,18 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "અભયારણ્યમાં ધૂમ્રપાન, ફ્લેશ/અડચણરૂપ ફોટોગ્રાફી, મ્યુઝિક સિસ્ટમ, પાળેલાં પ્રાણી, કચરો અને શિકારનાં સાધનો મનાઈ છે. છોડ/જીવાતો ન ઉપાડો, પ્રાણીઓથી અંતર રાખો અને વન વિભાગની સૂચનાઓ પાળો.",
+          "en": "Smoking, flash/intrusive photography, music systems, pets, littering and hunting equipment are prohibited in the sanctuary. Do not remove plants or insects, keep away from wildlife and follow Forest Department instructions."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance – purna-wildlife-sanctuary",
+        "url": "https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html"
+      },
       {
         "label": "Official visitor access and transport – purna-wildlife-sanctuary",
         "url": "https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html"
@@ -3823,10 +3847,18 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "કેમ્પસાઇટમાં ધૂમ્રપાન, ફ્લેશ ફોટોગ્રાફી, મ્યુઝિક સિસ્ટમ, પાળેલાં પ્રાણી, કચરો અને શિકારનાં સાધનો મનાઈ છે. છોડ/જીવાતો ન ઉપાડો અને પ્રાણીઓથી અંતર રાખો. રાત્રિ ટ્રેઇલ માત્ર માર્ગદર્શક સાથે કરો.",
+          "en": "Smoking, flash photography, music systems, pets, littering and hunting equipment are prohibited at the campsite. Do not remove plants or insects and keep away from wildlife. Take night trails only with a guide."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance – mahal-eco-campsite",
+        "url": "https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html"
+      },
       {
         "label": "Official visitor access information – mahal-eco-campsite",
         "url": "https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html"
