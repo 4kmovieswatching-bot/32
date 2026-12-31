@@ -660,7 +660,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ તિથલ બીચ માટે આશરે 1.5 કલાક રાખો. દરિયાકિનારે વધુ સમય અથવા નજીકનાં મંદિરોની મુલાકાત માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 1.5 hours for Tithal Beach. Allow extra time if you plan a longer beach visit or to see nearby temples."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -670,6 +674,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – tithal-beach",
+        "url": "https://gujarattourism.com/tripplanner/details/113"
+      },
       {
         "label": "Gujarat Tourism – Tithal Beach",
         "url": "https://gujarattourism.com/south-zone/valsad/tithal-beach.html"
@@ -2835,7 +2843,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ રાણી કી વાવ જોવા માટે આશરે 2 કલાક રાખો. મ્યુઝિયમ અથવા સાંજના પ્રોજેક્શન શો ઉમેરો તો વધુ સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 2 hours for Rani ki Vav. Allow additional time if you also visit the museum or attend the evening projection show."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2845,6 +2857,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – rani-ki-vav",
+        "url": "https://gujarattourism.com/tripplanner/details/61"
+      },
       {
         "label": "Gujarat Tourism – Rani Ki Vav",
         "url": "https://gujarattourism.com/north-zone/patan/rani-ki-vav.html"
@@ -2909,7 +2925,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ સૂર્યમંદિર જોવા માટે આશરે 2 કલાક રાખો. લાઇટ/પ્રોજેક્શન શો અથવા બગીચા વિગતે જોવા માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 2 hours for Modhera Sun Temple. Allow extra time for the projection show or a more detailed visit to the grounds."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2919,6 +2939,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – modhera-sun-temple",
+        "url": "https://gujarattourism.com/tripplanner/details/58"
+      },
       {
         "label": "Gujarat Tourism – Modhera Sun Temple",
         "url": "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html"
@@ -3873,7 +3897,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ માધવપુર બીચ માટે આશરે 1.5 કલાક રાખો. મેળા અથવા આસપાસના મંદિરો જોવા માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 1.5 hours for Madhavpur Beach. Allow extra time during the fair or if visiting nearby temples."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -3883,6 +3911,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – madhavpur-ghed",
+        "url": "https://gujarattourism.com/tripplanner/details/1721"
+      },
       {
         "label": "Gujarat Tourism – Madhavpur Beach",
         "url": "https://gujarattourism.com/saurashtra/porbandar/madhavpur-beach.html"
