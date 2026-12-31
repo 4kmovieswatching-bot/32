@@ -2,6 +2,7 @@
 // Google Maps shows live distance and time. The order of places is a suggestion, not an official itinerary.
 import { destinations } from './destinations';
 import { circuitRoute } from '../lib/format';
+import { TRIP_ROUTE_ASSIGNMENTS } from './trip-route-assignments';
 
 const D = (slug) => destinations.find((d) => d.slug === slug);
 
@@ -87,13 +88,13 @@ const plans = [
   {
     slug: 'saurashtra-somnath-gir-dwarka',
     region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
-    title: { gu: 'સૌરાષ્ટ્ર: દ્વારકા – સોમનાથ – ગીર – જૂનાગઢ', en: 'Saurashtra: Dwarka – Somnath – Gir – Junagadh' },
+    title: { gu: 'સૌરાષ્ટ્ર: દ્વારકા – સોમનાથ – ગીર – આંબરડી – જૂનાગઢ', en: 'Saurashtra: Dwarka – Somnath – Gir – Ambardi – Junagadh' },
     summary: {
-      gu: 'ગુજરાત ટુરિઝમના સૂચિત સૌરાષ્ટ્ર ટૂરનો ક્રમ. ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર બંધ; દેવળિયા સફારી પાર્ક દર બુધવારે બંધ.',
-      en: 'Order of the Gujarat Tourism suggested Saurashtra tour. Gir jungle safari is closed 16 June–15 October; Devalia Safari Park is closed every Wednesday.',
+      gu: 'દ્વારકા, સોમનાથ, ગીર, આંબરડી અને જૂનાગઢનો સૌરાષ્ટ્ર પ્રવાસ. ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર બંધ; દેવળિયા સફારી પાર્ક દર બુધવારે બંધ.',
+      en: 'A Saurashtra trip through Dwarka, Somnath, Gir, Ambardi and Junagadh. Gir jungle safari is closed 16 June–15 October; Devalia Safari Park is closed every Wednesday.',
     },
-    days: 4,
-    destinations: ['dwarka', 'somnath', 'gir-national-park', 'junagadh-girnar'],
+    days: 5,
+    destinations: ['dwarka', 'somnath', 'gir-national-park', 'ambardi-safari-park', 'junagadh-girnar'],
     schedule: [
       day({ gu: 'દિવસ 1 – દ્વારકા', en: 'Day 1 – Dwarka' }, ['dwarka']),
       day({ gu: 'દિવસ 2 – સોમનાથ', en: 'Day 2 – Somnath' }, ['somnath']),
@@ -104,7 +105,8 @@ const plans = [
       }]], {
         notes: [{ gu: '16 જૂનથી 15 ઓક્ટોબર સુધી ગીર જંગલ સફારી બંધ. દેવળિયા સફારી પાર્ક દર બુધવારે બંધ.', en: 'Gir jungle safari is closed from 16 June to 15 October. Devalia Safari Park is closed every Wednesday.' }],
       }),
-      day({ gu: 'દિવસ 4 – જૂનાગઢ અને ગિરનાર', en: 'Day 4 – Junagadh and Girnar' }, ['junagadh-girnar']),
+      day({ gu: 'દિવસ 4 – આંબરડી સફારી પાર્ક', en: 'Day 4 – Ambardi Safari Park' }, ['ambardi-safari-park']),
+      day({ gu: 'દિવસ 5 – જૂનાગઢ અને ગિરનાર', en: 'Day 5 – Junagadh and Girnar' }, ['junagadh-girnar']),
     ],
     budget: { items: [
       { gu: 'ગીર જીપ સફારી પરમિટ ₹800 (સોમ–શુક્ર) / ₹1,000 (શનિ, રવિ, તહેવાર) વાહન દીઠ, ગાઇડ અલગ (સત્તાવાર ગીર વન વિભાગ).', en: 'Gir jeep safari permit ₹800 (Mon–Fri) / ₹1,000 (Sat, Sun, festivals) per vehicle, guide extra (official Gir forest department).' },
@@ -132,10 +134,290 @@ const plans = [
     budget: { items: [{ gu: 'રણ પરમિટ ફી: સત્તાવાર પોર્ટલ પર તપાસો. બીજા દર: બાકી.', en: 'Rann permit fee: check the official portal. Other rates: pending.' }] },
     note: NOT_OFFICIAL,
   },
+  {
+    slug: 'surat-city-coast',
+    region: { gu: 'દક્ષિણ ગુજરાત', en: 'South Gujarat' },
+    title: { gu: 'સુરત શહેર અને દરિયાકિનારો', en: 'Surat City & Coastal Escape' },
+    summary: { gu: 'સુરતના વારસા અને સ્થાનિક અનુભવ સાથે ડુમસ બીચનો આરામદાયક પ્રવાસ.', en: 'A relaxed city break combining Surat heritage and local experiences with Dumas Beach.' },
+    days: 2,
+    destinations: ['surat-city', 'dumas-beach'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – સુરત શહેર', en: 'Day 1 – Surat City' }, ['surat-city']),
+      day({ gu: 'દિવસ 2 – ડુમસ બીચ', en: 'Day 2 – Dumas Beach' }, ['dumas-beach'], {
+        notes: [{ gu: 'દરિયાની સ્થિતિ તપાસો અને દિવસના અજવાળામાં જ મુલાકાત લો.', en: 'Check sea conditions and visit in daylight.' }],
+      }),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'valsad-coast-hills',
+    region: { gu: 'દક્ષિણ ગુજરાત', en: 'South Gujarat' },
+    title: { gu: 'વલસાડ: બીચ, ટેકરી અને હિલ સ્ટેશન', en: 'Valsad: Beach, Hill & Viewpoints' },
+    summary: { gu: 'તિથલ બીચ, પરનેરા હિલ અને વિલ્સન હિલ્સને જોડતો ત્રણ દિવસનો પ્રવાસ.', en: 'A three-day route linking Tithal Beach, Parnera Hill and Wilson Hills.' },
+    days: 3,
+    destinations: ['tithal-beach', 'parnera-hill', 'wilson-hills'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – તિથલ બીચ', en: 'Day 1 – Tithal Beach' }, ['tithal-beach']),
+      day({ gu: 'દિવસ 2 – પરનેરા હિલ', en: 'Day 2 – Parnera Hill' }, ['parnera-hill']),
+      day({ gu: 'દિવસ 3 – વિલ્સન હિલ્સ', en: 'Day 3 – Wilson Hills' }, ['wilson-hills']),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'navsari-vansda-unai',
+    region: { gu: 'દક્ષિણ ગુજરાત', en: 'South Gujarat' },
+    title: { gu: 'નવસારી: વાંસદા અને ઉનાઈ', en: 'Navsari: Vansda & Unai' },
+    summary: { gu: 'વાંસદા નેશનલ પાર્કની હરિયાળી અને ઉનાઈના ધાર્મિક-પ્રાકૃતિક સ્થળો.', en: 'A nature-and-culture break around Vansda National Park and Unai.' },
+    days: 2,
+    destinations: ['vansda-national-park', 'unai-hot-springs'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – વાંસદા નેશનલ પાર્ક', en: 'Day 1 – Vansda National Park' }, ['vansda-national-park']),
+      day({ gu: 'દિવસ 2 – ઉનાઈ માતા મંદિર અને ગરમ પાણીના કુંડ', en: 'Day 2 – Unai Temple & Hot Springs' }, ['unai-hot-springs']),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'dang-wilderness',
+    region: { gu: 'ડાંગ', en: 'Dang' },
+    title: { gu: 'ડાંગના જંગલો અને ધોધ', en: 'Dang Forests & Waterfalls' },
+    summary: { gu: 'ડાંગ પ્રદેશ, વઘઈ બોટનિકલ ગાર્ડન, ગિરમાળ, પૂર્ણા અને મહાલનો પ્રકૃતિ પ્રવાસ.', en: 'A nature-focused circuit through Dang, Waghai Botanical Garden, Girmal, Purna and Mahal.' },
+    days: 3,
+    destinations: ['dang-region', 'waghai-botanical-garden', 'girmal-waterfall', 'purna-wildlife-sanctuary', 'mahal-eco-campsite'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – ડાંગ અને વઘઈ', en: 'Day 1 – Dang & Waghai' }, ['dang-region', 'waghai-botanical-garden']),
+      day({ gu: 'દિવસ 2 – ગિરમાળ ધોધ', en: 'Day 2 – Girmal Waterfall' }, ['girmal-waterfall']),
+      day({ gu: 'દિવસ 3 – પૂર્ણા અભયારણ્ય અને મહાલ', en: 'Day 3 – Purna Sanctuary & Mahal' }, ['purna-wildlife-sanctuary', 'mahal-eco-campsite'], {
+        notes: [{ gu: 'જંગલ વિસ્તાર અને કેમ્પસાઇટની પ્રવેશ/પરમિટ તથા ઉપલબ્ધતા પહેલાંથી સત્તાવાર રીતે તપાસો.', en: 'Confirm forest access, permits and campsite availability with the relevant authorities before travelling.' }],
+      }),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'tapi-heritage',
+    region: { gu: 'તાપી', en: 'Tapi' },
+    title: { gu: 'તાપી: ઉકાઈ ડેમ અને સોનગઢ કિલ્લો', en: 'Tapi: Ukai Dam & Songadh Fort' },
+    summary: { gu: 'તાપી જિલ્લાના જળાશય અને ઐતિહાસિક સ્થળોને જોડતો ટૂંકો પ્રવાસ.', en: 'A short Tapi district trip connecting the reservoir and a historic fort.' },
+    days: 2,
+    destinations: ['songadh-fort', 'ukai-dam'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – સોનગઢ કિલ્લો', en: 'Day 1 – Songadh Fort' }, ['songadh-fort']),
+      day({ gu: 'દિવસ 2 – ઉકાઈ ડેમ', en: 'Day 2 – Ukai Dam' }, ['ukai-dam']),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'bharuch-narmada-nature',
+    region: { gu: 'મધ્ય અને દક્ષિણ ગુજરાત', en: 'Central & South Gujarat' },
+    title: { gu: 'નર્મદા કિનારો અને પ્રકૃતિ', en: 'Narmada River & Nature Trail' },
+    summary: { gu: 'કબીરવડથી ઝરવાણી ધોધ અને શૂલપાણેશ્વર સુધીનો પ્રકૃતિ આધારિત પ્રવાસ.', en: 'A nature-led route from Kabirvad to Zarwani Waterfall and Shoolpaneshwar.' },
+    days: 2,
+    destinations: ['kabirvad', 'zarwani-waterfall', 'shoolpaneshwar-sanctuary'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – કબીરવડ', en: 'Day 1 – Kabirvad' }, ['kabirvad']),
+      day({ gu: 'દિવસ 2 – ઝરવાણી અને શૂલપાણેશ્વર', en: 'Day 2 – Zarwani & Shoolpaneshwar' }, ['zarwani-waterfall', 'shoolpaneshwar-sanctuary'], {
+        notes: [{ gu: 'ધોધ અને અભયારણ્ય માટે હવામાન, સ્થાનિક માર્ગ અને વન વિભાગની સૂચનાઓ તપાસો.', en: 'Check weather, local road conditions and Forest Department guidance for the waterfall and sanctuary.' }],
+      }),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'ahmedabad-lothal',
+    region: { gu: 'મધ્ય ગુજરાત', en: 'Central Gujarat' },
+    title: { gu: 'અમદાવાદ અને લોથલ હેરિટેજ પ્રવાસ', en: 'Ahmedabad & Lothal Heritage Trip' },
+    summary: { gu: 'અમદાવાદના શહેર અનુભવ સાથે લોથલના હડપ્પીય અવશેષોનો પ્રવાસ.', en: 'Combine Ahmedabad city experiences with the Harappan archaeological site at Lothal.' },
+    days: 2,
+    destinations: ['ahmedabad', 'lothal'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – અમદાવાદ', en: 'Day 1 – Ahmedabad' }, ['ahmedabad']),
+      day({ gu: 'દિવસ 2 – લોથલ', en: 'Day 2 – Lothal' }, ['lothal'], {
+        notes: [{ gu: 'લોથલ મ્યુઝિયમના હાલના સમય અને સાપ્તાહિક બંધનો દિવસ નીકળતાં પહેલાં સત્તાવાર રીતે તપાસો.', en: 'Confirm the museum’s current hours and weekly closing day before setting out.' }],
+      }),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'central-gujarat-culture',
+    region: { gu: 'મધ્ય અને પૂર્વ ગુજરાત', en: 'Central & East Gujarat' },
+    title: { gu: 'મધ્ય ગુજરાત: આણંદ, ડાકોર અને રતનમહાલ', en: 'Central Gujarat: Anand, Dakor & Ratanmahal' },
+    summary: { gu: 'ડેરી વારસો, ડાકોરનું મંદિર અને રતનમહાલના જંગલ વિસ્તારનો પ્રવાસ.', en: 'A mixed heritage-and-nature trip covering dairy heritage, Dakor temple and Ratanmahal forest.' },
+    days: 3,
+    destinations: ['amul-dairy-museum', 'dakor-ranchhodraiji-temple', 'ratanmahal-sloth-bear-sanctuary'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – આણંદનું અમૂલ ડેરી મ્યુઝિયમ', en: 'Day 1 – Amul Dairy Museum, Anand' }, ['amul-dairy-museum']),
+      day({ gu: 'દિવસ 2 – ડાકોર', en: 'Day 2 – Dakor' }, ['dakor-ranchhodraiji-temple']),
+      day({ gu: 'દિવસ 3 – રતનમહાલ અભયારણ્ય', en: 'Day 3 – Ratanmahal Sanctuary' }, ['ratanmahal-sloth-bear-sanctuary'], {
+        notes: [{ gu: 'રતનમહાલ માટે વન વિભાગની તાજી પ્રવેશ અને માર્ગદર્શિકા તપાસો.', en: 'Check the Forest Department’s latest access and visitor guidance for Ratanmahal.' }],
+      }),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'north-gujarat-forests',
+    region: { gu: 'ઉત્તર અને ઉત્તર-પૂર્વ ગુજરાત', en: 'North & North-East Gujarat' },
+    title: { gu: 'ઉત્તર ગુજરાત: અંબાજી, શામળાજી અને પોલો ફોરેસ્ટ', en: 'North Gujarat: Balaram, Shamlaji & Polo Forest' },
+    summary: { gu: 'અરવલ્લીની ટેકરીઓ, વન્યજીવન અને પ્રાચીન સ્થળોનો વિસ્તૃત પ્રવાસ.', en: 'A multi-day journey through Aravalli hills, wildlife and heritage landscapes.' },
+    days: 3,
+    destinations: ['balaram-ambaji-wildlife-sanctuary', 'shamlaji-temple', 'polo-forest'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – બાલારામ-અંબાજી અભયારણ્ય', en: 'Day 1 – Balaram-Ambaji Sanctuary' }, ['balaram-ambaji-wildlife-sanctuary']),
+      day({ gu: 'દિવસ 2 – શામળાજી મંદિર', en: 'Day 2 – Shamlaji Temple' }, ['shamlaji-temple']),
+      day({ gu: 'દિવસ 3 – પોલો ફોરેસ્ટ', en: 'Day 3 – Polo Forest' }, ['polo-forest'], {
+        notes: [{ gu: 'વન વિસ્તારમાં જતાં પહેલાં સ્થાનિક પ્રવેશ નિયમો, હવામાન અને માર્ગની સ્થિતિ તપાસો.', en: 'Check local forest access rules, weather and road conditions before visiting.' }],
+      }),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'little-rann-wild-ass',
+    region: { gu: 'ઉત્તર-પશ્ચિમ ગુજરાત', en: 'North-West Gujarat' },
+    title: { gu: 'લિટલ રણ: જંગલી ગધેડા અભયારણ્ય', en: 'Little Rann: Wild Ass Sanctuary' },
+    summary: { gu: 'લિટલ રણના અનોખા ખારાપાટ અને જંગલી ગધેડાના નિવાસસ્થાનનો એક દિવસનો પ્રવાસ.', en: 'A day trip into the salt flats and habitat of the Wild Ass Sanctuary.' },
+    days: 1,
+    destinations: ['little-rann-wild-ass-sanctuary'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – લિટલ રણ અભયારણ્ય', en: 'Day 1 – Little Rann Sanctuary' }, ['little-rann-wild-ass-sanctuary'], {
+        notes: [{ gu: 'સફારી/પરમિટ, પ્રવેશદ્વાર અને સ્થાનિક માર્ગદર્શક અંગે વન વિભાગ અથવા અધિકૃત ઓપરેટર પાસેથી અગાઉથી ખાતરી કરો.', en: 'Confirm safari permits, entry gate and authorised guide arrangements with the Forest Department or an authorised operator in advance.' }],
+      }),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'dwarka-jamnagar-rajkot',
+    region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
+    title: { gu: 'દ્વારકા, જામનગર, મોરબી અને રાજકોટ સર્કિટ', en: 'Dwarka, Jamnagar, Morbi & Rajkot Circuit' },
+    summary: { gu: 'દ્વારકાના ધાર્મિક સ્થળોથી જામનગરના મરીન નેશનલ પાર્ક અને રાજકોટ-મોરબીના વારસા સુધીનો પ્રવાસ.', en: 'From Dwarka’s pilgrimage sites to Jamnagar’s Marine National Park and the heritage of Morbi and Rajkot.' },
+    days: 5,
+    destinations: ['bet-dwarka', 'nageshwar-jyotirlinga', 'rukmini-temple', 'marine-national-park', 'morbi-heritage', 'watson-museum'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – બેટ દ્વારકા', en: 'Day 1 – Bet Dwarka' }, ['bet-dwarka']),
+      day({ gu: 'દિવસ 2 – નાગેશ્વર અને રુક્મિણી મંદિર', en: 'Day 2 – Nageshwar & Rukmini Temple' }, ['nageshwar-jyotirlinga', 'rukmini-temple']),
+      day({ gu: 'દિવસ 3 – જામનગર મરીન નેશનલ પાર્ક', en: 'Day 3 – Marine National Park, Jamnagar' }, ['marine-national-park'], {
+        notes: [{ gu: 'મરીન નેશનલ પાર્કના ટાપુ પ્રવાસ, ભરતી-ઓટ અને પરમિટની ઉપલબ્ધતા પહેલાંથી તપાસો.', en: 'Check island-visit schedules, tides and permit availability for Marine National Park in advance.' }],
+      }),
+      day({ gu: 'દિવસ 4 – મોરબી હેરિટેજ', en: 'Day 4 – Morbi Heritage' }, ['morbi-heritage']),
+      day({ gu: 'દિવસ 5 – રાજકોટ વોટસન મ્યુઝિયમ', en: 'Day 5 – Watson Museum, Rajkot' }, ['watson-museum']),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'saurashtra-coast-diu',
+    region: { gu: 'સૌરાષ્ટ્ર અને દીવ', en: 'Saurashtra & Diu' },
+    title: { gu: 'સૌરાષ્ટ્રનો દરિયાકિનારો અને દીવ એક્સ્ટેન્શન', en: 'Saurashtra Coast & Diu Extension' },
+    summary: { gu: 'પોરબંદરથી માધવપુર, ચોરવાડ અને પ્રભાસ પાટણ સુધીનો દરિયાઈ રૂટ; દીવ અલગ કેન્દ્રશાસિત પ્રદેશમાં વૈકલ્પિક એક્સ્ટેન્શન છે.', en: 'A coastal route from Porbandar through Madhavpur, Chorwad and Prabhas Patan, with Diu as an optional extension in a separate Union Territory.' },
+    days: 4,
+    destinations: ['kirti-mandir', 'madhavpur-ghed', 'chorwad-beach', 'prabhas-patan-museum', 'diu'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – પોરબંદર કીર્તિ મંદિર', en: 'Day 1 – Kirti Mandir, Porbandar' }, ['kirti-mandir']),
+      day({ gu: 'દિવસ 2 – માધવપુર ઘેડ', en: 'Day 2 – Madhavpur Ghed' }, ['madhavpur-ghed']),
+      day({ gu: 'દિવસ 3 – ચોરવાડ અને પ્રભાસ પાટણ', en: 'Day 3 – Chorwad & Prabhas Patan' }, ['chorwad-beach', 'prabhas-patan-museum']),
+      day({ gu: 'દિવસ 4 – દીવ (વૈકલ્પિક, ગુજરાત બહાર)', en: 'Day 4 – Diu (Optional, outside Gujarat)' }, [['diu', { details: [{ gu: 'દીવ ગુજરાત રાજ્યનો ભાગ નથી; તે કેન્દ્રશાસિત પ્રદેશ છે.', en: 'Diu is not part of Gujarat state; it is a Union Territory.' }] }]]),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'palitana-sarangpur-pilgrimage',
+    region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
+    title: { gu: 'પાલિતાણા અને સારંગપુર યાત્રા', en: 'Palitana & Sarangpur Pilgrimage' },
+    summary: { gu: 'શત્રુંજય પર્વતની જૈન યાત્રા અને સારંગપુરના સ્વામિનારાયણ મંદિરને જોડતો ધાર્મિક પ્રવાસ.', en: 'A pilgrimage combining Shatrunjaya Hill at Palitana and the Swaminarayan temple at Sarangpur.' },
+    days: 2,
+    destinations: ['palitana', 'sarangpur-swaminarayan-mandir'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – પાલિતાણા શત્રુંજય', en: 'Day 1 – Palitana Shatrunjaya' }, ['palitana'], {
+        notes: [{ gu: 'પર્વત ચઢાણ માટેના નિયમો, સમય અને મુલાકાતીઓની સૂચનાઓ પહેલાંથી તપાસો.', en: 'Check current climb rules, timings and visitor guidance before visiting.' }],
+      }),
+      day({ gu: 'દિવસ 2 – સારંગપુર મંદિર', en: 'Day 2 – Sarangpur Temple' }, ['sarangpur-swaminarayan-mandir']),
+    ],
+    note: NOT_OFFICIAL,
+  },
+  {
+    slug: 'kutch-western-coast',
+    region: { gu: 'કચ્છ', en: 'Kutch' },
+    title: { gu: 'પશ્ચિમ કચ્છ: માંડવીથી લખપત', en: 'Western Kutch: Mandvi to Lakhpat' },
+    summary: { gu: 'માંડવી બીચ અને વિજય વિલાસ પેલેસથી માતાના મઢ, કોટેશ્વર અને લખપત સુધીનો વિસ્તૃત રૂટ.', en: 'An extended western Kutch route from Mandvi Beach and Vijay Vilas Palace to Mata no Madh, Koteshwar and Lakhpat.' },
+    days: 4,
+    destinations: ['mandvi-beach', 'vijay-vilas-palace', 'mata-no-madh', 'koteshwar-temple', 'lakhpat-fort'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – માંડવી બીચ અને વિજય વિલાસ પેલેસ', en: 'Day 1 – Mandvi Beach & Vijay Vilas Palace' }, ['mandvi-beach', 'vijay-vilas-palace']),
+      day({ gu: 'દિવસ 2 – માતાના મઢ', en: 'Day 2 – Mata no Madh' }, ['mata-no-madh']),
+      day({ gu: 'દિવસ 3 – કોટેશ્વર મહાદેવ', en: 'Day 3 – Koteshwar Mahadev' }, ['koteshwar-temple']),
+      day({ gu: 'દિવસ 4 – લખપત કિલ્લો', en: 'Day 4 – Lakhpat Fort' }, ['lakhpat-fort']),
+    ],
+    note: NOT_OFFICIAL,
+  },
 ];
 
+// New destinations are attached to a curated circuit with one small metadata entry.
+// We deliberately require a human to choose the circuit/day/position; geography is not guessed.
+const destinationSlugs = new Set(destinations.map((d) => d.slug));
+const existingPlanSlugs = new Set();
+const knownPlanSlugs = new Set(plans.map((p) => p.slug));
+const assignedSlugs = Object.keys(TRIP_ROUTE_ASSIGNMENTS);
+
+for (const plan of plans) {
+  for (const slug of plan.destinations) {
+    if (!destinationSlugs.has(slug)) throw new Error('trip-plans: unknown destination ' + slug + ' in ' + plan.slug);
+    if (existingPlanSlugs.has(slug)) throw new Error('trip-plans: destination appears in more than one itinerary: ' + slug);
+    existingPlanSlugs.add(slug);
+  }
+}
+
+for (const slug of assignedSlugs) {
+  const assignment = TRIP_ROUTE_ASSIGNMENTS[slug];
+  if (!destinationSlugs.has(slug)) throw new Error('trip-plans: route assignment references unknown destination ' + slug);
+  if (existingPlanSlugs.has(slug)) throw new Error('trip-plans: remove route assignment for already-planned destination ' + slug);
+  if (!knownPlanSlugs.has(assignment.plan)) throw new Error('trip-plans: unknown route plan ' + assignment.plan + ' for ' + slug);
+  const targetPlan = plans.find((p) => p.slug === assignment.plan);
+  if (!Number.isInteger(assignment.day) || assignment.day < 1 || assignment.day > targetPlan.schedule.length) {
+    throw new Error('trip-plans: invalid day for ' + slug + '; choose 1 to ' + targetPlan.schedule.length);
+  }
+  const targetDay = targetPlan.schedule[assignment.day - 1];
+  if (!Number.isInteger(assignment.position) || assignment.position < 1 || assignment.position > targetDay.stops.length + 1) {
+    throw new Error('trip-plans: invalid position for ' + slug + ' on day ' + assignment.day);
+  }
+}
+
+const missingAssignments = destinations.map((d) => d.slug).filter((slug) => !existingPlanSlugs.has(slug) && !Object.prototype.hasOwnProperty.call(TRIP_ROUTE_ASSIGNMENTS, slug));
+if (missingAssignments.length) {
+  throw new Error('trip-plans: destinations need a route assignment: ' + missingAssignments.join(', ') + '. Add them to src/data/trip-route-assignments.js.');
+}
+
+const assignmentPositions = new Set();
+for (const slug of assignedSlugs) {
+  const assignment = TRIP_ROUTE_ASSIGNMENTS[slug];
+  const key = assignment.plan + ':' + assignment.day + ':' + assignment.position;
+  if (assignmentPositions.has(key)) throw new Error('trip-plans: duplicate route position ' + key);
+  assignmentPositions.add(key);
+}
+
+const plansWithAssignments = plans.map((plan) => {
+  const additions = assignedSlugs.filter((slug) => TRIP_ROUTE_ASSIGNMENTS[slug].plan === plan.slug);
+  if (!additions.length) return plan;
+  const schedule = plan.schedule.map((scheduledDay, dayIndex) => {
+    const dayAdditions = additions
+      .filter((slug) => TRIP_ROUTE_ASSIGNMENTS[slug].day === dayIndex + 1)
+      .sort((a, b) => TRIP_ROUTE_ASSIGNMENTS[a].position - TRIP_ROUTE_ASSIGNMENTS[b].position);
+    if (!dayAdditions.length) return scheduledDay;
+    const stops = [...scheduledDay.stops];
+    dayAdditions.forEach((slug) => {
+      const position = TRIP_ROUTE_ASSIGNMENTS[slug].position - 1;
+      stops.splice(position, 0, stop(slug));
+    });
+    const route = stops.map((s) => s.query);
+    return { ...scheduledDay, stops, route, routeUrl: circuitRoute(route) };
+  });
+  const itineraryDestinations = schedule.flatMap((scheduledDay) => scheduledDay.stops.map((s) => s.destination));
+  return { ...plan, schedule, destinations: itineraryDestinations };
+});
+
+const plannedCounts = new Map();
+plansWithAssignments.forEach((plan) => plan.destinations.forEach((slug) => plannedCounts.set(slug, (plannedCounts.get(slug) || 0) + 1)));
+const invalidCoverage = destinations.map((d) => d.slug).filter((slug) => plannedCounts.get(slug) !== 1);
+if (invalidCoverage.length) throw new Error('trip-plans: every destination must appear exactly once; invalid: ' + invalidCoverage.join(', '));
+const unrecognisedPlanDestinations = [...plannedCounts.keys()].filter((slug) => !destinationSlugs.has(slug));
+if (unrecognisedPlanDestinations.length) throw new Error('trip-plans: itinerary contains unknown destinations: ' + unrecognisedPlanDestinations.join(', '));
+
 // Route fields used by the "open route in Google Maps" button: the places in suggested order.
-export const tripPlans = plans.map((p) => {
+export const tripPlans = plansWithAssignments.map((p) => {
   const qs = p.destinations.map((s) => D(s).mapsQuery);
   return { ...p, mapsDestination: qs[qs.length - 1], mapsWaypoints: qs.slice(0, -1) };
 });
