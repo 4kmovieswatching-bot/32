@@ -705,8 +705,8 @@ export const I18N = {
   distance: { en: "Approx. distance (confirm on Maps):", gu: "અંદાજિત અંતર (Maps પર ચકાસો):" },
   sourcesTitle: { en: "Sources", gu: "સ્ત્રોત" },
   sourcesIntro: {
-    en: "Official tourism and government pages for Rajkot and nearby destinations. Stops marked Not verified on an official page, anything marked Verification Pending, and all distances and minutes must be confirmed on Google Maps or on site. Last checked: 2026-12-21.",
-    gu: "રાજકોટ અને આસપાસના સ્થળો માટે સત્તાવાર ટુરિઝમ અને સરકારી પેજ. જે 'સત્તાવાર પેજ પર ચકાસાયું નથી' કે 'Verification Pending' લખ્યું છે તે અને બધાં અંતર-મિનિટ Google Maps પર અથવા સ્થળ પર ચકાસો.",
+    en: "Official tourism and government pages for Rajkot and nearby destinations. Stops marked Not verified on an official page, anything marked Verification Pending, and all distances and minutes must be confirmed on Google Maps or on site. Last checked: 2026-12-31.",
+    gu: "રાજકોટ અને આસપાસના સ્થળો માટે સત્તાવાર ટુરિઝમ અને સરકારી પેજ. જે 'સત્તાવાર પેજ પર ચકાસાયું નથી' કે 'Verification Pending' લખ્યું છે તે અને બધાં અંતર-મિનિટ Google Maps પર અથવા સ્થળ પર ચકાસો. છેલ્લે ચકાસ્યું: 2026-12-31.",
   },
   ticket: { en: "Ticket:", gu: "ટિકિટ:" },
   hours: { en: "Hours:", gu: "સમય:" },
