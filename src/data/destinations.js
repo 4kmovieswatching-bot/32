@@ -763,7 +763,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -802,6 +810,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Valsad District Administration – Tithal Beach",
+        "url": "https://valsad.nic.in/tourist-place/tithal/"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
@@ -881,7 +893,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -920,6 +940,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Tapi District Administration – district information",
+        "url": "https://tapi.nic.in/history/"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -995,7 +1019,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -1034,6 +1066,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – Kabirvad",
+        "url": "https://gujarattourism.com/tripplanner/details/180"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -2126,7 +2162,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2165,6 +2209,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Kirti Mandir, Porbandar",
+        "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -2328,7 +2376,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2367,6 +2423,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Watson Museum",
+        "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -2518,7 +2578,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2553,6 +2621,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Ambardi Safari Park",
+        "url": "https://gujarattourism.com/saurashtra/amreli/ambardi-safari-park.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
@@ -2602,7 +2674,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2637,6 +2717,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – BAPS Shri Swaminarayan Mandir, Sarangpur",
+        "url": "https://gujarattourism.com/saurashtra/botad/baps-shri-swaminarayan-mandir--sarangpur.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -2986,7 +3070,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3021,6 +3113,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Padam Dungri Eco Tourism",
+        "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
