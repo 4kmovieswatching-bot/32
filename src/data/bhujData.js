@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Bhuj Kutch Gujarat",
   brandHeader: "BHUJ EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "bhuj",
-  heroImage: "/images/bhuj-city.webp",
+  heroImage: "/images/cities/bhuj/hero/bhuj-city.webp",
   heroImageAlt: 'AI-generated illustration of Bhuj city landmarks',
 };
 
