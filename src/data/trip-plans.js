@@ -128,8 +128,12 @@ const plans = [
       day({ gu: 'દિવસ 1 – ગ્રેટ રણ ઑફ કચ્છ', en: 'Day 1 – Great Rann of Kutch' }, ['rann-of-kutch'], {
         notes: [{ gu: 'રણોત્સવ ધોરડો ગામ પાસે, 1 નવેમ્બર 2026 થી 7 માર્ચ 2027. રણ પરમિટ: સત્તાવાર પોર્ટલ પર તપાસો.', en: 'Rann Utsav is held near Dhordo village, from 1 November 2026 to 7 March 2027. Rann permit: check the official portal.' }],
       }),
-      day({ gu: 'દિવસ 2 – ધોળાવીરા', en: 'Day 2 – Dholavira' }, ['dholavira']),
-      day({ gu: 'દિવસ 3 – નારાયણ સરોવર', en: 'Day 3 – Narayan Sarovar' }, ['narayan-sarovar']),
+      day({ gu: 'દિવસ 2 – ધોળાવીરા', en: 'Day 2 – Dholavira' }, ['dholavira'], {
+        notes: [{ gu: 'ધોળાવીરા ભુજથી આશરે 250 કિમી દૂર છે; સ્થળ પર ગેસ્ટહાઉસનો વિકલ્પ દર્શાવાયો છે. આ દૂરના સ્થળ માટે રાત રોકાવાની વ્યવસ્થા અને આગળનો માર્ગ પહેલાંથી નક્કી કરો.', en: 'Dholavira is about 250 km from Bhuj; an on-site guesthouse is listed. Arrange an overnight stay and check the onward route in advance for this remote destination.' }],
+      }),
+      day({ gu: 'દિવસ 3 – નારાયણ સરોવર', en: 'Day 3 – Narayan Sarovar' }, ['narayan-sarovar'], {
+        notes: [{ gu: 'ધોળાવીરાથી નારાયણ સરોવરનો માર્ગ લાંબો હોઈ શકે છે. Google Maps પર લાઇવ રૂટ તપાસો અને દિવસના અંતે પહોંચવાની ઉતાવળ ન કરો; જરૂર હોય તો આને અલગ પશ્ચિમ કચ્છ પ્રવાસ બનાવો.', en: 'The transfer from Dholavira to Narayan Sarovar may be lengthy. Check the live route in Google Maps and avoid rushing to arrive late; consider making this a separate western Kutch trip if needed.' }],
+      }),
     ],
     budget: { items: [{ gu: 'રણ પરમિટ ફી: સત્તાવાર પોર્ટલ પર તપાસો. બીજા દર: બાકી.', en: 'Rann permit fee: check the official portal. Other rates: pending.' }] },
     note: NOT_OFFICIAL,
