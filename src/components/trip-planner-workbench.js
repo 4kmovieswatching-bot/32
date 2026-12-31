@@ -16,6 +16,9 @@ const TEXT = {
   bookings:{en:'Bookings & notes',gu:'બુકિંગ અને નોંધ'},
   checklist:{en:'Checklist',gu:'ચેકલિસ્ટ'},
   map:{en:'Map preview',gu:'નકશાની ઝલક'},
+  allDays:{en:'All trip days',gu:'બધા દિવસો'},
+  mapDay:{en:'Show on map',gu:'નકશા પર બતાવો'},
+  mapEmpty:{en:'Add a place to see it on the map.',gu:'નકશા પર જોવા માટે કોઈ સ્થળ ઉમેરો.'},
   tripName:{en:'Trip name',gu:'પ્રવાસનું નામ'},
   startDate:{en:'Start date',gu:'શરૂઆતની તારીખ'},
   travellers:{en:'Travellers',gu:'પ્રવાસીઓ'},
@@ -122,6 +125,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [hydrated,setHydrated] = useState(false);
   const [saved,setSaved] = useState(false);
   const [mapOpen,setMapOpen] = useState(false);
+  const [mapDay,setMapDay] = useState('all');
   const storageKey = 'gujarat-trip-planner-v2-' + (initialPlanSlug || (initialStops.length ? initialStops.map((s)=>s.slug).join('-') : 'custom'));
   const bySlug = useMemo(() => new Map(destinations.map((d) => [d.slug,d])),[]);
   const orderedPlaces = stops.map((s) => bySlug.get(s.slug)).filter(Boolean);
@@ -129,7 +133,18 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const availablePlaces = destinations.filter((d) => !stops.some((s) => s.slug===d.slug) && (!query || [d.name.en,d.name.gu,d.district.en,d.district.gu].join(' ').toLowerCase().includes(query)));
   const grouped = Array.from({length:days},(_,i) => stops.filter((s) => s.day===i));
   const allMapUrl = mapUrl(orderedPlaces.map((p) => p.mapsQuery),mode);
-  const mapQuery = orderedPlaces.length ? orderedPlaces[0].mapsQuery : 'Gujarat, India';
+  const mapStops = mapDay === 'all' ? orderedPlaces : (grouped[Number(mapDay)] || []).map((s) => bySlug.get(s.slug)).filter(Boolean);
+  const mapQuery = mapStops.length ? mapStops.map((p) => p.mapsQuery).join(' to ') : 'Gujarat, India';
+  const mapEmbedUrl = (() => {
+    if (!mapStops.length) return 'https://maps.google.com/maps?q=Gujarat%2C%20India&output=embed';
+    if (mapStops.length === 1) return 'https://maps.google.com/maps?q=' + encodeURIComponent(mapStops[0].mapsQuery) + '&output=embed';
+    const params = new URLSearchParams({output:'embed',saddr:mapStops[0].mapsQuery,daddr:mapStops.slice(1).map((p)=>p.mapsQuery).join(' to ')});
+    if (mode === 'walking') params.set('dirflg','w');
+    else if (mode === 'transit') params.set('dirflg','r');
+    else params.set('dirflg','d');
+    return 'https://maps.google.com/maps?' + params.toString();
+  })();
+  const visibleMapUrl = mapUrl(mapStops.map((p)=>p.mapsQuery),mode);
   const totalBudget = Object.values(budget).reduce((sum,v) => sum + Math.max(0,Number(v)||0),0);
   const perPerson = travellers > 0 ? totalBudget/travellers : totalBudget;
 
@@ -308,10 +323,11 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
 
         <aside className={'tp-workbench-map '+(mapOpen?'mobile-open':'')}>
           <div className="tp-map-card">
-            <div className="tp-map-card-head"><span>{tx(TEXT.map)}</span><b>{stops.length} {tx(TEXT.placesCount)}</b></div>
-            <div className="tp-map-frame"><iframe title={lang==='gu'?'ગુજરાત પ્રવાસનો નકશો':'Gujarat trip map'} src={'https://maps.google.com/maps?q='+encodeURIComponent(mapQuery)+'&output=embed'} loading="lazy" referrerPolicy="no-referrer-when-downgrade"/></div>
-            <div className="tp-map-place-list">{orderedPlaces.map((place,index)=><div key={place.slug}><span>{index+1}</span><b>{place.name[lang]}</b></div>)}</div>
-            <a className="tp-map-open" href={allMapUrl} target="_blank" rel="noreferrer"><MapPinned size={16}/>{tx(TEXT.openMaps)} <ArrowUpRight size={14}/></a>
+            <div className="tp-map-card-head"><span>{tx(TEXT.map)}</span><b>{mapStops.length} {tx(TEXT.placesCount)}</b></div>
+            <label className="tp-map-day-control"><span>{tx(TEXT.mapDay)}</span><select value={mapDay} onChange={(e)=>setMapDay(e.target.value)}><option value="all">{tx(TEXT.allDays)}</option>{grouped.map((group,index)=><option key={index} value={String(index)}>{tx(TEXT.day)} {index+1}</option>)}</select></label>
+            <div className="tp-map-frame"><iframe title={lang==='gu'?'ગુજરાત પ્રવાસનો રૂટ નકશો':'Gujarat trip route map'} src={mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade"/></div>
+            {mapStops.length ? <div className="tp-map-place-list">{mapStops.map((place,index)=><div key={place.slug}><span>{index+1}</span><b>{place.name[lang]}</b></div>)}</div> : <div className="tp-map-empty">{tx(TEXT.mapEmpty)}</div>}
+            <a className="tp-map-open" href={visibleMapUrl} target="_blank" rel="noreferrer"><MapPinned size={16}/>{tx(TEXT.openMaps)} <ArrowUpRight size={14}/></a>
             <p>{tx(TEXT.mapDisclaimer)}</p>
           </div>
         </aside>
