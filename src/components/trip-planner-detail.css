@@ -64,3 +64,14 @@
 .tp-detail-small-note,.tp-detail-notes,.tp-detail-map-hint,.tp-detail-disclaimer{font-size:13px;line-height:1.75}
 .tp-detail-map-heading p,.tp-detail-map-cta{font-size:13px}
 .tp-detail-stop-dot{font-size:12px}
+
+/* Final approved Trip Planner palette: match discovery and builder pages. */
+.tp-detail{background:#f8f4ea;color:#172942}
+.tp-detail-hero{background:#14243a}
+.tp-detail-back,.tp-detail-secondary{color:#f0d7a5}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#e3bd79}
+.tp-detail-primary{background:#e3bd79;color:#172942}
+.tp-detail-section-heading h2,.tp-detail-day-main h3,.tp-detail-stop-copy h4,.tp-detail-map-heading h3{color:#172942}
+.tp-detail-stop-copy a,.tp-detail-map-link,.tp-detail-back-bottom{color:#314d6b}
+.tp-detail-map-cta{background:#172942;color:#fff}
+.tp-detail-day,.tp-detail-info,.tp-detail-map-panel{border-color:#e5dfd4}
