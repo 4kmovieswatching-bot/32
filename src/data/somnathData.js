@@ -24,6 +24,7 @@ export const DAY_STOPS = {
       categoryGu: "જ્યોતિર્લિંગ મંદિર",
       distanceFromPrev: "Starting Point (Prabhas Patan)",
       approxDuration: "Approx. 2 hours (Gujarat Tourism Trip Planner; allow extra time for queues and rituals)",
+      approxDurationGu: "આશરે 2 કલાક (ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર; કતાર અને ધાર્મિક વિધિ માટે વધારાનો સમય રાખો)",
       ticketPrice: "Free entrance (Shree Somnath Trust FAQ: \"Entrance is Free Of Cost\")",
       ticketPriceGu: "પ્રવેશ નિઃશુલ્ક (શ્રી સોમનાથ ટ્રસ્ટ FAQ)",
       openingHours:
