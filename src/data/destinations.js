@@ -363,10 +363,10 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending",
-        "note": {
-          "gu": "ચોમાસા આસપાસ (જૂનથી ડિસેમ્બર વચ્ચે જણાવાય છે) – સત્તાવાર ચકાસણી બાકી.",
-          "en": "Around the monsoon (sources say between June and December) – official verification pending."
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ગીરા ધોધ મોસમી છે અને વરસાદ પછી જ સારી રીતે વહે છે; ચોમાસા દરમિયાન અને તરત પછીનો સમય ધોધ જોવા માટે શ્રેષ્ઠ છે. ભારે વરસાદમાં માર્ગ અને પાણીની સ્થિતિ તપાસો.",
+          "en": "Gujarat Tourism describes Gira Waterfall as seasonal, flowing well only after rains; the monsoon and immediately after it are the best periods to see the falls. Check road and water conditions during heavy rain."
         }
       },
       "howToReach": {
@@ -398,6 +398,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Gira Waterfalls",
+        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
+      },
       {
         "label": "Gujarat Tourism – Gira Waterfalls",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
@@ -465,7 +469,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમની સત્તાવાર બ્રોશર મુજબ ડાંગના ધોધ ચોમાસા દરમિયાન અને તરત પછી સૌથી પ્રભાવશાળી હોય છે. જંગલ/રસ્તાની સ્થિતિ વરસાદ પ્રમાણે બદલાઈ શકે છે; સ્થાનિક સૂચનાઓ તપાસો.",
+          "en": "Gujarat Tourism’s official brochure says Dang’s waterfalls are most impressive during and immediately after the monsoon. Forest and road conditions can change with rainfall; check local advisories."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -488,6 +496,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Dang visitor guide (waterfall season)",
+        "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/50GoldenDestinationofGujarat.pdf#page=82"
+      },
       {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
@@ -1052,7 +1064,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ સોમનાથની મુલાકાત માટે ઑક્ટોબરથી ફેબ્રુઆરીનો ઠંડો સમય સારો છે. મંદિર આખું વર્ષ ખુલ્લું રહે છે; મહાશિવરાત્રી અને કાર્તિક પૂર્ણિમા દરમિયાન વિશેષ ભીડ રહે છે.",
+          "en": "Gujarat Tourism recommends the cooler months of October to February for Somnath. The temple is open year-round; expect larger crowds during Mahashivratri and Kartik Purnima."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -1079,6 +1095,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Somnath Temple (best season)",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – somnath",
         "url": "https://gujarattourism.com/tripplanner/details/262"
@@ -1370,7 +1390,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ દ્વારકાની મુલાકાત માટે નવેમ્બરથી ફેબ્રુઆરી શ્રેષ્ઠ સમય છે; જન્માષ્ટમી દરમિયાન વિશેષ ભીડ રહે છે.",
+          "en": "Gujarat Tourism recommends November to February for visiting Dwarka; expect larger crowds during Janmashtami."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -1397,6 +1421,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Dwarkadhish Temple (best season)",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – dwarka",
         "url": "https://gujarattourism.com/tripplanner/details/305"
@@ -3060,7 +3088,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમની સત્તાવાર એડવેન્ચર ટુરિઝમ બ્રોશર મુજબ પાવાગઢ/ચાંપાનેરની મુલાકાત માટે ઑક્ટોબરથી ફેબ્રુઆરી સારો સમય છે. ઉનાળાની ગરમી અને ચોમાસાની સ્થિતિ પ્રમાણે પ્રવાસનું આયોજન કરો.",
+          "en": "Gujarat Tourism’s official adventure-tourism brochure recommends October to February for Pavagadh/Champaner. Plan around summer heat and monsoon conditions."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -3083,6 +3115,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Adventure tourism guide (Pavagadh season)",
+        "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf#page=14"
+      },
       {
         "label": "Archaeological Survey of India – Champaner-Pavagadh Archaeological Park",
         "url": "https://www.asi.nic.in/pages/WorldHeritageChampanerPavagadhArchaeologicalPark"
@@ -3318,7 +3354,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમની સત્તાવાર એડવેન્ચર ટુરિઝમ બ્રોશર મુજબ ગિરનાર ટ્રેકિંગ માટે ઑક્ટોબરથી માર્ચ શ્રેષ્ઠ સમય છે. ઉનાળાની ગરમીમાં ચઢાણ મુશ્કેલ બની શકે છે; વહેલી સવારે શરૂઆત કરો.",
+          "en": "Gujarat Tourism’s official adventure-tourism brochure recommends October to March for Girnar trekking. Summer heat can make the climb difficult; start early in the morning."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -3341,6 +3381,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Adventure tourism guide (Girnar trekking season)",
+        "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf#page=14"
+      },
       {
         "label": "Gujarat Tourism – Junagadh",
         "url": "https://gujarattourism.com/saurashtra/junagadh.html"
@@ -3706,7 +3750,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ઇન્ક્રેડિબલ ઇન્ડિયા સોનગઢ કિલ્લા ખાતે દશેરા મેળાનો ઉલ્લેખ કરે છે. મેળો જોવા માટે દશેરા સમય યોગ્ય છે; ચોક્કસ તારીખો દર વર્ષે બદલાય છે અને કિલ્લાનો સામાન્ય મુલાકાત સમય અલગથી પ્રકાશિત નથી.",
+          "en": "Incredible India lists a Dussehra fair at Songadh Fort. Dussehra is the relevant period if you want to attend the fair; exact dates change each year, and regular fort visiting hours are not published."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -3729,6 +3777,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Incredible India – Dussehra Fair at Songadh Fort",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/dussehra-fair-songadh-fort"
+      },
       {
         "label": "Incredible India – Dussehra Fair, Songadh Fort",
         "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/dussehra-fair-songadh-fort"
@@ -3940,7 +3992,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "માધવપુર મેળો દર વર્ષે માર્ચમાં યોજાય છે; મેળો અને સાંસ્કૃતિક કાર્યક્રમો જોવા માટે તે સમય યોગ્ય છે. સામાન્ય બીચ મુલાકાત માટે ગુજરાત ટુરિઝમ કોઈ એક શ્રેષ્ઠ ઋતુ નક્કી કરતું નથી.",
+          "en": "The Madhavpur Fair is held annually in March, making that period suitable for the fair and cultural events. Gujarat Tourism does not specify one best season for an ordinary beach visit."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -3967,6 +4023,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – Madhavpur Fair",
+        "url": "https://gujarattourism.com/fair-and-festival/madhavpur-fair.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – madhavpur-ghed",
         "url": "https://gujarattourism.com/tripplanner/details/1721"
