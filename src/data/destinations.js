@@ -2619,7 +2619,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ વઘઈ બોટનિકલ ગાર્ડન માટે આશરે 1 કલાક 15 મિનિટ રાખો. નેચર ટ્રેઇલ અને માહિતી કેન્દ્ર વિગતે જોવા માટે વધારાનો સમય રાખી શકો છો.",
+          "en": "Gujarat Tourism’s Trip Planner recommends approximately 1 hour 15 minutes for Waghai Botanical Garden. Allow extra time if you want to explore the nature trail and interpretation centre in detail."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2629,6 +2633,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – waghai-botanical-garden",
+        "url": "https://gujarattourism.com/tripplanner/details/133"
+      },
       {
         "label": "Gujarat Tourism – Waghai Botanical Gardens",
         "url": "https://gujarattourism.com/south-zone/dang/waghai-botanical-gardens.html"
@@ -2781,7 +2789,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ અમદાવાદના ઐતિહાસિક વૉલ્ડ સિટી માટે આશરે 2 કલાક દર્શાવેલા છે. આશ્રમ, મ્યુઝિયમ, કાંકરિયા અને અન્ય શહેરનાં સ્થળો ઉમેરશો તો આખા પ્રવાસ માટે વધુ સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner lists approximately 2 hours for Ahmedabad’s historic walled city. Allow substantially more time if you also plan to visit the Ashram, museums, Kankaria and other city attractions."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2791,6 +2803,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – ahmedabad",
+        "url": "https://www.gujarattourism.com/tripplanner/details/1769"
+      },
       {
         "label": "Gujarat Tourism – Ahmedabad",
         "url": "https://gujarattourism.com/central-zone/ahmedabad.html"
