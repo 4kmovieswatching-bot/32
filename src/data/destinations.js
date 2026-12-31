@@ -2410,7 +2410,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ બગીચો સવારે 8:00 થી સાંજે 6:00 સુધી ખુલ્લો રહે છે અને પ્રવેશ નિઃશુલ્ક છે. સમય અને પ્રવેશની માહિતી મુલાકાત પહેલાં સત્તાવાર પેજ પર ફરી તપાસો.",
+          "en": "Gujarat Tourism states that the garden is open from 8:00 AM to 6:00 PM and entry is free. Recheck the official page before visiting in case details change."
+        }
       },
       "timeNeeded": {
         "status": "pending"
