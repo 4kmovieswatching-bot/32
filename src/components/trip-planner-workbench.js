@@ -254,7 +254,8 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
               }) : <div className="tp-workbench-day-empty">{tx(TEXT.dayEmpty)}</div>}
             </section>)}
             {stops.length===0 ? <div className="tp-workbench-empty"><MapPin size={24}/><b>{tx(TEXT.empty)}</b></div> : null}
-            {stops.length<10 ? <button type="button" className="tp-add-day" onClick={()=>changeDays(days+1)} disabled={days>=14}><Plus size={15}/>{tx(TEXT.addDay)}</button> : null}
+            {days<14 ? <button type="button" className="tp-add-day" onClick={()=>changeDays(days+1)}><Plus size={15}/>{tx(TEXT.addDay)}</button> : null}
+            {stops.length>=10 ? <p className="tp-workbench-hint">{tx(TEXT.max)}</p> : null}
             {showPlaces ? <div className="tp-place-picker"><div className="tp-picker-head"><b>{tx(TEXT.addPlaces)}</b><button type="button" onClick={()=>setShowPlaces(false)} aria-label="Close"><X size={17}/></button></div><div className="tp-picker-search"><MapPin size={16}/><input value={placeQuery} onChange={(e)=>setPlaceQuery(e.target.value)} placeholder={tx(TEXT.search)}/></div><div className="tp-picker-grid">{availablePlaces.map((place)=><button type="button" key={place.slug} onClick={()=>addPlace(place.slug)} disabled={stops.length>=10}><span><b>{place.name[lang]}</b><small>{place.district[lang]}</small></span><Plus size={16}/></button>)}</div>{availablePlaces.length===0?<p>{tx(TEXT.noPlaces)}</p>:null}<small>{tx(TEXT.max)}</small></div>:null}
           </section> : null}
 
