@@ -162,10 +162,10 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "pending",
-        "note": {
-          "gu": "દરેક સ્થળનો ટિકિટ અને સમય અલગ છે – સત્તાવાર સ્ત્રોતથી ચકાસવો.",
-          "en": "Ticket and timing differ for each place – verify from official sources."
+        "status": "checked",
+        "text": {
+          "gu": "સુરત શહેર માટે એક જ શહેર-વ્યાપી પ્રવેશ ટિકિટ અથવા સામાન્ય મુલાકાત સમય નથી. સાયન્સ સેન્ટર, કિલ્લો, બગીચા અને અન્ય આકર્ષણોના સમય/ફી અલગ હોઈ શકે છે; દરેક સ્થળના સત્તાવાર પેજ પર તપાસો.",
+          "en": "There is no single city-wide admission ticket or common visiting schedule for Surat. The Science Centre, fort, gardens and other attractions have separate hours and fees; check each attraction’s official page."
         }
       },
       "timeNeeded": {
@@ -188,7 +188,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Surat Castle Surat"
   },
   {
@@ -463,7 +463,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ડાંગ સમગ્ર પ્રદેશ માટે એક જ પ્રવેશ ફી અથવા મુલાકાત સમય નથી. ધોધ, અભયારણ્ય અને ઇકો-કેમ્પસાઇટ પ્રમાણે મોસમી પ્રવેશ, પરમિટ અને ચાર્જ અલગ હોઈ શકે છે; જતાં પહેલાં સંબંધિત વન વિભાગ/ગુજરાત ટુરિઝમ પેજ તપાસો.",
+          "en": "There is no single entry fee or visiting schedule for the Dang region as a whole. Seasonal access, permits and charges differ by waterfall, sanctuary and eco-campsite; check the relevant Forest Department or Gujarat Tourism page before travelling."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -485,7 +489,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Dang district Gujarat"
   },
   {
@@ -2654,7 +2658,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "અમદાવાદ શહેર માટે એક જ પ્રવેશ ટિકિટ અથવા સામાન્ય મુલાકાત સમય નથી. આશ્રમ, મ્યુઝિયમ, કાંકરિયા, સ્મારકો અને હેરિટેજ સ્થળોના સમય/ફી અલગ છે; મુલાકાત પહેલાં સંબંધિત સત્તાવાર પેજ તપાસો.",
+          "en": "Ahmedabad has no single city admission ticket or common visiting schedule. The Ashram, museums, Kankaria, monuments and heritage sites have separate hours and fees; check each official attraction page before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2700,7 +2708,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ahmedabad, Gujarat"
   },
   {
@@ -2988,7 +2996,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વડોદરા શહેર માટે એક જ પ્રવેશ ટિકિટ અથવા સામાન્ય મુલાકાત સમય નથી. લક્ષ્મી વિલાસ પેલેસ, મ્યુઝિયમ, બગીચા અને અન્ય સ્થળોના સમય/ફી અલગ છે; સંબંધિત સત્તાવાર પેજ તપાસો.",
+          "en": "Vadodara has no single city admission ticket or common visiting schedule. Laxmi Vilas Palace, museums, gardens and other attractions have separate hours and fees; check each official attraction page."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3010,7 +3022,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/central-zone/vadodara/laxmi-vilas-palace.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Vadodara, Gujarat"
   },
   {
@@ -3152,7 +3164,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "જૂનાગઢ અને ગિરનાર માટે એક જ સંયુક્ત ટિકિટ અથવા સામાન્ય સમય નથી. ગિરનારના મંદિરો/રોપવે અને ઉપરકોટ કિલ્લા જેવા સ્થળોના સમય, પ્રવેશ અને નિયમો અલગ હોઈ શકે છે; દરેક સ્થળના સત્તાવાર સ્ત્રોત તપાસો.",
+          "en": "Junagadh and Girnar do not have one combined ticket or common schedule. Girnar temples/ropeway and sites such as Uparkot Fort have separate hours, entry rules and charges; check each official source."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3178,7 +3194,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/saurashtra/junagadh/uparkot-fort.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Junagadh, Gujarat"
   },
   {
