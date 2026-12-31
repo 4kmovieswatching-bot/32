@@ -4468,7 +4468,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમની સત્તાવાર એડવેન્ચર ટુરિઝમ બ્રોશર મુજબ રતનમહાલ માટે ઑક્ટોબરથી ફેબ્રુઆરી સારો સમય છે. જંગલમાં પ્રવેશ/ટ્રેકિંગ માટે વન વિભાગના હાલના નિયમો તપાસો.",
+          "en": "Gujarat Tourism’s official adventure-tourism brochure recommends October to February for Ratanmahal. Check current Forest Department rules before entering or trekking in the sanctuary."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4496,11 +4500,15 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Adventure tourism guide (Ratanmahal season)",
+        "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf#page=12"
+      },
+      {
         "label": "Gujarat Tourism – Ratanmahal Sloth Bear Sanctuary",
         "url": "https://gujarattourism.com/central-zone/dahod/ratanmahal-sloth-bear-sanctuary.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ratanmahal Sloth Bear Sanctuary, Dahod"
   },
   {
