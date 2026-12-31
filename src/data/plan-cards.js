@@ -25,7 +25,7 @@ const SOU_WARN = { gu: 'સ્ટેચ્યુ ઓફ યુનિટી સ�
 const P = (id, region, gu, en, stops, extra = {}) => ({ id, region, route: { gu, en }, stops, ...extra });
 
 export const planCards = [
-  // South Gujarat (9)
+  // South Gujarat (8)
   P('saputara-weekend', 'south', ['સાપુતારા', 'ગીરા ધોધ', 'પદમ ડુંગરી'], ['Saputara', 'Gira Waterfall', 'Padam Dungri'], ['saputara', 'gira-waterfall', 'padam-dungri-eco-tourism'], { detail: 'saputara-weekend' }),
   P('dang-circuit', 'south', ['ડાંગ', 'વઘઈ', 'ગીરા', 'ગિરમાળ', 'મહાલ', 'પૂર્ણા', 'સાપુતારા'], ['Dang', 'Waghai', 'Gira', 'Girmal', 'Mahal', 'Purna', 'Saputara'], ['dang-region', 'waghai-botanical-garden', 'gira-waterfall', 'girmal-waterfall', 'mahal-eco-campsite', 'purna-wildlife-sanctuary', 'saputara'], { detail: 'dang-circuit' }),
   P('waghai-vansda', 'south', ['ઉનાઈ', 'વાંસદા નેશનલ પાર્ક', 'વઘઈ'], ['Unai', 'Vansda National Park', 'Waghai'], ['unai-hot-springs', 'vansda-national-park', 'waghai-botanical-garden']),
