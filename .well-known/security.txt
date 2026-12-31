@@ -1,0 +1,5 @@
+Contact: https://github.com/4kmovieswatching-bot/32/security/advisories/new
+Policy: https://github.com/4kmovieswatching-bot/32/blob/main/SECURITY.md
+Preferred-Languages: en, gu
+Canonical: https://32-blond.vercel.app/.well-known/security.txt
+Expires: 2027-12-31T00:00:00.000Z
