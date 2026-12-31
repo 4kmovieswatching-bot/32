@@ -183,7 +183,7 @@ export const cats = [
   {
     "id": "assistant",
     "href": "/ai-assistant",
-    "img": null,
+    "img": "cat-ai-assistant",
     "icon": "💬",
     "label": {
       "gu": "AI સહાયક",
