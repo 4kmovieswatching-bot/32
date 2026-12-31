@@ -972,7 +972,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "શ્રી સોમનાથ ટ્રસ્ટ મુજબ દર્શન સવારે 6:00 થી રાત્રે 10:00 સુધી અને આરતી સવારે 7:00, બપોરે 12:00 તથા સાંજે 7:00 વાગ્યે થાય છે. સાઉન્ડ-એન્ડ-લાઇટ શો માટે FAQ 8:00–9:00 PM (ચોમાસા સિવાય) કહે છે, જ્યારે Pilgrim Facilities પેજ 7:45 PM બતાવે છે; શોનો સમય તે દિવસે ટ્રસ્ટ પાસે ખાતરી કરો. મંદિર પ્રવેશ નિઃશુલ્ક છે.",
+          "en": "Shree Somnath Trust lists darshan from 6:00 AM to 10:00 PM and aarti at 7:00 AM, 12:00 noon and 7:00 PM. Its FAQ lists the sound-and-light show at 8:00–9:00 PM except during monsoon, while the Pilgrim Facilities page lists 7:45 PM; confirm the show time with the Trust on the day. Temple entry is free."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -986,6 +990,14 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Shree Somnath Trust – FAQ (darshan, aarti, show and free entry)",
+        "url": "https://somnath.org/faq/"
+      },
+      {
+        "label": "Shree Somnath Trust – Pilgrim Facilities (show timing)",
+        "url": "https://somnath.org/pilgrim-facilities"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -994,7 +1006,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Somnath Temple Veraval"
   },
   {
@@ -1254,7 +1266,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ દ્વારકાધીશ મંદિરના દર્શનનો સમય સવારે 7:00–બપોરે 12:30 અને સાંજે 5:00–રાત્રે 9:00 છે. Incredible India પર અલગ સમય દર્શાવાયો છે, તેથી તહેવાર અથવા વિશેષ દિવસે મંદિરનો સમય ફરી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Dwarkadhish Temple darshan hours as 7:00 AM–12:30 PM and 5:00–9:00 PM. Incredible India publishes a different schedule, so reconfirm with the temple on festival or special days."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -1268,6 +1284,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Dwarkadhish Temple",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -1276,7 +1296,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Dwarkadhish Temple Dwarka"
   },
   {
