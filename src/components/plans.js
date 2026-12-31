@@ -73,6 +73,15 @@ const PLAN_NAMES = {
   'dang-circuit': { gu: 'ડાંગ', en: 'Dang' },
 };
 
+// Reuse the site's existing category photography when a route has no mapped place hero.
+const REGION_HERO_IMAGES = {
+  south: 'cat-weekend',
+  central: 'cat-heritage',
+  north: 'cat-heritage',
+  saurashtra: 'cat-spiritual',
+  kutch: 'cat-road-trips',
+};
+
 function PlanCard({ c }) {
   const { t, tx } = useLang();
   const { has, toggle } = useTrip();
@@ -84,7 +93,7 @@ function PlanCard({ c }) {
   const name = PLAN_NAMES[c.id];
   const title = detail?.title ? tx(detail.title) : name ? tx(name) : route;
   const summary = detail?.summary ? tx(detail.summary) : '';
-  const hero = ds.map((d) => thumb(IMG[CARD_IMG[d.slug] || d.slug])).find(Boolean);
+  const hero = ds.map((d) => thumb(IMG[CARD_IMG[d.slug] || d.slug])).find(Boolean) || thumb(IMG[REGION_HERO_IMAGES[c.region]]);
   const allIn = ds.length > 0 && ds.every((d) => has(d.slug));
   const addAll = () => ds.forEach((d) => toggle(d.slug, true));
   const hasGir = c.stops.includes('gir-national-park');
