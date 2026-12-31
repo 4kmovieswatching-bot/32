@@ -75,6 +75,11 @@ const TEXT = {
 };
 const t = (obj,lang) => obj[lang] || obj.en;
 const currency = (value) => '₹' + Math.round(Number(value || 0)).toLocaleString('en-IN');
+const factText = (fact,lang) => {
+  if (!fact) return '';
+  const value = fact.text?.[lang] ?? fact.text?.en ?? fact.items?.[lang] ?? fact.items?.en ?? '';
+  return Array.isArray(value) ? value.join(' · ') : (typeof value === 'string' ? value : '');
+};
 const mapUrl = (places,mode) => {
   const clean = places.filter(Boolean);
   if (!clean.length) return 'https://www.google.com/maps';
@@ -245,10 +250,15 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
               {group.length ? group.map((stop,index)=>{
                 const place=bySlug.get(stop.slug);
                 if(!place) return null;
+                const visitNotes = [
+                  {label:lang==='gu'?'મુલાકાતનો સમય':'Visiting hours',value:factText(place.facts?.ticketTiming,lang)},
+                  {label:lang==='gu'?'મોસમ અને શ્રેષ્ઠ સમય':'Season & best time',value:factText(place.facts?.bestTime,lang)},
+                  {label:lang==='gu'?'સલામતી':'Safety',value:factText(place.facts?.safety,lang)},
+                ].filter((item)=>item.value);
                 return <article className={'tp-workbench-stop '+(dragging===stop.slug?'dragging':'')} key={stop.id} draggable onDragStart={()=>setDragging(stop.slug)} onDragEnd={()=>setDragging(null)} onDragOver={(e)=>e.preventDefault()} onDrop={(e)=>{e.preventDefault();e.stopPropagation();if(dragging)movePlace(dragging,dayIndex,stop.slug);setDragging(null);}}>
                   <span className="tp-stop-grip" aria-label="Drag to reorder"><GripVertical size={16}/></span>
                   <div className="tp-stop-number">{index+1}</div>
-                  <div className="tp-stop-copy"><b>{place.name[lang]}</b><small>{place.district[lang]}</small><Link href={lp(destPath(place.slug))}>{lang==='gu'?'સ્થળની વિગત જુઓ':'Explore destination'} <ArrowUpRight size={12}/></Link></div>
+                  <div className="tp-stop-copy"><b>{place.name[lang]}</b><small>{place.district[lang]}</small><Link href={lp(destPath(place.slug))}>{lang==='gu'?'સ્થળની વિગત જુઓ':'Explore destination'} <ArrowUpRight size={12}/></Link>{visitNotes.length ? <details className="tp-stop-visit-tips"><summary>{lang==='gu'?'મુલાકાત પહેલાંની માહિતી':'Timing, season & safety notes'}</summary>{visitNotes.map((note)=><p key={note.label}><b>{note.label}:</b> {note.value}</p>)}</details> : null}</div>
                   <div className="tp-stop-actions"><select className="tp-stop-day-select" aria-label="Move to day" value={stop.day} onChange={(e)=>movePlace(stop.slug,Number(e.target.value))}>{Array.from({length:days},(_,dayIndex)=><option key={dayIndex} value={dayIndex}>{tx(TEXT.day)} {dayIndex+1}</option>)}</select><button type="button" aria-label="Move up" onClick={()=>shiftPlace(stop.slug,-1)}><ChevronUp size={15}/></button><button type="button" aria-label="Move down" onClick={()=>shiftPlace(stop.slug,1)}><ChevronDown size={15}/></button><button type="button" aria-label="Remove place" onClick={()=>removePlace(stop.slug)}><X size={15}/></button></div>
                 </article>;
               }) : <div className="tp-workbench-day-empty">{tx(TEXT.dayEmpty)}</div>}
