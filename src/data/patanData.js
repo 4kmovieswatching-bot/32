@@ -582,8 +582,8 @@ export const I18N = {
   toastLang: { en: "Language: English", gu: "ભાષા: ગુજરાતી" },
   sourcesTitle: { en: "Sources", gu: "સ્ત્રોત" },
   sourcesIntro: {
-    en: "Patan district portal, Gujarat Tourism, Incredible India and UNESCO pages. Details not on an official page are shown as Verification Pending.",
-    gu: "પાટણ જિલ્લા પોર્ટલ, ગુજરાત ટુરિઝમ, ઇન્ક્રેડિબલ ઇન્ડિયા અને UNESCO પેજ. સત્તાવાર પેજ પર ન હોય તે બાબતો ચકાસણી બાકી તરીકે દર્શાવી છે.",
+    en: "Patan district portal, Gujarat Tourism, Incredible India and UNESCO pages. The Rani ki Vav 3D show rate is ₹30 per person on the official Gujarat Tourism page; ASI entry, Patola Museum and Modhera ticket rates still require confirmation. Last checked: 2026-12-31.",
+    gu: "પાટણ જિલ્લા પોર્ટલ, ગુજરાત ટુરિઝમ, ઇન્ક્રેડિબલ ઇન્ડિયા અને UNESCO પેજ. રાણી કી વાવના 3D શોની ફી ગુજરાત ટુરિઝમ મુજબ પ્રતિ વ્યક્તિ ₹30 છે; ASI પ્રવેશ, પટોળા મ્યુઝિયમ અને મોઢેરાની ટિકિટ ફી માટે હજી ખાતરી જરૂરી છે. છેલ્લે ચકાસ્યું: 2026-12-31.",
   },
 };
 
