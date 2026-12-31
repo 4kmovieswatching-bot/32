@@ -8,6 +8,7 @@
 @import "tailwindcss/utilities.css" layer(utilities);
 @config "../../../tailwind.config.js";
 
+@layer base {
 /* Scoped reset: only the Explorer is normalised; the site's global styles remain untouched. */
 .explorer-root {
   line-height: 1.5;
@@ -100,6 +101,8 @@
 }
 html:has(.explorer-root) {
   scroll-padding-top: 0;
+}
+
 }
 
 @media print {
