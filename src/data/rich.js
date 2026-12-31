@@ -13679,7 +13679,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Gujarat Tourism's Siyot Caves page states that accommodation and food are available at Narayan Sarovar, but not at the other remote sites in that area. Confirm current opening and meal availability before travelling and carry drinking water.",
         "gu": "ગુજરાત ટુરિઝમના સિયોટ ગુફા પેજ મુજબ નારાયણ સરોવર ખાતે રહેવા અને ભોજનની સુવિધા ઉપલબ્ધ છે, પરંતુ તે વિસ્તારનાં અન્ય દૂરનાં સ્થળોએ નથી. મુસાફરી પહેલાં હાલની ઉપલબ્ધતા અને ભોજનના સમયની ખાતરી કરો તથા પીવાનું પાણી સાથે રાખો."
