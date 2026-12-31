@@ -3520,7 +3520,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના Ahmedabad World Heritage City પેજ પર The House of Mangaldas Girdhardas અને Divan's Bungalow રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. શહેરમાં ગુજરાતી થાળી અને વિવિધ સ્થાનિક ખાણીપીણીના વિકલ્પો છે; હોટેલના દર, રૂમ ઉપલબ્ધતા અને રેસ્ટોરન્ટ સમય સીધા તપાસો.",
+          "en": "Gujarat Tourism's Ahmedabad World Heritage City page lists The House of Mangaldas Girdhardas and Divan's Bungalow as accommodation options. The city offers Gujarati thalis and a wide range of local dining; confirm hotel rates, room availability and restaurant hours directly."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3535,6 +3539,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – ahmedabad",
+        "url": "https://gujarattourism.com/central-zone/ahmedabad/ahmedabad-world-heritage-city.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -3752,7 +3760,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના મોઢેરા સૂર્યમંદિર પેજ પર Dowlat Vilas Palace (Himmatnagar) અને Bhavani Villa (Danta) રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. આ સ્થળો મોઢેરા નજીક હોવાની ખાતરી નથી; મુસાફરીનું અંતર તપાસીને જ બુક કરો. ભોજન માટે મહેસાણા/મોઢેરામાં હાલની સ્થાનિક સુવિધા પૂછો.",
+          "en": "Gujarat Tourism's Modhera Sun Temple page lists Dowlat Vilas Palace (Himmatnagar) and Bhavani Villa (Danta) as accommodation options. These are not necessarily close to Modhera; check travel distances before booking. Confirm current local food options in Mehsana/Modhera."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3767,6 +3779,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – modhera-sun-temple",
+        "url": "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -3974,7 +3990,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ વડોદરામાં The Gateway Hotel, MadhavBagh Homestay અને Arudh Mahal Homestay જેવા રહેવાના વિકલ્પો દર્શાવે છે. શહેરમાં ગુજરાતી અને વિવિધ પ્રકારના ભોજનના વિકલ્પો છે; દર, રૂમ અને ભોજન સુવિધા બુકિંગ પહેલાં સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists accommodation options in Vadodara including The Gateway Hotel, MadhavBagh Homestay and Arudh Mahal Homestay. The city has Gujarati and varied dining options; confirm rates, rooms and meal facilities directly before booking."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3989,6 +4009,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – vadodara",
+        "url": "https://gujarattourism.com/central-zone/vadodara/kirti-mandir.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -4308,7 +4332,11 @@ export const destinations = [
         "status": "pending"
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર Palitana માટે Hotel Sumeru (Tourism Corporation of Gujarat) દર્શાવ્યું છે; Bhavnagarમાં Nilambag Palace અને The Vijay Vilas Palace Hotels & Resorts પણ સૂચિબદ્ધ છે. કાર્તિક પૂર્ણિમા દરમિયાન ભીડને કારણે રોકાણ અગાઉથી બુક કરો. ભોજન અને રૂમ ઉપલબ્ધતા સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Hotel Sumeru (Tourism Corporation of Gujarat) in Palitana; Nilambag Palace and The Vijay Vilas Palace Hotels & Resorts are also listed in Bhavnagar. Book accommodation early around Kartik Purnima due to pilgrim crowds. Confirm meals and room availability directly."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4323,6 +4351,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – palitana",
+        "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -4894,7 +4926,11 @@ export const destinations = [
         "status": "pending"
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ નારાયણ સરોવર વિસ્તાર માટે The Bhuj House અને JP Resort (Nakhatrana) દર્શાવે છે. સત્તાવાર પ્રવાસન માહિતી મુજબ નારાયણ સરોવર ખાતે રહેવા અને ભોજનની સુવિધા ઉપલબ્ધ છે; પરંતુ અન્ય દૂરનાં સ્થળો પર ભોજન ન પણ મળે. રૂમ અને ભોજનની ઉપલબ્ધતા અગાઉથી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists The Bhuj House and JP Resort (Nakhatrana) for the Narayan Sarovar region. Official tourism information says accommodation and food are available at Narayan Sarovar, but other remote sites may not have facilities. Confirm rooms and meals in advance."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4909,6 +4945,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – narayan-sarovar",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
