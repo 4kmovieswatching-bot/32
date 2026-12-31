@@ -50,7 +50,7 @@ export const planCards = [
   P('marine-national-park-jamnagar', 'saurashtra', ['જામનગર મરીન નેશનલ પાર્ક'], ['Jamnagar Marine National Park'], ['marine-national-park'], { detail: 'marine-national-park-jamnagar' }),
   P('palitana-shatrunjaya', 'saurashtra', ['પાલિતાણા શત્રુંજય'], ['Palitana Shatrunjaya'], ['palitana'], { detail: 'palitana-shatrunjaya' }),
   P('sarangpur-temple', 'saurashtra', ['સારંગપુર મંદિર'], ['Sarangpur Temple'], ['sarangpur-swaminarayan-mandir'], { detail: 'sarangpur-temple' }),
-  P('diu-gir-somnath', 'saurashtra', ['દીવ', 'ગીર', 'સોમનાથ'], ['Diu', 'Gir', 'Somnath'], ['diu', 'gir-national-park', 'somnath'], { warn: GIR_WARN, price: GIR_PRICE }),
+  P('diu-extension', 'saurashtra', ['દીવ કોસ્ટલ એક્સટેન્શન'], ['Diu Coastal Extension'], ['diu'], { detail: 'diu-extension' }),
   P('junagadh-gir', 'saurashtra', ['જૂનાગઢ', 'ગીર'], ['Junagadh', 'Gir'], ['junagadh-girnar', 'gir-national-park'], { warn: GIR_WARN, price: GIR_PRICE }),
   P('somnath-area', 'saurashtra', ['પ્રભાસ પાટણ મ્યુઝિયમ', 'સોમનાથ', 'ચોરવાડ'], ['Prabhas Patan Museum', 'Somnath', 'Chorwad'], ['prabhas-patan-museum', 'somnath', 'chorwad-beach'], { warn: { gu: 'ચોરવાડ બીચ દરિયામાં તરવા માટે સલામત નથી.', en: 'Chorwad Beach is unsafe for swimming.' } }),
   P('somnath-madhavpur', 'saurashtra', ['પોરબંદર', 'માધવપુર', 'સોમનાથ'], ['Porbandar', 'Madhavpur', 'Somnath'], ['kirti-mandir', 'madhavpur-ghed', 'somnath']),
