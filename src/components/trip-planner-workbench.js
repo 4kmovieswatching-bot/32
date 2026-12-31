@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Download, GripVertical, MapPin, MapPinned, MessageCircle, Plus, Printer, Save, Share2, Trash2, Wallet, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Download, GripVertical, MapPin, MapPinned, MessageCircle, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
 import { useLang } from '../lib/i18n';
 import { destinations } from '../data/destinations';
 import { destPath } from '../lib/paths';
@@ -15,7 +15,7 @@ const TEXT = {
   budget:{en:'Budget',gu:'બજેટ'},
   bookings:{en:'Bookings & notes',gu:'બુકિંગ અને નોંધ'},
   checklist:{en:'Checklist',gu:'ચેકલિસ્ટ'},
-  map:{en:'Route map',gu:'રૂટ નકશો'},
+  map:{en:'Map preview',gu:'નકશાની ઝલક'},
   tripName:{en:'Trip name',gu:'પ્રવાસનું નામ'},
   startDate:{en:'Start date',gu:'શરૂઆતની તારીખ'},
   travellers:{en:'Travellers',gu:'પ્રવાસીઓ'},
@@ -29,7 +29,7 @@ const TEXT = {
   search:{en:'Search all 61 destinations',gu:'બધા 61 સ્થળોમાં શોધો'},
   dragHint:{en:'Drag a place to another day or use the arrows to reorder.',gu:'સ્થળને બીજા દિવસમાં ખેંચો અથવા ક્રમ બદલવા તીરનો ઉપયોગ કરો.'},
   openMaps:{en:'Open live directions in Google Maps',gu:'Google Maps માં લાઇવ દિશા જુઓ'},
-  mapDisclaimer:{en:'Google Maps provides current distance and travel time when you open directions. Times are not estimated here.',gu:'Google Maps ખોલ્યા પછી હાલનું અંતર અને મુસાફરીનો સમય બતાવશે. અહીં અંદાજિત સમય બનાવવામાં આવતો નથી.'},
+  mapDisclaimer:{en:'The preview centres on your first stop. Open Google Maps for the complete route and current distance and travel time; no unverified times are shown here.',gu:'નકશાની ઝલક પ્રથમ સ્થળ પર કેન્દ્રિત છે. સંપૂર્ણ રૂટ, હાલનું અંતર અને મુસાફરીનો સમય જોવા Google Maps ખોલો; અહીં અચકાસેલો સમય બતાવાતો નથી.'},
   transport:{en:'Transport',gu:'મુસાફરી'},
   stay:{en:'Stay',gu:'રહેવાનું'},
   food:{en:'Food',gu:'જમવાનું'},
@@ -133,18 +133,19 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       const raw = window.localStorage.getItem(storageKey);
       if (raw) {
         const data = JSON.parse(raw);
-        if (Array.isArray(data.stops)) setStops(data.stops.filter((s) => s && bySlug.has(s.slug)).map((s,i) => ({slug:s.slug,day:Math.max(0,Math.min(13,Number(s.day)||0)),id:s.id || s.slug+'-'+i})));
-        if (Number.isFinite(Number(data.days))) setDays(Math.max(1,Math.min(14,Number(data.days))));
+        const storedDays = Number.isFinite(Number(data.days)) ? Math.max(1,Math.min(14,Number(data.days))) : Math.max(1,Math.min(14,Number(initialDays)||2));
+        if (Array.isArray(data.stops)) setStops(data.stops.filter((s) => s && bySlug.has(s.slug)).map((s,i) => ({slug:s.slug,day:Math.max(0,Math.min(storedDays-1,Number(s.day)||0)),id:s.id || s.slug+'-'+i})));
+        setDays(storedDays);
         if (typeof data.tripName==='string') setTripName(data.tripName);
         if (typeof data.startDate==='string') setStartDate(data.startDate);
         if (Number.isFinite(Number(data.travellers))) setTravellers(Math.max(1,Math.min(50,Number(data.travellers))));
         if (['driving','transit','walking','bicycling'].includes(data.mode)) setMode(data.mode);
-        if (data.budget && typeof data.budget==='object') setBudget({...blankBudget,...data.budget});
-        if (Array.isArray(data.bookings)) setBookings(data.bookings);
+        if (data.budget && typeof data.budget==='object') setBudget(Object.fromEntries(Object.keys(blankBudget).map((key)=>[key,String(data.budget[key] ?? '')])));
+        if (Array.isArray(data.bookings)) setBookings(data.bookings.filter((b)=>b && typeof b==='object').map((b,i)=>({id:String(b.id || 'booking-'+i),name:String(b.name || ''),reference:String(b.reference || ''),date:String(b.date || ''),contact:String(b.contact || '')})));
         if (typeof data.notes==='string') setNotes(data.notes);
         if (typeof data.emergencyName==='string') setEmergencyName(data.emergencyName);
         if (typeof data.emergencyPhone==='string') setEmergencyPhone(data.emergencyPhone);
-        if (Array.isArray(data.tasks)) setTasks(data.tasks);
+        if (Array.isArray(data.tasks)) setTasks(data.tasks.filter((task)=>task && typeof task==='object' && task.id).map((task)=>({...task,done:!!task.done,label:task.label || ''})));
       }
     } catch {}
     setHydrated(true);
@@ -201,7 +202,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   };
   const shareWhatsApp = () => window.open('https://wa.me/?text='+encodeURIComponent(shareText()+'\n'+allMapUrl),'_blank','noopener,noreferrer');
   const exportTrip = () => {
-    const data = {tripName,startDate,travellers,days,mode,stops:stops.map((s) => ({...s,name:bySlug.get(s.slug)?.name})),budget,totalBudget,perPerson,bookings,notes,emergencyContact:{name:emergencyName,phone:emergencyPhone},tasks};
+    const data = {tripName,startDate,travellers,days,mode,stops:stops.map((s) => ({...s,name:bySlug.get(s.slug)?.name})),budget,totalBudget,perPerson,routeUrl:allMapUrl,bookings,notes,emergencyContact:{name:emergencyName,phone:emergencyPhone},tasks};
     const blob = new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a'); a.href=url; a.download='gujarat-trip-plan.json'; a.click(); URL.revokeObjectURL(url);
@@ -302,6 +303,21 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
         </aside>
       </div>
       <button type="button" className="tp-mobile-map-toggle" onClick={()=>setMapOpen((v)=>!v)}>{mapOpen?<X size={16}/>:<MapPinned size={16}/>} {tx(TEXT.map)}</button>
+      <div className="tp-print-only">
+        <h1>{tripName}</h1>
+        <p>{startDate ? startDate + ' · ' : ''}{travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p>
+        <h2>{tx(TEXT.itinerary)}</h2>
+        {grouped.map((group,i)=><section key={i}><h3>{tx(TEXT.day)} {i+1}</h3><ol>{group.map((s)=><li key={s.id}>{bySlug.get(s.slug)?.name[lang] || s.slug}</li>)}</ol></section>)}
+        <h2>{tx(TEXT.budget)}</h2>
+        <ul>{Object.keys(blankBudget).map((key)=><li key={key}>{tx(TEXT[key])}: {currency(budget[key])}</li>)}</ul>
+        <p><b>{tx(TEXT.total)}:</b> {currency(totalBudget)} · <b>{tx(TEXT.perPerson)}:</b> {currency(perPerson)}</p>
+        <h2>{tx(TEXT.bookings)}</h2>
+        {bookings.map((b)=><p key={b.id}>{[b.name,b.reference,b.date,b.contact].filter(Boolean).join(' · ')}</p>)}
+        <h2>{tx(TEXT.notes)}</h2><p>{notes || '—'}</p>
+        <h2>{tx(TEXT.emergency)}</h2><p>{[emergencyName,emergencyPhone].filter(Boolean).join(' · ') || '—'}</p>
+        <h2>{tx(TEXT.checklist)}</h2><ul>{tasks.map((task)=><li key={task.id}>{task.done?'☑ ':'☐ '}{typeof task.label==='string'?task.label:tx(task.label)}</li>)}</ul>
+        <p>{allMapUrl}</p>
+      </div>
       <div className="tp-workbench-footer"><div><Save size={15}/>{tx(TEXT.saved)}</div><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
     </main>
   );
