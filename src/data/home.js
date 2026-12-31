@@ -129,7 +129,7 @@ export const cats = [
   {
     "id": "hills",
     "href": "/category/hills",
-    "img": "saputara",
+    "img": "cat-hills",
     "icon": "🌊",
     "label": {
       "gu": "પહાડો અને ધોધ",
@@ -144,7 +144,7 @@ export const cats = [
   {
     "id": "weekend",
     "href": "/category/weekend",
-    "img": "cat-hills",
+    "img": "cat-weekend",
     "icon": "⛰️",
     "label": {
       "gu": "વીકએન્ડ ટ્રિપ",
@@ -173,7 +173,7 @@ export const cats = [
   {
     "id": "festivals",
     "href": "/festivals",
-    "img": "rann-utsav-garba",
+    "img": "cat-festivals",
     "icon": "🎉",
     "label": {
       "gu": "તહેવારો અને મેળા",
