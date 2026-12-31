@@ -868,7 +868,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્ટેચ્યુ ઓફ યુનિટી માટે સત્તાવાર ટિકિટ પોર્ટલ ઑક્ટોબરથી માર્ચનો સમય સામાન્ય રીતે અનુકૂળ ગણાવે છે. રજાઓ અને ભીડના દિવસોમાં ટિકિટ તથા સ્લોટ અગાઉથી તપાસો.",
+          "en": "The official ticket portal generally recommends October to March for visiting the Statue of Unity. Check ticket availability and time slots in advance during holidays and peak periods."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -876,8 +880,8 @@ export const destinations = [
       "ticketTiming": {
         "status": "checked",
         "text": {
-          "gu": "સમય સવારે 8:00 થી સાંજે 6:00, સોમવારે બંધ (ઇન્ક્રેડિબલ ઇન્ડિયા અને ગુજરાત ટુરિઝમ). ટિકિટના દર સત્તાવાર સરકારી પેજ પર પ્રકાશિત નથી; soutickets.in (ઓપરેટર સાઇટ, સરકારી નથી) પર તપાસો.",
-          "en": "Open 8:00 AM to 6:00 PM, closed on Mondays (Incredible India and Gujarat Tourism). Ticket rates are not published on an official government page; check soutickets.in (operator site, not government)."
+          "gu": "સત્તાવાર ટિકિટ પોર્ટલ મુજબ એકતા નગરનું પરિસર મંગળવારથી રવિવાર સવારે 8:00 થી રાત્રે 10:00 સુધી ખુલ્લું રહે છે અને સોમવારે બંધ રહે છે. સ્ટેચ્યુ પ્રવેશ 8:00 AM થી 7:00 PM છે; છેલ્લો પ્રવેશ 6:00 PM. વ્યૂઇંગ ગેલેરીના સ્લોટ 8–10, 10–12, 12–2, 2–4 અને 4–6 છે. પ્રોજેક્શન મેપિંગ શો પસંદગીની સાંજે 7:15–7:45 થાય છે; છેલ્લો પ્રવેશ 7:00 PM. દરેક આકર્ષણના સમય અને દર અલગ હોઈ શકે છે.",
+          "en": "The official ticket portal lists Ekta Nagar complex hours as Tuesday–Sunday, 8:00 AM–10:00 PM, closed Mondays. Statue entry runs 8:00 AM–7:00 PM, with last entry at 6:00 PM. Viewing Gallery slots are 8–10, 10–12, 12–2, 2–4 and 4–6. Projection Mapping runs on select evenings from 7:15–7:45 PM, last entry 7:00 PM. Individual attractions have separate hours and rates."
         }
       },
       "timeNeeded": {
@@ -891,6 +895,16 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Statue of Unity – Official ticket portal rate chart",
+        "url": "https://soutickets.in/rate-chart",
+        "official": true
+      },
+      {
+        "label": "Statue of Unity – Official ticket portal FAQ",
+        "url": "https://booking.soutickets.in/faq",
+        "official": true
+      },
       {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
@@ -908,7 +922,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
       }
     ],
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Statue of Unity Kevadia"
   },
   {
