@@ -14,6 +14,7 @@ const copy = {
   itinerary: { en: 'YOUR JOURNEY', gu: 'તમારી સફર' },
   map: { en: 'Open this day in Google Maps', gu: 'આ દિવસનો રૂટ Google Maps માં ખોલો' },
   budget: { en: 'Budget notes', gu: 'બજેટ નોંધ' },
+  budgetPending: { en: 'A verified total budget is not available for this itinerary yet. Check current ticket rates and add your own transport, stay and food costs before travelling.', gu: 'આ પ્રવાસ માટે ચકાસેલું કુલ બજેટ હજી ઉપલબ્ધ નથી. પ્રવાસ પહેલાં હાલની ટિકિટ ફી તપાસો અને મુસાફરી, રહેવા તથા જમવાના તમારા ખર્ચ ઉમેરો.' },
   note: { en: 'Before you go', gu: 'પ્રવાસ પહેલાં ધ્યાનમાં રાખો' },
   place: { en: 'Explore place', gu: 'સ્થળની વિગત' },
   fullMap: { en: 'Open full route in Google Maps', gu: 'આખો રૂટ Google Maps માં ખોલો' },
@@ -79,10 +80,10 @@ export function TripPlannerDetailPage({ slug }) {
             </section>
           ))}
         </div>
-        {plan.budget?.items?.length ? <section className="tp-detail-info">
+        <section className="tp-detail-info">
           <span>{tx(copy.budget, lang)}</span>
-          <ul>{plan.budget.items.map((item, i) => <li key={i}>{tx(item, lang)}</li>)}</ul>
-        </section> : null}
+          <ul>{plan.budget?.items?.length ? plan.budget.items.map((item, i) => <li key={i}>{tx(item, lang)}</li>) : <li>{tx(copy.budgetPending, lang)}</li>}</ul>
+        </section>
         {plan.note ? <section className="tp-detail-info">
           <span>{tx(copy.note, lang)}</span>
           <p>{tx(plan.note, lang)}</p>
