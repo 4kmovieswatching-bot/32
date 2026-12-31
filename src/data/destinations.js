@@ -480,7 +480,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ડાંગ એક વિશાળ પ્રદેશ છે, તેથી એક જ પ્રવેશ માર્ગ નથી. વઘઈ, આહવા અને વ્યારા અલગ-અલગ સ્થળો માટે આધાર નગરો છે: ગીરા ધોધ વઘઈ નજીક, પૂર્ણા અભયારણ્ય વ્યારા/મહાલ તરફ અને અન્ય ધોધ માટે સ્થાનિક રસ્તા અલગ છે. ચોક્કસ સ્થળ પસંદ કર્યા પછી જ રૂટ નક્કી કરો.",
+          "en": "Dang is a broad region with no single access route. Waghai, Ahwa and Vyara are different base towns: Gira Waterfall is near Waghai, Purna Sanctuary is approached via Vyara/Mahal, and other waterfalls have separate local roads. Choose the specific attraction before planning the route."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -500,6 +504,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official transport guidance – dang-region",
+        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
+      },
       {
         "label": "Gujarat Tourism – Dang visitor guide (waterfall season)",
         "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/50GoldenDestinationofGujarat.pdf#page=82"
@@ -674,7 +682,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વલસાડ જિલ્લા વહીવટીતંત્ર મુજબ તિથલ બીચ વલસાડ શહેરથી આશરે 4 કિમી પશ્ચિમે છે. વલસાડ રેલવે સ્ટેશન અને બસ સ્ટેશન નજીક છે; નજીકનું એરપોર્ટ સુરત (આશરે 99 કિમી) છે. વલસાડથી સ્થાનિક વાહન/બસ લઈ શકાય છે.",
+          "en": "Valsad District Administration places Tithal Beach about 4 km west of Valsad. Valsad railway and bus stations are nearby; the nearest airport is Surat (about 99 km). Use local transport or buses from Valsad."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -698,6 +710,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official transport guidance – tithal-beach",
+        "url": "https://valsad.nic.in/tourist-place/tithal/"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – tithal-beach",
         "url": "https://gujarattourism.com/tripplanner/details/113"
@@ -1219,7 +1235,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગીરનું મુખ્ય પ્રવેશદ્વાર સાસણ-ગીર છે. ગુજરાત ફોરેસ્ટ વિભાગ મુજબ સાસણ જૂનાગઢથી આશરે 60 કિમી અને વેરાવળથી 45 કિમી છે; નજીકનાં એરપોર્ટ કેશોદ (60 કિમી) અને દીવ (100 કિમી) છે. જૂનાગઢ/વેરાવળથી બસ અથવા ટેક્સી મળી શકે છે. સફારી માટે માત્ર સત્તાવાર પરમિટ પોર્ટલ વાપરો.",
+          "en": "Sasan-Gir is the main gateway to Gir. The Gujarat Forest Department lists Sasan about 60 km from Junagadh and 45 km from Veraval; nearest airports are Keshod (60 km) and Diu (100 km). Buses and taxis are available from Junagadh/Veraval. Use only the official permit portal for safari bookings."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -1239,6 +1259,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official transport guidance – gir-national-park",
+        "url": "https://girlion.gujarat.gov.in/AboutGir.aspx"
+      },
       {
         "label": "Gujarat Forest Department – Gir official permit terms and timings",
         "url": "https://girlion.gujarat.gov.in/TermsConditions.aspx"
@@ -2623,7 +2647,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ગિરમાળ ધોધ વઘઈથી આશરે 81.5 કિમી છે. વઘઈથી રાજ્ય પરિવહન બસો/ખાનગી કોચ મળે છે; બિલીમોરા વધુ અનુકૂળ રેલ હેડ છે અને ત્યાંથી સીધી બસ મળે છે. નજીકનું એરપોર્ટ વડોદરા (આશરે 309 કિમી) છે.",
+          "en": "Gujarat Tourism lists Girmal Waterfall about 81.5 km from Waghai. State buses/private coaches serve Waghai; Billimora is the more convenient railhead with a direct bus onward. The nearest airport listed is Vadodara (about 309 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -2643,6 +2671,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official transport guidance – girmal-waterfall",
+        "url": "https://gujarattourism.com/south-zone/dang/gimal-waterfalls.html"
+      },
       {
         "label": "Gujarat Tourism – Girmal Waterfalls",
         "url": "https://gujarattourism.com/south-zone/dang/gimal-waterfalls.html"
@@ -3187,7 +3219,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ચાંપાનેર વડોદરાથી આશરે 45 કિમી છે અને બસ અથવા ખાનગી વાહનથી પહોંચી શકાય છે. વડોદરા મુખ્ય રેલવે અને એર નોડ છે; ત્યાંથી ચાંપાનેર-પાવાગઢ સુધી રોડ દ્વારા જાઓ.",
+          "en": "Gujarat Tourism lists Champaner about 45 km from Vadodara, accessible by bus or private vehicle. Vadodara is the main rail and air hub; continue by road to Champaner-Pavagadh."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3207,6 +3243,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official transport guidance – champaner-pavagadh",
+        "url": "https://gujarattourism.com/central-zone/panchmahal/champaner---pavagadh.html"
+      },
       {
         "label": "Gujarat Tourism – Adventure tourism guide (Pavagadh season)",
         "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf#page=14"
