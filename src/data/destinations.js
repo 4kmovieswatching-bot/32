@@ -419,7 +419,11 @@ export const destinations = [
         "status": "pending"
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ગીરા ધોધ માટે નજીકના રહેવાના વિકલ્પ તરીકે Saputaraનું Toran Hill Resort દર્શાવે છે. વઘઈ અને સાપુતારા વિસ્તારમાં રૂમ/ભોજનની વ્યવસ્થા ઉપલબ્ધતા મુજબ બદલાય છે; ખાસ કરીને ચોમાસા અને રજાઓમાં પહેલાંથી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Toran Hill Resort in Saputara as an accommodation option for the Gira Waterfalls area. Room and meal arrangements around Waghai and Saputara vary with availability; confirm in advance, especially during monsoon and holidays."
+        }
       },
       "safety": {
         "status": "draft",
@@ -430,6 +434,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – gira-waterfall",
+        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – gira-waterfall",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
@@ -1704,13 +1712,21 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ બેટ દ્વારકા માટે Mercure Dwarka, Hotel Keshwara's Residency (Jamnagar) અને Chouki Dhani (Rajkot) જેવા રહેવાના વિકલ્પો દર્શાવે છે. બેટ દ્વારકાની મુલાકાત માટે દ્વારકા/ઓખામાં રોકાણ વધુ અનુકૂળ હોઈ શકે છે; રૂમ અને ભોજનની વ્યવસ્થા સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists options for Bet Dwarka including Mercure Dwarka, Hotel Keshwara's Residency (Jamnagar) and Chouki Dhani (Rajkot). Staying in Dwarka or Okha may be more convenient for the ferry visit; confirm rooms and meals directly."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – bet-dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/bet-dwarka.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – bet-dwarka",
         "url": "https://gujarattourism.com/tripplanner/details/313"
@@ -1794,13 +1810,21 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ નાગેશ્વર જ્યોતિર્લિંગ માટે Mercure Dwarka અને Hotel Keshwara's Residency (Jamnagar) જેવા રહેવાના વિકલ્પો દર્શાવે છે. મંદિર દ્વારકાથી આશરે 18 કિમી છે, તેથી દ્વારકામાં રોકાણ અને ભોજનની ગોઠવણ કરી શકાય છે; દર અને ઉપલબ્ધતા સીધી તપાસો.",
+          "en": "Gujarat Tourism lists accommodation options for Nageshwar Jyotirlinga including Mercure Dwarka and Hotel Keshwara's Residency (Jamnagar). The temple is about 18 km from Dwarka, so staying and dining in Dwarka is practical; check rates and availability directly."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – nageshwar-jyotirlinga",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – nageshwar-jyotirlinga",
         "url": "https://gujarattourism.com/tripplanner/details/312"
@@ -1966,13 +1990,21 @@ export const destinations = [
         "status": "pending"
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના કીર્તિ મંદિર, પોરબંદર પેજ પર રહેવાના વિકલ્પ તરીકે Asiatic Lion Lodge દર્શાવ્યું છે. પોરબંદર શહેરમાં ભોજન અને હોટેલના વિકલ્પો માટે સ્થાનિક નોંધાયેલ વ્યવસાયોની હાલની માહિતી તપાસો; બુકિંગ પહેલાં દર અને રૂમ ઉપલબ્ધતા ખાતરી કરો.",
+          "en": "Gujarat Tourism's Kirti Mandir, Porbandar page lists Asiatic Lion Lodge as an accommodation option. For dining and hotels in Porbandar, check current details of local registered businesses; confirm rates and room availability before booking."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – kirti-mandir",
+        "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
+      },
       {
         "label": "Gujarat Tourism – Kirti Mandir, Porbandar",
         "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
@@ -1982,7 +2014,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat/porbandar/kirti-mandir"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Kirti Mandir, Porbandar"
   },
   {
@@ -2048,13 +2080,21 @@ export const destinations = [
         "status": "pending"
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ અડાલજની વાવ માટે The House of Mangaldas Girdhardas અને 7Wonders Hotel Gandhinagar જેવા રહેવાના વિકલ્પો દર્શાવે છે. વાવ અમદાવાદથી આશરે 19 કિમી છે; ભોજન અને વધુ હોટેલ વિકલ્પો માટે અમદાવાદ/ગાંધીનગરમાં આયોજન કરો અને બુકિંગ પહેલાં ઉપલબ્ધતા તપાસો.",
+          "en": "Gujarat Tourism lists accommodation options for Adalaj ni Vav including The House of Mangaldas Girdhardas and 7Wonders Hotel Gandhinagar. The stepwell is about 19 km from Ahmedabad; plan dining and additional hotel options in Ahmedabad/Gandhinagar and confirm availability before booking."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – adalaj-ni-vav",
+        "url": "https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html"
+      },
       {
         "label": "Gujarat Tourism – Adalaj ni Vav",
         "url": "https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html"
@@ -2064,7 +2104,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat/gandhinagar/adalaj-stepwell"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Adalaj Stepwell, Gandhinagar"
   },
   {
@@ -2128,13 +2168,21 @@ export const destinations = [
         "status": "pending"
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના વોટસન મ્યુઝિયમ પેજ પર રાજકોટમાં The Basil Park, Chouki Dhani અને Seasons Hotel રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. મ્યુઝિયમ Jubilee Garden વિસ્તારમાં છે; ભોજન માટે રાજકોટ શહેરમાં વિકલ્પો પસંદ કરો અને હોટેલના દર/સમય સીધા ખાતરી કરો.",
+          "en": "Gujarat Tourism lists The Basil Park, Chouki Dhani and Seasons Hotel as accommodation options in Rajkot for Watson Museum visitors. The museum is in the Jubilee Garden area; choose dining options in Rajkot city and confirm hotel rates and hours directly."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – watson-museum",
+        "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
+      },
       {
         "label": "Gujarat Tourism – Watson Museum, Rajkot",
         "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
@@ -2144,7 +2192,7 @@ export const destinations = [
         "url": "https://rajkot.nic.in/tourist-place/watson-museum/"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Watson Museum, Rajkot"
   },
   {
@@ -3972,7 +4020,11 @@ export const destinations = [
         "status": "pending"
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ મહાલ ઇકો કેમ્પસાઇટમાં અલગ રસોડું અને ભોજન વિસ્તાર, AC કોટેજ તથા ટેન્ટ આવાસ છે. ભોજન/કેમ્પિંગની ઉપલબ્ધતા અને બુકિંગ નિયમો પહેલાંથી ગુજરાત ટુરિઝમ અથવા વન વિભાગ સાથે ખાતરી કરો; બહારની રેસ્ટોરન્ટ પર નિર્ભર ન રહો.",
+          "en": "Gujarat Tourism says Mahal Eco Campsite has a separate kitchen and dining area, AC cottages and tent accommodation. Confirm meal/camping availability and booking rules in advance with Gujarat Tourism or the Forest Department; do not rely on nearby restaurants."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3983,6 +4035,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – mahal-eco-campsite",
+        "url": "https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html"
+      },
       {
         "label": "Official visitor safety guidance – mahal-eco-campsite",
         "url": "https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html"
