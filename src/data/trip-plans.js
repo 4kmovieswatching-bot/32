@@ -80,7 +80,9 @@ const plans = [
     destinations: ['adalaj-ni-vav', 'rani-ki-vav', 'modhera-sun-temple'],
     schedule: [
       day({ gu: 'દિવસ 1 – અડાલજ વાવ', en: 'Day 1 – Adalaj ni Vav' }, [['adalaj-ni-vav', { details: [{ gu: 'ગુજરાત ટુરિઝમ પેજ મુજબ સમય સવારે 8 થી સાંજે 6; પ્રવેશ ફી લખેલી નથી.', en: 'Gujarat Tourism page gives 8 AM to 6 PM; no entry fee is stated.' }] }]]),
-      day({ gu: 'દિવસ 2 – રાણકી વાવ અને મોઢેરા', en: 'Day 2 – Rani ki Vav and Modhera' }, ['rani-ki-vav', 'modhera-sun-temple']),
+      day({ gu: 'દિવસ 2 – રાણકી વાવ અને મોઢેરા', en: 'Day 2 – Rani ki Vav and Modhera' }, ['rani-ki-vav', 'modhera-sun-temple'], {
+        notes: [{ gu: 'રાણકી વાવ અને મોઢેરા સૂર્ય મંદિરના હાલના સમય, ટિકિટ અને સાપ્તાહિક બંધની માહિતી નીકળતાં પહેલાં સત્તાવાર રીતે તપાસો.', en: 'Confirm current opening hours, tickets and weekly closures for Rani ki Vav and Modhera Sun Temple through official sources before setting out.' }],
+      }),
     ],
     budget: { items: [{ gu: 'રાણકી વાવ અને મોઢેરાની ફી આ પ્લાનમાં ચકાસેલી નથી: બાકી; દરેક સ્થળ પેજ જુઓ.', en: 'Fees for Rani ki Vav and Modhera are not verified in this plan: pending; see each place page.' }] },
     note: NOT_OFFICIAL,
@@ -175,7 +177,9 @@ const plans = [
     days: 2,
     destinations: ['vansda-national-park', 'unai-hot-springs'],
     schedule: [
-      day({ gu: 'દિવસ 1 – વાંસદા નેશનલ પાર્ક', en: 'Day 1 – Vansda National Park' }, ['vansda-national-park']),
+      day({ gu: 'દિવસ 1 – વાંસદા નેશનલ પાર્ક', en: 'Day 1 – Vansda National Park' }, ['vansda-national-park'], {
+        notes: [{ gu: 'ગુજરાત ટુરિઝમ મુજબ પ્રી-મોન્સૂનથી શિયાળો પક્ષી અને વનસ્પતિ નિરીક્ષણ માટે સારો સમય છે; બે દિવસનું field visit સૂચવાય છે. પ્રવેશ અને ગાઇડ અંગે વન વિભાગની હાલની સૂચનાઓ તપાસો.', en: 'Gujarat Tourism recommends the pre-monsoon to winter period for birds and plant life and suggests two days in the field. Check current Forest Department guidance for access and guides.' }],
+      }),
       day({ gu: 'દિવસ 2 – ઉનાઈ માતા મંદિર અને ગરમ પાણીના કુંડ', en: 'Day 2 – Unai Temple & Hot Springs' }, ['unai-hot-springs']),
     ],
     note: NOT_OFFICIAL,
@@ -236,7 +240,7 @@ const plans = [
     schedule: [
       day({ gu: 'દિવસ 1 – અમદાવાદ', en: 'Day 1 – Ahmedabad' }, ['ahmedabad']),
       day({ gu: 'દિવસ 2 – લોથલ', en: 'Day 2 – Lothal' }, ['lothal'], {
-        notes: [{ gu: 'લોથલ મ્યુઝિયમના હાલના સમય અને સાપ્તાહિક બંધનો દિવસ નીકળતાં પહેલાં સત્તાવાર રીતે તપાસો.', en: 'Confirm the museum’s current hours and weekly closing day before setting out.' }],
+        notes: [{ gu: 'ગુજરાત ટુરિઝમ મુજબ લોથલ આર્કિયોલોજિકલ મ્યુઝિયમ સવારે 10થી સાંજે 5 વાગ્યા સુધી ખુલ્લું રહે છે અને દર શુક્રવારે બંધ રહે છે. રવાના થતાં પહેલાં ASI/સ્થળ પર સમય ફરી તપાસો.', en: 'Gujarat Tourism lists Lothal Archaeological Museum hours as 10 AM–5 PM, closed every Friday. Reconfirm with ASI or locally before travelling.' }],
       }),
     ],
     note: NOT_OFFICIAL,
@@ -265,7 +269,9 @@ const plans = [
     days: 3,
     destinations: ['balaram-ambaji-wildlife-sanctuary', 'shamlaji-temple', 'polo-forest'],
     schedule: [
-      day({ gu: 'દિવસ 1 – બાલારામ-અંબાજી અભયારણ્ય', en: 'Day 1 – Balaram-Ambaji Sanctuary' }, ['balaram-ambaji-wildlife-sanctuary']),
+      day({ gu: 'દિવસ 1 – બાલારામ-અંબાજી અભયારણ્ય', en: 'Day 1 – Balaram-Ambaji Sanctuary' }, ['balaram-ambaji-wildlife-sanctuary'], {
+        notes: [{ gu: 'ગુજરાત ટુરિઝમ મુજબ અહીં સંગઠિત ઇકો-ટુરિઝમ હાલમાં ઉપલબ્ધ નથી. જંગલમાં પ્રવેશ, ટ્રેકિંગ અથવા માર્ગદર્શકની સુવિધા ઉપલબ્ધ છે એવું માની ન લો; વન વિભાગ પાસેથી હાલની પરવાનગી અને સૂચનાઓ મેળવો.', en: 'Gujarat Tourism says organised ecotourism is not currently in place here. Do not assume forest entry, trekking or guide services are available; obtain current permissions and guidance from the Forest Department.' }],
+      }),
       day({ gu: 'દિવસ 2 – શામળાજી મંદિર', en: 'Day 2 – Shamlaji Temple' }, ['shamlaji-temple']),
       day({ gu: 'દિવસ 3 – પોલો ફોરેસ્ટ', en: 'Day 3 – Polo Forest' }, ['polo-forest'], {
         notes: [{ gu: 'વન વિસ્તારમાં જતાં પહેલાં સ્થાનિક પ્રવેશ નિયમો, હવામાન અને માર્ગની સ્થિતિ તપાસો.', en: 'Check local forest access rules, weather and road conditions before visiting.' }],
@@ -298,7 +304,7 @@ const plans = [
       day({ gu: 'દિવસ 1 – બેટ દ્વારકા', en: 'Day 1 – Bet Dwarka' }, ['bet-dwarka']),
       day({ gu: 'દિવસ 2 – નાગેશ્વર અને રુક્મિણી મંદિર', en: 'Day 2 – Nageshwar & Rukmini Temple' }, ['nageshwar-jyotirlinga', 'rukmini-temple']),
       day({ gu: 'દિવસ 3 – જામનગર મરીન નેશનલ પાર્ક', en: 'Day 3 – Marine National Park, Jamnagar' }, ['marine-national-park'], {
-        notes: [{ gu: 'મરીન નેશનલ પાર્કના ટાપુ પ્રવાસ, ભરતી-ઓટ અને પરમિટની ઉપલબ્ધતા પહેલાંથી તપાસો.', en: 'Check island-visit schedules, tides and permit availability for Marine National Park in advance.' }],
+        notes: [{ gu: 'ટાપુઓમાં પ્રવેશ માટે વન વિભાગની પરવાનગી જરૂરી છે; અધિકૃત માર્ગદર્શકની વ્યવસ્થા અને ફી પહેલાંથી પૂછો. નારડા અને પોશિત્રા જેવા ટાપુઓનો પ્રવેશ ઓટના સમય પર આધારિત છે અને સમય દરરોજ બદલાય છે. મુલાકાતની ખાતરી કર્યા વિના આ દિવસ બુક ન કરો.', en: 'Forest Department permission is required to enter the islands; ask in advance about an authorised guide and fees. Access to islands such as Narada and Poshitra depends on low tide and the schedule changes daily. Do not treat this visit as confirmed until arrangements are verified.' }],
       }),
       day({ gu: 'દિવસ 4 – મોરબી હેરિટેજ', en: 'Day 4 – Morbi Heritage' }, ['morbi-heritage']),
       day({ gu: 'દિવસ 5 – રાજકોટ વોટસન મ્યુઝિયમ', en: 'Day 5 – Watson Museum, Rajkot' }, ['watson-museum']),
@@ -329,7 +335,7 @@ const plans = [
     destinations: ['palitana', 'sarangpur-swaminarayan-mandir'],
     schedule: [
       day({ gu: 'દિવસ 1 – પાલિતાણા શત્રુંજય', en: 'Day 1 – Palitana Shatrunjaya' }, ['palitana'], {
-        notes: [{ gu: 'પર્વત ચઢાણ માટેના નિયમો, સમય અને મુલાકાતીઓની સૂચનાઓ પહેલાંથી તપાસો.', en: 'Check current climb rules, timings and visitor guidance before visiting.' }],
+        notes: [{ gu: 'ગુજરાત ટુરિઝમ મુજબ મંદિર વિસ્તારનો સમય સવારે 6:30થી સાંજે 6 વાગ્યા સુધી છે અને નવેમ્બરથી ફેબ્રુઆરી મુલાકાત માટે અનુકૂળ છે. ચઢાણના હાલના નિયમો અને પ્રવેશ સૂચનાઓ પહેલાંથી તપાસો.', en: 'Gujarat Tourism lists the temple area hours as 6:30 AM–6 PM and November–February as the best visiting period. Confirm current climb rules and visitor instructions before going.' }],
       }),
       day({ gu: 'દિવસ 2 – સારંગપુર મંદિર', en: 'Day 2 – Sarangpur Temple' }, ['sarangpur-swaminarayan-mandir']),
     ],
