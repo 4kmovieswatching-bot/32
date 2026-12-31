@@ -369,7 +369,11 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ગીરા ધોધ જાહેર જનતા માટે ખુલ્લો છે અને જીપ ભાડે લઈને પહોંચી શકાય છે. સત્તાવાર પેજ પર પ્રવેશ ફી કે ચોક્કસ ખુલવાનો સમય આપેલો નથી; ચોમાસામાં પાણી અને માર્ગની સ્થિતિ સ્થાનિક રીતે તપાસો.",
+          "en": "Gujarat Tourism says Gira Waterfall is open to the public and can be reached by hired jeeps. The official page does not publish an entry fee or fixed opening hours; check water levels and road conditions locally during the monsoon."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -387,6 +391,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Gira Waterfalls",
+        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -395,7 +403,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Gira Waterfall Dang Gujarat"
   },
   {
@@ -2244,7 +2252,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર પાર્કની પ્રવૃત્તિઓ દર્શાવેલી છે, પરંતુ વર્તમાન પ્રવેશ ફી અને ચોક્કસ મુલાકાત સમય પ્રકાશિત નથી. સફારી/નેચર વોક માટે જવા પહેલાં વન વિભાગ પાસેથી પરમિટ અને સમયની ખાતરી કરો.",
+          "en": "Gujarat Tourism lists park activities but does not publish a current entry fee or fixed visiting hours. Confirm permits and timings with the Forest Department before arranging a safari or nature walk."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2320,7 +2332,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ પેજ પર કેમ્પસાઇટની સુવિધાઓ અને રહેઠાણના પ્રકાર દર્શાવ્યા છે, પરંતુ પ્રવેશ ફી, ડે-વિઝિટ સમય અથવા રહેઠાણના વર્તમાન દર આપેલા નથી. મુલાકાત કે રાત્રિ રોકાણ પહેલાં સ્થળ સંચાલક પાસેથી બુકિંગ અને ચાર્જની ખાતરી કરો.",
+          "en": "Gujarat Tourism lists campsite facilities and accommodation types, but does not publish an entry fee, day-visitor hours or current accommodation rates. Confirm booking requirements and charges with the site operator before visiting or staying overnight."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2338,7 +2354,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Padam Dungri Eco Tourism Tapi"
   },
   {
