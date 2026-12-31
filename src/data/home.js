@@ -130,7 +130,7 @@ export const cats = [
     "id": "hills",
     "href": "/category/hills",
     "img": "cat-hills",
-    "icon": "🌊",
+    "icon": "🏔️",
     "label": {
       "gu": "પહાડો અને ધોધ",
       "en": "Hills & Waterfalls"
@@ -145,7 +145,7 @@ export const cats = [
     "id": "weekend",
     "href": "/category/weekend",
     "img": "cat-weekend",
-    "icon": "⛰️",
+    "icon": "🧳",
     "label": {
       "gu": "વીકએન્ડ ટ્રિપ",
       "en": "Weekend Trips"
