@@ -117,7 +117,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [hydrated,setHydrated] = useState(false);
   const [saved,setSaved] = useState(false);
   const [mapOpen,setMapOpen] = useState(false);
-  const storageKey = 'gujarat-trip-planner-v2-' + (initialPlanSlug || 'custom');
+  const storageKey = 'gujarat-trip-planner-v2-' + (initialPlanSlug || (initialStops.length ? initialStops.map((s)=>s.slug).join('-') : 'custom'));
   const bySlug = useMemo(() => new Map(destinations.map((d) => [d.slug,d])),[]);
   const orderedPlaces = stops.map((s) => bySlug.get(s.slug)).filter(Boolean);
   const query = placeQuery.trim().toLowerCase();
@@ -187,8 +187,11 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   };
   const shiftPlace = (slug,delta) => setStops((current) => {
     const i = current.findIndex((s) => s.slug===slug);
-    const j = i+delta;
-    if (i<0 || j<0 || j>=current.length || current[i].day!==current[j].day) return current;
+    if (i<0) return current;
+    const sameDay = current.map((s,index)=>s.day===current[i].day?index:-1).filter((index)=>index>=0);
+    const localIndex = sameDay.indexOf(i);
+    const j = sameDay[localIndex+delta];
+    if (j===undefined) return current;
     const next=[...current]; [next[i],next[j]]=[next[j],next[i]]; return next;
   });
   const dayMap = (dayIndex) => mapUrl(grouped[dayIndex].map((s) => bySlug.get(s.slug)?.mapsQuery),mode);
@@ -246,7 +249,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
                   <span className="tp-stop-grip" aria-label="Drag to reorder"><GripVertical size={16}/></span>
                   <div className="tp-stop-number">{index+1}</div>
                   <div className="tp-stop-copy"><b>{place.name[lang]}</b><small>{place.district[lang]}</small><Link href={lp(destPath(place.slug))}>{lang==='gu'?'સ્થળની વિગત જુઓ':'Explore destination'} <ArrowUpRight size={12}/></Link></div>
-                  <div className="tp-stop-actions"><button type="button" aria-label="Move up" onClick={()=>shiftPlace(stop.slug,-1)}><ChevronUp size={15}/></button><button type="button" aria-label="Move down" onClick={()=>shiftPlace(stop.slug,1)}><ChevronDown size={15}/></button><button type="button" aria-label="Remove place" onClick={()=>removePlace(stop.slug)}><X size={15}/></button></div>
+                  <div className="tp-stop-actions"><select className="tp-stop-day-select" aria-label="Move to day" value={stop.day} onChange={(e)=>movePlace(stop.slug,Number(e.target.value))}>{Array.from({length:days},(_,dayIndex)=><option key={dayIndex} value={dayIndex}>{tx(TEXT.day)} {dayIndex+1}</option>)}</select><button type="button" aria-label="Move up" onClick={()=>shiftPlace(stop.slug,-1)}><ChevronUp size={15}/></button><button type="button" aria-label="Move down" onClick={()=>shiftPlace(stop.slug,1)}><ChevronDown size={15}/></button><button type="button" aria-label="Remove place" onClick={()=>removePlace(stop.slug)}><X size={15}/></button></div>
                 </article>;
               }) : <div className="tp-workbench-day-empty">{tx(TEXT.dayEmpty)}</div>}
             </section>)}
