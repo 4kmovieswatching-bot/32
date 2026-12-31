@@ -110,3 +110,5 @@
 
 .tp-stop-day-select{max-width:74px;border:1px solid #e4ded4;background:#fffdfa;color:#64736d;padding:5px 3px;font-size:9px}
 @media(max-width:700px){.tp-stop-actions{flex-wrap:wrap;justify-content:flex-end}.tp-stop-day-select{max-width:68px}}
+
+.tp-stop-visit-tips{margin-top:8px;color:#6e7e77}.tp-stop-visit-tips summary{font-size:9px;cursor:pointer;color:#557b78;font-weight:700}.tp-stop-visit-tips p{font-size:9px;line-height:1.6;color:#7c8781;margin:7px 0 0}.tp-stop-visit-tips p b{color:#586d65}
