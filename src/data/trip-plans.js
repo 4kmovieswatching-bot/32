@@ -100,7 +100,7 @@ const plans = [
       day({ gu: 'દિવસ 2 – સોમનાથ', en: 'Day 2 – Somnath' }, ['somnath']),
       day({ gu: 'દિવસ 3 – ગીર નેશનલ પાર્ક', en: 'Day 3 – Gir National Park' }, [['gir-national-park', {
         details: [
-          { gu: 'ગીર જંગલ ટ્રેઇલ પરમિટ ફક્ત ઑનલાઇન girlion.gujarat.gov.in પર: ભારતીય ₹800 (સોમ–શુક્ર) / ₹1,000 (શનિ, રવિ, તહેવાર) વાહન દીઠ, 6 વ્યક્તિ સુધી. ગાઇડ: નેચરાલિસ્ટ ₹700, G1 ₹500, G2 ₹400.', en: 'Gir Jungle Trail permit is booked online only at girlion.gujarat.gov.in: Indians ₹800 (Mon–Fri) / ₹1,000 (Sat, Sun, festivals) per vehicle, up to 6 persons. Guide: Naturalist ₹700, G1 ₹500, G2 ₹400.' },
+          { gu: 'ગીર જંગલ સફારીનું ઇ-પરમિટ સત્તાવાર girlion.gujarat.gov.in પરથી જ બુક કરો. પરમિટમાં ગાઇડ અને સફારી વાહનનો ખર્ચ સામેલ નથી; આ બંનેના હાલના દર બુકિંગ પહેલાં સત્તાવાર પોર્ટલ/અધિકૃત વ્યવસ્થા પરથી તપાસો. દરેક મુલાકાતીએ મૂળ ફોટો ઓળખપત્ર સાથે રાખવું.', en: 'Book the Gir Jungle Safari e-permit only through the official girlion.gujarat.gov.in portal. The permit does not include guide or safari vehicle charges; check their current rates through the official portal/authorised arrangements before booking. Every visitor must carry original photo ID.' },
         ],
       }]], {
         notes: [{ gu: '16 જૂનથી 15 ઓક્ટોબર સુધી ગીર જંગલ સફારી બંધ. દેવળિયા સફારી પાર્ક દર બુધવારે બંધ.', en: 'Gir jungle safari is closed from 16 June to 15 October. Devalia Safari Park is closed every Wednesday.' }],
@@ -109,7 +109,7 @@ const plans = [
       day({ gu: 'દિવસ 5 – જૂનાગઢ અને ગિરનાર', en: 'Day 5 – Junagadh and Girnar' }, ['junagadh-girnar']),
     ],
     budget: { items: [
-      { gu: 'ગીર જીપ સફારી પરમિટ ₹800 (સોમ–શુક્ર) / ₹1,000 (શનિ, રવિ, તહેવાર) વાહન દીઠ, ગાઇડ અલગ (સત્તાવાર ગીર વન વિભાગ).', en: 'Gir jeep safari permit ₹800 (Mon–Fri) / ₹1,000 (Sat, Sun, festivals) per vehicle, guide extra (official Gir forest department).' },
+      { gu: 'ગીર સફારી પરમિટ, ગાઇડ અને વાહનના હાલના દર અલગથી તપાસો; પરમિટમાં ગાઇડ અને વાહન સામેલ નથી. સત્તાવાર બુકિંગ: girlion.gujarat.gov.in.', en: 'Check current Gir safari permit, guide and vehicle charges separately; the permit does not include guide or vehicle fees. Official booking: girlion.gujarat.gov.in.' },
       { gu: 'બીજી ફી: બાકી.', en: 'Other fees: pending.' },
     ] },
     note: NOT_OFFICIAL,
@@ -189,9 +189,11 @@ const plans = [
     destinations: ['dang-region', 'waghai-botanical-garden', 'girmal-waterfall', 'purna-wildlife-sanctuary', 'mahal-eco-campsite'],
     schedule: [
       day({ gu: 'દિવસ 1 – ડાંગ અને વઘઈ', en: 'Day 1 – Dang & Waghai' }, ['dang-region', 'waghai-botanical-garden']),
-      day({ gu: 'દિવસ 2 – ગિરમાળ ધોધ', en: 'Day 2 – Girmal Waterfall' }, ['girmal-waterfall']),
+      day({ gu: 'દિવસ 2 – ગિરમાળ ધોધ', en: 'Day 2 – Girmal Waterfall' }, ['girmal-waterfall'], {
+        notes: [{ gu: 'ગિરમાળ ધોધ ચોમાસામાં વધુ સુંદર હોય છે. મુલાકાત પહેલાં વરસાદ, પાણીનો પ્રવાહ અને રસ્તાની સ્થિતિ તપાસો.', en: 'Girmal Waterfall is at its best during the monsoon. Check rainfall, current water flow and road conditions before visiting.' }],
+      }),
       day({ gu: 'દિવસ 3 – પૂર્ણા અભયારણ્ય અને મહાલ', en: 'Day 3 – Purna Sanctuary & Mahal' }, ['purna-wildlife-sanctuary', 'mahal-eco-campsite'], {
-        notes: [{ gu: 'જંગલ વિસ્તાર અને કેમ્પસાઇટની પ્રવેશ/પરમિટ તથા ઉપલબ્ધતા પહેલાંથી સત્તાવાર રીતે તપાસો.', en: 'Confirm forest access, permits and campsite availability with the relevant authorities before travelling.' }],
+        notes: [{ gu: 'મહાલ કેમ્પસાઇટ પૂર્ણા વન્યજીવ અભયારણ્યની અંદર છે; ગુજરાત ટુરિઝમ મુજબ કેમ્પસાઇટ માટે ઑક્ટોબરથી માર્ચ સારો સમય છે. જંગલ પ્રવેશ, પરમિટ અને રહેવાની ઉપલબ્ધતા પહેલાંથી સત્તાવાર રીતે તપાસો.', en: 'Mahal Eco Campsite is inside Purna Wildlife Sanctuary; Gujarat Tourism lists October to March as the best season for the campsite. Confirm forest access, permits and accommodation availability with the relevant authorities in advance.' }],
       }),
     ],
     note: NOT_OFFICIAL,
@@ -280,7 +282,7 @@ const plans = [
     destinations: ['little-rann-wild-ass-sanctuary'],
     schedule: [
       day({ gu: 'દિવસ 1 – લિટલ રણ અભયારણ્ય', en: 'Day 1 – Little Rann Sanctuary' }, ['little-rann-wild-ass-sanctuary'], {
-        notes: [{ gu: 'સફારી/પરમિટ, પ્રવેશદ્વાર અને સ્થાનિક માર્ગદર્શક અંગે વન વિભાગ અથવા અધિકૃત ઓપરેટર પાસેથી અગાઉથી ખાતરી કરો.', en: 'Confirm safari permits, entry gate and authorised guide arrangements with the Forest Department or an authorised operator in advance.' }],
+        notes: [{ gu: 'અભયારણ્યમાં મુલાકાતની મોસમ 16 ઑક્ટોબરથી 15 જૂન છે; શિયાળામાં (ખાસ કરીને નવેમ્બરથી ફેબ્રુઆરી) પક્ષી નિરીક્ષણ માટે સારો સમય છે. સફારી પરમિટ, પ્રવેશદ્વાર અને અધિકૃત માર્ગદર્શક અંગે અગાઉથી ખાતરી કરો.', en: 'The sanctuary visitor season is 16 October to 15 June; winter (especially November to February) is a good period for birdwatching. Confirm safari permits, entry gate and authorised guide arrangements in advance.' }],
       }),
     ],
     note: NOT_OFFICIAL,
@@ -344,7 +346,9 @@ const plans = [
       day({ gu: 'દિવસ 1 – માંડવી બીચ અને વિજય વિલાસ પેલેસ', en: 'Day 1 – Mandvi Beach & Vijay Vilas Palace' }, ['mandvi-beach', 'vijay-vilas-palace']),
       day({ gu: 'દિવસ 2 – માતાના મઢ', en: 'Day 2 – Mata no Madh' }, ['mata-no-madh']),
       day({ gu: 'દિવસ 3 – કોટેશ્વર મહાદેવ', en: 'Day 3 – Koteshwar Mahadev' }, ['koteshwar-temple']),
-      day({ gu: 'દિવસ 4 – લખપત કિલ્લો', en: 'Day 4 – Lakhpat Fort' }, ['lakhpat-fort']),
+      day({ gu: 'દિવસ 4 – લખપત કિલ્લો', en: 'Day 4 – Lakhpat Fort' }, ['lakhpat-fort'], {
+        notes: [{ gu: 'પશ્ચિમ કચ્છના આ વિસ્તારોમાં જાહેર પરિવહન મર્યાદિત હોઈ શકે છે. કોટેશ્વર/નારાયણ સરોવર તરફથી લખપત જવા માટે ખાનગી વાહનની જરૂર પડી શકે; નીકળતાં પહેલાં લાઇવ રૂટ અને વાહન વ્યવસ્થા તપાસો.', en: 'Public transport can be limited in this part of western Kutch. A private vehicle may be needed for the Koteshwar/Narayan Sarovar–Lakhpat leg; check the live route and transport arrangements before setting out.' }],
+      }),
     ],
     note: NOT_OFFICIAL,
   },
