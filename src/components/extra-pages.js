@@ -76,8 +76,8 @@ export function PrivacyPage() {
       h: { gu: 'Google Maps અને WhatsApp વાપરતી વખતે', en: 'When you use Google Maps or WhatsApp' },
       p: [
         {
-          gu: 'જો તમે નકશો, રૂટ કે “WhatsApp પર શેર કરો” જેવા બટન પર ક્લિક કરો, તો તમે તે સેવાની વેબસાઇટ કે એપ પર જાઓ છો. તે વખતે તમે પસંદ કરેલાં સ્થળો કે સંદેશ તે સેવાને મળે છે અને તેની પોતાની ગોપનીયતા નીતિ લાગુ પડે છે. અમને તે માહિતી મળતી નથી.',
-          en: 'If you click a map, a route or a “Share on WhatsApp” button, you go to that service’s website or app. The places or message you chose are then sent to that service, and its own privacy policy applies. We do not receive that information.',
+          gu: 'કેટલાંક સ્થળોના પેજ પર Google Maps નો નકશો સીધો દેખાય છે. નકશો લોડ થાય ત્યારે તમારું બ્રાઉઝર Google સાથે જોડાય છે અને Google ને તમારું IP સરનામું તથા ઉપકરણ સંબંધિત તકનીકી માહિતી મળી શકે છે. નકશો અથવા રૂટ ખોલતાં પસંદ કરેલું સ્થળ Google ને મોકલાય છે અને Google ની પોતાની ગોપનીયતા નીતિ લાગુ પડે છે.',
+          en: 'Some destination pages display an embedded Google Maps map. When it loads, your browser connects directly to Google, which may receive your IP address and device-related technical information. Opening a map or route sends the selected place to Google, and Google’s own privacy policy applies.',
         },
       ],
     },
