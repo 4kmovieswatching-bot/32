@@ -2572,7 +2572,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દીવ જિલ્લા વહીવટીતંત્ર અનેક અલગ પ્રવાસન સ્થળો દર્શાવે છે; આખા દીવ માટે એક જ પ્રવેશ ટિકિટ અથવા સામાન્ય સમય નથી. કિલ્લો, ચર્ચ, બીચ અને અન્ય સ્થળોના સમય/ફી અલગ હોઈ શકે છે; સંબંધિત સ્થળના સત્તાવાર પેજ પર તપાસો.",
+          "en": "The Diu District Administration lists multiple separate attractions; there is no single entry ticket or common schedule for all of Diu. Hours and fees may differ for the fort, churches, beaches and other sites; check each attraction’s official page."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2594,7 +2598,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/diu"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Diu Island"
   },
   {
@@ -3220,13 +3224,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ પાલિતાણા અને શત્રુંજય હિલની મુલાકાત માટે નવેમ્બરથી ફેબ્રુઆરી શ્રેષ્ઠ સમય છે.",
+          "en": "Gujarat Tourism recommends November to February as the best time to visit Palitana and Shatrunjaya Hill."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ શત્રુંજય હિલના મંદિરોના દર્શનનો સમય સવારે 6:30 થી સાંજે 6:00 છે. પેજ પર પ્રવેશ ફી દર્શાવેલી નથી; યાત્રા પહેલાં મંદિર ટ્રસ્ટ પાસે વર્તમાન નિયમો અને કોઈ ચાર્જ હોય તો તેની ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Shatrunjaya Hill temple visiting hours as 6:30 AM–6:00 PM. The page does not state an entry fee; confirm current rules and any charges with the temple trust before travelling."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3244,7 +3256,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Palitana Shatrunjaya Hill, Bhavnagar"
   },
   {
@@ -3448,7 +3460,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નવસારી જિલ્લા વહીવટીતંત્રના સત્તાવાર પેજ પર ઉનાઈ માતા મંદિર અથવા ગરમ પાણીના કુંડ માટે ખુલવાનો સમય કે પ્રવેશ ફી દર્શાવેલી નથી. જતાં પહેલાં મંદિર/સ્થાનિક વ્યવસ્થાપન પાસે સમય અને નિયમો પૂછો.",
+          "en": "The Navsari District Administration page does not publish opening hours or an entry fee for Unai Mata Temple or its hot-water kunds. Confirm timings and local rules with the temple/site management before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3470,7 +3486,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Unai Mata Temple, Unai, Vansda, Navsari"
   },
   {
@@ -3888,13 +3904,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વલસાડ જિલ્લા વહીવટીતંત્ર મુજબ પારનેરા હિલ પર દર વર્ષે ઑક્ટોબરમાં સ્થાનિક મેળો યોજાય છે અને નવરાત્રીના આઠમના દિવસે ભક્તો મોટી સંખ્યામાં આવે છે. મેળો જોવા માટે ઑક્ટોબર/નવરાત્રીનો સમય યોગ્ય છે.",
+          "en": "Valsad District Administration says a local fair is held at Parnera Hill each October, with many devotees visiting on the eighth day of Navratri. October/Navratri is the best time if you want to experience the fair."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વલસાડ જિલ્લા વહીવટીતંત્રના સત્તાવાર પેજ પર પારનેરા હિલ માટે દૈનિક ખુલવાનો સમય અથવા પ્રવેશ ફી દર્શાવેલી નથી. ખાસ કરીને નવરાત્રી મેળા દરમિયાન સ્થાનિક વ્યવસ્થા અને પ્રવેશની સ્થિતિ તપાસો.",
+          "en": "The Valsad District Administration page does not publish daily opening hours or an entry fee for Parnera Hill. Check local arrangements and access conditions, especially during the Navratri fair."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3916,7 +3940,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/parnera-temple-fair"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Parnera Hill, Pardi, Valsad"
   },
   {
@@ -3958,13 +3982,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ પ્રભાસ પાટણ મ્યુઝિયમ માટે ઠંડા મહિના નવેમ્બરથી ફેબ્રુઆરી શ્રેષ્ઠ છે.",
+          "en": "Gujarat Tourism recommends the cooler months of November to February for Prabhas Patan Museum."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ મ્યુઝિયમ ગુરુવારથી મંગળવાર સવારે 10:30 થી સાંજે 5:30 સુધી ખુલ્લું રહે છે. દર મહિનાના બીજા અને ચોથા શનિવારે બંધ રહે છે. સત્તાવાર પેજ પર પ્રવેશ ફી દર્શાવેલી નથી; મુલાકાત પહેલાં ખાતરી કરો.",
+          "en": "Gujarat Tourism lists the museum as open Thursday–Tuesday, 10:30 AM–5:30 PM, and closed on the second and fourth Saturdays of each month. The official page does not state an entry fee; confirm before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3982,7 +4014,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/saurashtra/gir-somnath/prabhas-patan-museum.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Prabhas Patan Museum, Somnath"
   },
   {
@@ -4850,7 +4882,11 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ઝરવાણી ધોધ શૂલપાણેશ્વર અભયારણ્યની અંદર આવેલો ઇકો-કેમ્પસાઇટ વિસ્તાર છે; દિવસની પિકનિક અથવા ટ્રેક માટે વન વિભાગની મદદ ગોઠવી શકાય છે. પેજ પર દૈનિક મુલાકાત સમય કે પ્રવેશ ફી દર્શાવેલી નથી. ETC/વન વિભાગ પાસેથી પરમિટ, પ્રવેશ અને કેમ્પિંગ ચાર્જની ખાતરી કરો.",
+          "en": "Gujarat Tourism describes Zarwani as an eco-campsite inside Shoolpaneshwar Wildlife Sanctuary; day picnics and treks can be arranged with the Forest Department. The page does not publish daily visiting hours or an entry fee. Confirm permits, access and campsite charges with the Eco Tourism Committee/Forest Department."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -4876,7 +4912,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/central-zone/narmada/zarwani-waterfall.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Zarwani Waterfall, Narmada"
   },
   {
