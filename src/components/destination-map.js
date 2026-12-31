@@ -11,7 +11,7 @@ export function DestinationMap({ query, name }) {
   if (typeof query !== 'string' || !query.trim() || !name) return null;
 
   const title = tx({
-    en: `Map of ${name.en}`,
+    en: `${name.en} on the map`,
     gu: `${name.gu} નો નકશો`,
   });
   const src = `https://www.google.com/maps?q=${encodeURIComponent(query)}&hl=${lang}&output=embed`;
