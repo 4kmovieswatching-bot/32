@@ -138,8 +138,8 @@ export default function HomePage() {
                       href={c.href}
                       tabIndex={copy === 1 ? -1 : undefined}
                     >
-                      <div className="im" style={c.img && IMG[c.img] ? { backgroundImage: `url(${thumb(IMG[c.img])})` } : undefined}>
-                        {noImg ? '🌆' : ''}
+                      <div className="im" style={c.img && IMG[c.img] && !isAi ? { backgroundImage: `url(${thumb(IMG[c.img])})` } : undefined}>
+                        {isAi ? <img src={IMG[c.img]} alt="" loading="eager" decoding="async" /> : noImg ? '🌆' : ''}
                       </div>
                       <span className="ic" aria-hidden="true">{c.icon}</span>
                       <div className="lb">{tp(tx(c.label))}</div>
