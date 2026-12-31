@@ -17,7 +17,7 @@ const PHOTO = {
   kutch: 'rann-moonlit-cultural-camp', 'devbhumi-dwarka': 'dwarka-temple-sunset', 'gir-somnath': 'somnath-sunset',
   junagadh: 'cat-wildlife', tapi: 'ukai-dam', bharuch: 'kabirvad',
 };
-const FILE = { narmada: '/images/statue-of-unity.webp' };
+const FILE = { narmada: '/images/destinations/statue-of-unity/hero/statue-of-unity.webp' };
 
 export function DistrictCard({ d, tabIndex }) {
   const { t, tx } = useLang();
