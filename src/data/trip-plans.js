@@ -43,7 +43,7 @@ const plans = [
     schedule: [
       day({ gu: 'દિવસ 1 – સાપુતારા', en: 'Day 1 – Saputara' }, ['saputara']),
       day({ gu: 'દિવસ 2 – ગીરા ધોધ અને પદમ ડુંગરી', en: 'Day 2 – Gira Waterfall and Padam Dungri' }, ['gira-waterfall', 'padam-dungri-eco-tourism'], {
-        notes: [{ gu: 'ગીરા ધોધનું સત્તાવાર પેજ બધા દિવસ ખુલ્લું લખે છે અને ફી દર્શાવતું નથી; સ્થળ પર ખાતરી કરો.', en: 'The official Gira Waterfall page says open all days and lists no fee; confirm on site.' }],
+        notes: [{ gu: 'ગીરા ધોધ મોસમી છે અને વરસાદ પછી જ સારો પ્રવાહ જોવા મળે છે; મુલાકાત પહેલાં પાણીનો પ્રવાહ, સ્થાનિક પ્રવેશ અને રસ્તાની સ્થિતિની ખાતરી કરો. પ્રવેશ ફી સત્તાવાર પેજ પર દર્શાવેલી નથી: સ્થળ પર પૂછો.', en: 'Gira Waterfall is seasonal and is best seen after the rains; confirm current water flow, local access and road conditions before visiting. No entry fee is published on the official page: confirm locally.' }],
       }),
     ],
     budget: { items: [{ gu: 'સાપુતારા, ગીરા ધોધ અને પદમ ડુંગરીની ફી સત્તાવાર પેજ પર પ્રકાશિત નથી: બાકી.', en: 'Fees at Saputara, Gira Waterfall and Padam Dungri are not published on the official pages: pending.' }] },
