@@ -48,6 +48,21 @@ Improve the usefulness and reliability of Trip Plans before expanding features. 
 9. Gujarat Tourism's Marine National Park page says visitors need permission to enter islands and that some islands are accessible only at low tide, with schedules shifting daily. The existing day-level warning is appropriate; make it prominent and do not present an island visit as guaranteed:
    https://gujarattourism.com/saurashtra/jamnagar/marine-national-park.html
 
+10. The official Gir booking portal is the source of current permit, guide and vehicle charges. It states that permit fees exclude guide and safari-vehicle charges, requires original photo ID, and notes that Devalia closes every Wednesday. Since charges and booking conditions can change, the itinerary now directs travellers to check the live official portal rather than relying on fixed prices embedded in the plan:
+   https://girlion.gujarat.gov.in/GirJungleTrailBooking.aspx
+   https://girlion.gujarat.gov.in/TermsConditions.aspx
+
+11. Gujarat Tourism says Girmal Waterfall is at its best during the monsoon, while Mahal Eco Campsite is best visited October–March and is located inside Purna Wildlife Sanctuary. These are different seasonal experiences; the Dang itinerary now calls out the seasonal contrast and asks visitors to verify forest access and accommodation:
+   https://gujarattourism.com/south-zone/dang/gimal-waterfalls.html
+   https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html
+   https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html
+
+12. Gujarat Tourism lists the Little Rann sanctuary visitor season as 16 October–15 June and identifies November–February as a strong birdwatching period. The itinerary now surfaces the season as well as the need to confirm permits, entry gate and authorised guide:
+   https://gujarattourism.com/saurashtra/surendranagar/wild-ass-sanctuary-in-little-rann-of-kutch.html
+
+13. Gujarat Tourism's Koteshwar information says public transport beyond Narayan Sarovar is limited and that a private vehicle is needed for Lakhpat and the sanctuary area. The western Kutch itinerary now warns visitors to check transport and the live route before departure:
+   https://gujarattourism.com/tripplanner/details/344
+
 ## Recommended improvements (priority order)
 
 ### P0 — Accuracy and route clarity
