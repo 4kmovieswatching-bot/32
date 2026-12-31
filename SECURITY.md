@@ -32,7 +32,7 @@ Treat all browser storage, URL parameters, form values, and client-side state as
 - `Referrer-Policy: strict-origin-when-cross-origin`
 - `Permissions-Policy` disabling camera, microphone, and geolocation.
 
-A Content Security Policy and Strict-Transport-Security policy are not explicitly configured in this repository. Before adding CSP, test it in report-only mode against the site's actual Next.js scripts, Google Fonts, images, maps, and weather integrations so legitimate functionality is not broken. Confirm HTTPS/HSTS behavior at the production hosting layer, especially if deploying on a different host or adding subdomains.
+The repository configures `Content-Security-Policy-Report-Only` in `next.config.mjs`. This is a reporting-only policy: it does not block resources and is not an enforced CSP. Review real-browser violation reports against the site's Next.js scripts, Google Fonts, images, maps, and weather integrations before changing it to an enforcing `Content-Security-Policy`. Strict-Transport-Security (HSTS) is not configured in `next.config.mjs`; the production baseline check observed HSTS on the tested Vercel responses, so HSTS is currently supplied by the hosting layer. Recheck it if the deployment host or domain setup changes.
 
 ## Requirements before adding login, admin, or private APIs
 
@@ -62,7 +62,8 @@ Known limitations:
 - GitHub secret-scanning and push-protection settings have not been independently verified. Do not assume they are enabled.
 - A formal penetration test has not been performed.
 - A complete manual vulnerability review of every source file and every deployed response has not been performed.
-- A Content Security Policy is not configured. Add one only after testing a report-only policy against the site's scripts, fonts, images, maps, and other integrations.
+- CSP is configured only in report-only mode; it is not enforced. Browser-based violation review is still required before enabling an enforcing policy.
+- HSTS was observed on selected production responses and appears to be supplied by Vercel; it is not configured in `next.config.mjs`.
 - Production HTTP security headers were spot-checked on selected live routes; this is not a comprehensive test of every route or response.
 
 This document records the current design, implemented automation, and checks actually performed. It is not a security certification or a claim that a formal penetration test has been performed.
