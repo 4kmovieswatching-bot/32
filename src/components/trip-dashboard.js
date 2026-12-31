@@ -37,7 +37,7 @@ export default function TripDashboardPage() {
             <h1>{tx({ en: 'Your Gujarat, your journey.', gu: 'તમારું ગુજરાત, તમારી સફર.' })}</h1>
             <p>{tx({ en: 'Bring every destination, route and travel day together in one place.', gu: 'દરેક સ્થળ, રૂટ અને પ્રવાસના દિવસનું આયોજન એક જ જગ્યાએ કરો.' })}</p>
             <div className="td-welcome-actions">
-              <a className="td-primary" href={paths.plans}>{tx({ en: 'Explore trip plans', gu: 'ટ્રિપ પ્લાન જુઓ' })} <ArrowUpRight size={16} /></a>
+              <Link className="td-primary" href={paths.plans}>{tx({ en: 'Explore trip plans', gu: 'ટ્રિપ પ્લાન જુઓ' })} <ArrowUpRight size={16} /></Link>
               <a className="td-secondary" href="#trip-builder">{tx({ en: 'Continue planning', gu: 'આયોજન ચાલુ રાખો' })}</a>
             </div>
           </div>
@@ -70,7 +70,7 @@ export default function TripDashboardPage() {
               </div>
               <div className="td-map-content">
                 <div><h3>{tx({ en: 'Trip map & directions', gu: 'ટ્રિપ મેપ અને દિશાઓ' })}</h3><p>{selected.length ? tx({ en: `${selected.length} destination places selected. Open Google Maps for actual directions; the preview above is illustrative.`, gu: `${selected.length} સ્થળો પસંદ કર્યાં છે. Google Maps માં તમારો રૂટ જુઓ.` }) : tx({ en: 'Add destinations to build your route. Your saved City Explorer stops remain available below.', gu: 'રૂટ બનાવવા સ્થળો ઉમેરો. City Explorer માં સેવ કરેલાં સ્થળો પણ નીચે ઉપલબ્ધ રહેશે.' })}</p></div>
-                {routeSegments.length ? <div className="td-route-links">{routeSegments.map((leg, i) => <a key={i} href={leg.url} target="_blank" rel="noopener noreferrer">{routeSegments.length > 1 ? `Open route · ${i + 1}/${routeSegments.length}` : tx({ en: 'Open in Google Maps', gu: 'Google Maps માં ખોલો' })} <ArrowUpRight size={14}/></a>)}</div> : <a className="td-text-link" href={paths.plans}>{tx({ en: 'Choose destinations', gu: 'સ્થળો પસંદ કરો' })} <ArrowUpRight size={14}/></a>}
+                {routeSegments.length ? <div className="td-route-links">{routeSegments.map((leg, i) => <a key={i} href={leg.url} target="_blank" rel="noopener noreferrer">{routeSegments.length > 1 ? `Open route · ${i + 1}/${routeSegments.length}` : tx({ en: 'Open in Google Maps', gu: 'Google Maps માં ખોલો' })} <ArrowUpRight size={14}/></a>)}</div> : <Link className="td-text-link" href={paths.plans}>{tx({ en: 'Choose destinations', gu: 'સ્થળો પસંદ કરો' })} <ArrowUpRight size={14}/></Link>}
               </div>
             </article>
 
@@ -89,7 +89,7 @@ export default function TripDashboardPage() {
           {selected.length ? <div className="td-place-grid">{selected.slice(0, 4).map((d) => {
             const image = thumb(IMG[CARD_IMG[d.slug] || d.slug] || d.image);
             return <Link href={destPath(d.slug)} className="td-place-card" key={d.slug}><span className="td-place-image" style={image ? { backgroundImage: `url("${image}")` } : undefined}></span><span className="td-place-info"><strong>{selectedLabel(d)}</strong><small>{lang === 'gu' ? d.district?.gu : d.district?.en}</small></span><ArrowUpRight size={16}/></Link>;
-          })}</div> : <div className="td-empty"><MapPin size={22}/><div><strong>{tx({ en: 'Your trip is ready for its first destination.', gu: 'તમારી ટ્રિપમાં પહેલું સ્થળ ઉમેરો.' })}</strong><p>{tx({ en: 'Start with a curated route or choose from 61 Gujarat destinations.', gu: 'Curated route પસંદ કરો અથવા ગુજરાતનાં 61 સ્થળોમાંથી પસંદગી કરો.' })}</p></div><a href={paths.plans}><Plus size={15}/>{tx({ en: 'Explore plans', gu: 'પ્લાન જુઓ' })}</a></div>}
+          })}</div> : <div className="td-empty"><MapPin size={22}/><div><strong>{tx({ en: 'Your trip is ready for its first destination.', gu: 'તમારી ટ્રિપમાં પહેલું સ્થળ ઉમેરો.' })}</strong><p>{tx({ en: 'Start with a curated route or choose from 61 Gujarat destinations.', gu: 'Curated route પસંદ કરો અથવા ગુજરાતનાં 61 સ્થળોમાંથી પસંદગી કરો.' })}</p></div><Link href={paths.plans}><Plus size={15}/>{tx({ en: 'Explore plans', gu: 'પ્લાન જુઓ' })}</Link></div>}
           {selected.length > 4 ? <p className="td-more-note">+ {selected.length - 4} {tx({ en: 'more destinations are included in your trip editor below.', gu: 'વધુ સ્થળો નીચેના ટ્રિપ એડિટરમાં છે.' })}</p> : null}
         </section>
       </main>
