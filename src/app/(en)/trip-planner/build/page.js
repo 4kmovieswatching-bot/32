@@ -17,7 +17,7 @@ export default async function Page({ searchParams }) {
   const valid = new Set(destinations.map((d) => d.slug));
   const initialStops = plan
     ? plan.schedule.flatMap((day, dayIndex) => day.stops.map((stop) => ({ slug: stop.destination, day: dayIndex })))
-    : requested.filter((slug) => valid.has(slug)).slice(0, 10).map((slug, index) => ({ slug, day: Math.min(index, Math.max(0, Number(params?.days || 2) - 1)) }));
+    : requested.filter((slug) => valid.has(slug)).slice(0, 10).map((slug, index, list) => ({ slug, day: Math.min(Math.max(0, Number(params?.days || 2) - 1), Math.floor(index * Math.max(1, Number(params?.days || 2)) / Math.max(1, list.length))) }));
   const initialDays = Math.max(1, Math.min(14, Number(plan?.days || params?.days || 2)));
   return <TripPlannerWorkbench initialStops={initialStops} initialDays={initialDays} initialTitle={plan?.title || null} initialPlanSlug={plan?.slug || ''} />;
 }
