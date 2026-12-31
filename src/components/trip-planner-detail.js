@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, CalendarDays, MapPin, MapPinned } from 'lucide-react';
 import { useLang } from '../lib/i18n';
