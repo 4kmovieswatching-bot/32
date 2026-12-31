@@ -30,13 +30,13 @@ export async function generateMetadata({ params }) {
       title: `${p.title.en} | Gujarat Travel Assistant`,
       description: (planDescriptions[slug] || p.summary.en),
       type: 'article',
-      images: [{ url: image || '/images/hero.webp', alt: p.title.en }],
+      images: [{ url: image || '/images/common/hero.webp', alt: p.title.en }],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${p.title.en} | Gujarat Travel Assistant`,
       description: (planDescriptions[slug] || p.summary.en),
-      images: [image || '/images/hero.webp'],
+      images: [image || '/images/common/hero.webp'],
     },
   };
 }
