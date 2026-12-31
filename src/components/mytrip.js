@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import Link from './L';
 import { useLang } from '../lib/i18n';
 import { useTrip } from '../lib/trip';
-import { tp, tripRouteUrl } from '../lib/format';
+import { tp, tripRouteSegments } from '../lib/format';
 import { destPath, paths } from '../lib/paths';
 import { destinations, getDestination } from '../data/destinations';
 import { rich } from '../data/rich';
@@ -62,8 +62,8 @@ export default function MyTripPage() {
     ...groups.flatMap((g) => g.stops.map((stop) => stop.mapQuery)),
   ].filter((q) => typeof q === 'string' && q.trim())));
   const cityStopsLoading = groups.some((g) => g.loading);
-  // Google Maps URLs are most reliable with about ten stops; the notice below explains any truncation.
-  const route = !cityStopsLoading ? tripRouteUrl(routeQueries.slice(0, 10), origin) : '';
+  // Keep each Maps leg within the mobile waypoint limit; adjacent legs share an endpoint.
+  const routeSegments = !cityStopsLoading ? tripRouteSegments(routeQueries, origin) : [];
 
   const summary = () =>
     'Gujarat Travel Assistant – ' + t('myTrip') + '\n' +
@@ -222,21 +222,27 @@ export default function MyTripPage() {
               ) : (
                 <p className="muted">{t('tripEmpty')}</p>
               )}
-              {routeQueries.length > 10 ? (
-                <p className="muted" style={{ marginTop: 8 }}>
-                  {tx({ gu: 'Google Maps રૂટ લિંકમાં પસંદ કરેલા પહેલા 10 સ્થળો જ સામેલ છે. વધુ સ્થળો હોય તો ટ્રિપ બે ભાગમાં વહેંચો.', en: 'Google Maps route links are limited to the first 10 selected places. If you have more, split the trip into two parts.' })}
-                </p>
-              ) : null}
+
               <div className="actions" style={{ marginTop: 12 }}>
                 {hasAny ? (
                   <>
                     <button type="button" className="btn alt" onClick={save}>
                       {t('saveTrip')}
                     </button>
-                    {route ? (
-                      <a className="btn" target="_blank" rel="noopener noreferrer" href={route}>
-                        {t('openRoute')}
-                      </a>
+                    {routeSegments.length ? (
+                      routeSegments.map((leg, index) => (
+                        <a
+                          className="btn"
+                          key={index}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          href={leg.url}
+                        >
+                          {routeSegments.length === 1
+                            ? t('openRoute')
+                            : tx({ en: 'Open route · Leg ', gu: 'રૂટ ખોલો · ભાગ ' }) + (index + 1) + '/' + routeSegments.length}
+                        </a>
+                      ))
                     ) : cityStopsLoading ? (
                       <p className="note">{tx({ en: 'Loading your saved city stops for the route…', gu: 'રૂટ માટે સેવ કરેલા શહેરનાં સ્થળો લોડ થઈ રહ્યાં છે…' })}</p>
                     ) : null}
@@ -260,7 +266,7 @@ export default function MyTripPage() {
               {saveStatus === 'saved' ? <p className="note" role="status">{t('tripSaved')}</p> : null}
               {saveStatus === 'failed' ? <p className="note" role="alert">{t('tripSaveFailed')}</p> : null}
               {copyFailed ? <p className="note" role="status">{t('copyFailed')}</p> : null}
-              {routeQueries.length > 4 ? <p className="note">{tx({ en: 'Mobile browsers support fewer Google Maps waypoints than desktop. This route may not show every selected stop; split longer trips into shorter legs and check the route before travel.', gu: 'મોબાઇલ બ્રાઉઝરમાં Google Maps પર ડેસ્કટોપ કરતાં ઓછા વે-પોઇન્ટ સપોર્ટ થાય છે. આ રૂટમાં બધા પસંદ કરેલા સ્થળો ન દેખાય; લાંબી ટ્રિપને નાના ભાગોમાં વહેંચો અને નીકળતાં પહેલાં રૂટ તપાસો.' })}</p> : null}
+              {routeSegments.length > 1 ? <p className="note">{tx({ en: 'This trip is split into connected Google Maps legs for better mobile support. Open each leg in order; the end of one leg is the start of the next.', gu: 'મોબાઇલમાં વધુ સારી રીતે ચાલે તે માટે આ ટ્રિપને જોડાયેલા Google Maps ભાગોમાં વહેંચી છે. દરેક ભાગ ક્રમમાં ખોલો; એક ભાગનું છેલ્લું સ્થળ આગળના ભાગનું શરૂઆતનું સ્થળ છે.' })}</p> : null}
               <p className="note">{t('tripNote2')}</p>
             </Section>
           </aside>
