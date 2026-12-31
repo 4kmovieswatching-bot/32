@@ -18,6 +18,7 @@ const copy = {
   note: { en: 'Before you go', gu: 'પ્રવાસ પહેલાં ધ્યાનમાં રાખો' },
   place: { en: 'Explore place', gu: 'સ્થળની વિગત' },
   fullMap: { en: 'Open full route in Google Maps', gu: 'આખો રૂટ Google Maps માં ખોલો' },
+  customize: { en: 'Customize this itinerary', gu: 'આ પ્રવાસ તમારી રીતે ગોઠવો' },
   suggested: { en: 'SUGGESTED ITINERARY', gu: 'સૂચિત પ્રવાસ કાર્યક્રમ' },
   disclaimer: { en: 'This is a suggested route, not an official or live-optimized itinerary. Confirm opening hours, permits, weather and local access before travelling.', gu: 'આ સૂચિત રૂટ છે, સત્તાવાર અથવા લાઇવ ઑપ્ટિમાઇઝ કરેલો પ્રવાસ કાર્યક્રમ નથી. પ્રવાસ પહેલાં સમય, પરમિટ, હવામાન અને સ્થાનિક પ્રવેશની ખાતરી કરો.' },
 };
@@ -44,7 +45,7 @@ export function TripPlannerDetailPage({ slug }) {
             <span><CalendarDays size={16}/>{plan.days} {tx(copy.days, lang)}</span>
             <span><MapPin size={16}/>{plan.destinations.length} {tx(copy.places, lang)}</span>
           </div>
-          <a className="tp-detail-primary" href={fullMap} target="_blank" rel="noreferrer">{tx(copy.fullMap, lang)} <ArrowUpRight size={17}/></a>
+          <div className="tp-detail-hero-actions"><a className="tp-detail-primary" href={fullMap} target="_blank" rel="noreferrer">{tx(copy.fullMap, lang)} <ArrowUpRight size={17}/></a><Link className="tp-detail-secondary" href={lp('/trip-planner/build?plan='+plan.slug)}>{tx(copy.customize, lang)} <ArrowUpRight size={16}/></Link></div>
         </div>
       </div>
       <div className="tp-detail-shell tp-detail-content">
