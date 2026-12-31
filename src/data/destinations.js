@@ -341,6 +341,8 @@ export const destinations = [
           "en": "This is general hill-road safety guidance; follow local police and weather advisories first."
         }
       },
+    },
+    "sources": [
       {
         "label": "Gujarat Tourism – Saputara Lake and hill-station overview",
         "url": "https://gujarattourism.com/south-zone/dang/saputara-lake.html"
@@ -461,6 +463,8 @@ export const destinations = [
           "en": "This is general waterfall-site safety guidance; follow Forest Department and local on-site instructions first."
         }
       },
+    },
+    "sources": [
       {
         "label": "Gujarat Tourism – stay and food guidance – gira-waterfall",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
