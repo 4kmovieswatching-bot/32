@@ -260,7 +260,7 @@ export default function MyTripPage() {
               {saveStatus === 'saved' ? <p className="note" role="status">{t('tripSaved')}</p> : null}
               {saveStatus === 'failed' ? <p className="note" role="alert">{t('tripSaveFailed')}</p> : null}
               {copyFailed ? <p className="note" role="status">{t('copyFailed')}</p> : null}
-              {sel.length > 4 ? <p className="note">{tx({ en: 'Google Maps may not show every stop, especially in a mobile browser. Please check the route.', gu: 'Google Maps બધા સ્ટોપ ન પણ બતાવે, ખાસ કરીને મોબાઇલ બ્રાઉઝરમાં. રૂટ તપાસી લો.' })}</p> : null}
+              {routeQueries.length > 4 ? <p className="note">{tx({ en: 'Mobile browsers support fewer Google Maps waypoints than desktop. This route may not show every selected stop; split longer trips into shorter legs and check the route before travel.', gu: 'મોબાઇલ બ્રાઉઝરમાં Google Maps પર ડેસ્કટોપ કરતાં ઓછા વે-પોઇન્ટ સપોર્ટ થાય છે. આ રૂટમાં બધા પસંદ કરેલા સ્થળો ન દેખાય; લાંબી ટ્રિપને નાના ભાગોમાં વહેંચો અને નીકળતાં પહેલાં રૂટ તપાસો.' })}</p> : null}
               <p className="note">{t('tripNote2')}</p>
             </Section>
           </aside>
