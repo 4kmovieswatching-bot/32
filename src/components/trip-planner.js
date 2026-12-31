@@ -31,6 +31,9 @@ const COPY = {
   choose: { en: 'Choose your places', gu: 'તમારા સ્થળો પસંદ કરો' },
   days: { en: 'Trip length', gu: 'પ્રવાસના દિવસો' },
   selected: { en: 'places selected', gu: 'સ્થળો પસંદ' },
+  selectionHint: { en: 'Choose at least 2 places. You can select up to 10 for one Google Maps route.', gu: 'રૂટ બનાવવા ઓછામાં ઓછાં 2 સ્થળો પસંદ કરો. એક Google Maps રૂટમાં વધુમાં વધુ 10 સ્થળો પસંદ કરી શકો છો.' },
+  maxReached: { en: '10 places selected — remove one to add another.', gu: '10 સ્થળો પસંદ થયાં — બીજું ઉમેરવા એક સ્થળ દૂર કરો.' },
+  addOneMore: { en: 'Choose one more place to create a route.', gu: 'રૂટ બનાવવા એક વધુ સ્થળ પસંદ કરો.' },
   clear: { en: 'Clear', gu: 'સાફ કરો' },
   openMap: { en: 'Open route in Google Maps', gu: 'Google Maps માં રૂટ ખોલો' },
   day: { en: 'Day', gu: 'દિવસ' },
@@ -85,7 +88,11 @@ export function TripPlannerPage() {
   const dayGroups = Array.from({ length: Math.min(days, Math.max(1, chosenPlaces.length)) }, (_, i) => []);
   chosenPlaces.forEach((place, i) => dayGroups[Math.min(dayGroups.length - 1, Math.floor(i * dayGroups.length / chosenPlaces.length))].push(place));
   const chosenMap = routeUrl(chosenPlaces.map((d) => d.mapsQuery));
-  const togglePlace = (slug) => setSelected((current) => current.includes(slug) ? current.filter((x) => x !== slug) : [...current, slug]);
+  const togglePlace = (slug) => setSelected((current) => {
+    if (current.includes(slug)) return current.filter((x) => x !== slug);
+    if (current.length >= 10) return current;
+    return [...current, slug];
+  });
 
   return (
     <main className="tp-experience">
@@ -214,8 +221,9 @@ export function TripPlannerPage() {
             </div>
             {selected.length > 0 ? <div className="tp-generated">
               <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {tx(COPY.places)} · {Math.min(days, selected.length)} {tx(COPY.daysWord)}</b></div>
+              <p className="tp-selection-hint">{selected.length >= 10 ? tx(COPY.maxReached) : selected.length === 1 ? tx(COPY.addOneMore) : tx(COPY.selectionHint)}</p>
               {dayGroups.map((group, i) => group.length ? <div className="tp-generated-day" key={i}><span className="tp-day-label">{tx(COPY.day)} {i + 1}</span><div>{group.map((d) => <span className="tp-generated-stop" key={d.slug}><MapPin size={13}/>{d.name[lang]}</span>)}</div></div> : null)}
-              <a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a>
+              {selected.length >= 2 ? <a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a> : null}
             </div> : <div className="tp-builder-empty"><MapPinned size={25}/><b>{lang === 'gu' ? 'તમારી સફર અહીંથી શરૂ થાય છે' : 'Your journey starts here'}</b><span>{lang === 'gu' ? 'ઉપરથી ઓછામાં ઓછાં 2 સ્થળો પસંદ કરો.' : 'Choose places above to see your trip take shape.'}</span></div>}
           </div>
         </section>
