@@ -1060,7 +1060,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગીર જંગલ સફારી દર વર્ષે 16 જૂનથી 15 ઑક્ટોબર સુધી બંધ રહે છે. દેવળિયા સફારી પાર્ક દર બુધવારે બંધ રહે છે. સફારીના સીઝનલ સ્લોટ, પરમિટ, ગાઇડ અને વાહન ચાર્જ બદલાઈ શકે છે; બુકિંગ પહેલાં સત્તાવાર ફોરેસ્ટ વિભાગની સાઇટ તપાસો.",
+          "en": "Gir Jungle Safari is closed every year from 16 June to 15 October. Devalia Safari Park is closed every Wednesday. Seasonal safari slots, permits, guide and vehicle charges can change; check the official Forest Department portal before booking."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -1074,6 +1078,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Forest Department – Gir official permit terms and timings",
+        "url": "https://girlion.gujarat.gov.in/TermsConditions.aspx"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -1082,7 +1090,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Gir National Park Sasan Gir"
   },
   {
@@ -2666,7 +2674,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ 3D પ્રોજેક્શન શો દર સાંજે થાય છે. શિયાળામાં બે સ્લોટ છે: સાંજે 6:30–7:00 અને 7:00–7:30; ફી ₹30 પ્રતિ વ્યક્તિ. આ શોની ફી છે, સ્મારકની પ્રવેશ ટિકિટ નહીં; ASIના હાલના પ્રવેશ સમય અને ટિકિટ અલગથી તપાસો.",
+          "en": "Gujarat Tourism lists a 3D projection show every evening. Winter slots are 6:30–7:00 PM and 7:00–7:30 PM; the show costs ₹30 per person. This is the show fee, not the monument entry ticket; check current ASI entry hours and ticket separately."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2684,7 +2696,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/north-zone/patan/rani-ki-vav.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Rani ki Vav Patan"
   },
   {
@@ -3476,7 +3488,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ASIના લોથલ પુરાતત્ત્વ સંગ્રહાલયનો સમય સવારે 10:00 થી સાંજે 5:00 છે; દર શુક્રવારે બંધ રહે છે. પ્રવેશ ફી ₹5 પ્રતિ વ્યક્તિ છે અને 15 વર્ષ સુધીના બાળકો માટે મફત છે. આ સમય અને ફી સંગ્રહાલય માટે છે; સ્થળની અન્ય સુવિધાઓ અલગ હોઈ શકે છે.",
+          "en": "The ASI Archaeological Museum at Lothal is open 10:00 AM–5:00 PM and closed on Fridays. Entry is ₹5 per person; children up to 15 years enter free. These details apply to the museum; other site facilities may differ."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3490,11 +3506,15 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Archaeological Survey of India – Archaeological Museum, Lothal",
+        "url": "https://asi.nic.in/search?searchText=Lothal"
+      },
+      {
         "label": "Gujarat Tourism – Lothal",
         "url": "https://gujarattourism.com/central-zone/ahmedabad/lothal.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Lothal Archaeological Site, Ahmedabad"
   },
   {
