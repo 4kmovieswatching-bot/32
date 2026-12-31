@@ -99,7 +99,9 @@ const plans = [
     destinations: ['dwarka', 'somnath', 'gir-national-park', 'ambardi-safari-park', 'junagadh-girnar'],
     schedule: [
       day({ gu: 'દિવસ 1 – દ્વારકા', en: 'Day 1 – Dwarka' }, ['dwarka']),
-      day({ gu: 'દિવસ 2 – સોમનાથ', en: 'Day 2 – Somnath' }, ['somnath']),
+      day({ gu: 'દિવસ 2 – સોમનાથ', en: 'Day 2 – Somnath' }, ['somnath'], {
+        notes: [{ gu: 'દ્વારકાથી સોમનાથ જવાનો દિવસ લાંબો ટ્રાન્સફર બની શકે છે. Google Maps પર લાઇવ રૂટ તપાસો; જરૂર લાગે તો પોરબંદર પાસે વિરામ/રાત રોકાવાની યોજના બનાવો. આ આરામદાયક પ્લાનમાં દ્વારકા અને સોમનાથ માટે અલગ દિવસ રાખ્યા છે.', en: 'The transfer from Dwarka to Somnath can make this a long travel day. Check the live route in Google Maps; consider a break or overnight stop near Porbandar if needed. This relaxed plan keeps separate days for Dwarka and Somnath.' }],
+      }),
       day({ gu: 'દિવસ 3 – ગીર નેશનલ પાર્ક', en: 'Day 3 – Gir National Park' }, [['gir-national-park', {
         details: [
           { gu: 'ગીર જંગલ સફારીનું ઇ-પરમિટ સત્તાવાર girlion.gujarat.gov.in પરથી જ બુક કરો. પરમિટમાં ગાઇડ અને સફારી વાહનનો ખર્ચ સામેલ નથી; આ બંનેના હાલના દર બુકિંગ પહેલાં સત્તાવાર પોર્ટલ/અધિકૃત વ્યવસ્થા પરથી તપાસો. દરેક મુલાકાતીએ મૂળ ફોટો ઓળખપત્ર સાથે રાખવું.', en: 'Book the Gir Jungle Safari e-permit only through the official girlion.gujarat.gov.in portal. The permit does not include guide or safari vehicle charges; check their current rates through the official portal/authorised arrangements before booking. Every visitor must carry original photo ID.' },
