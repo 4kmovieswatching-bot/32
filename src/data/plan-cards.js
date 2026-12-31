@@ -38,7 +38,6 @@ export const planCards = [
   // Central Gujarat (4)
   P('statue-of-unity-champaner', 'central', ['વડોદરા', 'ચાંપાનેર-પાવાગઢ', 'સ્ટેચ્યુ ઓફ યુનિટી'], ['Vadodara', 'Champaner-Pavagadh', 'Statue of Unity'], ['vadodara', 'champaner-pavagadh', 'statue-of-unity'], { detail: 'statue-of-unity-champaner', warn: SOU_WARN }),
   P('narmada-heritage', 'central', ['કબીરવડ', 'સ્ટેચ્યુ ઓફ યુનિટી'], ['Kabirvad', 'Statue of Unity'], ['kabirvad', 'statue-of-unity'], { warn: SOU_WARN }),
-  P('ahmedabad-lothal', 'central', ['અમદાવાદ', 'લોથલ'], ['Ahmedabad', 'Lothal'], ['ahmedabad', 'lothal']),
   P('anand-dakor', 'central', ['આણંદ', 'ડાકોર'], ['Anand', 'Dakor'], ['amul-dairy-museum', 'dakor-ranchhodraiji-temple']),
   // North Gujarat (1)
   P('north-gujarat-heritage', 'north', ['અડાલજ', 'રાણકી વાવ', 'મોઢેરા'], ['Adalaj', 'Rani ki Vav', 'Modhera'], ['adalaj-ni-vav', 'rani-ki-vav', 'modhera-sun-temple'], { detail: 'north-gujarat-heritage' }),
