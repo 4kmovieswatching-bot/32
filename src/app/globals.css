@@ -959,3 +959,34 @@ ul.category-set.district-home{margin:0;padding-left:0;list-style:none}
 .destinations-grid{grid-auto-rows:1fr;}
 .destination-card{height:100%;min-height:100%;}
 .destination-card-link{display:inline-flex;align-items:center;align-self:flex-start;gap:4px;white-space:nowrap;flex:none;margin-top:auto;padding-top:8px;line-height:1.35;}
+
+
+/* Trip Plans: premium photo-led cards with clear planning actions. */
+.pg-plans .plans-grid{align-items:stretch;gap:20px}
+.pg-plans .plan-card{display:flex;flex-direction:column;overflow:hidden;padding:0;min-width:0;border:1px solid var(--border);border-radius:18px;transition:transform .2s ease,box-shadow .2s ease}
+.pg-plans .plan-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,35,80,.13)}
+.pg-plans .plan-card .pc-hero{position:relative;display:flex;align-items:flex-start;justify-content:space-between;flex-direction:column;gap:14px;min-height:174px;padding:14px;background:linear-gradient(135deg,#0b2350,#147b83 55%,#e18a27);background-size:cover;background-position:center}
+.pg-plans .pc-region{display:inline-flex;align-items:center;min-height:28px;padding:5px 10px;border:1px solid rgba(255,255,255,.45);border-radius:99px;background:rgba(5,18,38,.58);color:#fff;font-size:12px;font-weight:800;letter-spacing:.02em;backdrop-filter:blur(8px)}
+.pg-plans .pc-hero-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.pg-plans .pc-hero-meta span{display:inline-flex;align-items:center;min-height:28px;padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.94);color:#10294c;font-size:12px;font-weight:800}
+.pg-plans .pc-card-body{display:flex;flex:1;flex-direction:column;padding:15px}
+.pg-plans .plan-card h3{margin:0 0 8px;font-size:19px;line-height:1.3}
+.pg-plans .plan-card h3 a{color:inherit;text-decoration:none}
+.pg-plans .plan-card h3 a:hover{text-decoration:underline}
+.pg-plans .plan-card .pc-summary{margin:0 0 8px;font-size:14px;line-height:1.55;color:var(--muted)}
+.pg-plans .plan-card .pc-route{margin:0 0 10px;font-size:13px;line-height:1.55;font-weight:650}
+.pg-plans .plan-card .pc-warn{margin:0 0 8px}
+.pg-plans .plan-card .pc-actions{margin-top:auto;padding-top:12px;gap:8px}
+.pg-plans .plan-card .pc-actions .btn{justify-content:center;min-height:42px;padding:8px 11px;font-size:13px}
+.pg-plans .plan-card .pc-actions .pc-primary{background:var(--orgD);border-color:var(--orgD);color:#fff}
+.pg-plans .plan-card .pc-actions .pc-primary:hover{filter:brightness(.96)}
+.pg-plans .plan-card .pc-src-btn{align-self:flex-start;margin-top:10px;padding:5px 0;border:0;background:transparent;color:var(--teal);font:inherit;font-size:13px;font-weight:750;text-decoration:underline;cursor:pointer}
+.pg-plans .plan-card .pc-src{padding:10px 0 0;font-size:13px}
+@media(max-width:640px){
+  .pg-plans .plans-grid{gap:14px}
+  .pg-plans .plan-card .pc-hero{min-height:148px}
+  .pg-plans .pc-card-body{padding:13px}
+  .pg-plans .plan-card h3{font-size:17px}
+  .pg-plans .plan-card .pc-actions .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){.pg-plans .plan-card{transition:none}.pg-plans .plan-card:hover{transform:none}}
