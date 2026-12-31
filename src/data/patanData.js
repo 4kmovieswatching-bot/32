@@ -509,7 +509,7 @@ export const I18N = {
   ticketRaniKiVav: { en: "Rani ki Vav ASI Entry (Pending)", gu: "રાણી કી વાવ ASI પ્રવેશ (બાકી)" },
   ticketRaniKiVavRate: { en: "Verification Pending – NOT included in total", gu: "ચકાસણી બાકી – કુલ ખર્ચમાં સામેલ નથી" },
   ticket3dShow: { en: "Rani ki Vav 3D Show (₹30 per person, Gujarat Tourism)", gu: "રાણી કી વાવ 3D શો (ગુજરાત ટુરિઝમ મુજબ ₹30 પ્રતિ વ્યક્તિ)" },
-  ticket3dShowRate: { en: "Pending in calculator – NOT included in total", gu: "ગણતરીમાં બાકી – કુલ ખર્ચમાં સામેલ નથી" },
+  ticket3dShowRate: { en: "₹30 per person (Gujarat Tourism official page)", gu: "₹30 પ્રતિ વ્યક્તિ (ગુજરાત ટુરિઝમનું સત્તાવાર પેજ)" },
   ticketPatolaMuseum: { en: "Patola Heritage Museum (fee not stated)", gu: "પટોળા હેરિટેજ મ્યુઝિયમ (ફી દર્શાવી નથી)" },
   ticketPatolaMuseumRate: { en: "Verification Pending – NOT included in total", gu: "ચકાસણી બાકી – કુલ ખર્ચમાં સામેલ નથી" },
   ticketModhera: { en: "Modhera Sun Temple ASI Entry (Pending)", gu: "મોઢેરા સૂર્ય મંદિર ASI પ્રવેશ (બાકી)" },
