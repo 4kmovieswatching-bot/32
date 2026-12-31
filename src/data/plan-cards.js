@@ -2,6 +2,7 @@
 // Warnings and the Gir permit price come from official pages already used elsewhere on this site
 // (Gir forest department, Gujarat Tourism, Incredible India). Nothing else is added here.
 import { getTripPlan } from './trip-plans';
+import { destinations } from './destinations';
 
 export const PLAN_REGIONS = [
   { id: 'south', label: { gu: 'દક્ષિણ ગુજરાત', en: 'South' } },
@@ -24,7 +25,7 @@ const SOU_WARN = { gu: 'સ્ટેચ્યુ ઓફ યુનિટી સ�
 // r = route label (gu/en) shown with arrows; stops = destination slugs (also used for Map and My Trip).
 const P = (id, region, gu, en, stops, extra = {}) => ({ id, region, route: { gu, en }, stops, ...extra });
 
-export const planCards = [
+const basePlanCards = [
   // South Gujarat (9)
   P('saputara-weekend', 'south', ['સાપુતારા', 'ગીરા ધોધ', 'પદમ ડુંગરી'], ['Saputara', 'Gira Waterfall', 'Padam Dungri'], ['saputara', 'gira-waterfall', 'padam-dungri-eco-tourism'], { detail: 'saputara-weekend' }),
   P('dang-circuit', 'south', ['વઘઈ', 'ગીરા', 'ગિરમાળ', 'મહાલ', 'પૂર્ણા', 'સાપુતારા'], ['Waghai', 'Gira', 'Girmal', 'Mahal', 'Purna', 'Saputara'], ['waghai-botanical-garden', 'gira-waterfall', 'girmal-waterfall', 'mahal-eco-campsite', 'purna-wildlife-sanctuary', 'saputara']),
@@ -68,6 +69,26 @@ export const planCards = [
   P('palitana-sarangpur-pilgrimage', 'saurashtra', ['પાલિતાણા', 'સારંગપુર'], ['Palitana', 'Sarangpur'], ['palitana', 'sarangpur-swaminarayan-mandir'], { detail: 'palitana-sarangpur-pilgrimage' }),
   P('kutch-western-coast', 'kutch', ['માંડવી', 'વિજય વિલાસ', 'માતાના મઢ', 'કોટેશ્વર', 'લખપત'], ['Mandvi', 'Vijay Vilas', 'Mata no Madh', 'Koteshwar', 'Lakhpat'], ['mandvi-beach', 'vijay-vilas-palace', 'mata-no-madh', 'koteshwar-temple', 'lakhpat-fort'], { detail: 'kutch-western-coast' }),
 ];
+
+];
+
+// For cards linked to a detailed itinerary, derive stops and bilingual labels from the
+// itinerary data. New assigned destinations therefore appear in both places automatically.
+const destinationBySlug = new Map(destinations.map((d) => [d.slug, d]));
+export const planCards = basePlanCards.map((card) => {
+  if (!card.detail) return card;
+  const detailPlan = getTripPlan(card.detail);
+  if (!detailPlan) return card;
+  const names = detailPlan.destinations.map((slug) => destinationBySlug.get(slug));
+  return {
+    ...card,
+    stops: detailPlan.destinations,
+    route: {
+      gu: names.map((destination) => destination.name.gu),
+      en: names.map((destination) => destination.name.en),
+    },
+  };
+});
 
 // Check at build time: a detail page named here must exist.
 planCards.forEach((c) => {
