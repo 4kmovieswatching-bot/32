@@ -1182,17 +1182,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending",
-        "note": {
-          "gu": "પ્રવેશ માટે પરમિટ જરૂરી હોવાનું જાણીતું છે; નવીનતમ નિયમો ચકાસવા.",
-          "en": "A permit is known to be required for entry; verify the latest rules."
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ વ્હાઇટ રણનું શિયાળાનું દૃશ્ય ખાસ સુંદર હોય છે; સૂર્યોદય, સૂર્યાસ્ત અને પૂર્ણિમાની રાતો લોકપ્રિય છે. 2026–27 રણ ઉત્સવ 1 નવેમ્બર 2026 થી 7 માર્ચ 2027 સુધી છે.",
+          "en": "Gujarat Tourism highlights the White Rann in winter, especially at sunrise, sunset and on full-moon nights. The 2026–27 Rann Utsav is scheduled for 1 November 2026 to 7 March 2027."
         }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ધોરડો ખાતે વ્હાઇટ રણમાં પ્રવેશ માટે પરમિટ/બુકિંગ જરૂરી છે; ગુજરાત ટુરિઝમનું પેજ સત્તાવાર રણ ઉત્સવ બુકિંગ સાઇટ તરફ દોરી જાય છે. સ્થળ પેજ પર હાલની પરમિટ ફી અને ચોક્કસ પ્રવેશ સમય આપેલા નથી; જવાના દિવસ માટે બુકિંગ પોર્ટલ પર તપાસો.",
+          "en": "White Rann access at Dhordo is permit/booking controlled; Gujarat Tourism directs visitors to the official Rann Utsav booking site. The destination page does not publish the current permit fee or exact entry hours; check the booking portal for your travel date."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -1206,6 +1210,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Rann Utsav 2026–27 and White Rann booking",
+        "url": "https://gujarattourism.com/fair-and-festival/rann-utsav.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -1214,7 +1222,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Great Rann of Kutch Dhordo"
   },
   {
@@ -3046,13 +3054,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમની સત્તાવાર બ્રોશર મુજબ ધોળાવીરા જોવા માટે ઑક્ટોબરથી માર્ચ શ્રેષ્ઠ સમય છે.",
+          "en": "Gujarat Tourism’s official brochure recommends October to March as the best time to visit Dholavira."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમની સત્તાવાર બ્રોશર મુજબ ધોળાવીરા મ્યુઝિયમ દરરોજ સવારે 8:00 થી સાંજે 6:00 સુધી ખુલ્લું રહે છે. હડપ્પન સાઇટનો સમય ઉનાળામાં 8:00 AM–7:00 PM અને શિયાળામાં 8:00 AM–6:00 PM છે. બ્રોશરમાં હાલની પ્રવેશ ફી આપેલી નથી; જતાં પહેલાં ASI ટિકિટ પોર્ટલ પર ખાતરી કરો.",
+          "en": "Gujarat Tourism’s official brochure lists Dholavira Museum hours as 8:00 AM–6:00 PM daily. The Harappan site is listed as 8:00 AM–7:00 PM in summer and 8:00 AM–6:00 PM in winter. The brochure does not state the current entry fee; check the ASI ticket portal before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3074,7 +3090,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/content/dam/gujrattourism/images/ebroucher/DHOLAVIRA.pdf"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Dholavira Harappan Site Kutch"
   },
   {
