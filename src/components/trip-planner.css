@@ -115,3 +115,42 @@
 
 .tp-builder-cta{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}.tp-builder-cta .tp-button{margin-top:0}.tp-button-outline{border:1px solid #cfc7b8;background:#fffdfa;color:#263b4e}.tp-builder-cta .tp-button-navy{width:auto}
 @media(max-width:620px){.tp-builder-cta{grid-template-columns:1fr}}
+
+
+/* Scoped palette + readability pass: preserve existing layout and behavior. */
+.tp-experience{
+  --tp-ink:#25312c;--tp-muted:#5f6d65;--tp-cream:#f8f4ea;--tp-paper:#fffdf8;
+  --tp-line:#e4dfd4;--tp-gold:#e9b85b;--tp-teal:#173f35;
+  background:var(--tp-cream);color:var(--tp-ink)
+}
+.tp-hero{background:#173f35}
+.tp-hero-shade{background:linear-gradient(90deg,rgba(15,45,36,.94) 0%,rgba(20,55,43,.82) 38%,rgba(20,55,43,.28) 72%,rgba(20,55,43,.1) 100%),linear-gradient(0deg,rgba(10,30,24,.45),transparent 45%)}
+.tp-hero h1 em,.tp-eyebrow,.tp-kicker,.tp-route-count b,.tp-builder-top>b,.tp-day-label{color:#e9b85b}
+.tp-button-light{background:#e9b85b;color:#25312c}
+.tp-button-navy,.tp-search-go,.tp-region-filters button.active,.tp-bottom-cta{background:#173f35;color:#fff}
+.tp-search-icon{background:#e9eee5;color:#173f35}
+.tp-search-meta b,.tp-section-heading h2,.tp-build-intro h2,.tp-bottom-cta h2{color:#173f35}
+.tp-text-button,.tp-card-footer a,.tp-route-links>a,.tp-build-note{color:#315f4d}
+.tp-trip-card,.tp-route-card,.tp-builder{border-color:#e4dfd4}
+.tp-region-filters button.active{border-color:#173f35}
+.tp-place-option.selected{border-color:#315f4d;background:#eef3eb}
+.tp-place-option.selected .tp-place-check{background:#315f4d;border-color:#315f4d}
+.tp-generated{background:#f0eee5}
+.tp-bottom-cta>div>span,.tp-card-index{color:#e9b85b}
+/* Body text and controls made easier to read; no geometry changes. */
+.tp-hero-foot,.tp-hero-stamp{font-size:12px}
+.tp-eyebrow,.tp-kicker{font-size:12px}
+.tp-button{font-size:14px}
+.tp-search-field label,.tp-search-meta span,.tp-card-tag,.tp-route-image>span,.tp-route-count span{font-size:12px}
+.tp-text-button,.tp-region-filters button,.tp-result-count{font-size:13px}
+.tp-card-meta,.tp-card-footer,.tp-route-links>a{font-size:12px}
+.tp-trip-card-body>p,.tp-route-body>p{font-size:14px;line-height:1.7}
+.tp-card-footer a,.tp-route-links>a{font-size:13px}
+.tp-route-type,.tp-builder-top>div>span,.tp-generated-heading>span,.tp-bottom-cta>div>span{font-size:12px}
+.tp-route-links>span,.tp-place-name small,.tp-builder-controls label,.tp-clear,.tp-generated-heading,.tp-generated-heading b,.tp-generated-stop,.tp-builder-empty span,.tp-selection-hint{font-size:12px}
+.tp-place-name b,.tp-builder-empty b{font-size:13px}
+.tp-builder-top small{font-size:12px}
+.tp-place-option{font-size:13px}
+.tp-builder-controls select,.tp-place-search input{font-size:14px}
+.tp-generated-day{font-size:13px}
+.tp-route-count span{line-height:1.6}
