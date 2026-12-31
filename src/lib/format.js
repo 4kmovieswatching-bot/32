@@ -51,3 +51,30 @@ export function tripRouteUrl(queries, origin) {
   if (stops.length > 1) p.set('waypoints', stops.slice(0, -1).join('|'));
   return 'https://www.google.com/maps/dir/?' + p.toString();
 }
+
+/**
+ * Split long My Trip routes into mobile-friendly legs.
+ * Each leg has at most three intermediate waypoints plus its destination.
+ * Adjacent legs share an endpoint so the complete route stays connected.
+ */
+export function tripRouteSegments(queries, origin) {
+  const stops = Array.isArray(queries) ? queries.filter((q) => typeof q === 'string' && q.trim()) : [];
+  if (!stops.length) return [];
+  const maxStopsPerLeg = 4;
+  const legs = [];
+  let start = 0;
+  while (start < stops.length) {
+    const end = Math.min(start + maxStopsPerLeg, stops.length);
+    const legStops = stops.slice(start, end);
+    const legOrigin = start === 0 ? origin : stops[start - 1];
+    legs.push({
+      from: legOrigin && String(legOrigin).trim() ? String(legOrigin).trim() : '',
+      to: legStops[legStops.length - 1],
+      stops: legStops,
+      url: tripRouteUrl(legStops, legOrigin),
+    });
+    if (end === stops.length) break;
+    start = end - 1;
+  }
+  return legs;
+}
