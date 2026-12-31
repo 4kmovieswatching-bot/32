@@ -36,6 +36,7 @@ const COPY = {
   addOneMore: { en: 'Choose one more place to create a route.', gu: 'રૂટ બનાવવા એક વધુ સ્થળ પસંદ કરો.' },
   clear: { en: 'Clear', gu: 'સાફ કરો' },
   openMap: { en: 'Open route in Google Maps', gu: 'Google Maps માં રૂટ ખોલો' },
+  fullPlanner: { en: 'Customize this trip', gu: 'આ પ્રવાસ ગોઠવો' },
   day: { en: 'Day', gu: 'દિવસ' },
   noResults: { en: 'No matching routes. Try another search or region.', gu: 'આ શોધમાં રૂટ મળ્યો નથી. બીજી શોધ અથવા વિસ્તાર અજમાવો.' },
   viewPlan: { en: 'View itinerary', gu: 'પ્રવાસની વિગત' },
@@ -223,7 +224,7 @@ export function TripPlannerPage() {
               <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {tx(COPY.places)} · {Math.min(days, selected.length)} {tx(COPY.daysWord)}</b></div>
               <p className="tp-selection-hint">{selected.length >= 10 ? tx(COPY.maxReached) : selected.length === 1 ? tx(COPY.addOneMore) : tx(COPY.selectionHint)}</p>
               {dayGroups.map((group, i) => group.length ? <div className="tp-generated-day" key={i}><span className="tp-day-label">{tx(COPY.day)} {i + 1}</span><div>{group.map((d) => <span className="tp-generated-stop" key={d.slug}><MapPin size={13}/>{d.name[lang]}</span>)}</div></div> : null)}
-              {selected.length >= 2 ? <a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a> : null}
+              {selected.length >= 2 ? <div className="tp-builder-cta"><a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a><Link className="tp-button tp-button-outline" href={lp('/trip-planner/build?places='+encodeURIComponent(selected.join(','))+'&days='+days)}>{tx(COPY.fullPlanner)} <ArrowUpRight size={16}/></Link></div> : null}
             </div> : <div className="tp-builder-empty"><MapPinned size={25}/><b>{lang === 'gu' ? 'તમારી સફર અહીંથી શરૂ થાય છે' : 'Your journey starts here'}</b><span>{lang === 'gu' ? 'ઉપરથી ઓછામાં ઓછાં 2 સ્થળો પસંદ કરો.' : 'Choose places above to see your trip take shape.'}</span></div>}
           </div>
         </section>
