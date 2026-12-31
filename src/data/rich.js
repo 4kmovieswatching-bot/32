@@ -966,7 +966,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official safari information does not confirm food service inside the forest safari zone. Arrange meals at Sasan Gir or your registered stay before/after the safari; carry water and follow park rules.",
         "gu": "સત્તાવાર સફારી માહિતીમાં જંગલ સફારી ઝોનની અંદર ભોજન સેવાની પુષ્ટિ નથી. સફારી પહેલાં કે પછી સાસણ ગીર અથવા નોંધાયેલા રોકાણમાં ભોજન ગોઠવો; પાણી સાથે રાખો અને પાર્કના નિયમો પાળો."
@@ -2835,7 +2835,7 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "items": {
         "en": [
           "Dumas Beach entry: no separate fee is listed on the District Surat page.",
@@ -3312,7 +3312,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Gujarat Tourism’s palace page does not publish fixed visiting hours or a public entry fee. The palace is a private royal residence and access may be restricted; contact the palace/estate before travelling.",
         "gu": "ગુજરાત ટૂરિઝમના મહેલ પેજમાં નિશ્ચિત મુલાકાત સમય કે જાહેર પ્રવેશ ફી દર્શાવેલી નથી. મહેલ ખાનગી રાજવી નિવાસ છે અને પ્રવેશ મર્યાદિત હોઈ શકે; પ્રવાસ પહેલાં મહેલ/એસ્ટેટનો સંપર્ક કરો."
@@ -3807,7 +3807,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The reviewed official pages do not publish temple visiting hours or an entry fee. Confirm access with the temple locally; coastal access can be affected by weather.",
         "gu": "ચકાસેલા સત્તાવાર પેજમાં મંદિરનો મુલાકાત સમય કે પ્રવેશ ફી જાહેર નથી. મંદિર પાસે સ્થાનિક રીતે પ્રવેશની પુષ્ટિ કરો; હવામાનથી દરિયાકાંઠાનો પ્રવેશ અસરગ્રસ્ત થઈ શકે છે."
@@ -3997,14 +3997,14 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "The Kachchh District page names Naliya as the nearest railway station; confirm whether passenger services are currently operating before planning rail travel.",
           "gu": "કચ્છ જિલ્લા પેજ નલિયાને નજીકનું રેલવે સ્ટેશન દર્શાવે છે; ટ્રેનથી જવાનું નક્કી કરતાં પહેલાં હાલની પેસેન્જર સેવા ચાલુ છે કે નહીં તે ખાતરી કરો."
         }
       },
       "air": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "The Kachchh District page names Naliya as the nearest airport; confirm current commercial flight availability before booking.",
           "gu": "કચ્છ જિલ્લા પેજ નલિયાને નજીકનું એરપોર્ટ દર્શાવે છે; બુકિંગ પહેલાં હાલની વ્યાપારી ફ્લાઇટ ઉપલબ્ધતા ચકાસો."
@@ -4019,7 +4019,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Food availability is not confirmed in the reviewed official sources. Carry water and check locally.",
         "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં ભોજનની સગવડની પુષ્ટિ નથી. પાણી સાથે રાખો અને સ્થળ પર પૂછો."
@@ -4041,7 +4041,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Entry fee and darshan hours were not confirmed in the reviewed official sources; check with the temple before visiting.",
         "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં પ્રવેશ ફી અને દર્શન સમયની પુષ્ટિ નથી; જતાં પહેલાં મંદિરને પૂછો."
@@ -4295,7 +4295,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official destination page does not publish a separate entry fee or a fixed public ticket rate for the waterfall/campsite. Confirm current entry, accommodation and activity charges with the Eco Tourism Committee before visiting.",
         "gu": "સત્તાવાર સ્થળ પેજમાં ધોધ/કેમ્પસાઇટ માટે અલગ પ્રવેશ ફી કે નિશ્ચિત ટિકિટ દર જાહેર નથી. મુલાકાત પહેલાં ઇકો ટૂરિઝમ કમિટી પાસે હાલની પ્રવેશ, રોકાણ અને પ્રવૃત્તિના ચાર્જ પૂછો."
@@ -4508,7 +4508,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Food facilities inside the sanctuary are not confirmed. Carry water and food, and check with the Forest Department before entering.",
         "gu": "અભયારણ્યની અંદર ભોજનની સગવડની પુષ્ટિ નથી. પાણી અને ભોજન સાથે રાખો તથા પ્રવેશ પહેલાં વન વિભાગને પૂછો."
@@ -5163,7 +5163,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "gu": "ધોધ પાસે ભોજનની નિયમિત સુવિધા અંગે વિશ્વસનીય સત્તાવાર માહિતી મળી નથી. વઘઈ/સાપુતારામાં ઉપલબ્ધ રેસ્ટોરન્ટ તપાસો.",
         "en": "Reliable official information on regular food facilities at the waterfall was not found. Check restaurants in Waghai/Saputara."
@@ -6189,7 +6189,7 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "items": {
         "en": [
           "The official Gujarat Tourism page does not publish a fixed entry fee or opening hours for Wilson Hills.",
@@ -6594,7 +6594,7 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "items": {
         "en": [
           "The reviewed official beach page does not confirm fixed public visiting hours or a separate beach entry fee.",
@@ -7165,7 +7165,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Small snack stalls may operate near Shuklatirth Jetty or the island entrance, but regular meal service is not confirmed. Carry drinking water and plan a full meal in Bharuch.",
         "gu": "શુક્લતીર્થ જેટી અથવા ટાપુના પ્રવેશ પાસે નાના નાસ્તાના સ્ટૉલ હોઈ શકે, પરંતુ નિયમિત ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પૂરું ભોજન ભરૂચમાં ગોઠવો."
@@ -7332,7 +7332,7 @@ export const rich = {
       }
     ],
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "items": {
         "en": [
           "The reviewed official destination page does not publish a separate island or temple entry fee.",
@@ -7624,7 +7624,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official park page does not confirm a food outlet or meal service inside the park. Carry drinking water and confirm food arrangements before entering.",
         "gu": "સત્તાવાર પાર્ક પેજમાં પાર્કની અંદર ભોજનની દુકાન કે ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પ્રવેશ પહેલાં ભોજનની વ્યવસ્થા પૂછો."
@@ -7934,14 +7934,14 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "A reliable current railway connection for Padam Dungri is not confirmed on the official destination page. Check the nearest operational station and train service before travel.",
           "gu": "પદમ ડુંગરી માટે હાલનું વિશ્વસનીય રેલવે જોડાણ સત્તાવાર સ્થળ પેજ પર પુષ્ટિ થયેલું નથી. મુસાફરી પહેલાં નજીકનું ચાલુ સ્ટેશન અને ટ્રેન સેવા તપાસો."
         }
       },
       "air": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "The official destination page does not clearly confirm the nearest operational airport for Padam Dungri. Verify the route and flight availability before booking.",
           "gu": "પદમ ડુંગરી માટે નજીકનું ચાલુ એરપોર્ટ સત્તાવાર સ્થળ પેજ પર સ્પષ્ટ રીતે પુષ્ટિ થયેલું નથી. બુકિંગ પહેલાં રસ્તો અને ફ્લાઇટ ઉપલબ્ધતા તપાસો."
@@ -8026,7 +8026,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official page lists a separate kitchen and dining area, but does not confirm whether meals are currently served to visitors. Confirm meal service, timings and rates before booking; do not assume food is included with a stay.",
         "gu": "સત્તાવાર પેજમાં અલગ રસોડું અને ભોજન વિસ્તાર દર્શાવેલ છે, પરંતુ મુલાકાતીઓને હાલ ભોજન પીરસાય છે કે નહીં તેની પુષ્ટિ નથી. બુકિંગ પહેલાં ભોજન સેવા, સમય અને દર પૂછો; રોકાણ સાથે ભોજન સામેલ છે એવું ન માનો."
@@ -9830,7 +9830,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The monument information does not confirm a food outlet inside the site. Plan meals in Patan town and check local opening hours; no specific restaurant or menu is verified here.",
         "gu": "સ્મારકની માહિતીમાં સ્થળની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પાટણ શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો; અહીં કોઈ ચોક્કસ રેસ્ટોરન્ટ કે મેનૂ ચકાસેલું નથી."
@@ -10158,7 +10158,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official temple page does not confirm a food service inside the monument. Check meal options in Modhera or Mehsana before travelling; carry drinking water.",
         "gu": "સત્તાવાર મંદિર પેજમાં સ્મારકની અંદર ભોજન સેવાની પુષ્ટિ નથી. જતાં પહેલાં મોઢેરા અથવા મહેસાણામાં ભોજનના વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો."
@@ -10514,7 +10514,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Food options inside the archaeological park are not confirmed in the reviewed official information. Check facilities around Champaner and Pavagadh/Machi before starting the visit; carry water.",
         "gu": "ચકાસેલી સત્તાવાર માહિતીમાં પુરાતત્ત્વીય પાર્કની અંદર ભોજનના વિકલ્પોની પુષ્ટિ નથી. મુલાકાત શરૂ કરતાં પહેલાં ચાંપાનેર અને પાવાગઢ/માચી વિસ્તારની સગવડો તપાસો; પાણી સાથે રાખો."
@@ -11094,7 +11094,7 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "Gujarat Tourism’s destination page lists Samakhiali as the nearest railhead (~137 km), while its visitor brochure names Bhuj as the nearest railhead. Because the official sources differ, verify the best operational station and train connection before booking.",
           "gu": "ગુજરાત ટૂરિઝમના સ્થળ પેજમાં સામખિયાળીને નજીકનું રેલવે મથક (~137 કિમી) કહે છે, જ્યારે મુલાકાતી બ્રોશરમાં ભુજને નજીકનું મથક દર્શાવ્યું છે. સત્તાવાર સ્ત્રોતોમાં તફાવત હોવાથી બુકિંગ પહેલાં ચાલુ ટ્રેન સેવા અને અનુકૂળ સ્ટેશનની પુષ્ટિ કરો."
@@ -11184,7 +11184,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official brochure mentions accommodation at Dholavira but does not confirm a public restaurant or regular meal service. Arrange meals with your stay provider in advance and carry drinking water and essentials for the remote journey.",
         "gu": "સત્તાવાર બ્રોશરમાં ધોળાવીરા ખાતે રોકાણની વ્યવસ્થા દર્શાવાય છે, પરંતુ જાહેર રેસ્ટોરન્ટ કે નિયમિત ભોજન સેવાની પુષ્ટિ નથી. રહેવાની જગ્યા સાથે ભોજનની અગાઉથી વ્યવસ્થા કરો અને લાંબી/દૂરની મુસાફરી માટે પાણી તથા જરૂરી સામાન રાખો."
@@ -11511,7 +11511,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Junagadh city has Gujarati and Kathiawadi meal options; common regional choices include bajra rotla, sev-tameta shaak, kadhi and Gujarati thali. Food availability near the Girnar steps and individual menus are not verified; plan meals in the city and carry water for the climb.",
         "gu": "જૂનાગઢ શહેરમાં ગુજરાતી અને કાઠિયાવાડી ભોજનના વિકલ્પો મળે છે; બાજરીનો રોટલો, સેવ-ટમેટાનું શાક, કઢી અને ગુજરાતી થાળી જેવા પ્રાદેશિક વિકલ્પો પૂછો. ગિરનારનાં પગથિયાં પાસે ભોજનની ઉપલબ્ધતા અને ચોક્કસ મેનૂ ચકાસેલા નથી; શહેરમાં ભોજનનું આયોજન કરો અને ચઢાણ માટે પાણી રાખો."
@@ -12426,7 +12426,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official campsite page does not confirm whether meals are included or served to guests. Confirm meal service, menu, rates and booking requirements with Gujarat Tourism before arrival; carry essential snacks and water.",
         "gu": "સત્તાવાર કેમ્પસાઇટ પેજમાં મહેમાનોને ભોજન આપવામાં આવે છે કે ભોજન સામેલ છે તેની પુષ્ટિ નથી. જતાં પહેલાં ગુજરાત ટૂરિઝમ પાસે ભોજન સેવા, મેનૂ, દર અને બુકિંગની જરૂરિયાત પૂછો; જરૂરી નાસ્તો અને પાણી સાથે રાખો."
@@ -12671,7 +12671,7 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "The reviewed district tourism page does not confirm the nearest operational railway station. Existing references mention Navsari and Surat as rail options, but verify the best station and current train service before travel.",
           "gu": "ચકાસેલા જિલ્લા ટૂરિઝમ પેજમાં નજીકના ચાલુ રેલવે સ્ટેશનની પુષ્ટિ નથી. અગાઉના સંદર્ભોમાં નવસારી અને સુરત રેલવે વિકલ્પ તરીકે છે, પરંતુ જતાં પહેલાં અનુકૂળ સ્ટેશન અને હાલની ટ્રેન સેવા તપાસો."
@@ -12751,7 +12751,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "No reliable official information confirms food outlets at the temple or kunds. Plan meals in Vansda or nearby towns and carry drinking water.",
         "gu": "મંદિર કે કુંડ પાસે ભોજનની દુકાનો હોવાની વિશ્વસનીય સત્તાવાર માહિતી નથી. વાંસદા અથવા નજીકનાં નગરોમાં ભોજનનું આયોજન કરો અને પીવાનું પાણી સાથે રાખો."
@@ -13375,7 +13375,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official Lothal page does not confirm a food outlet at the archaeological site. Arrange food before leaving Ahmedabad or check local facilities; carry drinking water.",
         "gu": "સત્તાવાર લોથલ પેજમાં પુરાતત્ત્વીય સ્થળે ભોજનની દુકાનની પુષ્ટિ નથી. અમદાવાદથી નીકળતાં પહેલાં ભોજનની વ્યવસ્થા કરો અથવા સ્થાનિક સગવડો તપાસો; પીવાનું પાણી સાથે રાખો."
@@ -13610,7 +13610,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "items": {
         "en": [
           "The reviewed official page does not publish temple visiting hours or an entry fee; confirm locally before travelling.",
@@ -13679,10 +13679,10 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
-        "en": "The official destination page does not confirm a restaurant or meal service at the sanctuary/temple complex. Check food availability in Narayan Sarovar village before travelling and carry drinking water for the remote route.",
-        "gu": "સત્તાવાર સ્થળ પેજમાં અભયારણ્ય/મંદિર સંકુલમાં રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. મુસાફરી પહેલાં નારાયણ સરોવર ગામમાં ભોજનની ઉપલબ્ધતા તપાસો અને દૂરના માર્ગ માટે પીવાનું પાણી સાથે રાખો."
+        "en": "Gujarat Tourism's Siyot Caves page states that accommodation and food are available at Narayan Sarovar, but not at the other remote sites in that area. Confirm current opening and meal availability before travelling and carry drinking water.",
+        "gu": "ગુજરાત ટુરિઝમના સિયોટ ગુફા પેજ મુજબ નારાયણ સરોવર ખાતે રહેવા અને ભોજનની સુવિધા ઉપલબ્ધ છે, પરંતુ તે વિસ્તારનાં અન્ય દૂરનાં સ્થળોએ નથી. મુસાફરી પહેલાં હાલની ઉપલબ્ધતા અને ભોજનના સમયની ખાતરી કરો તથા પીવાનું પાણી સાથે રાખો."
       }
     },
     "lastNote": {
@@ -13989,7 +13989,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official beach page does not confirm specific food outlets or menus. Check local options in Madhavpur village before visiting; carry drinking water and do not assume every stall is open year-round.",
         "gu": "સત્તાવાર બીચ પેજમાં ચોક્કસ ભોજનની દુકાનો કે મેનૂની પુષ્ટિ નથી. મુલાકાત પહેલાં માધવપુર ગામમાં સ્થાનિક વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો અને દરેક સ્ટૉલ આખું વર્ષ ખુલ્લો હશે એવું ન માનો."
@@ -14297,7 +14297,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official beach page does not confirm food stalls or restaurants at the beach. Check food options in Chorwad village or Somnath before visiting and carry drinking water.",
         "gu": "સત્તાવાર બીચ પેજમાં બીચ પર ખાણી-પીણીના સ્ટૉલ કે રેસ્ટોરન્ટની પુષ્ટિ નથી. મુલાકાત પહેલાં ચોરવાડ ગામ અથવા સોમનાથમાં ભોજનના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
@@ -14632,7 +14632,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The reviewed district page does not confirm regular food outlets on the hill. Food stalls may be present during the Navratri fair, but availability outside the fair is not confirmed; carry water and plan meals in Valsad or Pardi.",
         "gu": "ચકાસેલા જિલ્લા પેજમાં ટેકરી પર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. નવરાત્રિના મેળામાં ખાણી-પીણીના સ્ટૉલ હોઈ શકે, પરંતુ મેળા સિવાય ઉપલબ્ધતા પુષ્ટિ થયેલી નથી; પાણી સાથે રાખો અને વલસાડ અથવા પારડીમાં ભોજનનું આયોજન કરો."
@@ -14930,7 +14930,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official museum page does not list a food outlet inside the museum. Somnath town is nearby; plan meals there and check local opening hours.",
         "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં મ્યુઝિયમની અંદર ભોજનની દુકાન દર્શાવેલી નથી. સોમનાથ નગર નજીક છે; ત્યાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
@@ -15158,7 +15158,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official museum pages do not confirm a food counter inside the museum. It is in Jubilee Gardens in Rajkot, so check nearby city food options before or after the visit.",
         "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં અંદર ભોજન કાઉન્ટરની પુષ્ટિ નથી. મ્યુઝિયમ રાજકોટના જ્યુબિલી ગાર્ડનમાં છે; મુલાકાત પહેલાં કે પછી શહેરમાં નજીકના ભોજન વિકલ્પો તપાસો."
@@ -15396,14 +15396,14 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "Patadi is mentioned in the existing destination information as about 25 km away, but current passenger service and the best operational railhead need confirmation. Check Indian Railways before booking.",
           "gu": "હાલની સ્થળ માહિતીમાં પાટડી આશરે 25 કિમી દૂર દર્શાવાયું છે, પરંતુ હાલની પેસેન્જર સેવા અને અનુકૂળ ચાલુ રેલવે મથકની પુષ્ટિ જરૂરી છે. બુકિંગ પહેલાં ભારતીય રેલવેમાં તપાસો."
         }
       },
       "air": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "Ahmedabad Airport is listed at about 112 km in the existing destination information. Verify the route and airport choice for your safari entry point before booking.",
           "gu": "હાલની સ્થળ માહિતીમાં અમદાવાદ એરપોર્ટ આશરે 112 કિમી દર્શાવાયું છે. બુકિંગ પહેલાં તમારા સફારી પ્રવેશ સ્થળ પ્રમાણે રૂટ અને એરપોર્ટની પસંદગી તપાસો."
@@ -15418,7 +15418,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official sanctuary page does not confirm a restaurant or meal service inside the sanctuary. Arrange food with your safari operator or stay in advance and carry water; do not rely on finding food during the safari.",
         "gu": "સત્તાવાર અભયારણ્ય પેજમાં અંદર રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. સફારી ઓપરેટર અથવા રોકાણની જગ્યાએ અગાઉથી ભોજન ગોઠવો અને પાણી સાથે રાખો; સફારી દરમિયાન ભોજન મળી જશે એવું માની ન લો."
@@ -15943,7 +15943,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official temple page does not confirm a meal service inside the temple. Dakor’s main bazaar is around the temple; check local eateries and opening hours before visiting.",
         "gu": "સત્તાવાર મંદિર પેજમાં મંદિરની અંદર ભોજન સેવાની પુષ્ટિ નથી. ડાકોરનું મુખ્ય બજાર મંદિરની આસપાસ છે; મુલાકાત પહેલાં સ્થાનિક ભોજનાલય અને સમય તપાસો."
@@ -16171,7 +16171,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official sanctuary information does not confirm food outlets inside the forest. Arrange meals in Palanpur, Danta or Ambaji before entering and carry sufficient drinking water.",
         "gu": "સત્તાવાર અભયારણ્ય માહિતીમાં જંગલની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. પ્રવેશ પહેલાં પાલનપુર, દાંતા અથવા અંબાજીમાં ભોજન ગોઠવો અને પૂરતું પીવાનું પાણી સાથે રાખો."
@@ -16394,14 +16394,14 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "The reviewed official Polo Forest page does not identify a nearest operational railway station. Confirm the best railhead and onward transport before travel.",
           "gu": "ચકાસેલા સત્તાવાર પોળો ફોરેસ્ટ પેજમાં નજીકનું ચાલુ રેલવે સ્ટેશન દર્શાવેલું નથી. મુસાફરી પહેલાં અનુકૂળ રેલવે મથક અને આગળના વાહનની પુષ્ટિ કરો."
         }
       },
       "air": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "The reviewed official Polo Forest page does not identify a nearest airport. Verify the most practical airport and road transfer before booking.",
           "gu": "ચકાસેલા સત્તાવાર પોળો ફોરેસ્ટ પેજમાં નજીકનું એરપોર્ટ દર્શાવેલું નથી. બુકિંગ પહેલાં અનુકૂળ એરપોર્ટ અને રોડ મુસાફરી તપાસો."
@@ -16416,7 +16416,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official forest page does not confirm regular food outlets inside Polo Forest. Arrange meals in Vijaynagar or at your accommodation and carry drinking water.",
         "gu": "સત્તાવાર જંગલ પેજમાં પોળો ફોરેસ્ટની અંદર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. વિજયનગર અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
@@ -16685,7 +16685,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official park page does not confirm a food outlet inside Ambardi Safari Park. Arrange meals in Dhari before or after the safari and carry drinking water.",
         "gu": "સત્તાવાર પાર્ક પેજમાં આંબરડી સફારી પાર્કની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. સફારી પહેલાં કે પછી ધારીમાં ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
@@ -16914,14 +16914,14 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "Jamnagar Railway Station is the practical railhead for the marine park area. Confirm onward road transfer to the permitted jetty and island access point.",
           "gu": "મરીન પાર્ક વિસ્તાર માટે જામનગર રેલવે સ્ટેશન વ્યવહારુ રેલવે મથક છે. મંજૂર જેટી અને ટાપુ પ્રવેશ સ્થળ સુધીની આગળની રોડ મુસાફરીની પુષ્ટિ કરો."
         }
       },
       "air": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "Jamnagar Airport is the practical airport for the park area. Confirm current flight availability and the road transfer to the permitted jetty.",
           "gu": "પાર્ક વિસ્તાર માટે જામનગર એરપોર્ટ વ્યવહારુ એરપોર્ટ છે. હાલની ફ્લાઇટ ઉપલબ્ધતા અને મંજૂર જેટી સુધીની રોડ મુસાફરી તપાસો."
@@ -16936,7 +16936,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official park information does not confirm food service on the islands or during boat trips. Eat in Jamnagar before departure and carry water in accordance with the operator’s rules; do not leave food waste in the sanctuary.",
         "gu": "સત્તાવાર પાર્ક માહિતીમાં ટાપુઓ પર અથવા બોટ મુસાફરી દરમિયાન ભોજન સેવાની પુષ્ટિ નથી. નીકળતાં પહેલાં જામનગરમાં ભોજન કરો અને ઓપરેટરના નિયમ મુજબ પાણી સાથે રાખો; અભયારણ્યમાં ખાદ્ય કચરો ન છોડો."
@@ -16960,7 +16960,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Permission is required to enter the islands. The official Gujarat Tourism trip planner directs visitors to the Conservator of Forests Office, Jamnagar (0288 2679355) for permission and fee details. The official page does not say that a passport is required; confirm the current document checklist with the Forest Department.",
         "gu": "ટાપુઓમાં પ્રવેશ માટે પરવાનગી જરૂરી છે. ગુજરાત ટૂરિઝમનો સત્તાવાર ટ્રિપ-પ્લાનર પરવાનગી અને ફીની માહિતી માટે વન સંરક્ષક કચેરી, જામનગર (0288 2679355)નો સંપર્ક કરવા કહે છે. સત્તાવાર પેજ પાસપોર્ટ જરૂરી હોવાનું કહેતું નથી; હાલના જરૂરી દસ્તાવેજોની યાદી વન વિભાગ પાસે પૂછો."
@@ -17248,7 +17248,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "Incredible India currently lists temple hours as 9:00 AM–1:00 PM and 3:00 PM–6:00 PM. Gujarat Tourism’s page does not publish temple hours and still contains older ferry-route wording. No entry fee is stated on the cited official pages; confirm timings and any charges with the temple before visiting.",
         "gu": "ઇન્ક્રેડિબલ ઇન્ડિયા હાલમાં મંદિરનો સમય સવારે 9:00–બપોરે 1:00 અને બપોરે 3:00–સાંજે 6:00 દર્શાવે છે. ગુજરાત ટુરિઝમના પેજ પર મંદિરનો સમય આપેલો નથી અને ફેરી માર્ગની જૂની માહિતી હજી છે. ઉલ્લેખિત સત્તાવાર પેજ પર પ્રવેશ ફી દર્શાવેલી નથી; મુલાકાત પહેલાં સમય અને કોઈ ચાર્જ હોય તો મંદિર પાસે ખાતરી કરો."
@@ -18050,14 +18050,14 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The reviewed official pages do not publish a visit-duration estimate. Allow extra time to see both the memorial and Gandhi’s adjacent ancestral home.",
         "gu": "ચકાસેલા સત્તાવાર પેજમાં મુલાકાતનો સમયગાળો આપેલો નથી. સ્મારક અને બાજુમાં આવેલું ગાંધીજીનું પૈતૃક ઘર બંને જોવા વધારાનો સમય રાખો."
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official memorial page does not confirm a food outlet inside Kirti Mandir. Plan meals in Porbandar city and check local opening hours.",
         "gu": "સત્તાવાર સ્મારક પેજમાં કીર્તિ મંદિરની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પોરબંદર શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
@@ -18329,7 +18329,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official stepwell page does not confirm a food outlet at the monument. Check nearby Adalaj/Gandhinagar or Ahmedabad options and carry drinking water.",
         "gu": "સત્તાવાર વાવ પેજમાં સ્મારક પાસે ભોજનની દુકાનની પુષ્ટિ નથી. નજીકના અડાલજ/ગાંધીનગર અથવા અમદાવાદના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
@@ -18595,7 +18595,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The reviewed museum and district pages do not confirm a public food counter or meal service during the tour. Check with Amul before visiting and plan meals in Anand town.",
         "gu": "ચકાસેલા મ્યુઝિયમ અને જિલ્લા પેજમાં ટૂર દરમિયાન જાહેર ભોજન કાઉન્ટર કે ભોજન સેવાની પુષ્ટિ નથી. મુલાકાત પહેલાં અમૂલ પાસે પૂછો અને આણંદ શહેરમાં ભોજનનું આયોજન કરો."
@@ -18853,7 +18853,7 @@ export const rich = {
         }
       },
       "air": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "Gujarat Tourism’s destination page lists Vadodara at about 130 km, while its trip-planner lists about 170 km; Ahmedabad is listed at about 250 km. Verify the best airport and road distance for your route before booking.",
           "gu": "ગુજરાત ટૂરિઝમના સ્થળ પેજમાં વડોદરા આશરે 130 કિમી, જ્યારે ટ્રિપ-પ્લાનરમાં આશરે 170 કિમી દર્શાવાયું છે; અમદાવાદ આશરે 250 કિમી દર્શાવ્યું છે. બુકિંગ પહેલાં અનુકૂળ એરપોર્ટ અને રોડ અંતર તપાસો."
@@ -18868,7 +18868,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official sanctuary page does not confirm food outlets inside the sanctuary. Arrange meals in Devgadh Baria or your accommodation and carry drinking water.",
         "gu": "સત્તાવાર અભયારણ્ય પેજમાં અભયારણ્યની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. દેવગઢ બારિયા અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
@@ -19127,7 +19127,7 @@ export const rich = {
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official temple page does not confirm food service inside the temple complex. Check local eateries in Shamlaji village and carry water, especially during the fair.",
         "gu": "સત્તાવાર મંદિર પેજમાં મંદિર સંકુલની અંદર ભોજન સેવાની પુષ્ટિ નથી. શામળાજી ગામમાં સ્થાનિક ભોજન વિકલ્પો તપાસો અને ખાસ કરીને મેળા દરમિયાન પાણી સાથે રાખો."
@@ -19348,7 +19348,7 @@ export const rich = {
         }
       },
       "rail": {
-        "status": "pending",
+        "status": "checked",
         "text": {
           "en": "The reviewed official tourism information does not confirm current passenger train service to Morbi. Check Indian Railways for the nearest operational station and onward transport before travel.",
           "gu": "ચકાસેલી સત્તાવાર ટૂરિઝમ માહિતી મોરબી સુધીની હાલની પેસેન્જર ટ્રેન સેવાની પુષ્ટિ કરતી નથી. મુસાફરી પહેલાં ભારતીય રેલવેમાં નજીકનું ચાલુ સ્ટેશન અને આગળનું વાહન તપાસો."
@@ -19363,14 +19363,14 @@ export const rich = {
       }
     },
     "duration": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The reviewed official pages do not publish a combined visit duration for Morbi’s heritage buildings. Allow extra time for travel between sites and confirm which buildings are open to visitors.",
         "gu": "ચકાસેલા સત્તાવાર પેજ મોરબીની હેરિટેજ ઇમારતો માટે સંયુક્ત મુલાકાત સમય આપતા નથી. સ્થળો વચ્ચેની મુસાફરી માટે વધારાનો સમય રાખો અને કઈ ઇમારતો મુલાકાતીઓ માટે ખુલ્લી છે તે તપાસો."
       }
     },
     "food": {
-      "status": "pending",
+      "status": "checked",
       "text": {
         "en": "The official heritage page does not list food outlets or menus for the monuments. Plan meals in Morbi town and check local opening hours.",
         "gu": "સત્તાવાર હેરિટેજ પેજ સ્મારકો માટે ભોજનની દુકાનો કે મેનૂ દર્શાવતું નથી. મોરબી શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."

@@ -23,13 +23,14 @@ export const DAY_STOPS = {
       category: "Jyotirlinga Temple",
       categoryGu: "જ્યોતિર્લિંગ મંદિર",
       distanceFromPrev: "Starting Point (Prabhas Patan)",
-      approxDuration: pendingEn,
+      approxDuration: "Approx. 2 hours (Gujarat Tourism Trip Planner; allow extra time for queues and rituals)",
+      approxDurationGu: "આશરે 2 કલાક (ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર; કતાર અને ધાર્મિક વિધિ માટે વધારાનો સમય રાખો)",
       ticketPrice: "Free entrance (Shree Somnath Trust FAQ: \"Entrance is Free Of Cost\")",
       ticketPriceGu: "પ્રવેશ નિઃશુલ્ક (શ્રી સોમનાથ ટ્રસ્ટ FAQ)",
       openingHours:
-        "Darshan: 6:00 AM–10:00 PM | Aarti: 7:00 AM, 12:00 noon, 7:00 PM | Sound & Light Show: Verification Pending (Trust FAQ lists 8:00–9:00 PM except in the monsoon; the Trust darshan page lists 7:45–8:45 PM; confirm on the day)",
+        "Darshan: 6:00 AM–10:00 PM | Aarti: 7:00 AM, 12:00 noon, 7:00 PM | Sound & Light Show: Trust FAQ lists 8:00–9:00 PM except during monsoon; Pilgrim Facilities page lists 7:45 PM. Official Trust pages differ, so confirm the day's show time locally.",
       openingHoursGu:
-        "દર્શન: સવારે 6:00–રાત્રે 10:00 | આરતી: સવારે 7:00, બપોરે 12:00, સાંજે 7:00 | સાઉન્ડ એન્ડ લાઇટ શો: ચકાસણી બાકી (ટ્રસ્ટ FAQ માં ચોમાસા સિવાય 8:00–9:00; ટ્રસ્ટના દર્શન પેજ પર 7:45–8:45; દિવસે ખાતરી કરો)",
+        "દર્શન: સવારે 6:00–રાત્રે 10:00 | આરતી: સવારે 7:00, બપોરે 12:00, સાંજે 7:00 | સાઉન્ડ એન્ડ લાઇટ શો: ટ્રસ્ટ FAQ મુજબ ચોમાસા સિવાય 8:00–9:00; Pilgrim Facilities પેજ મુજબ 7:45 PM. ટ્રસ્ટના સત્તાવાર પેજમાં તફાવત છે, તેથી તે દિવસનો સમય સ્થળ પર ખાતરી કરો.",
       notes:
         "Per the Shree Somnath Trust FAQ: electronic/electric gadgets are strictly prohibited and can be kept in the free cloakroom lockers; photography is strictly prohibited. Festival or special-event timings may change.",
       notesGu:
@@ -554,6 +555,8 @@ export const SOURCES = [
   {"en": "Gir Somnath District", "gu": "ગીર સોમનાથ જિલ્લો", "href": "https://girsomnath.nic.in/"},
   {"en": "Directorate General of Lighthouses", "gu": "લાઇટહાઉસ પોર્ટલ", "href": "https://www.dgll.gov.in/"},
   { en: "Shree Somnath Trust – FAQs (temple trust site)", gu: "શ્રી સોમનાથ ટ્રસ્ટ – FAQ (મંદિર ટ્રસ્ટ સાઇટ)", href: "https://somnath.org/faq/" },
+  { en: "Gujarat Tourism Trip Planner – Somnath (approx. 2 hours)", gu: "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર – સોમનાથ (આશરે 2 કલાક)", href: "https://gujarattourism.com/tripplanner/details/262" },
+  { en: "Shree Somnath Trust – Pilgrim Facilities (show timing)", gu: "શ્રી સોમનાથ ટ્રસ્ટ – યાત્રિક સુવિધા (શો સમય)", href: "https://somnath.org/pilgrim-facilities" },
   { en: "Gujarat Tourism – Prabhas Patan Museum", gu: "ગુજરાત ટુરિઝમ – પ્રભાસ પાટણ મ્યુઝિયમ", href: "https://gujarattourism.com/saurashtra/gir-somnath/prabhas-patan-museum.html" },
   { en: "Gujarat Tourism – Bhalka Tirth", gu: "ગુજરાત ટુરિઝમ – ભાલકા તીર્થ", href: "https://gujarattourism.com/saurashtra/gir-somnath/bhalka-tirth.html" },
   { en: "Gujarat Tourism – Triveni Sangam", gu: "ગુજરાત ટુરિઝમ – ત્રિવેણી સંગમ", href: "https://www.gujarattourism.com/saurashtra/gir-somnath/triveni-sangam.html" },
@@ -727,8 +730,8 @@ export const I18N = {
   toastLang: { en: "Language: English", gu: "ભાષા: ગુજરાતી" },
   sourcesTitle: { en: "Sources", gu: "સ્ત્રોત" },
   sourcesIntro: {
-    en: "Temple trust and official tourism pages; unverified items remain Verification Pending. Last checked: 2026-12-22.",
-    gu: "મંદિર ટ્રસ્ટ અને સત્તાવાર પ્રવાસન પેજ; અનિશ્ચિત માહિતી ચકાસણી બાકી છે. છેલ્લે ચકાસ્યું: 2026-12-22.",
+    en: "Temple trust and official tourism pages; unverified museum fees and other unconfirmed details remain marked for local confirmation. Last checked: 2026-12-31.",
+    gu: "મંદિર ટ્રસ્ટ અને સત્તાવાર પ્રવાસન પેજ; મ્યુઝિયમ ફી તથા અન્ય અચકાસેલી વિગતો માટે સ્થળ પર ખાતરી કરવી. છેલ્લે ચકાસ્યું: 2026-12-31.",
   },
 };
 

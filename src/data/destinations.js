@@ -47,7 +47,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ડુમસ બીચ પેજ પર કોઈ ચોક્કસ શ્રેષ્ઠ મહિનો અથવા ઋતુ દર્શાવેલી નથી. દરિયાકિનારે જતાં પહેલાં હવામાન અને સ્થાનિક દરિયાઈ પરિસ્થિતિ તપાસો; મજબૂત પ્રવાહ અને અંધારાના જોખમને ધ્યાનમાં રાખીને દિવસના પ્રકાશમાં મુલાકાત રાખો.",
+          "en": "Gujarat Tourism's Dumas Beach page does not specify a single best month or season. Check the weather and local sea conditions before visiting; plan in daylight, keeping strong currents and after-dark risks in mind."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -57,25 +61,25 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "પ્રવેશ મફત અને બીચ 24 કલાક ખુલ્લો હોવાનું જણાવાય છે, પરંતુ ઘણા સ્ત્રોતો દિવસના અજવાળામાં જ જવાની સલાહ આપે છે.",
-          "en": "Entry is said to be free and the beach open 24 hours, but many sources advise visiting only in daylight."
-        },
-        "note": {
-          "gu": "એક સ્ત્રોત મુજબ સાંજે 6 પછી બીચ ખાલી કરાવાય છે – સત્તાવાર સમય ચકાસવો.",
-          "en": "One source says the beach is cleared after 6 pm – verify the official timing."
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર ડુમસ બીચ પેજ પર પ્રવેશ ફી અથવા જાહેર મુલાકાત સમય દર્શાવેલો નથી. તેથી ફી/સમય અંગે નિશ્ચિત દાવો ન કરો; મુલાકાતના દિવસે સ્થાનિક સૂચના તપાસો અને દિવસના અજવાળામાં જ જાઓ.",
+          "en": "Gujarat Tourism's official Dumas Beach page does not publish an entry fee or public visiting hours. Do not assume a fee or 24-hour access; check local notices on the day and visit in daylight."
         }
       },
       "timeNeeded": {
-        "status": "draft",
+        "status": "estimate",
         "text": {
-          "gu": "લગભગ 2–3 કલાક (પ્રવાસ સહિત).",
-          "en": "About 2–3 hours (including travel)."
+          "gu": "સુરત શહેરથી આવવા-જવાનો સમય સહિત આશરે 2–3 કલાકનું આયોજન રાખો. બીચ પર કેટલો સમય રોકાવું તે હવામાન, ભીડ અને તમારી પ્રવૃત્તિઓ પર આધારિત છે; આ પ્રવાસી આયોજનનો અંદાજ છે, સત્તાવાર સમયમર્યાદા નથી.",
+          "en": "Allow about 2–3 hours including travel from Surat city. Time at the beach depends on weather, crowds and activities; this is a planning estimate, not an official visit-duration limit."
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર સુરતનાં રહેવાના વિકલ્પ તરીકે Lords Plaza, The Gateway Hotel Athwalines અને The Grand Bhagwati દર્શાવ્યાં છે. ડુમસ નજીક ખાણીપીણી માટે સ્થાનિક દુકાનો/રેસ્ટોરન્ટની ઉપલબ્ધતા સ્થળ પર તપાસો; હોટેલના દર અને રૂમ ઉપલબ્ધતા સીધા ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Lords Plaza, The Gateway Hotel Athwalines and The Grand Bhagwati as accommodation options in Surat. Check local shops/restaurants near Dumas for current food availability, and confirm hotel rates and room availability directly."
+        }
       },
       "safety": {
         "status": "checked",
@@ -88,6 +92,10 @@ export const destinations = [
     "officialUrl": "https://www.gujarattourism.com/south-zone/surat/dumas-beach.html",
     "sources": [
       {
+        "label": "Dumas Beach – Gujarat Tourism (access, stay and local guidance)",
+        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -96,7 +104,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Dumas Beach Surat"
   },
   {
@@ -152,7 +160,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "items": {
+          "en": [
+            "October to March: pleasant, 15–28°C.",
+            "July to September: rain and greenery.",
+            "April to June: hot, 28–40°C."
+          ],
+          "gu": [
+            "ઑક્ટોબર થી માર્ચ: ખુશનુમા, 15–28°C.",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ અને લીલોતરી.",
+            "એપ્રિલ થી જૂન: ગરમી, 28–40°C."
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -176,13 +196,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના Trip Plannerમાં સુરત માટે નોંધાયેલાં હોટેલ વિકલ્પો દર્શાવ્યાં છે. શહેરની ઓળખ સુરતી ખાણીપીણીથી પણ છે; ગુજરાત ટુરિઝમની cuisine માહિતી મુજબ સુરતનું જમણ ખાસ જાણીતું છે. હોટેલની હાલની નોંધણી, દર અને રેસ્ટોરન્ટના સમય સીધા ખાતરી કરો.",
+          "en": "Gujarat Tourism's Trip Planner lists registered accommodation options in Surat. The city is also known for its local food culture; Gujarat Tourism specifically highlights Surat's dining. Confirm current hotel registration, rates and restaurant hours directly."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Surat accommodation listings",
+        "url": "https://gujarattourism.com/tripplanner/details/100"
+      },
+      {
+        "label": "Gujarat Tourism – Gujarati Cuisines",
+        "url": "https://gujarattourism.com/gujarati-cuisines.html"
+      },
       {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
@@ -273,24 +317,31 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "draft",
+        "status": "estimate",
         "text": {
-          "gu": "1–2 દિવસ.",
-          "en": "1–2 days."
+          "gu": "સાપુતારા અને આસપાસનાં સ્થળો જોવા માટે 1–2 દિવસનું આયોજન ઉપયોગી થઈ શકે છે. આ પ્રવાસી આયોજનનો અંદાજ છે; ચોક્કસ સમય તમારી પસંદ કરેલી પ્રવૃત્તિઓ અને રસ્તાની સ્થિતિ પર આધારિત છે.",
+          "en": "A 1–2 day plan can be useful for Saputara and nearby attractions. This is a visitor-planning estimate; the exact duration depends on selected activities and road conditions."
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર Saputaraમાં Toran Hill Resort રહેવાના વિકલ્પ તરીકે દર્શાવ્યું છે. ભોજન માટે Saputara townના હોટેલ/રેસ્ટોરન્ટ ઉપલબ્ધ હોય છે; ખાસ કરીને સપ્તાહાંત અને રજાઓમાં રૂમ તથા ભોજનની વ્યવસ્થા અગાઉથી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Toran Hill Resort as an accommodation option in Saputara. Hotels and restaurants are available in Saputara town; confirm room and meal arrangements in advance, especially on weekends and holidays."
+        }
       },
       "safety": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ચોમાસામાં ઘાટ રસ્તા અને ધુમ્મસમાં સાવચેતીથી વાહન ચલાવો.",
-          "en": "Drive carefully on ghat roads and in fog, especially in the monsoon."
+          "gu": "ઘાટ રસ્તા પર ધીમે અને સાવચેતીથી વાહન ચલાવો. ધુમ્મસ અથવા ભારે વરસાદમાં દૃશ્યતા ઘટે તો સુરક્ષિત જગ્યાએ રોકાઓ; પાણી ભરાયેલા અથવા બંધ રસ્તા પર આગળ ન વધો.",
+          "en": "Drive slowly and carefully on the ghat roads. If fog or heavy rain reduces visibility, stop at a safe place; do not proceed through flooded or closed roads."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પર્વતીય માર્ગ સલામતી માર્ગદર્શન છે; સ્થાનિક પોલીસ અને હવામાનની સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general hill-road safety guidance; follow local police and weather advisories first."
         }
       }
     },
-    "officialUrl": "https://gujarattourism.com/south-zone/dang/saputara.html",
     "sources": [
       {
         "label": "Gujarat Tourism – Saputara Lake and hill-station overview",
@@ -337,10 +388,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ગીરા ધોધ સાપુતારા–વઘઈ રસ્તાની નજીક આવેલો ધોધ છે અને ડાંગ વિસ્તારનું લોકપ્રિય સ્થળ ગણાય છે.",
-          "en": "Gira Waterfall lies near the Saputara–Waghai road and is a popular spot in the Dang area."
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ગીરા ધોધ ડાંગ જિલ્લાના વઘઈ નજીક આવેલો મોસમી ધોધ છે; તે સાપુતારા–વઘઈ માર્ગ પરથી પહોંચી શકાય છે.",
+          "en": "Gujarat Tourism describes Gira Waterfall as a seasonal waterfall near Waghai in Dang district, accessible from the Saputara–Waghai route."
         }
       },
       "attractions": {
@@ -388,20 +439,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "2–3 કલાક.",
+          "en": "2–3 hours."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ગીરા ધોધ માટે નજીકના રહેવાના વિકલ્પ તરીકે Saputaraનું Toran Hill Resort દર્શાવે છે. વઘઈ અને સાપુતારા વિસ્તારમાં રૂમ/ભોજનની વ્યવસ્થા ઉપલબ્ધતા મુજબ બદલાય છે; ખાસ કરીને ચોમાસા અને રજાઓમાં પહેલાંથી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Toran Hill Resort in Saputara as an accommodation option for the Gira Waterfalls area. Room and meal arrangements around Waghai and Saputara vary with availability; confirm in advance, especially during monsoon and holidays."
+        }
       },
       "safety": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ચોમાસામાં ખડકો લપસણા હોય છે; પાણીના વહેણથી દૂર રહો અને ભારે વરસાદમાં જવાનું ટાળો.",
-          "en": "Rocks are slippery in the monsoon; keep away from the flowing water and avoid going in heavy rain."
+          "gu": "ધોધ પાસેના ખડકો અને પથ્થર ભીના હોય ત્યારે ખૂબ લપસણા બને છે. ભારે વરસાદ અથવા તેજ પાણીના વહેણમાં ધોધની નજીક ન જાઓ, પાણીમાં ન ઉતરો અને સ્થાનિક પ્રતિબંધોનું પાલન કરો.",
+          "en": "Rocks around the waterfall become very slippery when wet. Stay away from the falls during heavy rain or strong flow, do not enter the water, and follow local restrictions."
+        },
+        "note": {
+          "gu": "આ સામાન્ય ધોધ-સ્થળ સલામતી માર્ગદર્શન છે; સ્થળ પરના વન વિભાગ/સ્થાનિક સૂચનોને પ્રાથમિકતા આપો.",
+          "en": "This is general waterfall-site safety guidance; follow Forest Department and local on-site instructions first."
         }
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – gira-waterfall",
+        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – gira-waterfall",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
@@ -505,13 +572,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "આહવા, વઘઈ અને સાપુતારામાં સ્થાનિક ગુજરાતી/આદિવાસી પ્રભાવવાળી સાદી થાળી અને મોસમી ખાદ્યપદાર્થો શોધી શકાય; મેનુ સ્થળ પ્રમાણે બદલાય.",
+          "en": "Look for simple Gujarati and Adivasi-influenced meals and seasonal foods in Ahwa, Waghai and Saputara; menus vary by venue."
+        },
+        "note": {
+          "gu": "વિશિષ્ટ પરંપરાગત વાનગીઓની ઉપલબ્ધતા અંગે સત્તાવાર મેનુ ચકાસવું.",
+          "en": "Check venue menus for availability of specific traditional dishes."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official transport guidance – dang-region",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
@@ -549,14 +636,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "વિલ્સન હિલ્સ વલસાડ જિલ્લાના ધરમપુર વિસ્તારમાં આવેલું હિલ સ્ટેશન છે.",
-          "en": "Wilson Hills is a hill station in the Dharampur area of Valsad district."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "વિલ્સન હિલ્સ વલસાડ જિલ્લાના ધરમપુર તાલુકા નજીક આવેલું હિલ સ્ટેશન છે. ગુજરાત ટુરિઝમ મુજબ તે ધરમપુરથી આશરે 27 કિમી દૂર છે.",
+          "en": "Wilson Hills is a hill station near Dharampur Taluka in Valsad district. Gujarat Tourism places it about 27 km from Dharampur town."
         }
       },
       "attractions": {
@@ -613,13 +696,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Local stalls along the Dharampur–Wilson Hills route may offer tea, corn, pakoras and simple Dangi/Gujarati snacks. Availability is seasonal and not guaranteed; carry water and check locally.",
+          "gu": "ધરમપુર–વિલ્સન હિલ્સ માર્ગ પરના સ્થાનિક સ્ટૉલમાં ચા, મકાઈ, પકોડા અને સાદા ડાંગી/ગુજરાતી નાસ્તા મળી શકે. ઉપલબ્ધતા મોસમી છે અને ખાતરીપૂર્વક નથી; પાણી સાથે રાખો અને સ્થળ પર પૂછો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – wilson-hills",
+        "url": "https://gujarattourism.com/south-zone/valsad/wilson-hills.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – wilson-hills",
         "url": "https://gujarattourism.com/south-zone/valsad/wilson-hills.html"
@@ -657,14 +760,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "તિથલ બીચ વલસાડ શહેર નજીક અરબી સમુદ્રના કિનારે આવેલો દરિયાકિનારો છે.",
-          "en": "Tithal Beach is a beach on the Arabian Sea coast near Valsad city."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "તિથલ બીચ વલસાડ શહેરથી આશરે 4 કિમી પશ્ચિમે અરબી સમુદ્રના કિનારે આવેલો છે.",
+          "en": "Tithal Beach is on the Arabian Sea coast about 4 km west of Valsad city."
         }
       },
       "attractions": {
@@ -691,7 +790,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -715,13 +822,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "પ્રખ્યાત બીચસાઇડ નાસ્તા: તાજા વલસાડી બટાકા ભજિયા, દાબેલી, ભેળ પુરી, રગડા પેટીસ, સ્વીટ કોર્ન (ભુટ્ટો), નાળિયેર પાણી અને સ્થાનિક કુલ્ફી નિયત ફૂડ કોર્ટ અને સ્ટોલ પર મળે છે.",
+          "en": "Famous beachside snacks: Freshly prepared Valsadi batata bhajiya, dabeli, bhel puri, ragda pattice, sweet corn (bhutta), coconut water, and local kulfi available at the designated food court and stalls."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – tithal-beach",
+        "url": "https://valsad.nic.in/tourist-place/tithal/"
+      },
+      {
+        "label": "Valsad District Administration – Tithal Beach",
+        "url": "https://valsad.nic.in/tourist-place/tithal/"
+      },
+      {
+        "label": "Official visitor and access information – tithal-beach",
+        "url": "https://valsad.nic.in/tourist-place/tithal/"
+      },
       {
         "label": "Official transport guidance – tithal-beach",
         "url": "https://valsad.nic.in/tourist-place/tithal/"
@@ -763,14 +894,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ઉકાઈ ડેમ તાપી નદી પર આવેલો મોટો બંધ છે, જેનું જળાશય \"વલ્લભ સાગર\" તરીકે ઓળખાય છે.",
-          "en": "Ukai Dam is a large dam on the Tapi river; its reservoir is known as \"Vallabh Sagar\"."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "ઉકાઈ ડેમ તાપી નદી પર આવેલો બંધ છે અને તેનું જળાશય વલ્લભ સાગર તરીકે ઓળખાય છે. ગુજરાત સરકારના તાપી જિલ્લા અહેવાલમાં તેને રાજ્ય માટે મહત્ત્વનો જળસ્ત્રોત ગણાવ્યો છે.",
+          "en": "Ukai Dam is built on the Tapi River and its reservoir is known as Vallabh Sagar. A Gujarat Government district report describes it as an important water source for the state."
         }
       },
       "attractions": {
@@ -797,7 +924,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -821,13 +956,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Small eateries in nearby Songadh and Vyara may offer Gujarati and local tribal-style snacks. Food outlets at the dam viewpoints are not confirmed; carry water and arrange a meal in town.",
+          "gu": "નજીકના સોનગઢ અને વ્યારામાં નાના ભોજનાલયોમાં ગુજરાતી અને સ્થાનિક આદિવાસી શૈલીના નાસ્તા મળી શકે. ડેમ વ્યૂપોઇન્ટ પર ભોજનની દુકાનોની પુષ્ટિ નથી; પાણી સાથે રાખો અને નગરમાં ભોજન ગોઠવો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – ukai-dam",
+        "url": "https://gujhd.gujarat.gov.in/document/HD-Reports/District/District-human-Development-Report-Tapi.pdf"
+      },
+      {
+        "label": "Tapi District Administration – district information",
+        "url": "https://tapi.nic.in/history/"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access information – ukai-dam",
         "url": "https://tapi.nic.in/history/"
@@ -865,14 +1024,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "કબીરવડ ભરૂચ જિલ્લામાં નર્મદા નદીના ટાપુ પર આવેલો વિશાળ વડલો છે, જે સંત કબીર સાથે જોડાયેલો મનાય છે.",
-          "en": "Kabirvad is a huge banyan tree on an island in the Narmada river in Bharuch district, believed to be linked with Saint Kabir."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "કબીરવડ ભરૂચ જિલ્લામાં નર્મદા નદીના ટાપુ પર આવેલું વિશાળ વડનું વૃક્ષ અને તેની આસપાસનો વિસ્તાર છે; તે સંત કબીર સાથે જોડાયેલી લોકપરંપરા માટે જાણીતો છે.",
+          "en": "Kabirvad is a large banyan tree and surrounding area on an island in the Narmada River in Bharuch district, associated with local traditions about Saint Kabir."
         }
       },
       "attractions": {
@@ -899,7 +1054,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -923,13 +1086,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Small snack stalls may operate near Shuklatirth Jetty or the island entrance, but regular meal service is not confirmed. Carry drinking water and plan a full meal in Bharuch.",
+          "gu": "શુક્લતીર્થ જેટી અથવા ટાપુના પ્રવેશ પાસે નાના નાસ્તાના સ્ટૉલ હોઈ શકે, પરંતુ નિયમિત ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પૂરું ભોજન ભરૂચમાં ગોઠવો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – kabirvad",
+        "url": "https://gujarattourism.com/central-zone/bharuch/kabirvad.html"
+      },
+      {
+        "label": "Gujarat Tourism Trip Planner – Kabirvad",
+        "url": "https://gujarattourism.com/tripplanner/details/180"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – kabirvad (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/180"
@@ -972,14 +1159,10 @@ export const destinations = [
     "bonus": true,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "સ્ટેચ્યુ ઓફ યુનિટી નર્મદા જિલ્લાના કેવડિયા ખાતે સરદાર વલ્લભભાઈ પટેલને સમર્પિત 182 મીટર ઊંચી પ્રતિમા છે, જેનું ઉદ્ઘાટન 31 ઑક્ટોબર 2018ના રોજ થયું હતું.",
-          "en": "The Statue of Unity at Kevadia in Narmada district is a 182 m statue dedicated to Sardar Vallabhbhai Patel, inaugurated on 31 October 2018."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "સ્ટેચ્યુ ઓફ યુનિટી એકતા નગર (કેવડિયા), નર્મદા જિલ્લામાં આવેલી સરદાર વલ્લભભાઈ પટેલની 182 મીટર ઊંચી પ્રતિમા છે; તેનું ઉદ્ઘાટન 31 ઑક્ટોબર 2018ના રોજ થયું હતું.",
+          "en": "The Statue of Unity is a 182-metre statue of Sardar Vallabhbhai Patel at Ekta Nagar (Kevadia) in Narmada district, inaugurated on 31 October 2018."
         }
       },
       "attractions": {
@@ -1040,13 +1223,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ એકતા ફૂડ કોર્ટમાં ભારતીય તથા આંતરરાષ્ટ્રીય વાનગીઓ મળે છે અને સ્ટેચ્યુ નજીક બસ શટલ પાર્કિંગ પાસે અમૂલ કેફે છે. ખાવા-પીવાની સુવિધા માટે આ સ્થળોનો ઉપયોગ કરી શકાય છે. એકતા નગરમાં રહેવાના વિકલ્પો અને રૂમ ઉપલબ્ધતા સત્તાવાર ટિકિટ/બુકિંગ પોર્ટલ પર તપાસો.",
+          "en": "Gujarat Tourism lists Ekta Food Court, serving Indian and international cuisine, and an Amul Cafe near the Statue bus-shuttle parking. These are on-site food options. Check the official ticket/booking portal for Ekta Nagar accommodation options and room availability."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – statue-of-unity",
+        "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – accommodation and food information – statue-of-unity",
+        "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
+      },
       {
         "label": "Statue of Unity – Official ticket portal visitor duration",
         "url": "https://www.soutickets.in/attractions/statue-of-unity"
@@ -1102,14 +1309,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "સોમનાથને ભગવાન શિવના બાર જ્યોતિર્લિંગોમાં પ્રથમ ગણવામાં આવે છે; તે વેરાવળ નજીક અરબી સમુદ્રના કિનારે આવેલું છે.",
-          "en": "Somnath is revered as the first of the twelve Jyotirlingas of Lord Shiva, on the Arabian Sea coast near Veraval."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "સોમનાથ મંદિર વેરાવળ નજીક અરબી સમુદ્રના કિનારે આવેલું છે અને ભગવાન શિવના બાર જ્યોતિર્લિંગોમાંનું એક છે.",
+          "en": "Somnath Temple stands on the Arabian Sea coast near Veraval and is one of the twelve Jyotirlingas dedicated to Lord Shiva."
         }
       },
       "attractions": {
@@ -1168,13 +1371,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર Somnath વિસ્તારમાં Asiatic Lion Lodge અને LEO Resorts (Junagadh) રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. સોમનાથ શહેરમાં મંદિર અને બીચની આસપાસ ભોજનના વિકલ્પો મળે છે; ચોક્કસ રેસ્ટોરન્ટ, સમય અને રૂમ દર પ્રવાસ પહેલાં સીધા તપાસો.",
+          "en": "Gujarat Tourism lists Asiatic Lion Lodge and LEO Resorts (Junagadh) as accommodation options for the Somnath area. Food options are available around Somnath town near the temple and beach; confirm specific restaurants, hours and room rates directly before travelling."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – somnath",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – accommodation and food information – somnath",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – somnath (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/262"
@@ -1224,14 +1451,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ગીર એ વિશ્વનું એકમાત્ર સ્થળ છે જ્યાં એશિયાટિક સિંહો જંગલમાં રહે છે.",
-          "en": "Gir is the only place in the world where Asiatic lions live in the wild."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "ગીર રાષ્ટ્રીય ઉદ્યાન અને અભયારણ્ય ગુજરાતમાં એશિયાટિક સિંહનું મુખ્ય કુદરતી નિવાસસ્થાન છે. સફારી અને પ્રવેશ માટે ગુજરાત વન વિભાગના નિયમો લાગુ પડે છે.",
+          "en": "Gir National Park and Sanctuary is the principal natural habitat of Asiatic lions in Gujarat. Gujarat Forest Department rules apply to entry and safari visits."
         }
       },
       "attractions": {
@@ -1288,7 +1511,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ગીરની આસપાસ Gir Jungle Lodge, Asiatic Lion Lodge અને The Fern – Gir Forest Resort જેવા રહેવાના વિકલ્પો દર્શાવે છે. જંગલ સફારીના દિવસો માટે સાસણ-ગીર નજીક રહેવાની ગોઠવણ કરો. ભોજનની સુવિધા, દર અને રૂમ ઉપલબ્ધતા બુકિંગ પહેલાં સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists accommodation options around Gir including Gir Jungle Lodge, Asiatic Lion Lodge and The Fern – Gir Forest Resort. For safari days, arrange a stay near Sasan Gir. Confirm meal facilities, rates and room availability directly before booking."
+        }
       },
       "safety": {
         "status": "checked",
@@ -1299,6 +1526,14 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – gir-national-park",
+        "url": "https://girlion.gujarat.gov.in/AboutGir.aspx"
+      },
+      {
+        "label": "Gir National Park – Gujarat Tourism (stay and visitor information)",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/gir-national-park1.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – Gir National Park (duration and transport)",
         "url": "https://gujarattourism.com/tripplanner/details/257"
@@ -1344,14 +1579,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "કચ્છનું મોટું રણ એક વિશાળ મોસમી ખારું મેદાન છે, જે સફેદ મીઠાના રણ જેવું દેખાય છે; શિયાળામાં અહીં રણ ઉત્સવ યોજાય છે.",
-          "en": "The Great Rann of Kutch is a vast seasonal salt marsh that looks like a white salt desert; the Rann Utsav is held here in winter."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "કચ્છનું મોટું રણ કચ્છ જિલ્લામાં આવેલું વિશાળ મોસમી ખારું મેદાન છે, જે શિયાળામાં સફેદ મીઠાના રણ જેવા દૃશ્ય માટે જાણીતું છે.",
+          "en": "The Great Rann of Kutch is a vast seasonal salt marsh in Kutch district, known in winter for its white salt-desert landscape."
         }
       },
       "attractions": {
@@ -1410,13 +1641,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ગ્રેટ રણ ઓફ કચ્છ પેજ પર Vijay Vilas Palace (Mandvi) અને Mahefeel E Rann Resort રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. ધોરડો/રણ ઉત્સવ વિસ્તારમાં ભોજનની વ્યવસ્થા મોસમ અને પેકેજ પ્રમાણે બદલાઈ શકે છે; બુકિંગ પહેલાં ભોજન સામેલ છે કે નહીં અને રૂમ ઉપલબ્ધતા સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Vijay Vilas Palace (Mandvi) and Mahefeel E Rann Resort as accommodation options for the Great Rann area. Food arrangements around Dhordo/Rann Utsav may vary by season and package; confirm whether meals are included and check room availability before booking."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – rann-of-kutch",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/great-rann-of-kutch.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – accommodation and food information – rann-of-kutch",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/great-rann-of-kutch.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – rann-of-kutch (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/607"
@@ -1458,14 +1713,10 @@ export const destinations = [
     "image": "/images/destinations/dwarka/hero/dwarka-temple-by-sea.webp",
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "દ્વારકા (દેવભૂમિ દ્વારકા જિલ્લો) કાઠિયાવાડ દ્વીપકલ્પના પશ્ચિમ છેડે આવેલું છે. તે ચાર ધામ તીર્થોમાંનું એક છે અને ભગવાન કૃષ્ણ સાથે જોડાયેલું છે. દ્વારકાધીશ (જગત મંદિર) અહીંનું મુખ્ય મંદિર છે.",
-          "en": "Dwarka (Devbhumi Dwarka district) lies at the western tip of the Kathiawar peninsula. It is one of the four Char Dham pilgrimage sites and is associated with Lord Krishna. The Dwarkadhish (Jagat Mandir) temple is its main shrine."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "દ્વારકા દેવભૂમિ દ્વારકા જિલ્લામાં કાઠિયાવાડના પશ્ચિમ છેડે આવેલું પ્રાચીન તીર્થસ્થળ છે. દ્વારકાધીશ (જગત મંદિર) અહીંનું મુખ્ય મંદિર છે.",
+          "en": "Dwarka is an ancient pilgrimage town at the western tip of Kathiawar in Devbhumi Dwarka district. Dwarkadhish (Jagat Mandir) is its principal temple."
         }
       },
       "attractions": {
@@ -1534,13 +1785,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ દ્વારકા માટે Toran Tourist Bungalow અને Mercure Dwarka જેવા રહેવાના વિકલ્પો દર્શાવે છે; Jamnagarમાં Hotel Keshwara's Residency પણ યાદીમાં છે. દ્વારકામાં મંદિર વિસ્તારની આસપાસ ભોજનના વિકલ્પો છે. રૂમ ઉપલબ્ધતા, ભોજન અને દર સીધા હોટેલ સાથે ખાતરી કરો.",
+          "en": "Gujarat Tourism lists accommodation options for Dwarka including Toran Tourist Bungalow and Mercure Dwarka; Hotel Keshwara's Residency in Jamnagar is also listed. Food options are available around Dwarka's temple area. Confirm room availability, meals and rates directly with the property."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – accommodation and food information – dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – dwarka (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/305"
@@ -1636,13 +1911,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ બેટ દ્વારકા માટે Mercure Dwarka, Hotel Keshwara's Residency (Jamnagar) અને Chouki Dhani (Rajkot) જેવા રહેવાના વિકલ્પો દર્શાવે છે. બેટ દ્વારકાની મુલાકાત માટે દ્વારકા/ઓખામાં રોકાણ વધુ અનુકૂળ હોઈ શકે છે; રૂમ અને ભોજનની વ્યવસ્થા સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists options for Bet Dwarka including Mercure Dwarka, Hotel Keshwara's Residency (Jamnagar) and Chouki Dhani (Rajkot). Staying in Dwarka or Okha may be more convenient for the ferry visit; confirm rooms and meals directly."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor and access information – bet-dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/bet-dwarka.html"
+      },
+      {
+        "label": "Gujarat Tourism – stay and food guidance – bet-dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/bet-dwarka.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – bet-dwarka",
         "url": "https://gujarattourism.com/tripplanner/details/313"
@@ -1726,13 +2021,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ નાગેશ્વર જ્યોતિર્લિંગ માટે Mercure Dwarka અને Hotel Keshwara's Residency (Jamnagar) જેવા રહેવાના વિકલ્પો દર્શાવે છે. મંદિર દ્વારકાથી આશરે 18 કિમી છે, તેથી દ્વારકામાં રોકાણ અને ભોજનની ગોઠવણ કરી શકાય છે; દર અને ઉપલબ્ધતા સીધી તપાસો.",
+          "en": "Gujarat Tourism lists accommodation options for Nageshwar Jyotirlinga including Mercure Dwarka and Hotel Keshwara's Residency (Jamnagar). The temple is about 18 km from Dwarka, so staying and dining in Dwarka is practical; check rates and availability directly."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – stay and food guidance – nageshwar-jyotirlinga",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/nageshwar-jyotirlinga.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – nageshwar-jyotirlinga",
         "url": "https://gujarattourism.com/tripplanner/details/312"
@@ -1816,13 +2131,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દ્વારકા શહેરમાં: ગુજરાતી થાળી, ખમણ ઢોકળાં, ફાફડા-જલેબી, ગાંઠિયા, ગુજરાતી કઢી અને મોહનથાળ.",
+          "en": "In Dwarka town: Gujarati thali, khaman dhokla, fafda-jalebi, gathiya, Gujarati kadhi and mohanthal."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – rukmini-temple",
         "url": "https://gujarattourism.com/tripplanner/details/307"
@@ -1878,7 +2209,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -1895,16 +2234,48 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The reviewed official pages do not publish a visit-duration estimate. Allow extra time to see both the memorial and Gandhi’s adjacent ancestral home.",
+          "gu": "ચકાસેલા સત્તાવાર પેજમાં મુલાકાતનો સમયગાળો આપેલો નથી. સ્મારક અને બાજુમાં આવેલું ગાંધીજીનું પૈતૃક ઘર બંને જોવા વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના કીર્તિ મંદિર, પોરબંદર પેજ પર રહેવાના વિકલ્પ તરીકે Asiatic Lion Lodge દર્શાવ્યું છે. પોરબંદર શહેરમાં ભોજન અને હોટેલના વિકલ્પો માટે સ્થાનિક નોંધાયેલ વ્યવસાયોની હાલની માહિતી તપાસો; બુકિંગ પહેલાં દર અને રૂમ ઉપલબ્ધતા ખાતરી કરો.",
+          "en": "Gujarat Tourism's Kirti Mandir, Porbandar page lists Asiatic Lion Lodge as an accommodation option. For dining and hotels in Porbandar, check current details of local registered businesses; confirm rates and room availability before booking."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Gujarat Tourism – Kirti Mandir, Porbandar",
+        "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – stay and food guidance – kirti-mandir",
+        "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
+      },
       {
         "label": "Gujarat Tourism – Kirti Mandir, Porbandar",
         "url": "https://gujarattourism.com/saurashtra/porbandar/kirti-mandir.html"
@@ -1914,7 +2285,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat/porbandar/kirti-mandir"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Kirti Mandir, Porbandar"
   },
   {
@@ -1977,16 +2348,44 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "About 2 hours according to Gujarat Tourism’s trip planner; take time to view the carvings and stepwell levels.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ આશરે 2 કલાક; કોતરણી અને વાવના વિવિધ સ્તરો જોવા સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ અડાલજની વાવ માટે The House of Mangaldas Girdhardas અને 7Wonders Hotel Gandhinagar જેવા રહેવાના વિકલ્પો દર્શાવે છે. વાવ અમદાવાદથી આશરે 19 કિમી છે; ભોજન અને વધુ હોટેલ વિકલ્પો માટે અમદાવાદ/ગાંધીનગરમાં આયોજન કરો અને બુકિંગ પહેલાં ઉપલબ્ધતા તપાસો.",
+          "en": "Gujarat Tourism lists accommodation options for Adalaj ni Vav including The House of Mangaldas Girdhardas and 7Wonders Hotel Gandhinagar. The stepwell is about 19 km from Ahmedabad; plan dining and additional hotel options in Ahmedabad/Gandhinagar and confirm availability before booking."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – stay and food guidance – adalaj-ni-vav",
+        "url": "https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html"
+      },
       {
         "label": "Gujarat Tourism – Adalaj ni Vav",
         "url": "https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html"
@@ -1996,7 +2395,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat/gandhinagar/adalaj-stepwell"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Adalaj Stepwell, Gandhinagar"
   },
   {
@@ -2040,7 +2439,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2057,16 +2464,48 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 2.5 hours for the museum visit, based on Gujarat Tourism’s trip planner.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મ્યુઝિયમ મુલાકાત માટે આશરે 2.5 કલાક રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના વોટસન મ્યુઝિયમ પેજ પર રાજકોટમાં The Basil Park, Chouki Dhani અને Seasons Hotel રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. મ્યુઝિયમ Jubilee Garden વિસ્તારમાં છે; ભોજન માટે રાજકોટ શહેરમાં વિકલ્પો પસંદ કરો અને હોટેલના દર/સમય સીધા ખાતરી કરો.",
+          "en": "Gujarat Tourism lists The Basil Park, Chouki Dhani and Seasons Hotel as accommodation options in Rajkot for Watson Museum visitors. The museum is in the Jubilee Garden area; choose dining options in Rajkot city and confirm hotel rates and hours directly."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Gujarat Tourism – Watson Museum",
+        "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
+      {
+        "label": "Gujarat Tourism – stay and food guidance – watson-museum",
+        "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
+      },
       {
         "label": "Gujarat Tourism – Watson Museum, Rajkot",
         "url": "https://gujarattourism.com/saurashtra/rajkot/watson-museum.html"
@@ -2076,7 +2515,7 @@ export const destinations = [
         "url": "https://rajkot.nic.in/tourist-place/watson-museum/"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Watson Museum, Rajkot"
   },
   {
@@ -2148,7 +2587,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official park information does not confirm food service on the islands or during boat trips. Eat in Jamnagar before departure and carry water in accordance with the operator’s rules; do not leave food waste in the sanctuary.",
+          "gu": "સત્તાવાર પાર્ક માહિતીમાં ટાપુઓ પર અથવા બોટ મુસાફરી દરમિયાન ભોજન સેવાની પુષ્ટિ નથી. નીકળતાં પહેલાં જામનગરમાં ભોજન કરો અને ઓપરેટરના નિયમ મુજબ પાણી સાથે રાખો; અભયારણ્યમાં ખાદ્ય કચરો ન છોડો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2210,7 +2653,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2227,22 +2678,46 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours for the safari-park visit. Confirm the actual safari slot and reporting time when booking.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સફારી પાર્કની મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. બુકિંગ સમયે વાસ્તવિક સફારી સ્લોટ અને રિપોર્ટિંગ સમયની પુષ્ટિ કરો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official park page does not confirm a food outlet inside Ambardi Safari Park. Arrange meals in Dhari before or after the safari and carry drinking water.",
+          "gu": "સત્તાવાર પાર્ક પેજમાં આંબરડી સફારી પાર્કની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. સફારી પહેલાં કે પછી ધારીમાં ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
       {
         "label": "Gujarat Tourism – Ambardi Safari Park",
         "url": "https://gujarattourism.com/saurashtra/amreli/ambardi-safari-park.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
+      {
+        "label": "Gujarat Tourism – Ambardi Safari Park",
+        "url": "https://gujarattourism.com/saurashtra/amreli/ambardi-safari-park.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ambardi Safari Park, Dhari, Amreli"
   },
   {
@@ -2282,7 +2757,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2299,22 +2782,46 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1 hour for Kashtabhanjan Hanumanji Temple. Allow additional time for the separate BAPS Swaminarayan Mandir visit and queues.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ કષ્ટભંજન હનુમાનજી મંદિર માટે આશરે 1 કલાક રાખો. અલગ આવેલા BAPS સ્વામિનારાયણ મંદિરના દર્શન અને કતાર માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The BAPS campus has a vegetarian Premvati Food Centre (snacks and food), listed as open 9:00 AM–8:30 PM. Food and drinks are not allowed inside the Mandir, Haveli or Exhibition. Recheck hours on the official visitor page before travelling.",
+          "gu": "BAPS પરિસરમાં શાકાહારી પ્રેમવતી ફૂડ સેન્ટર (નાસ્તો અને ભોજન) છે; સત્તાવાર માહિતી મુજબ સમય સવારે 9:00 થી રાત્રે 8:30 છે. મંદિર, હવેલી અને પ્રદર્શનની અંદર ખોરાક-પીણાં લઈ જવાની મંજૂરી નથી. પ્રવાસ પહેલાં સત્તાવાર મુલાકાત પેજ પર સમય ફરી તપાસો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – BAPS Shri Swaminarayan Mandir, Sarangpur",
+        "url": "https://gujarattourism.com/saurashtra/botad/baps-shri-swaminarayan-mandir--sarangpur.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – BAPS Swaminarayan Mandir, Sarangpur",
         "url": "https://gujarattourism.com/saurashtra/botad/baps-shri-swaminarayan-mandir--sarangpur.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "BAPS Swaminarayan Mandir, Sarangpur, Botad"
   },
   {
@@ -2360,7 +2867,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; steps can be slippery",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2384,13 +2903,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official heritage page does not list food outlets or menus for the monuments. Plan meals in Morbi town and check local opening hours.",
+          "gu": "સત્તાવાર હેરિટેજ પેજ સ્મારકો માટે ભોજનની દુકાનો કે મેનૂ દર્શાવતું નથી. મોરબી શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Morbi (Hanging Bridge page)",
         "url": "https://gtbooking.gujarattourism.com/saurashtra/morbi/hanging-bridge.html"
@@ -2459,22 +2998,42 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours; allow extra time for safari transfers and wildlife viewing.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ આશરે 1.25 કલાક; સફારી સુધી આવવા-જવા અને વન્યજીવ જોવા વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official sanctuary page does not confirm a restaurant or meal service inside the sanctuary. Arrange food with your safari operator or stay in advance and carry water; do not rely on finding food during the safari.",
+          "gu": "સત્તાવાર અભયારણ્ય પેજમાં અંદર રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. સફારી ઓપરેટર અથવા રોકાણની જગ્યાએ અગાઉથી ભોજન ગોઠવો અને પાણી સાથે રાખો; સફારી દરમિયાન ભોજન મળી જશે એવું માની ન લો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Wild Ass Sanctuary, Little Rann of Kutch",
         "url": "https://gujarattourism.com/saurashtra/surendranagar/wild-ass-sanctuary-in-little-rann-of-kutch.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Wild Ass Sanctuary, Little Rann of Kutch, Surendranagar"
   },
   {
@@ -2550,7 +3109,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official park page does not confirm a food outlet or meal service inside the park. Carry drinking water and confirm food arrangements before entering.",
+          "gu": "સત્તાવાર પાર્ક પેજમાં પાર્કની અંદર ભોજનની દુકાન કે ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પ્રવેશ પહેલાં ભોજનની વ્યવસ્થા પૂછો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2630,7 +3193,15 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ચકાસેલા સત્તાવાર પ્રવાસન/જિલ્લા પેજ પર આ સ્થળ માટે કોઈ ચોક્કસ શ્રેષ્ઠ ઋતુ અથવા મહિના દર્શાવેલા નથી. હવામાન, સ્થળની પ્રવેશ પરિસ્થિતિ અને સ્થાનિક સૂચનાઓ તપાસીને મુલાકાતની તારીખ નક્કી કરો.",
+          "en": "The checked official tourism/district page does not specify a particular best season or month for this site. Choose your visit date after checking weather, access conditions and local notices."
+        },
+        "note": {
+          "gu": "સત્તાવાર સ્ત્રોતે શ્રેષ્ઠ ઋતુ નક્કી કરી નથી; આ માહિતી અનુમાનથી ઉમેરેલી નથી.",
+          "en": "The official source does not nominate a best season; no season has been guessed."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2647,16 +3218,44 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર પદમ ડુંગરી ઇકો ટૂરિઝમ માટે આશરે 1 કલાક 15 મિનિટ દર્શાવે છે. ટ્રેઇલ, કેમ્પિંગ અથવા નદીની પ્રવૃત્તિ ઉમેરશો તો વધુ સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner suggests approximately 1 hour 15 minutes for Padam Dungri Eco Tourism. Allow additional time for trails, camping or river activities."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official page lists a separate kitchen and dining area, but does not confirm whether meals are currently served to visitors. Confirm meal service, timings and rates before booking; do not assume food is included with a stay.",
+          "gu": "સત્તાવાર પેજમાં અલગ રસોડું અને ભોજન વિસ્તાર દર્શાવેલ છે, પરંતુ મુલાકાતીઓને હાલ ભોજન પીરસાય છે કે નહીં તેની પુષ્ટિ નથી. બુકિંગ પહેલાં ભોજન સેવા, સમય અને દર પૂછો; રોકાણ સાથે ભોજન સામેલ છે એવું ન માનો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – timeNeeded – padam-dungri-eco-tourism",
+        "url": "https://gujarattourism.com/tripplanner/details/1733"
+      },
+      {
+        "label": "Gujarat Tourism – Padam Dungri Eco Tourism",
+        "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Official visitor access information – padam-dungri-eco-tourism",
         "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
@@ -2733,16 +3332,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ).",
+          "en": "1 to 2 hours (estimate)."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
+          "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Official transport guidance – girmal-waterfall",
         "url": "https://gujarattourism.com/south-zone/dang/gimal-waterfalls.html"
@@ -2798,7 +3417,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: green, but check entry first",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: લીલોતરી, પણ પ્રવેશ પહેલાં ચકાસો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2822,13 +3453,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
+          "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Official visitor access and transport – waghai-botanical-garden",
         "url": "https://gujarattourism.com/tripplanner/details/133"
@@ -2922,13 +3569,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Diu’s food blends Gujarati and Portuguese influences. Seafood such as prawn curry and fried bangda is popular; vegetarian choices include Gujarati kadhi and local vegetable dishes. Menus and availability vary by restaurant.",
+          "gu": "દીવના ભોજનમાં ગુજરાતી અને પોર્ટુગીઝ સ્વાદનું મિશ્રણ જોવા મળે છે. પ્રૉન કરી અને તળેલી બાંગડા જેવી સીફૂડ વાનગીઓ લોકપ્રિય છે; શાકાહારી વિકલ્પોમાં ગુજરાતી કઢી અને સ્થાનિક શાકભાજીની વાનગીઓ મળે છે. મેનૂ અને ઉપલબ્ધતા રેસ્ટોરન્ટ પ્રમાણે બદલાય છે."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor and access information – diu",
+        "url": "https://diu.gov.in/tourist-places/"
+      },
       {
         "label": "Diu District Administration – Climate",
         "url": "https://diu.gov.in/climate/"
@@ -2996,7 +3659,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; allow extra travel time",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પ્રવાસ માટે વધુ સમય રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3020,13 +3695,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના Ahmedabad World Heritage City પેજ પર The House of Mangaldas Girdhardas અને Divan's Bungalow રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. શહેરમાં ગુજરાતી થાળી અને વિવિધ સ્થાનિક ખાણીપીણીના વિકલ્પો છે; હોટેલના દર, રૂમ ઉપલબ્ધતા અને રેસ્ટોરન્ટ સમય સીધા તપાસો.",
+          "en": "Gujarat Tourism's Ahmedabad World Heritage City page lists The House of Mangaldas Girdhardas and Divan's Bungalow as accommodation options. The city offers Gujarati thalis and a wide range of local dining; confirm hotel rates, room availability and restaurant hours directly."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – ahmedabad",
+        "url": "https://gujarattourism.com/central-zone/ahmedabad/ahmedabad-world-heritage-city.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "District Administration – How to Reach ahmedabad",
         "url": "https://ahmedabad.nic.in/how-to-reach/"
@@ -3114,7 +3809,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "items": {
+          "en": [
+            "October to March: most pleasant (Incredible India).",
+            "Early morning or late afternoon.",
+            "April to June is very hot; July to September has some rain."
+          ],
+          "gu": [
+            "ઑક્ટોબર થી માર્ચ: સૌથી ખુશનુમા (Incredible India).",
+            "વહેલી સવારે કે નમતી બપોરે.",
+            "એપ્રિલ–જૂન ખૂબ ગરમ; જુલાઈ–સપ્ટેમ્બર થોડો વરસાદ."
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3138,13 +3845,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The monument information does not confirm a food outlet inside the site. Plan meals in Patan town and check local opening hours; no specific restaurant or menu is verified here.",
+          "gu": "સ્મારકની માહિતીમાં સ્થળની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પાટણ શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો; અહીં કોઈ ચોક્કસ રેસ્ટોરન્ટ કે મેનૂ ચકાસેલું નથી."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – rani-ki-vav (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/61"
@@ -3204,7 +3931,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "January: Dance Festival (third weekend; confirm)",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જાન્યુઆરી: નૃત્ય મહોત્સવ (ત્રીજું અઠવાડિયું; ચકાસો)",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3228,13 +3967,37 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના મોઢેરા સૂર્યમંદિર પેજ પર Dowlat Vilas Palace (Himmatnagar) અને Bhavani Villa (Danta) રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. આ સ્થળો મોઢેરા નજીક હોવાની ખાતરી નથી; મુસાફરીનું અંતર તપાસીને જ બુક કરો. ભોજન માટે મહેસાણા/મોઢેરામાં હાલની સ્થાનિક સુવિધા પૂછો.",
+          "en": "Gujarat Tourism's Modhera Sun Temple page lists Dowlat Vilas Palace (Himmatnagar) and Bhavani Villa (Danta) as accommodation options. These are not necessarily close to Modhera; check travel distances before booking. Confirm current local food options in Mehsana/Modhera."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – modhera-sun-temple",
+        "url": "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – modhera-sun-temple",
         "url": "https://gujarattourism.com/tripplanner/details/58"
@@ -3325,16 +4088,40 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner gives about 2 hours as a general site estimate. Exploring both Champaner monuments and the Pavagadh hill/temple can take longer, especially with the climb or ropeway queues.",
+          "gu": "ગુજરાત ટૂરિઝમનો ટ્રિપ-પ્લાનર સ્થળ માટે સામાન્ય અંદાજે 2 કલાક આપે છે. ચાંપાનેરનાં સ્મારકો અને પાવાગઢ ટેકરી/મંદિર બંને જોવા, ખાસ કરીને ચઢાણ કે રોપવેની કતાર સાથે, વધુ સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food options inside the archaeological park are not confirmed in the reviewed official information. Check facilities around Champaner and Pavagadh/Machi before starting the visit; carry water.",
+          "gu": "ચકાસેલી સત્તાવાર માહિતીમાં પુરાતત્ત્વીય પાર્કની અંદર ભોજનના વિકલ્પોની પુષ્ટિ નથી. મુલાકાત શરૂ કરતાં પહેલાં ચાંપાનેર અને પાવાગઢ/માચી વિસ્તારની સગવડો તપાસો; પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official transport guidance – champaner-pavagadh",
         "url": "https://gujarattourism.com/central-zone/panchmahal/champaner---pavagadh.html"
@@ -3402,7 +4189,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; allow extra travel time",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પ્રવાસ માટે વધુ સમય રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3426,13 +4225,33 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ વડોદરામાં The Gateway Hotel, MadhavBagh Homestay અને Arudh Mahal Homestay જેવા રહેવાના વિકલ્પો દર્શાવે છે. શહેરમાં ગુજરાતી અને વિવિધ પ્રકારના ભોજનના વિકલ્પો છે; દર, રૂમ અને ભોજન સુવિધા બુકિંગ પહેલાં સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists accommodation options in Vadodara including The Gateway Hotel, MadhavBagh Homestay and Arudh Mahal Homestay. The city has Gujarati and varied dining options; confirm rates, rooms and meal facilities directly before booking."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – vadodara",
+        "url": "https://gujarattourism.com/central-zone/vadodara/kirti-mandir.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "District Administration – How to Reach vadodara",
         "url": "https://vadodara.nic.in/how-to-reach/"
@@ -3522,13 +4341,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official brochure mentions accommodation at Dholavira but does not confirm a public restaurant or regular meal service. Arrange meals with your stay provider in advance and carry drinking water and essentials for the remote journey.",
+          "gu": "સત્તાવાર બ્રોશરમાં ધોળાવીરા ખાતે રોકાણની વ્યવસ્થા દર્શાવાય છે, પરંતુ જાહેર રેસ્ટોરન્ટ કે નિયમિત ભોજન સેવાની પુષ્ટિ નથી. રહેવાની જગ્યા સાથે ભોજનની અગાઉથી વ્યવસ્થા કરો અને લાંબી/દૂરની મુસાફરી માટે પાણી તથા જરૂરી સામાન રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – dholavira (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/339"
@@ -3626,13 +4461,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Junagadh city has Gujarati and Kathiawadi meal options; common regional choices include bajra rotla, sev-tameta shaak, kadhi and Gujarati thali. Food availability near the Girnar steps and individual menus are not verified; plan meals in the city and carry water for the climb.",
+          "gu": "જૂનાગઢ શહેરમાં ગુજરાતી અને કાઠિયાવાડી ભોજનના વિકલ્પો મળે છે; બાજરીનો રોટલો, સેવ-ટમેટાનું શાક, કઢી અને ગુજરાતી થાળી જેવા પ્રાદેશિક વિકલ્પો પૂછો. ગિરનારનાં પગથિયાં પાસે ભોજનની ઉપલબ્ધતા અને ચોક્કસ મેનૂ ચકાસેલા નથી; શહેરમાં ભોજનનું આયોજન કરો અને ચઢાણ માટે પાણી રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – junagadh-girnar",
         "url": "https://gujarattourism.com/saurashtra/junagadh/girnar-hill.html"
@@ -3721,16 +4572,40 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 2 hours for the ascent to the temple complex and additional time to explore the hundreds of shrines; a full-day visit may be needed at a relaxed pace.",
+          "gu": "મંદિર સંકુલ સુધી ચઢાણ માટે આશરે 2 કલાક અને સેંકડો મંદિરો જોવા વધારાનો સમય રાખો; આરામથી ફરવું હોય તો આખો દિવસ લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર Palitana માટે Hotel Sumeru (Tourism Corporation of Gujarat) દર્શાવ્યું છે; Bhavnagarમાં Nilambag Palace અને The Vijay Vilas Palace Hotels & Resorts પણ સૂચિબદ્ધ છે. કાર્તિક પૂર્ણિમા દરમિયાન ભીડને કારણે રોકાણ અગાઉથી બુક કરો. ભોજન અને રૂમ ઉપલબ્ધતા સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Hotel Sumeru (Tourism Corporation of Gujarat) in Palitana; Nilambag Palace and The Vijay Vilas Palace Hotels & Resorts are also listed in Bhavnagar. Book accommodation early around Kartik Purnima due to pilgrim crowds. Confirm meals and room availability directly."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – palitana",
+        "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – palitana",
         "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
@@ -3807,10 +4682,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "અડધો દિવસ (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "Half a day (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
+          "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3901,10 +4784,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "રાત્રિ રોકાણ સાથે 1 દિવસ (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 day with an overnight stay (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ મહાલ ઇકો કેમ્પસાઇટમાં અલગ રસોડું અને ભોજન વિસ્તાર, AC કોટેજ તથા ટેન્ટ આવાસ છે. ભોજન/કેમ્પિંગની ઉપલબ્ધતા અને બુકિંગ નિયમો પહેલાંથી ગુજરાત ટુરિઝમ અથવા વન વિભાગ સાથે ખાતરી કરો; બહારની રેસ્ટોરન્ટ પર નિર્ભર ન રહો.",
+          "en": "Gujarat Tourism says Mahal Eco Campsite has a separate kitchen and dining area, AC cottages and tent accommodation. Confirm meal/camping availability and booking rules in advance with Gujarat Tourism or the Forest Department; do not rely on nearby restaurants."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3915,6 +4806,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – stay and food guidance – mahal-eco-campsite",
+        "url": "https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html"
+      },
       {
         "label": "Official visitor safety guidance – mahal-eco-campsite",
         "url": "https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html"
@@ -3970,7 +4865,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3987,16 +4894,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 to 2 hours (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "No reliable official information confirms food outlets at the temple or kunds. Plan meals in Vansda or nearby towns and carry drinking water.",
+          "gu": "મંદિર કે કુંડ પાસે ભોજનની દુકાનો હોવાની વિશ્વસનીય સત્તાવાર માહિતી નથી. વાંસદા અથવા નજીકનાં નગરોમાં ભોજનનું આયોજન કરો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official district/visitor transport information – unai-hot-springs",
         "url": "https://navsari.nic.in/tourist-place/unai-mata-temple/"
@@ -4075,16 +5002,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 to 2 hours (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food stalls are mentioned at the fort top and foothill during the Dussehra fair. Regular food service outside the fair is not confirmed; carry water and plan meals in Songadh town.",
+          "gu": "દશેરાના મેળા દરમિયાન કિલ્લાની ટોચે અને તળેટીમાં ખાણી-પીણીના સ્ટૉલનો ઉલ્લેખ છે. મેળા સિવાય નિયમિત ભોજન સેવાની પુષ્ટિ નથી; પાણી સાથે રાખો અને સોનગઢ નગરમાં ભોજનનું આયોજન કરો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access information – songadh-fort",
         "url": "https://tapi.nic.in/public-utility/songadhnp/"
@@ -4148,7 +5095,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; steps can be slippery",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4165,16 +5124,40 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official Lothal page does not confirm a food outlet at the archaeological site. Arrange food before leaving Ahmedabad or check local facilities; carry drinking water.",
+          "gu": "સત્તાવાર લોથલ પેજમાં પુરાતત્ત્વીય સ્થળે ભોજનની દુકાનની પુષ્ટિ નથી. અમદાવાદથી નીકળતાં પહેલાં ભોજનની વ્યવસ્થા કરો અથવા સ્થાનિક સગવડો તપાસો; પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – lothal",
         "url": "https://gujarattourism.com/central-zone/ahmedabad/lothal.html"
@@ -4234,7 +5217,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4251,16 +5246,44 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1 hour for the lake and temple complex; add time if you also visit Koteshwar Mahadev Temple or the wildlife sanctuary.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સરોવર અને મંદિર સંકુલ માટે આશરે 1 કલાક રાખો; કોટેશ્વર મહાદેવ મંદિર અથવા વન્યજીવ અભયારણ્ય પણ જોવું હોય તો વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ નારાયણ સરોવર વિસ્તાર માટે The Bhuj House અને JP Resort (Nakhatrana) દર્શાવે છે. સત્તાવાર પ્રવાસન માહિતી મુજબ નારાયણ સરોવર ખાતે રહેવા અને ભોજનની સુવિધા ઉપલબ્ધ છે; પરંતુ અન્ય દૂરનાં સ્થળો પર ભોજન ન પણ મળે. રૂમ અને ભોજનની ઉપલબ્ધતા અગાઉથી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists The Bhuj House and JP Resort (Nakhatrana) for the Narayan Sarovar region. Official tourism information says accommodation and food are available at Narayan Sarovar, but other remote sites may not have facilities. Confirm rooms and meals in advance."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Gujarat Tourism – accommodation and dining guidance – narayan-sarovar",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – narayan-sarovar",
         "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
@@ -4348,13 +5371,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official beach page does not confirm specific food outlets or menus. Check local options in Madhavpur village before visiting; carry drinking water and do not assume every stall is open year-round.",
+          "gu": "સત્તાવાર બીચ પેજમાં ચોક્કસ ભોજનની દુકાનો કે મેનૂની પુષ્ટિ નથી. મુલાકાત પહેલાં માધવપુર ગામમાં સ્થાનિક વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો અને દરેક સ્ટૉલ આખું વર્ષ ખુલ્લો હશે એવું ન માનો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor and access information – madhavpur-ghed",
+        "url": "https://gujarattourism.com/saurashtra/porbandar/madhavpur-beach.html"
+      },
       {
         "label": "Gujarat Tourism – transport and access – madhavpur-ghed",
         "url": "https://gujarattourism.com/saurashtra/porbandar/madhavpur-beach.html"
@@ -4418,7 +5457,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rough sea; do not swim",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: તોફાની દરિયો; તરવું નહીં",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4435,10 +5486,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 to 2 hours (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official beach page does not confirm food stalls or restaurants at the beach. Check food options in Chorwad village or Somnath before visiting and carry drinking water.",
+          "gu": "સત્તાવાર બીચ પેજમાં બીચ પર ખાણી-પીણીના સ્ટૉલ કે રેસ્ટોરન્ટની પુષ્ટિ નથી. મુલાકાત પહેલાં ચોરવાડ ગામ અથવા સોમનાથમાં ભોજનના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4525,16 +5584,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "2 થી 3 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "2 to 3 hours (estimate); no duration on the official pages."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The reviewed district page does not confirm regular food outlets on the hill. Food stalls may be present during the Navratri fair, but availability outside the fair is not confirmed; carry water and plan meals in Valsad or Pardi.",
+          "gu": "ચકાસેલા જિલ્લા પેજમાં ટેકરી પર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. નવરાત્રિના મેળામાં ખાણી-પીણીના સ્ટૉલ હોઈ શકે, પરંતુ મેળા સિવાય ઉપલબ્ધતા પુષ્ટિ થયેલી નથી; પાણી સાથે રાખો અને વલસાડ અથવા પારડીમાં ભોજનનું આયોજન કરો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – parnera-hill",
         "url": "https://valsad.nic.in/tourist-place/parnera-hills/"
@@ -4611,16 +5690,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "About 1 hour (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official museum page does not list a food outlet inside the museum. Somnath town is nearby; plan meals there and check local opening hours.",
+          "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં મ્યુઝિયમની અંદર ભોજનની દુકાન દર્શાવેલી નથી. સોમનાથ નગર નજીક છે; ત્યાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official visitor access and transport – prabhas-patan-museum",
         "url": "https://gujarattourism.com/saurashtra/gir-somnath/prabhas-patan-museum.html"
@@ -4700,19 +5799,35 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The reviewed museum and district pages do not confirm a public food counter or meal service during the tour. Check with Amul before visiting and plan meals in Anand town.",
+          "gu": "ચકાસેલા મ્યુઝિયમ અને જિલ્લા પેજમાં ટૂર દરમિયાન જાહેર ભોજન કાઉન્ટર કે ભોજન સેવાની પુષ્ટિ નથી. મુલાકાત પહેલાં અમૂલ પાસે પૂછો અને આણંદ શહેરમાં ભોજનનું આયોજન કરો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Dairy Museum and Amul Dairy Factory",
         "url": "https://gujarattourism.com/central-zone/anand/dairy-museum---amul-dairy-factory.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Amul Dairy Museum, Anand"
   },
   {
@@ -4754,7 +5869,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4771,22 +5898,42 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 1 hour for the temple visit, according to Gujarat Tourism’s trip planner; festival queues may take longer.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર મુલાકાત માટે આશરે 1 કલાક રાખો; તહેવારોની કતારમાં વધુ સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official temple page does not confirm a meal service inside the temple. Dakor’s main bazaar is around the temple; check local eateries and opening hours before visiting.",
+          "gu": "સત્તાવાર મંદિર પેજમાં મંદિરની અંદર ભોજન સેવાની પુષ્ટિ નથી. ડાકોરનું મુખ્ય બજાર મંદિરની આસપાસ છે; મુલાકાત પહેલાં સ્થાનિક ભોજનાલય અને સમય તપાસો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Shri Ranchhodraiji Maharaj Temple, Dakor",
         "url": "https://gujarattourism.com/central-zone/kheda/ranchhodrai-temple.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ranchhodraiji Temple, Dakor"
   },
   {
@@ -4849,16 +5996,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general exploration estimate. Allow extra time for forest walks and wildlife observation.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. જંગલમાં ચાલવા અને વન્યજીવ નિરીક્ષણ માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official sanctuary page does not confirm food outlets inside the sanctuary. Arrange meals in Devgadh Baria or your accommodation and carry drinking water.",
+          "gu": "સત્તાવાર અભયારણ્ય પેજમાં અભયારણ્યની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. દેવગઢ બારિયા અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Adventure tourism guide (Ratanmahal season)",
         "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf#page=12"
@@ -4908,7 +6075,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "February to March: Khakhra (palash) trees bloom",
+            "July to September: green, but check entry first",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ફેબ્રુઆરી થી માર્ચ: ખાખરા (પલાશ) ખીલે",
+            "જુલાઈ થી સપ્ટેમ્બર: લીલોતરી, પણ પ્રવેશ પહેલાં ચકાસો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4925,22 +6104,42 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general visit estimate. Longer forest walks or treks need additional time; organised ecotourism is not listed.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. લાંબી જંગલ-વોક કે ટ્રેક માટે વધારાનો સમય રાખો; સંગઠિત ઇકો-ટુરિઝમ સેવા દર્શાવેલી નથી."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official sanctuary information does not confirm food outlets inside the forest. Arrange meals in Palanpur, Danta or Ambaji before entering and carry sufficient drinking water.",
+          "gu": "સત્તાવાર અભયારણ્ય માહિતીમાં જંગલની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. પ્રવેશ પહેલાં પાલનપુર, દાંતા અથવા અંબાજીમાં ભોજન ગોઠવો અને પૂરતું પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Balaram Ambaji Wildlife Sanctuary",
         "url": "https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Balaram Ambaji Wildlife Sanctuary, Banaskantha"
   },
   {
@@ -5010,13 +6209,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official forest page does not confirm regular food outlets inside Polo Forest. Arrange meals in Vijaynagar or at your accommodation and carry drinking water.",
+          "gu": "સત્તાવાર જંગલ પેજમાં પોળો ફોરેસ્ટની અંદર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. વિજયનગર અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Tourism – Polo Forest, Sabarkantha",
         "url": "https://gujarattourism.com/north-zone/sabarkantha/polo-forest.html"
@@ -5064,7 +6279,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "November (Kartik Poonam): Shamlaji fair; confirm",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "નવેમ્બર (કારતક પૂનમ): શામળાજી મેળો; ચકાસો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5081,22 +6308,42 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "About 1 hour for the temple visit according to Gujarat Tourism’s trip planner; allow extra time during festivals.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર દર્શન માટે આશરે 1 કલાક; તહેવારો દરમિયાન વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official temple page does not confirm food service inside the temple complex. Check local eateries in Shamlaji village and carry water, especially during the fair.",
+          "gu": "સત્તાવાર મંદિર પેજમાં મંદિર સંકુલની અંદર ભોજન સેવાની પુષ્ટિ નથી. શામળાજી ગામમાં સ્થાનિક ભોજન વિકલ્પો તપાસો અને ખાસ કરીને મેળા દરમિયાન પાણી સાથે રાખો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Shamlaji Temple",
         "url": "https://gujarattourism.com/north-zone/aravalli/shamlaji-temple.html"
       }
     ],
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Shamlaji Temple, Aravalli"
   },
   {
@@ -5170,13 +6417,29 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Beachside snack stalls are mentioned by Gujarat Tourism. Check stall availability and prices on arrival.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ બીચ પાસે નાસ્તાના સ્ટોલ મળે છે. ઉપલબ્ધતા અને ભાવ સ્થળ પર તપાસો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દરિયાકિનારે સ્થાનિક ચેતવણી અને લાઇફગાર્ડ/પ્રશાસનની સૂચનાઓ પાળો. મજબૂત પ્રવાહ, ઊંચી ભરતી અથવા ખરાબ હવામાનમાં પાણીમાં ન ઉતરો; બાળકો પર સતત નજર રાખો અને અંધારામાં એકલા કિનારે ન જાઓ.",
+          "en": "At the coast, follow local warnings and lifeguard/authority instructions. Do not enter the water during strong currents, high tides or poor weather; supervise children closely and avoid isolated shoreline visits after dark."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor and access information – mandvi-beach",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html"
+      },
       {
         "label": "Gujarat Tourism – Mandvi Beach",
         "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html"
@@ -5224,7 +6487,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; steps can be slippery",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5241,22 +6516,46 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 2 hours for the palace visit; extra time may be needed for the estate and beach.",
+          "gu": "મહેલ જોવા આશરે 2 કલાક રાખો; એસ્ટેટ અને બીચ માટે વધારાનો સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "A multi-cuisine restaurant is listed at the heritage beach resort in the palace estate. Confirm access, opening hours and rates before visiting.",
+          "gu": "મહેલ એસ્ટેટના હેરિટેજ બીચ રિસોર્ટમાં મલ્ટી-ક્યુઝિન રેસ્ટોરન્ટ દર્શાવ્યું છે. જતાં પહેલાં પ્રવેશ, સમય અને ભાવ પૂછો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Vijay Vilas Palace",
         "url": "https://gujarattourism.com/kutch-zone/kutch/vijay-vilas-palace.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Vijay Vilas Palace, Mandvi"
   },
   {
@@ -5296,7 +6595,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ લખપત કિલ્લાની દીવાલો અને કચ્છના દરિયાકાંઠાનો નજારો સૂર્યાસ્ત સમયે ખાસ સુંદર લાગે છે. તેથી બપોર પછી પહોંચીને સૂર્યાસ્ત પહેલાં સ્થળ નિહાળવું યોગ્ય છે; પાછા ફરવાના લાંબા માર્ગ માટે દિવસનો પ્રકાશ અને સ્થાનિક રસ્તાની સ્થિતિ ધ્યાનમાં લો.",
+          "en": "Gujarat Tourism says the fort ramparts and coastal view are particularly striking at sunset. Arrive in the late afternoon to see the site before sunset, and plan the long return drive with daylight and local road conditions in mind."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5313,22 +6616,50 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર લખપત કિલ્લા માટે આશરે 2 કલાકનો મુલાકાત સમય દર્શાવે છે. લખપત સુધીનો લાંબો રોડ પ્રવાસ આ સમયથી અલગ ગણવો.",
+          "en": "Gujarat Tourism’s Trip Planner suggests approximately 2 hours to explore Lakhpat Fort. The long road journey to Lakhpat is additional."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food options are limited in this remote area. Gujarat Tourism notes food at the Lakhpat gurdwara; carry drinking water and confirm arrangements locally.",
+          "gu": "આ દૂરના વિસ્તારમાં ભોજનની સગવડ મર્યાદિત છે. ગુજરાત ટૂરિઝમ લખપતના ગુરુદ્વારામાં ભોજનનો ઉલ્લેખ કરે છે; પીવાનું પાણી સાથે રાખો અને વ્યવસ્થા સ્થળ પર પૂછો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સ્મારકની સીમા અને સૂચના-ફલકનું પાલન કરો. દીવાલો/શિલ્પો પર લખશો નહીં, ચઢશો નહીં અથવા કોઈ ભાગને સ્પર્શીને નુકસાન ન કરો. સીડીઓ અને અસમતલ પથ્થર પર સાવચેતી રાખો; પ્રતિબંધિત ભાગમાં પ્રવેશ ન કરો.",
+          "en": "Respect monument boundaries and posted signs. Do not write on, climb or damage walls and carvings. Take care on stairs and uneven stone surfaces, and do not enter restricted areas."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
+        "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
+      },
+      {
+        "label": "Gujarat Tourism – timeNeeded – lakhpat-fort",
+        "url": "https://gujarattourism.com/tripplanner/details/1712"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Lakhpat Fort and Gurudwara",
         "url": "https://gujarattourism.com/kutch-zone/kutch/lakhpat-fort-and-gurudwara.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Lakhpat Fort, Kutch"
   },
   {
@@ -5368,7 +6699,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5385,22 +6728,42 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "About 1 hour for darshan and the coastal viewpoint; allow extra travel time from Bhuj.",
+          "gu": "દર્શન અને દરિયાકાંઠાનો નજારો જોવા આશરે 1 કલાક; ભુજથી મુસાફરી માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Gujarat Tourism lists food facilities at nearby Narayan Sarovar, not at the temple itself. Carry water and plan meals at Narayan Sarovar.",
+          "gu": "ગુજરાત ટૂરિઝમ નજીકના નારાયણ સરોવરમાં ભોજનની સગવડ દર્શાવે છે, મંદિરમાં નહીં. પાણી સાથે રાખો અને ભોજન નારાયણ સરોવરમાં ગોઠવો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તમારી આસપાસની પરિસ્થિતિ અંગે સજાગ રહો, કિંમતી વસ્તુઓ સુરક્ષિત રાખો અને લાઇસન્સ ધરાવતા/વિશ્વસનીય પરિવહન તથા સેવાઓ પસંદ કરો. સ્થળના સૂચના-ફલક, સ્થાનિક પ્રશાસન અને હવામાનની સૂચનાઓનું પાલન કરો.",
+          "en": "Stay aware of your surroundings, keep valuables secure, and use licensed, reputable transport and services. Follow on-site signs, local authority guidance and weather advisories."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Gujarat Tourism – Koteshwar Mahadev Temple",
         "url": "https://gujarattourism.com/kutch-zone/kutch/koteshwar-mahadev-temple.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Koteshwar Mahadev Temple, Kutch"
   },
   {
@@ -5438,7 +6801,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5455,16 +6830,36 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow 1–2 hours for the temple visit; festival days may take longer.",
+          "gu": "મંદિર દર્શન માટે 1–2 કલાક રાખો; મેળા કે તહેવારના દિવસે વધુ સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food availability is not confirmed in the reviewed official sources. Carry water and check locally.",
+          "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં ભોજનની સગવડની પુષ્ટિ નથી. પાણી સાથે રાખો અને સ્થળ પર પૂછો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મંદિર/ધાર્મિક સ્થળના પ્રવેશ, વસ્ત્ર, ફોટોગ્રાફી અને સામાન અંગેના સ્થાનિક નિયમો પાળો. ભીડમાં કિંમતી વસ્તુઓ સુરક્ષિત રાખો, સીડીઓ પર સાવચેતી રાખો અને વૃદ્ધો/બાળકો સાથે પૂરતો સમય રાખો.",
+          "en": "Follow the site's local rules for entry, clothing, photography and belongings. Keep valuables secure in crowds, take care on steps, and allow extra time when visiting with older adults or children."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://gujarattourism.com/about-gujarat.html"
+      },
       {
         "label": "Official district/visitor transport information – mata-no-madh",
         "url": "https://kachchh.nic.in/tourist-place/mata-na-madh/"
@@ -5516,7 +6911,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: water can be rough; stay away from edges",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: પાણી તોફાની હોઈ શકે; કિનારીથી દૂર રહો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5533,7 +6940,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow 2–3 hours for the waterfall area, subject to seasonal access and forest permissions.",
+          "gu": "ધોધ વિસ્તાર માટે 2–3 કલાક રાખો; પ્રવેશ મોસમ અને વન વિભાગની પરવાનગી પર આધારિત છે."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -5623,16 +7034,40 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર શૂલપાણેશ્વર વન્યજીવ અભયારણ્ય માટે આશરે 3 કલાક દર્શાવે છે. ઝરવાણી ધોધ, ટ્રેક અથવા કેમ્પસાઇટ ઉમેરશો તો વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner suggests approximately 3 hours for Shoolpaneshwar Wildlife Sanctuary. Allow extra time if adding Zarwani Waterfall, a trek or the campsite."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food facilities inside the sanctuary are not confirmed. Carry water and food, and check with the Forest Department before entering.",
+          "gu": "અભયારણ્યની અંદર ભોજનની સગવડની પુષ્ટિ નથી. પાણી અને ભોજન સાથે રાખો તથા પ્રવેશ પહેલાં વન વિભાગને પૂછો."
+        }
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વન્યજીવ અથવા જંગલ વિસ્તારમાં નિર્ધારિત માર્ગ અને સમયનું પાલન કરો. પ્રાણીઓથી અંતર રાખો, તેમને ખવડાવશો નહીં, કચરો ન ફેંકો અને વન અધિકારી/માર્ગદર્શકની સૂચનાઓ પાળો. પ્રવેશ અથવા પરમિટની શરતો પ્રવાસ પહેલાં તપાસો.",
+          "en": "In wildlife and forest areas, stay on designated routes and follow permitted hours. Keep a safe distance from animals, never feed them, do not litter, and follow Forest Department staff or guide instructions. Check entry and permit conditions before travelling."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પ્રવાસી સુરક્ષા માર્ગદર્શન છે; સ્થળના સ્થાનિક નિયમો અને તાજી સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general visitor-safety guidance; follow current site-specific rules and local notices first."
+        }
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – timeNeeded – shoolpaneshwar-sanctuary",
+        "url": "https://gujarattourism.com/tripplanner/details/184"
+      },
+      {
+        "label": "Official visitor safety guidance",
+        "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
+      },
       {
         "label": "Gujarat Forest Department – Shoolpaneshwar Sanctuary",
         "url": "https://forests.gujarat.gov.in/shoolpaneshwar-sanctuary.htm"
@@ -5642,7 +7077,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/central-zone/narmada/shoolpaneshwar-wildlife-sanctuary.html"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Shoolpaneshwar Wildlife Sanctuary, Narmada"
   }
 ];
