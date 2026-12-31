@@ -71,7 +71,7 @@ export function TripPlannerPage() {
 
   const readyTrips = useMemo(() => tripPlans.filter((p) => {
     const q = query.trim().toLowerCase();
-    return !q || [p.title.en, p.title.gu, p.summary.en, p.summary.gu, ...p.destinations].join(' ').toLowerCase().includes(q);
+    return !q || [p.title.en, p.title.gu, p.summary.en, p.summary.gu, ...p.destinations.flatMap((slug) => [slug, destinationBySlug.get(slug)?.name?.en, destinationBySlug.get(slug)?.name?.gu])].join(' ').toLowerCase().includes(q);
   }), [query]);
   const visibleTrips = showAllTrips ? readyTrips : readyTrips.slice(0, 6);
   const visibleRoutes = useMemo(() => planCards.filter((c) => {
