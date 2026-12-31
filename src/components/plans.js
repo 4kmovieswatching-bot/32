@@ -132,11 +132,17 @@ function PlanCard({ c }) {
             {allIn ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />} {allIn ? tx({ gu: 'ઉમેર્યું', en: 'Added' }) : tx({ gu: 'મારી ટ્રિપમાં ઉમેરો', en: 'Add to My Trip' })}
           </button>
         </div>
-        <button type="button" className="pc-src-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <button
+          type="button"
+          className="pc-src-btn"
+          aria-expanded={open}
+          aria-controls={`plan-sources-${c.id}`}
+          onClick={() => setOpen(!open)}
+        >
           {tx({ gu: 'સ્થળો અને સ્ત્રોતો', en: 'Places & sources' })}
         </button>
         {open ? (
-          <div className="pc-src">
+          <div className="pc-src" id={`plan-sources-${c.id}`}>
             <span>{tx({ gu: 'દરેક સ્થળ પેજ પર સત્તાવાર સ્ત્રોત અને છેલ્લી તપાસની તારીખ છે:', en: 'Each place page shows its official sources and last-checked date:' })}</span>
             <ul>
               {ds.map((d) => (
