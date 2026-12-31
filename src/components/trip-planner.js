@@ -2,13 +2,13 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowDownRight, ArrowRight, ArrowUpRight, CalendarDays, CarFront, Check, Compass, MapPin, MapPinned, Search, Sparkles, Users, X } from 'lucide-react';
+import { ArrowDownRight, ArrowRight, ArrowUpRight, CalendarDays, Check, Compass, MapPin, MapPinned, Search, Sparkles, X } from 'lucide-react';
 import { useLang } from '../lib/i18n';
 import { planCards, PLAN_REGIONS } from '../data/plan-cards';
 import { tripPlans } from '../data/trip-plans';
 import { destinations } from '../data/destinations';
 import { IMG, CARD_IMG, thumb } from '../lib/images';
-import { planPath, destPath } from '../lib/paths';
+import { planPath } from '../lib/paths';
 
 const COPY = {
   eyebrow: { en: 'THE ART OF TRAVELLING GUJARAT', gu: 'ગુજરાતની સફર, તમારી રીતે' },
@@ -55,12 +55,6 @@ const routeUrl = (queries) => {
   return 'https://www.google.com/maps/dir/?' + params.toString();
 };
 const destinationBySlug = new Map(destinations.map((d) => [d.slug, d]));
-
-function Photo({ slug, alt, className = '' }) {
-  const d = destinationBySlug.get(slug);
-  const path = thumb(IMG[CARD_IMG[slug] || slug] || d?.image);
-  return <div className={'tp-photo ' + className} role="img" aria-label={alt} style={path ? { backgroundImage: 'url("' + path + '")' } : undefined}><span>{alt}</span></div>;
-}
 
 export function TripPlannerPage() {
   const { lang, lp } = useLang();
