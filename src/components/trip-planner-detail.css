@@ -45,3 +45,22 @@
 .tp-detail-map-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:#192e47;color:#fff;text-decoration:none;padding:12px 14px;font-size:11px;font-weight:700;border-radius:3px}
 @media(max-width:900px){.tp-detail-layout{grid-template-columns:minmax(0,1fr) minmax(280px,.82fr);gap:16px}.tp-detail-map-panel{padding:13px}.tp-detail-map-frame{height:330px}}
 @media(max-width:700px){.tp-detail-layout{grid-template-columns:1fr}.tp-detail-map-panel{position:static;grid-row:1}.tp-detail-map-frame{height:300px}}
+
+/* Gujarat palette and readable type scale for itinerary details. */
+.tp-detail{background:#f8f4ea;color:#25312c}
+.tp-detail-hero{background:#173f35}
+.tp-detail-back,.tp-detail-secondary{color:#f2d69e}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#d39b3b}
+.tp-detail-primary{background:#e9b85b;color:#25312c}
+.tp-detail-section-heading h2,.tp-detail-day-main h3,.tp-detail-stop-copy h4,.tp-detail-map-heading h3{color:#173f35}
+.tp-detail-stop-copy a,.tp-detail-map-link,.tp-detail-back-bottom{color:#315f4d}
+.tp-detail-map-cta{background:#173f35}
+.tp-detail-back,.tp-detail-meta,.tp-detail-primary,.tp-detail-secondary,.tp-detail-map-link,.tp-detail-back-bottom{font-size:14px}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{font-size:12px}
+.tp-detail-hero>div>p{font-size:16px}
+.tp-detail-meta{line-height:1.6}
+.tp-detail-stop-copy p,.tp-detail-info ul,.tp-detail-info p{font-size:14px;line-height:1.8}
+.tp-detail-stop-copy a{font-size:13px}
+.tp-detail-small-note,.tp-detail-notes,.tp-detail-map-hint,.tp-detail-disclaimer{font-size:13px;line-height:1.75}
+.tp-detail-map-heading p,.tp-detail-map-cta{font-size:13px}
+.tp-detail-stop-dot{font-size:12px}
