@@ -68,10 +68,10 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "draft",
+        "status": "estimate",
         "text": {
-          "gu": "લગભગ 2–3 કલાક (પ્રવાસ સહિત).",
-          "en": "About 2–3 hours (including travel)."
+          "gu": "સુરત શહેરથી આવવા-જવાનો સમય સહિત આશરે 2–3 કલાકનું આયોજન રાખો. બીચ પર કેટલો સમય રોકાવું તે હવામાન, ભીડ અને તમારી પ્રવૃત્તિઓ પર આધારિત છે; આ પ્રવાસી આયોજનનો અંદાજ છે, સત્તાવાર સમયમર્યાદા નથી.",
+          "en": "Allow about 2–3 hours including travel from Surat city. Time at the beach depends on weather, crowds and activities; this is a planning estimate, not an official visit-duration limit."
         }
       },
       "stayFood": {
@@ -317,10 +317,10 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "draft",
+        "status": "estimate",
         "text": {
-          "gu": "1–2 દિવસ.",
-          "en": "1–2 days."
+          "gu": "સાપુતારા અને આસપાસનાં સ્થળો જોવા માટે 1–2 દિવસનું આયોજન ઉપયોગી થઈ શકે છે. આ પ્રવાસી આયોજનનો અંદાજ છે; ચોક્કસ સમય તમારી પસંદ કરેલી પ્રવૃત્તિઓ અને રસ્તાની સ્થિતિ પર આધારિત છે.",
+          "en": "A 1–2 day plan can be useful for Saputara and nearby attractions. This is a visitor-planning estimate; the exact duration depends on selected activities and road conditions."
         }
       },
       "stayFood": {
@@ -331,18 +331,15 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ચોમાસામાં ઘાટ રસ્તા અને ધુમ્મસમાં સાવચેતીથી વાહન ચલાવો.",
-          "en": "Drive carefully on ghat roads and in fog, especially in the monsoon."
+          "gu": "ઘાટ રસ્તા પર ધીમે અને સાવચેતીથી વાહન ચલાવો. ધુમ્મસ અથવા ભારે વરસાદમાં દૃશ્યતા ઘટે તો સુરક્ષિત જગ્યાએ રોકાઓ; પાણી ભરાયેલા અથવા બંધ રસ્તા પર આગળ ન વધો.",
+          "en": "Drive slowly and carefully on the ghat roads. If fog or heavy rain reduces visibility, stop at a safe place; do not proceed through flooded or closed roads."
+        },
+        "note": {
+          "gu": "આ સામાન્ય પર્વતીય માર્ગ સલામતી માર્ગદર્શન છે; સ્થાનિક પોલીસ અને હવામાનની સૂચનાઓને પ્રાથમિકતા આપો.",
+          "en": "This is general hill-road safety guidance; follow local police and weather advisories first."
         }
-      }
-    },
-    "officialUrl": "https://gujarattourism.com/south-zone/dang/saputara.html",
-    "sources": [
-      {
-        "label": "Gujarat Tourism – accommodation and food information – saputara",
-        "url": "https://gujarattourism.com/south-zone/dang/saputara.html"
       },
       {
         "label": "Gujarat Tourism – Saputara Lake and hill-station overview",
@@ -454,17 +451,15 @@ export const destinations = [
         }
       },
       "safety": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ચોમાસામાં ખડકો લપસણા હોય છે; પાણીના વહેણથી દૂર રહો અને ભારે વરસાદમાં જવાનું ટાળો.",
-          "en": "Rocks are slippery in the monsoon; keep away from the flowing water and avoid going in heavy rain."
+          "gu": "ધોધ પાસેના ખડકો અને પથ્થર ભીના હોય ત્યારે ખૂબ લપસણા બને છે. ભારે વરસાદ અથવા તેજ પાણીના વહેણમાં ધોધની નજીક ન જાઓ, પાણીમાં ન ઉતરો અને સ્થાનિક પ્રતિબંધોનું પાલન કરો.",
+          "en": "Rocks around the waterfall become very slippery when wet. Stay away from the falls during heavy rain or strong flow, do not enter the water, and follow local restrictions."
+        },
+        "note": {
+          "gu": "આ સામાન્ય ધોધ-સ્થળ સલામતી માર્ગદર્શન છે; સ્થળ પરના વન વિભાગ/સ્થાનિક સૂચનોને પ્રાથમિકતા આપો.",
+          "en": "This is general waterfall-site safety guidance; follow Forest Department and local on-site instructions first."
         }
-      }
-    },
-    "sources": [
-      {
-        "label": "Official destination overview – gira-waterfall",
-        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
       },
       {
         "label": "Gujarat Tourism – stay and food guidance – gira-waterfall",
