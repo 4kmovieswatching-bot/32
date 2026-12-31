@@ -5,7 +5,7 @@ export const CITY_META = {
   mapsQuerySuffix: "Navsari Gujarat",
   brandHeader: "NAVSARI EXPLORER – GUJARAT TRAVEL ASSISTANT",
   art: "navsari",
-  heroImage: "/images/navsari-city.webp",
+  heroImage: "/images/cities/navsari/hero/navsari-city.webp",
   heroImageAlt: 'AI-generated illustration of Navsari city landmarks',
 };
 
