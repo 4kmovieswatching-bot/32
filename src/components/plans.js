@@ -147,12 +147,35 @@ function PlanCard({ c }) {
 export function PlansPage() {
   const { t, tx } = useLang();
   const [region, setRegion] = useState('all');
+  const [search, setSearch] = useState('');
   const list = region === 'all' ? planCards : planCards.filter((c) => c.region === region);
+  const term = search.trim().toLocaleLowerCase();
+  const visible = term ? list.filter((c) => {
+    const detail = c.detail ? getTripPlan(c.detail) : null;
+    const regionLabel = PLAN_REGIONS.find((r) => r.id === c.region)?.label;
+    const searchable = [
+      tx(c.route).join(' '),
+      detail?.title ? tx(detail.title) : '',
+      detail?.summary ? tx(detail.summary) : '',
+      regionLabel ? tx(regionLabel) : '',
+    ].join(' ').toLocaleLowerCase();
+    return searchable.includes(term);
+  }) : list;
   return (
     <>
       <Banner title={t('tpPageTitle')} subtitle={t('tpPageSub')} />
       <div className="wrap pg-plans" style={{ padding: '30px 16px' }}>
         <p className="note pc-note" style={{ marginTop: 0 }}>{tx({ gu: 'જતા પહેલાં ભાવ અને સમયની ખાતરી કરો.', en: 'Confirm prices and timings before you go.' })}</p>
+        <label className="pc-search">
+          <span>{tx({ gu: 'Trip Plan શોધો', en: 'Search trip plans' })}</span>
+          <input
+            type="search"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder={tx({ gu: 'સ્થળ, વિસ્તાર અથવા રૂટનું નામ લખો…', en: 'Search a place, region or route…' })}
+            aria-label={tx({ gu: 'ટ્રિપ પ્લાન શોધો', en: 'Search trip plans' })}
+          />
+        </label>
         <div className="pc-filters" role="group" aria-label={tx({ gu: 'વિસ્તાર પ્રમાણે ફિલ્ટર', en: 'Filter by region' })}>
           {[{ id: 'all', label: { gu: 'બધા', en: 'All' } }, ...PLAN_REGIONS].map((r) => (
             <button key={r.id} type="button" className={'pc-filter' + (region === r.id ? ' on' : '')} aria-pressed={region === r.id} onClick={() => setRegion(r.id)}>
@@ -160,11 +183,24 @@ export function PlansPage() {
             </button>
           ))}
         </div>
-        <ul className="grid plans-grid">
-          {list.map((c) => (
-            <PlanCard key={c.id} c={c} />
-          ))}
-        </ul>
+        <p className="pc-count" aria-live="polite">
+          {tx({ gu: `કુલ ${visible.length} પ્લાન`, en: `${visible.length} trip plans` })}
+        </p>
+        {visible.length ? (
+          <ul className="grid plans-grid">
+            {visible.map((c) => (
+              <PlanCard key={c.id} c={c} />
+            ))}
+          </ul>
+        ) : (
+          <div className="pc-empty">
+            <strong>{tx({ gu: 'કોઈ પ્લાન મળ્યો નથી', en: 'No trip plans found' })}</strong>
+            <p>{tx({ gu: 'બીજું સ્થળ અથવા વિસ્તાર શોધો.', en: 'Try another place or region.' })}</p>
+            <button type="button" className="btn out" onClick={() => { setSearch(''); setRegion('all'); }}>
+              {tx({ gu: 'ફિલ્ટર સાફ કરો', en: 'Clear filters' })}
+            </button>
+          </div>
+        )}
       </div>
     </>
   );
