@@ -1245,8 +1245,8 @@ export const destinations = [
       "howToReach": {
         "status": "checked",
         "text": {
-          "gu": "ગીરનું મુખ્ય પ્રવેશદ્વાર સાસણ-ગીર છે. ગુજરાત ફોરેસ્ટ વિભાગ મુજબ સાસણ જૂનાગઢથી આશરે 60 કિમી અને વેરાવળથી 45 કિમી છે; નજીકનાં એરપોર્ટ કેશોદ (60 કિમી) અને દીવ (100 કિમી) છે. જૂનાગઢ/વેરાવળથી બસ અથવા ટેક્સી મળી શકે છે. સફારી માટે માત્ર સત્તાવાર પરમિટ પોર્ટલ વાપરો.",
-          "en": "Sasan-Gir is the main gateway to Gir. The Gujarat Forest Department lists Sasan about 60 km from Junagadh and 45 km from Veraval; nearest airports are Keshod (60 km) and Diu (100 km). Buses and taxis are available from Junagadh/Veraval. Use only the official permit portal for safari bookings."
+          "gu": "ગીરનું મુખ્ય પ્રવેશદ્વાર સાસણ-ગીર છે. ગુજરાત ફોરેસ્ટ વિભાગ સાસણને જૂનાગઢથી આશરે 60 કિમી અને વેરાવળથી 45 કિમી બતાવે છે. એરપોર્ટ અંગે સત્તાવાર સ્ત્રોતોમાં ફરક છે: ફોરેસ્ટ પેજ કેશોદ (60 કિમી) અને દીવ (100 કિમી) બતાવે છે, જ્યારે ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર રાજકોટ (આશરે 170 કિમી) બતાવે છે. ફ્લાઇટ ઉપલબ્ધતા તપાસીને જ બુકિંગ કરો. જૂનાગઢ/વેરાવળથી બસ અથવા ટેક્સી મળી શકે છે; સફારી માટે સત્તાવાર પરમિટ પોર્ટલ જ વાપરો.",
+          "en": "Sasan-Gir is the main gateway. The Forest Department lists Sasan about 60 km from Junagadh and 45 km from Veraval. Official sources differ on the nearest airport: the Forest page lists Keshod (60 km) and Diu (100 km), while Gujarat Tourism’s Trip Planner lists Rajkot (about 170 km). Check current flight availability before booking. Buses and taxis are available from Junagadh/Veraval; use only the official permit portal for safari bookings."
         }
       },
       "ticketTiming": {
@@ -1257,7 +1257,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ સ્થળ માટે આશરે 1 કલાક 15 મિનિટ દર્શાવ્યાં છે. આ સામાન્ય મુલાકાતનો અંદાજ છે; ગીર જંગલ સફારી માટે અલગથી પરમિટ અને બુક કરેલો સ્લોટ જરૂરી છે, તેથી આખી સફારી માટે વધુ સમય રાખો. દેવળિયા બસ ટૂર આશરે 45 મિનિટની છે.",
+          "en": "Gujarat Tourism’s Trip Planner lists approximately 1 hour 15 minutes for the general visit. This is not the full jungle safari duration: Gir safari requires a separate permit and booked slot, so allow additional time. The Devalia bus tour is approximately 45 minutes."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1271,6 +1275,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – Gir National Park (duration and transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/257"
+      },
       {
         "label": "Official visitor safety guidance – gir-national-park",
         "url": "https://girlion.gujarat.gov.in/TermsConditions.aspx"
