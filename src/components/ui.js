@@ -91,14 +91,14 @@ export function DestCard({ d }) {
   const { t, tx } = useLang();
   const im = thumb(IMG[CARD_IMG[d.slug] || d.slug]);
   return (
-    <li className="card go">
+    <li className="card go destination-card">
       <div className="ph" style={im ? { backgroundImage: `url(${im})`, backgroundPosition: 'center', ...CARD_STYLE[d.slug] } : undefined}>
         {im ? '' : (d.bonus ? t('bonus') + ' · ' : '') + t('photoSoon')}
       </div>
       <span className="dist">{tp(tx(d.district))}</span>
       <h3>{tp(tx(d.name))}</h3>
       <p>{tp(tx(d.summary))}</p>
-      <Link href={destPath(d.slug)}>
+      <Link className="destination-card-link" href={destPath(d.slug)}>
         <b>{t('exploreMore')} →</b>
       </Link>
     </li>
