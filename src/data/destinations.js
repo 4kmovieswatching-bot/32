@@ -850,7 +850,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ કબીરવડ ટાપુ સુધી શુકલતીર્થ શિવ મંદિર પાસેથી બોટ દ્વારા પહોંચાય છે. નજીકનું રેલવે સ્ટેશન ભરૂચ અને નજીકનું એરપોર્ટ વડોદરા છે. ભરૂચ, રાજપીપળા, ચાણોદ અને ડભોઈ બસ દ્વારા જોડાયેલા છે; બોટ સેવા માટે શુકલતીર્થ પર સમય અને ભાડું ખાતરી કરો.",
+          "en": "Gujarat Tourism says Kabirvad Island is reached by boat from Shuklatirth Shiva Temple. The nearest railway station is Bharuch and the nearest airport is Vadodara. Bharuch, Rajpipla, Chanod and Dabhoi are accessible by bus; confirm boat timings and fares at Shuklatirth."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -874,6 +878,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – kabirvad (transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/180"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – Kabirvad",
         "url": "https://gujarattourism.com/tripplanner/details/180"
@@ -1071,7 +1079,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ સોમનાથ રોડ દ્વારા જૂનાગઢથી આશરે 82 કિમી, પોરબંદરથી 120 કિમી અને ભાવનગરથી 270 કિમી છે. સોમનાથ પોતાનું રેલવે સ્ટેશન ધરાવે છે. નજીકનાં એરપોર્ટ પોરબંદર (આશરે 120 કિમી) અને રાજકોટ (આશરે 200 કિમી) છે.",
+          "en": "Gujarat Tourism lists Somnath as approximately 82 km by road from Junagadh, 120 km from Porbandar and 270 km from Bhavnagar. Somnath has its own railway station. Nearby airports are Porbandar (about 120 km) and Rajkot (about 200 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -1095,6 +1107,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – somnath (transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/262"
+      },
       {
         "label": "Gujarat Tourism – Somnath Temple (best season)",
         "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html"
@@ -1281,7 +1297,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ વ્હાઇટ રણ ભુજથી આશરે 85 કિમી દૂર છે. ભુજ નજીકનું રેલવે અને એર નોડ છે; અમદાવાદથી ભુજ આશરે 335 કિમી/7 કલાકનો રોડ પ્રવાસ છે. ધોરડો તરફ જતાં પહેલાં પરમિટ અને તારીખ મુજબની ઍક્સેસ તપાસો.",
+          "en": "Gujarat Tourism lists the Great Rann about 85 km from Bhuj. Bhuj is the nearest rail and air hub; Ahmedabad to Bhuj is about 335 km or 7 hours by road. Check the date-specific permit and access arrangements before travelling to Dhordo."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -1305,6 +1325,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – rann-of-kutch (transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/607"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – Great Rann of Kutch",
         "url": "https://gujarattourism.com/tripplanner/details/607"
@@ -1397,7 +1421,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ દ્વારકા રાજ્ય પરિવહનની બસો અને રેલવે દ્વારા સારી રીતે જોડાયેલું છે. નજીકનાં એરપોર્ટ પોરબંદર (આશરે 95 કિમી) અને જામનગર (આશરે 145 કિમી) છે.",
+          "en": "Gujarat Tourism says Dwarka is well connected by state-run buses and rail. The nearest airports are Porbandar (about 95 km) and Jamnagar (about 145 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -1421,6 +1449,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – dwarka (transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/305"
+      },
       {
         "label": "Gujarat Tourism – Dwarkadhish Temple (best season)",
         "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
@@ -2397,7 +2429,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ વાંસદા નેશનલ પાર્ક વઘઈથી આશરે 4 કિમી, આહવાથી 28 કિમી અને સાપુતારાથી 60 કિમી દૂર છે. વઘઈ સૌથી નજીકનું નગર છે, જ્યારે આહવામાં વધુ સુવિધાઓ મળે છે. વન વિભાગની ઉપલબ્ધતા અને પ્રવેશ વ્યવસ્થા પહેલાં તપાસો.",
+          "en": "Gujarat Tourism lists Vansda National Park about 4 km from Waghai, 28 km from Ahwa and 60 km from Saputara. Waghai is the nearest town, while Ahwa has more facilities. Check Forest Department access arrangements before travelling."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -2421,6 +2457,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – vansda-national-park (transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/131"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – Vansda National Park (recommended field time)",
         "url": "https://gujarattourism.com/tripplanner/details/131"
@@ -2917,7 +2957,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ અમદાવાદથી પાટણ રોડ દ્વારા આશરે 3.5 કલાક અને મહેસાણાથી આશરે 1 કલાક છે. રેલવે દ્વારા મહેસાણા સુધી જઈ ત્યાંથી બસ લઈ શકાય છે. નજીકનું એરપોર્ટ અમદાવાદ છે (આશરે 125 કિમી).",
+          "en": "Gujarat Tourism lists approximately 3.5 hours by road from Ahmedabad and 1 hour from Mehsana. By rail, travel to Mehsana and continue by bus. The nearest airport is Ahmedabad, about 125 km away."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -2941,6 +2985,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – rani-ki-vav (transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/61"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – rani-ki-vav",
         "url": "https://gujarattourism.com/tripplanner/details/61"
@@ -3265,7 +3313,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ધોળાવીરા ભુજથી આશરે 250 કિમી દૂર છે અને ભચાઉ તથા રાપર મારફતે પહોંચી શકાય છે. ભુજ નજીકનું રેલવે અને એર નોડ છે. પેજ પર બસ સેવા દર્શાવેલી છે, પરંતુ સમય બદલાઈ શકે છે; નીકળતાં પહેલાં GSRTC/સ્થાનિક બસ સ્ટેશન પર હાલનું સમયપત્રક તપાસો. ખાનગી વાહન પણ ભાડે લઈ શકાય છે.",
+          "en": "Gujarat Tourism lists Dholavira about 250 km from Bhuj, reached via Bhachau and Rapar. Bhuj is the nearest rail and air hub. The page lists a bus service, but schedules can change; verify the current timetable with GSRTC or the local bus station before travelling. A private vehicle can also be hired."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3289,6 +3341,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – dholavira (transport)",
+        "url": "https://gujarattourism.com/tripplanner/details/339"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – Dholavira (approximate exploration time)",
         "url": "https://gujarattourism.com/tripplanner/details/339"
