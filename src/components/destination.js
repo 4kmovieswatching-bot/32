@@ -377,6 +377,8 @@ export default function DestinationPage({ slug }) {
           </section>
         </div>
 
+        <DestinationMap query={d.mapsQuery} name={d.name} />
+
         <div className="four">
           {isNew ? null : (
             <section id="x-attractions" className="pc attr">
@@ -418,8 +420,6 @@ export default function DestinationPage({ slug }) {
         </div>
 
         </div>
-
-        <DestinationMap query={d.mapsQuery} name={d.name} />
 
         {isNew ? <DumasCards slug={d.slug} fact={r.attractions} /> : null}
 
