@@ -112,3 +112,6 @@
 @media(prefers-reduced-motion:reduce){.tp-experience *{transition:none!important;scroll-behavior:auto!important}}
 
 .tp-selection-hint{font-size:10px;line-height:1.5;color:#7b8780;margin:10px 0 0}
+
+.tp-builder-cta{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}.tp-builder-cta .tp-button{margin-top:0}.tp-button-outline{border:1px solid #cfc7b8;background:#fffdfa;color:#263b4e}.tp-builder-cta .tp-button-navy{width:auto}
+@media(max-width:620px){.tp-builder-cta{grid-template-columns:1fr}}
