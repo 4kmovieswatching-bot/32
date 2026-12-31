@@ -139,7 +139,7 @@ export default function HomePage() {
                       tabIndex={copy === 1 ? -1 : undefined}
                     >
                       <div className="im" style={c.img && IMG[c.img] ? { backgroundImage: `url(${thumb(IMG[c.img])})` } : undefined}>
-                        {isAi ? '🤖' : noImg ? '🌆' : ''}
+                        {noImg ? '🌆' : ''}
                       </div>
                       <span className="ic" aria-hidden="true">{c.icon}</span>
                       <div className="lb">{tp(tx(c.label))}</div>
