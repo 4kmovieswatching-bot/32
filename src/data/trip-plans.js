@@ -381,6 +381,14 @@ if (missingAssignments.length) {
   throw new Error('trip-plans: destinations need a route assignment: ' + missingAssignments.join(', ') + '. Add them to src/data/trip-route-assignments.js.');
 }
 
+const assignmentPositions = new Set();
+for (const slug of assignedSlugs) {
+  const assignment = TRIP_ROUTE_ASSIGNMENTS[slug];
+  const key = assignment.plan + ':' + assignment.day + ':' + assignment.position;
+  if (assignmentPositions.has(key)) throw new Error('trip-plans: duplicate route position ' + key);
+  assignmentPositions.add(key);
+}
+
 const plansWithAssignments = plans.map((plan) => {
   const additions = assignedSlugs.filter((slug) => TRIP_ROUTE_ASSIGNMENTS[slug].plan === plan.slug);
   if (!additions.length) return plan;
