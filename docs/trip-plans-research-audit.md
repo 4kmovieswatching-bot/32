@@ -38,6 +38,16 @@ Improve the usefulness and reliability of Trip Plans before expanding features. 
    https://gujarattourism.com/weekend-get-aways.html
    https://gujarattourism.com/tours/suggested-tours.html
 
+7. Gujarat Tourism's current Gira Waterfalls page explicitly describes the falls as seasonal and best around/after the rains; it does not support the old generic claim that it is open all days. The itinerary note has been corrected to tell travellers to confirm current water flow, access and road conditions:
+   https://gujarattourism.com/south-zone/dang/gira-waterfalls.html
+
+8. Gujarat Tourism's Dholavira brochure says the site is about 250 km from Bhuj and notes that an on-site guesthouse can make the visit more leisurely. Its Narayan Sarovar page places the lake about 153 km west of Bhuj. Treat the combined Dholavira–Narayan Sarovar itinerary as a remote, extended route: travellers should check the actual map transfer and overnight bases rather than assume a short same-day hop:
+   https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/DHOLAVIRA.pdf
+   https://gujarattourism.com/tripplanner/details/1727
+
+9. Gujarat Tourism's Marine National Park page says visitors need permission to enter islands and that some islands are accessible only at low tide, with schedules shifting daily. The existing day-level warning is appropriate; make it prominent and do not present an island visit as guaranteed:
+   https://gujarattourism.com/saurashtra/jamnagar/marine-national-park.html
+
 ## Recommended improvements (priority order)
 
 ### P0 — Accuracy and route clarity
