@@ -1017,7 +1017,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "સત્તાવાર સ્ટેચ્યુ ઓફ યુનિટી ટિકિટ પોર્ટલ મુજબ માત્ર સ્ટેચ્યુ અને તેની મુખ્ય ગેલેરી જોવા માટે આશરે 1–2 કલાક રાખો. એકતા નગરના અન્ય બગીચા, સફારી અને સાંજના આકર્ષણો ઉમેરશો તો વધુ સમય અથવા અલગ દિવસ રાખવો પડી શકે છે.",
+          "en": "The official Statue of Unity ticket portal recommends approximately 1–2 hours for the statue and its main gallery. Add more time or another day if you also plan to visit Ekta Nagar’s gardens, safari and evening attractions."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1027,6 +1031,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Statue of Unity – Official ticket portal visitor duration",
+        "url": "https://www.soutickets.in/attractions/statue-of-unity"
+      },
       {
         "label": "Gujarat Tourism – transport and access – statue-of-unity",
         "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
