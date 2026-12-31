@@ -47,7 +47,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ડુમસ બીચ પેજ પર કોઈ ચોક્કસ શ્રેષ્ઠ મહિનો અથવા ઋતુ દર્શાવેલી નથી. દરિયાકિનારે જતાં પહેલાં હવામાન અને સ્થાનિક દરિયાઈ પરિસ્થિતિ તપાસો; મજબૂત પ્રવાહ અને અંધારાના જોખમને ધ્યાનમાં રાખીને દિવસના પ્રકાશમાં મુલાકાત રાખો."
+          ,"en": "Gujarat Tourism's Dumas Beach page does not specify a single best month or season. Check the weather and local sea conditions before visiting; plan in daylight, keeping strong currents and after-dark risks in mind."
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -57,14 +61,10 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "પ્રવેશ મફત અને બીચ 24 કલાક ખુલ્લો હોવાનું જણાવાય છે, પરંતુ ઘણા સ્ત્રોતો દિવસના અજવાળામાં જ જવાની સલાહ આપે છે.",
-          "en": "Entry is said to be free and the beach open 24 hours, but many sources advise visiting only in daylight."
-        },
-        "note": {
-          "gu": "એક સ્ત્રોત મુજબ સાંજે 6 પછી બીચ ખાલી કરાવાય છે – સત્તાવાર સમય ચકાસવો.",
-          "en": "One source says the beach is cleared after 6 pm – verify the official timing."
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર ડુમસ બીચ પેજ પર પ્રવેશ ફી અથવા જાહેર મુલાકાત સમય દર્શાવેલો નથી. તેથી ફી/સમય અંગે નિશ્ચિત દાવો ન કરો; મુલાકાતના દિવસે સ્થાનિક સૂચના તપાસો અને દિવસના અજવાળામાં જ જાઓ.",
+          "en": "Gujarat Tourism's official Dumas Beach page does not publish an entry fee or public visiting hours. Do not assume a fee or 24-hour access; check local notices on the day and visit in daylight."
         }
       },
       "timeNeeded": {
@@ -75,7 +75,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર સુરતનાં રહેવાના વિકલ્પ તરીકે Lords Plaza, The Gateway Hotel Athwalines અને The Grand Bhagwati દર્શાવ્યાં છે. ડુમસ નજીક ખાણીપીણી માટે સ્થાનિક દુકાનો/રેસ્ટોરન્ટની ઉપલબ્ધતા સ્થળ પર તપાસો; હોટેલના દર અને રૂમ ઉપલબ્ધતા સીધા ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Lords Plaza, The Gateway Hotel Athwalines and The Grand Bhagwati as accommodation options in Surat. Check local shops/restaurants near Dumas for current food availability, and confirm hotel rates and room availability directly."
+        }
       },
       "safety": {
         "status": "checked",
@@ -88,6 +92,10 @@ export const destinations = [
     "officialUrl": "https://www.gujarattourism.com/south-zone/surat/dumas-beach.html",
     "sources": [
       {
+        "label": "Dumas Beach – Gujarat Tourism (access, stay and local guidance)",
+        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -96,7 +104,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Dumas Beach Surat"
   },
   {
@@ -176,13 +184,25 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના Trip Plannerમાં સુરત માટે નોંધાયેલાં હોટેલ વિકલ્પો દર્શાવ્યાં છે. શહેરની ઓળખ સુરતી ખાણીપીણીથી પણ છે; ગુજરાત ટુરિઝમની cuisine માહિતી મુજબ સુરતનું જમણ ખાસ જાણીતું છે. હોટેલની હાલની નોંધણી, દર અને રેસ્ટોરન્ટના સમય સીધા ખાતરી કરો.",
+          "en": "Gujarat Tourism's Trip Planner lists registered accommodation options in Surat. The city is also known for its local food culture; Gujarat Tourism specifically highlights Surat's dining. Confirm current hotel registration, rates and restaurant hours directly."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – Surat accommodation listings",
+        "url": "https://gujarattourism.com/tripplanner/details/100"
+      },
+      {
+        "label": "Gujarat Tourism – Gujarati Cuisines",
+        "url": "https://gujarattourism.com/gujarati-cuisines.html"
+      },
       {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
@@ -1288,7 +1308,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ગીરની આસપાસ Gir Jungle Lodge, Asiatic Lion Lodge અને The Fern – Gir Forest Resort જેવા રહેવાના વિકલ્પો દર્શાવે છે. જંગલ સફારીના દિવસો માટે સાસણ-ગીર નજીક રહેવાની ગોઠવણ કરો. ભોજનની સુવિધા, દર અને રૂમ ઉપલબ્ધતા બુકિંગ પહેલાં સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists accommodation options around Gir including Gir Jungle Lodge, Asiatic Lion Lodge and The Fern – Gir Forest Resort. For safari days, arrange a stay near Sasan Gir. Confirm meal facilities, rates and room availability directly before booking."
+        }
       },
       "safety": {
         "status": "checked",
@@ -1299,6 +1323,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gir National Park – Gujarat Tourism (stay and visitor information)",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/gir-national-park1.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – Gir National Park (duration and transport)",
         "url": "https://gujarattourism.com/tripplanner/details/257"
