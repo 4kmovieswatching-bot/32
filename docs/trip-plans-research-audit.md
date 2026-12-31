@@ -63,6 +63,25 @@ Improve the usefulness and reliability of Trip Plans before expanding features. 
 13. Gujarat Tourism's Koteshwar information says public transport beyond Narayan Sarovar is limited and that a private vehicle is needed for Lakhpat and the sanctuary area. The western Kutch itinerary now warns visitors to check transport and the live route before departure:
    https://gujarattourism.com/tripplanner/details/344
 
+14. Gujarat Tourism's current Lothal page gives the Archaeological Museum hours as 10:00–17:00 and says it is closed every Friday. The Ahmedabad–Lothal itinerary now surfaces this specific weekly closure and asks visitors to reconfirm before departure:
+   https://gujarattourism.com/central-zone/ahmedabad/lothal.html
+
+15. Gujarat Tourism lists Palitana's Shatrunjaya temple area as 06:30–18:00 and November–February as the best period. The itinerary now includes these as published guidance while still asking visitors to verify current climb rules:
+   https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html
+
+16. Gujarat Tourism's Marine National Park page requires permission to enter islands, recommends requesting a guide, and says Narada/Poshitra access shifts with low tide. The itinerary warning now makes the permission and variable tide schedule explicit:
+   https://gujarattourism.com/saurashtra/jamnagar/marine-national-park.html
+
+17. Gujarat Tourism's Vansda page describes pre-monsoon to winter as a good field season and recommends two days in the field; it also notes limited local facilities and that a private vehicle is easier for exploring. The itinerary now flags seasonality and asks visitors to confirm access/guide arrangements:
+   https://gujarattourism.com/tripplanner/details/1733
+   https://gujarattourism.com/tripplanner/details/131
+
+18. Gujarat Tourism's Balaram-Ambaji page says organised ecotourism is not in existence. The itinerary now explicitly warns visitors not to assume organised trekking, guides or forest access:
+   https://gujarattourism.com/north-zone/banaskantha/balaram-ambaji-wildlife-sanctuary.html
+
+19. Gujarat Tourism's Statue of Unity page confirms Tuesday–Sunday 08:00–18:00 opening and Monday maintenance closure; online tickets are managed through the official Statue of Unity ticket portal. Existing itinerary hours/closure note should be retained, with ticket details checked live:
+   https://gujarattourism.com/central-zone/narmada/statue-of-unity.html
+
 ## Recommended improvements (priority order)
 
 ### P0 — Accuracy and route clarity
