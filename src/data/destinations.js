@@ -2400,13 +2400,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ચોમાસામાં ગીરમાળ ધોધ તેના શ્રેષ્ઠ સ્વરૂપમાં હોય છે. ભારે વરસાદ વખતે રસ્તાની અને પાણીના પ્રવાહની સ્થિતિ તપાસીને જ જાઓ.",
+          "en": "Gujarat Tourism says Girmal Waterfall is at its best during the monsoon. Check road conditions and water flow before travelling during heavy rain."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના પેજ પર ધોધની મુલાકાત માટે દૈનિક ખુલવાનો સમય અથવા પ્રવેશ ફી પ્રકાશિત નથી. સ્થળ સુધી પહોંચતા પહેલાં સ્થાનિક માર્ગ અને પ્રવેશની સ્થિતિ તપાસો.",
+          "en": "Gujarat Tourism does not publish daily opening hours or an entry fee for the waterfall. Check local road and access conditions before travelling."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2424,7 +2432,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/south-zone/dang/gimal-waterfalls.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Girmal Waterfall Dang"
   },
   {
@@ -3266,13 +3274,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ પૂર્ણા અભયારણ્યની મુલાકાત માટે શ્રેષ્ઠ ઋતુ નવેમ્બરથી માર્ચ છે (ચોમાસા પછીથી શિયાળો).",
+          "en": "Gujarat Tourism lists November to March (post-monsoon through winter) as the best season to visit Purna Wildlife Sanctuary."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ પેજ દૈનિક મુલાકાત સમય અથવા પ્રવેશ ફી આપતું નથી; તે વન વિભાગની સાઇટ પર વધુ અપડેટ જોવા કહે છે. જતાં પહેલાં વન વિભાગ પાસેથી પરમિટ અને સમયની ખાતરી કરો.",
+          "en": "The Gujarat Tourism page does not list daily visiting hours or an entry fee and directs visitors to the Forest Department for updates. Confirm permits and timings with the Forest Department before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3290,7 +3306,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Purna Wildlife Sanctuary, Dang"
   },
   {
@@ -3336,13 +3352,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ મહાલ ઇકો કેમ્પસાઇટ માટે ઑક્ટોબરથી માર્ચ શ્રેષ્ઠ સમય છે.",
+          "en": "Gujarat Tourism recommends October to March as the best time to visit Mahal Eco Campsite."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ પેજ કેમ્પસાઇટની સુવિધાઓ દર્શાવે છે, પરંતુ ડે-વિઝિટ સમય, પ્રવેશ ફી અથવા રહેઠાણના વર્તમાન દર આપતું નથી. બુકિંગ અને ચાર્જ માટે સ્થળ સંચાલક/વન વિભાગનો સંપર્ક કરો.",
+          "en": "Gujarat Tourism lists campsite facilities but does not publish day-visitor hours, an entry fee or current accommodation rates. Contact the site operator or Forest Department for bookings and charges."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3360,7 +3384,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Mahal Eco Campsite, Dang"
   },
   {
@@ -3776,7 +3800,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ પેજ પર બીચ માટે પ્રવેશ ફી અથવા નિશ્ચિત ખુલવાનો સમય દર્શાવેલો નથી. મુલાકાત પહેલાં સ્થાનિક સુવિધા અને દરિયાની સ્થિતિ તપાસો.",
+          "en": "Gujarat Tourism does not list an entry fee or fixed opening hours for Chorwad Beach. Check local facilities and sea conditions before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3785,7 +3813,11 @@ export const destinations = [
         "status": "pending"
       },
       "safety": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ ચોરવાડ બીચને તરવા માટે અસુરક્ષિત ગણાવે છે. દરિયામાં ન ઉતરો; કિનારેથી જ નજારો માણો અને સ્થાનિક ચેતવણીઓ પાળો.",
+          "en": "Gujarat Tourism describes Chorwad Beach as unsafe for swimming. Do not enter the water; enjoy the view from shore and follow local warnings."
+        }
       }
     },
     "sources": [
@@ -3794,7 +3826,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/saurashtra/junagadh/chorwad.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Chorwad Beach, Junagadh"
   },
   {
