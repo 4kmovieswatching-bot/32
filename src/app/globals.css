@@ -1089,3 +1089,9 @@ ul.category-set.district-home{margin:0;padding-left:0;list-style:none}
 :root[data-theme="dark"] .pg-plans ul.plans-grid > li.plan-card{border-color:#3b3b38;border-top-color:#3b3b38;background-image:none}
 :root[data-theme="dark"] .pg-plans ul.plans-grid > li.plan-card h3{color:#f0e5d2}
 :root[data-theme="dark"] .pg-plans .plan-card .pc-actions .out{border-color:#625b4f;background:#171d29;color:#e4dac8}
+
+
+/* Distinguish full day-by-day itineraries from regional route suggestions. */
+.pg-plans .plan-card .pc-plan-type{display:inline-flex;align-self:flex-start;margin:0 0 8px;padding:4px 8px;border:1px solid #c9b58f;border-radius:2px;color:#80643a;font-size:10px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+:root:not([data-theme="light"]) .pg-plans .plan-card .pc-plan-type,
+:root[data-theme="dark"] .pg-plans .plan-card .pc-plan-type{border-color:#806d4d;color:#e4c995}
