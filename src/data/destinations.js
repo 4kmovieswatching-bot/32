@@ -2677,7 +2677,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ બગીચો વઘઈ નજીકના નગરથી આશરે 2 કિમી આગળ આવેલો છે. વઘઈને આધાર બનાવી રોડ દ્વારા પહોંચી શકાય છે; વાંસદા નેશનલ પાર્ક તરફ જતા નેચર એજ્યુકેશન ટ્રેઇલ સાથે પણ જોડાયેલો છે.",
+          "en": "Gujarat Tourism places the garden about 2 km beyond the nearest town of Waghai. Use Waghai as the base and travel by road; the garden also connects to a nature-education trail leading toward Vansda National Park."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -2701,6 +2705,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – waghai-botanical-garden",
+        "url": "https://gujarattourism.com/tripplanner/details/133"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – waghai-botanical-garden",
         "url": "https://gujarattourism.com/tripplanner/details/133"
@@ -3047,7 +3055,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ મોડહેરા અમદાવાદથી આશરે 101 કિમી/1 કલાક 45 મિનિટ અને મહેસાણાથી 26 કિમી છે. રેલવે દ્વારા મહેસાણા સુધી જઈ શકાય છે; નજીકનું એરપોર્ટ અમદાવાદ છે.",
+          "en": "Gujarat Tourism lists Modhera about 101 km/1 hour 45 minutes from Ahmedabad and 26 km from Mehsana. Travel by rail to Mehsana; the nearest airport is Ahmedabad."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3071,6 +3083,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – modhera-sun-temple",
+        "url": "https://gujarattourism.com/tripplanner/details/58"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – modhera-sun-temple",
         "url": "https://gujarattourism.com/tripplanner/details/58"
@@ -3417,7 +3433,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ જૂનાગઢ રાજ્ય અને ખાનગી બસોથી જોડાયેલું છે. અમદાવાદ–વેરાવળ લાઇનની બે એક્સપ્રેસ ટ્રેનો જૂનાગઢ માટે ચાલે છે. નજીકનું એરપોર્ટ રાજકોટ છે (આશરે 103 કિમી). ગિરનાર ચઢાણ વહેલી સવારે શરૂ કરો.",
+          "en": "Gujarat Tourism says Junagadh is connected by state and private buses. Two express trains operate on the Ahmedabad–Veraval line. The nearest airport is Rajkot, about 103 km away. Start the Girnar climb early in the morning."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3437,6 +3457,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – junagadh-girnar",
+        "url": "https://gujarattourism.com/saurashtra/junagadh/girnar-hill.html"
+      },
       {
         "label": "Gujarat Tourism – Adventure tourism guide (Girnar trekking season)",
         "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf#page=14"
@@ -3507,7 +3531,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ પાલિતાણા ભાવનગરથી આશરે 51 કિમી/2 કલાક છે; રાજકોટથી 4 કલાક, અમદાવાદથી 5 કલાક અને વડોદરાથી 6 કલાક. ભાવનગર રેલવે સ્ટેશન અને એરપોર્ટ બંનેથી આશરે 51 કિમી/2 કલાકનું અંતર છે.",
+          "en": "Gujarat Tourism lists Palitana about 51 km/2 hours from Bhavnagar, 4 hours from Rajkot, 5 hours from Ahmedabad and 6 hours from Vadodara. Bhavnagar railway station and airport are each about 51 km/2 hours away."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3527,6 +3555,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – palitana",
+        "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
+      },
       {
         "label": "Gujarat Tourism – Palitana and Shatrunjaya Hill",
         "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
@@ -3585,7 +3617,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ નજીકનું બસ સ્ટેશન અને રેલવે સ્ટેશન વ્યારા છે (આશરે 20 કિમી). નજીકનું એરપોર્ટ સુરત છે (આશરે 130 કિમી); અમદાવાદ આશરે 400 કિમી છે.",
+          "en": "Gujarat Tourism lists Vyara as the nearest bus and railway station (about 20 km). The nearest airport is Surat (about 130 km); Ahmedabad is approximately 400 km away."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3605,6 +3641,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – purna-wildlife-sanctuary",
+        "url": "https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html"
+      },
       {
         "label": "Gujarat Tourism – Purna Wildlife Sanctuary",
         "url": "https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html"
@@ -3895,7 +3935,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ લોથલ અમદાવાદથી આશરે 80 કિમી છે. લોથલ-ભુરખી રેલવે સ્ટેશન સ્થળથી 6 કિમી દૂર છે; ત્યાંથી બસ અથવા અમદાવાદથી કેબ લઈ શકાય છે. નજીકનું એરપોર્ટ અમદાવાદ છે (આશરે 80 કિમી).",
+          "en": "Gujarat Tourism lists Lothal about 80 km from Ahmedabad. Lothal-Bhurkhi railway station is 6 km from the site; continue by bus or hire a cab from Ahmedabad. The nearest airport is Ahmedabad, about 80 km away."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3915,6 +3959,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – lothal",
+        "url": "https://gujarattourism.com/central-zone/ahmedabad/lothal.html"
+      },
       {
         "label": "Archaeological Survey of India – Archaeological Museum, Lothal",
         "url": "https://asi.nic.in/search?searchText=Lothal"
@@ -4223,7 +4271,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "વલસાડ જિલ્લા વહીવટીતંત્ર મુજબ પારનેરા હિલ વલસાડ શહેરથી આશરે 5 કિમી છે. નજીકનાં રેલવે સ્ટેશન વલસાડ, અતુલ અને પારડી છે; નજીકનું એરપોર્ટ સુરત (આશરે 99 કિમી) છે. વલસાડ/પારડીથી બસ ઉપલબ્ધ છે.",
+          "en": "Valsad District Administration lists Parnera Hill about 5 km from Valsad. Nearby railway stations include Valsad, Atul and Pardi; the nearest airport is Surat (about 99 km). Buses are available from Valsad/Pardi."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -4243,6 +4295,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – parnera-hill",
+        "url": "https://valsad.nic.in/tourist-place/parnera-hills/"
+      },
       {
         "label": "Valsad District – Parnera Hills",
         "url": "https://valsad.nic.in/tourist-place/parnera-hills/"
@@ -4301,7 +4357,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ પ્રભાસ પાટણ/સોમનાથ જૂનાગઢથી આશરે 82 કિમી, પોરબંદરથી 120 કિમી અને ભાવનગરથી 270 કિમી છે. સોમનાથ નજીકનું રેલવે સ્ટેશન છે; નજીકનાં એરપોર્ટ પોરબંદર (120 કિમી) અને રાજકોટ (200 કિમી) છે.",
+          "en": "Gujarat Tourism lists Prabhas Patan/Somnath about 82 km from Junagadh, 120 km from Porbandar and 270 km from Bhavnagar. Somnath is the nearest railway station; nearby airports are Porbandar (120 km) and Rajkot (200 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -4321,6 +4381,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access and transport – prabhas-patan-museum",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/prabhas-patan-museum.html"
+      },
       {
         "label": "Gujarat Tourism – Prabhas Patan Museum",
         "url": "https://gujarattourism.com/saurashtra/gir-somnath/prabhas-patan-museum.html"
