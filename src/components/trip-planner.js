@@ -78,7 +78,7 @@ export function TripPlannerPage() {
   const visibleRoutes = useMemo(() => planCards.filter((c) => {
     const regionMatch = region === 'all' || c.region === region;
     const q = query.trim().toLowerCase();
-    const routeText = [...(c.route?.en || []), ...(c.route?.gu || []), c.id, ...c.stops].join(' ').toLowerCase();
+    const routeText = [...(c.route?.en || []), ...(c.route?.gu || []), c.id, ...c.stops.flatMap((slug) => [slug, destinationBySlug.get(slug)?.name?.en, destinationBySlug.get(slug)?.name?.gu])].join(' ').toLowerCase();
     return regionMatch && (!q || routeText.includes(q));
   }), [region, query]);
   const placeList = useMemo(() => destinations.filter((d) => {
