@@ -294,6 +294,23 @@ const plans = [
     note: NOT_OFFICIAL,
   },
 
+
+  {
+    slug: 'diu-extension',
+    region: { gu: 'દીવ એક્સટેન્શન', en: 'Diu Extension' },
+    title: { gu: 'દીવ કોસ્ટલ એક્સટેન્શન', en: 'Diu Coastal Extension' },
+    summary: { gu: 'ગુજરાત પ્રવાસ સાથે અલગથી જોડી શકાય એવો દીવનો એક દિવસનો દરિયાકાંઠાનો પ્રવાસ. દીવ કેન્દ્રશાસિત પ્રદેશ છે.', en: 'A one-day coastal extension that can be added separately to a Gujarat trip. Diu is a Union Territory.' },
+    days: 1,
+    destinations: ['diu'],
+    schedule: [
+      day({ gu: 'દિવસ 1 – દીવ', en: 'Day 1 – Diu' }, ['diu'], {
+        notes: [{ gu: 'દીવ ગુજરાત રાજ્યમાં નથી; આ રૂટ અલગ એક્સટેન્શન તરીકે રાખ્યો છે. બીચ પ્રવૃત્તિઓ અને સ્થળોના સમય સ્થાનિક રીતે ચકાસો.', en: 'Diu is not part of Gujarat state; this route is kept as a separate extension. Confirm beach activities and attraction timings locally.' }],
+      }),
+    ],
+    budget: { items: [BUDGET_PENDING] },
+    note: NOT_OFFICIAL,
+  },
+
 ];
 
 // Route fields used by the "open route in Google Maps" button: the places in suggested order.
