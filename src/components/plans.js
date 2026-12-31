@@ -110,6 +110,11 @@ function PlanCard({ c }) {
         </span>
       </div>
       <div className="pc-card-body">
+        <p className="pc-plan-type">
+          {detail
+            ? tx({ gu: 'વિગતવાર દિવસવાર પ્રવાસ', en: 'Detailed day-by-day itinerary' })
+            : tx({ gu: 'સૂચિત પ્રાદેશિક રૂટ', en: 'Suggested regional route' })}
+        </p>
         <h3>
           {detail ? <Link href={planPath(c.detail)}>{title}</Link> : title}
         </h3>
