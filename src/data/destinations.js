@@ -2848,7 +2848,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ASI મુજબ સ્મારક વિસ્તાર સૂર્યોદયથી સૂર્યાસ્ત સુધી ખુલ્લો રહે છે. 15 વર્ષથી નાના બાળકો માટે પ્રવેશ મફત છે; BIMSTEC દેશોના મુલાકાતીઓ માટે ₹40 અને અન્ય વિદેશી મુલાકાતીઓ માટે ₹600 પ્રતિ વ્યક્તિ દર્શાવ્યું છે. ભારતીય મુલાકાતીઓની ફી આ પેજ પર દર્શાવેલી નથી; પ્રવેશ પહેલાં વર્તમાન દર તપાસો.",
+          "en": "ASI lists the archaeological park as open from sunrise to sunset. Entry is free for children below 15; the listed fee is ₹40 for visitors from BIMSTEC countries and ₹600 for other foreign visitors. The page does not state the Indian visitor fee; check the current rate before entry."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2862,11 +2866,15 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Archaeological Survey of India – Champaner-Pavagadh Archaeological Park",
+        "url": "https://www.asi.nic.in/pages/WorldHeritageChampanerPavagadhArchaeologicalPark"
+      },
+      {
         "label": "Gujarat Tourism – Champaner & Pavagadh Archaeological Park",
         "url": "https://gujarattourism.com/central-zone/panchmahal/champaner---pavagadh.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Champaner Pavagadh Archaeological Park"
   },
   {
