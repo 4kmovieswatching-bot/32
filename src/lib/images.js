@@ -1,5 +1,6 @@
 // Image paths. Replace files in /public/images with your own photos (keep the names) or change the paths here.
 export const IMG = {
+  "cat-festivals": "/images/categories/festivals/cat-festivals.webp",
   "cat-ai-assistant": "/images/categories/ai-assistant/ai-assistant.webp",
   "cat-beaches": "/images/categories/beaches/cat-beaches.webp",
   "cat-heritage": "/images/categories/heritage/cat-heritage.webp",
