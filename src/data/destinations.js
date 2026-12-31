@@ -370,10 +370,10 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending",
-        "note": {
-          "gu": "સાપુતારાથી અંતર સ્ત્રોતોમાં 49 કિમી અને 89 કિમી એમ અલગ લખ્યું છે – Mapsથી ચકાસવું.",
-          "en": "The distance from Saputara is given as both 49 km and 89 km in different sources – verify on Maps."
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ગીરા ધોધ વઘઈથી આશરે 6 કિમી દૂર છે. વઘઈ સુધી રાજ્ય પરિવહનની બસો/ખાનગી કોચ અને બિલીમોરા–વઘઈ નેરોગેજ રેલ માર્ગ ઉપલબ્ધ છે; બિલીમોરાથી સીધી બસ પણ મળે છે. નજીકનું એરપોર્ટ વડોદરા (આશરે 309 કિમી) છે. ધોધ સુધી જીપ ભાડે મળે છે.",
+          "en": "Gujarat Tourism lists Gira Waterfall about 6 km from Waghai. State buses/private coaches serve Waghai, and the Billimora–Waghai narrow-gauge railway is available; direct buses also run from Billimora. The nearest airport listed is Vadodara (about 309 km). Hired jeeps reach the falls."
         }
       },
       "ticketTiming": {
@@ -398,6 +398,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – transport and access – gira-waterfall",
+        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
+      },
       {
         "label": "Gujarat Tourism – Gira Waterfalls",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
@@ -572,7 +576,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ વિલ્સન હિલ્સ ધરમપુર તાલુકા નજીક છે અને ધરમપુર શહેરથી આશરે 27 કિમી દૂર છે. ધરમપુરથી રોડ દ્વારા જાઓ; સત્તાવાર પેજ ચોક્કસ બસ/ટ્રેન સમયપત્રક આપતું નથી, તેથી સ્થાનિક પરિવહન પહેલાં તપાસો.",
+          "en": "Gujarat Tourism places Wilson Hills near Dharampur Taluka, about 27 km from Dharampur town. Travel by road from Dharampur; the official page does not publish a reliable bus or train timetable, so confirm local transport before travelling."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -592,6 +600,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – transport and access – wilson-hills",
+        "url": "https://gujarattourism.com/south-zone/valsad/wilson-hills.html"
+      },
       {
         "label": "Gujarat Tourism – Wilson Hills",
         "url": "https://gujarattourism.com/south-zone/valsad/wilson-hills.html"
@@ -967,7 +979,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ સ્ટેચ્યુ ઓફ યુનિટી વડોદરાથી આશરે 90 કિમી દૂર છે અને કેવડિયા/એકતા નગરથી સ્થળ આશરે 3.5 કિમી છે. નજીકનું મોટું રેલવે અને એર નોડ વડોદરા છે (આશરે 90 કિમી); ત્યાંથી રોડ દ્વારા પહોંચો.",
+          "en": "Gujarat Tourism lists the Statue of Unity about 90 km from Vadodara and approximately 3.5 km from Kevadia/Ekta Nagar. Vadodara is the nearest major rail and air hub (about 90 km); continue by road from there."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -987,6 +1003,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – transport and access – statue-of-unity",
+        "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
+      },
       {
         "label": "Statue of Unity – Official ticket portal rate chart",
         "url": "https://soutickets.in/rate-chart",
@@ -4037,7 +4057,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ નારાયણ સરોવર ભુજથી આશરે 151 કિમી, અમદાવાદથી 482 કિમી અને રાજકોટથી 383 કિમી છે. નજીકનું રેલવે સ્ટેશન ભુજ (આશરે 169 કિમી) અને એરપોર્ટ ભુજ (આશરે 170 કિમી) છે.",
+          "en": "Gujarat Tourism lists Narayan Sarovar about 151 km from Bhuj, 482 km from Ahmedabad and 383 km from Rajkot. The nearest railway station is Bhuj (about 169 km) and the nearest airport is Bhuj Airport (about 170 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -4057,6 +4081,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – transport and access – narayan-sarovar",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
+      },
       {
         "label": "Gujarat Tourism – Narayan Sarovar",
         "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
@@ -4119,7 +4147,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ માધવપુર બીચ પોરબંદરથી આશરે 55 કિમી, સોમનાથથી 73 કિમી અને રાજકોટથી 191 કિમી રોડ અંતરે છે. નજીકનું મુખ્ય રેલવે સ્ટેશન અને એરપોર્ટ પોરબંદર છે (આશરે 55–58 કિમી).",
+          "en": "Gujarat Tourism lists Madhavpur Beach about 55 km from Porbandar, 73 km from Somnath and 191 km from Rajkot by road. The nearest major railway station and airport are Porbandar (about 55–58 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -4143,6 +4175,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – transport and access – madhavpur-ghed",
+        "url": "https://gujarattourism.com/saurashtra/porbandar/madhavpur-beach.html"
+      },
       {
         "label": "Gujarat Tourism – Madhavpur Fair",
         "url": "https://gujarattourism.com/fair-and-festival/madhavpur-fair.html"
@@ -4205,7 +4241,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ચોરવાડ સોમનાથથી આશરે 35 કિમી રોડ અંતરે છે. ચોરવાડ રોડ રેલવે સ્ટેશન આશરે 6 કિમી દૂર છે; નજીકનું એરપોર્ટ રાજકોટ (આશરે 180 કિમી) છે.",
+          "en": "Gujarat Tourism lists Chorwad about 35 km by road from Somnath. Chorwad Road railway station is about 6 km away; the nearest airport listed is Rajkot (about 180 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -4229,6 +4269,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – transport and access – chorwad-beach",
+        "url": "https://gujarattourism.com/saurashtra/junagadh/chorwad.html"
+      },
       {
         "label": "Gujarat Tourism – Chorwad Beach",
         "url": "https://gujarattourism.com/saurashtra/junagadh/chorwad.html"
