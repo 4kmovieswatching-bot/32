@@ -2220,7 +2220,11 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ પ્રી-મોન્સૂનથી શિયાળો સુધીનો સમય સારો છે; આ ઋતુમાં જંગલ લીલું રહે છે અને ઝરણાંમાં પાણી હોય છે. ભારે વરસાદ વખતે માર્ગ અને પ્રવેશની સ્થિતિ પહેલાં તપાસો.",
+          "en": "Gujarat Tourism recommends the pre-monsoon to winter period; the forest is lush and streams are full during this season. Check road and access conditions before travelling during heavy rain."
+        }
       },
       "howToReach": {
         "status": "pending"
@@ -2240,11 +2244,15 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Vansda National Park trip planner (seasons)",
+        "url": "https://gujarattourism.com/tripplanner/details/131"
+      },
+      {
         "label": "Gujarat Tourism – Vansda National Park",
         "url": "https://gujarattourism.com/south-zone/navsari/vansda-national-park.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Vansda National Park Navsari"
   },
   {
