@@ -11,7 +11,7 @@ export const pageUrls = (path) => ({ alternates: { canonical: path, languages: l
 
 // Full page metadata: title/description plus canonical (via metadataBase), OpenGraph and Twitter card.
 // The OpenGraph/Twitter description is the same verified description used for the meta description.
-export function pageMetadata({ title, description, path, image = '/images/og-default.jpg', alt, type = 'website', noindex = false }) {
+export function pageMetadata({ title, description, path, image = '/images/common/og-default.jpg', alt, type = 'website', noindex = false }) {
   const u = pageUrls(path);
   const full = `${title} | Gujarat Travel Assistant`;
   return {
