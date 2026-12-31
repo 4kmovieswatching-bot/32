@@ -49,8 +49,8 @@ export const destinations = [
       "bestTime": {
         "status": "checked",
         "text": {
-          "gu": "ગુજરાત ટુરિઝમના ડુમસ બીચ પેજ પર કોઈ ચોક્કસ શ્રેષ્ઠ મહિનો અથવા ઋતુ દર્શાવેલી નથી. દરિયાકિનારે જતાં પહેલાં હવામાન અને સ્થાનિક દરિયાઈ પરિસ્થિતિ તપાસો; મજબૂત પ્રવાહ અને અંધારાના જોખમને ધ્યાનમાં રાખીને દિવસના પ્રકાશમાં મુલાકાત રાખો."
-          ,"en": "Gujarat Tourism's Dumas Beach page does not specify a single best month or season. Check the weather and local sea conditions before visiting; plan in daylight, keeping strong currents and after-dark risks in mind."
+          "gu": "ગુજરાત ટુરિઝમના ડુમસ બીચ પેજ પર કોઈ ચોક્કસ શ્રેષ્ઠ મહિનો અથવા ઋતુ દર્શાવેલી નથી. દરિયાકિનારે જતાં પહેલાં હવામાન અને સ્થાનિક દરિયાઈ પરિસ્થિતિ તપાસો; મજબૂત પ્રવાહ અને અંધારાના જોખમને ધ્યાનમાં રાખીને દિવસના પ્રકાશમાં મુલાકાત રાખો.",
+          "en": "Gujarat Tourism's Dumas Beach page does not specify a single best month or season. Check the weather and local sea conditions before visiting; plan in daylight, keeping strong currents and after-dark risks in mind."
         }
       },
       "howToReach": {
@@ -160,7 +160,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "items": {
+          "en": [
+            "October to March: pleasant, 15–28°C.",
+            "July to September: rain and greenery.",
+            "April to June: hot, 28–40°C."
+          ],
+          "gu": [
+            "ઑક્ટોબર થી માર્ચ: ખુશનુમા, 15–28°C.",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ અને લીલોતરી.",
+            "એપ્રિલ થી જૂન: ગરમી, 28–40°C."
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -428,7 +440,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "2–3 કલાક.",
+          "en": "2–3 hours."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -553,7 +569,15 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "આહવા, વઘઈ અને સાપુતારામાં સ્થાનિક ગુજરાતી/આદિવાસી પ્રભાવવાળી સાદી થાળી અને મોસમી ખાદ્યપદાર્થો શોધી શકાય; મેનુ સ્થળ પ્રમાણે બદલાય.",
+          "en": "Look for simple Gujarati and Adivasi-influenced meals and seasonal foods in Ahwa, Waghai and Saputara; menus vary by venue."
+        },
+        "note": {
+          "gu": "વિશિષ્ટ પરંપરાગત વાનગીઓની ઉપલબ્ધતા અંગે સત્તાવાર મેનુ ચકાસવું.",
+          "en": "Check venue menus for availability of specific traditional dishes."
+        }
       },
       "safety": {
         "status": "checked",
@@ -673,7 +697,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Local stalls along the Dharampur–Wilson Hills route may offer tea, corn, pakoras and simple Dangi/Gujarati snacks. Availability is seasonal and not guaranteed; carry water and check locally.",
+          "gu": "ધરમપુર–વિલ્સન હિલ્સ માર્ગ પરના સ્થાનિક સ્ટૉલમાં ચા, મકાઈ, પકોડા અને સાદા ડાંગી/ગુજરાતી નાસ્તા મળી શકે. ઉપલબ્ધતા મોસમી છે અને ખાતરીપૂર્વક નથી; પાણી સાથે રાખો અને સ્થળ પર પૂછો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -795,7 +823,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "પ્રખ્યાત બીચસાઇડ નાસ્તા: તાજા વલસાડી બટાકા ભજિયા, દાબેલી, ભેળ પુરી, રગડા પેટીસ, સ્વીટ કોર્ન (ભુટ્ટો), નાળિયેર પાણી અને સ્થાનિક કુલ્ફી નિયત ફૂડ કોર્ટ અને સ્ટોલ પર મળે છે.",
+          "en": "Famous beachside snacks: Freshly prepared Valsadi batata bhajiya, dabeli, bhel puri, ragda pattice, sweet corn (bhutta), coconut water, and local kulfi available at the designated food court and stalls."
+        }
       },
       "safety": {
         "status": "checked",
@@ -925,7 +957,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Small eateries in nearby Songadh and Vyara may offer Gujarati and local tribal-style snacks. Food outlets at the dam viewpoints are not confirmed; carry water and arrange a meal in town.",
+          "gu": "નજીકના સોનગઢ અને વ્યારામાં નાના ભોજનાલયોમાં ગુજરાતી અને સ્થાનિક આદિવાસી શૈલીના નાસ્તા મળી શકે. ડેમ વ્યૂપોઇન્ટ પર ભોજનની દુકાનોની પુષ્ટિ નથી; પાણી સાથે રાખો અને નગરમાં ભોજન ગોઠવો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -1051,7 +1087,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Small snack stalls may operate near Shuklatirth Jetty or the island entrance, but regular meal service is not confirmed. Carry drinking water and plan a full meal in Bharuch.",
+          "gu": "શુક્લતીર્થ જેટી અથવા ટાપુના પ્રવેશ પાસે નાના નાસ્તાના સ્ટૉલ હોઈ શકે, પરંતુ નિયમિત ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પૂરું ભોજન ભરૂચમાં ગોઠવો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2088,7 +2128,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "દ્વારકા શહેરમાં: ગુજરાતી થાળી, ખમણ ઢોકળાં, ફાફડા-જલેબી, ગાંઠિયા, ગુજરાતી કઢી અને મોહનથાળ.",
+          "en": "In Dwarka town: Gujarati thali, khaman dhokla, fafda-jalebi, gathiya, Gujarati kadhi and mohanthal."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2187,7 +2231,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The reviewed official pages do not publish a visit-duration estimate. Allow extra time to see both the memorial and Gandhi’s adjacent ancestral home.",
+          "gu": "ચકાસેલા સત્તાવાર પેજમાં મુલાકાતનો સમયગાળો આપેલો નથી. સ્મારક અને બાજુમાં આવેલું ગાંધીજીનું પૈતૃક ઘર બંને જોવા વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -2293,7 +2341,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "About 2 hours according to Gujarat Tourism’s trip planner; take time to view the carvings and stepwell levels.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ આશરે 2 કલાક; કોતરણી અને વાવના વિવિધ સ્તરો જોવા સમય રાખો."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -2401,7 +2453,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 2.5 hours for the museum visit, based on Gujarat Tourism’s trip planner.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મ્યુઝિયમ મુલાકાત માટે આશરે 2.5 કલાક રાખો."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -2516,7 +2572,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official park information does not confirm food service on the islands or during boat trips. Eat in Jamnagar before departure and carry water in accordance with the operator’s rules; do not leave food waste in the sanctuary.",
+          "gu": "સત્તાવાર પાર્ક માહિતીમાં ટાપુઓ પર અથવા બોટ મુસાફરી દરમિયાન ભોજન સેવાની પુષ્ટિ નથી. નીકળતાં પહેલાં જામનગરમાં ભોજન કરો અને ઓપરેટરના નિયમ મુજબ પાણી સાથે રાખો; અભયારણ્યમાં ખાદ્ય કચરો ન છોડો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2603,10 +2663,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours for the safari-park visit. Confirm the actual safari slot and reporting time when booking.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સફારી પાર્કની મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. બુકિંગ સમયે વાસ્તવિક સફારી સ્લોટ અને રિપોર્ટિંગ સમયની પુષ્ટિ કરો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official park page does not confirm a food outlet inside Ambardi Safari Park. Arrange meals in Dhari before or after the safari and carry drinking water.",
+          "gu": "સત્તાવાર પાર્ક પેજમાં આંબરડી સફારી પાર્કની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. સફારી પહેલાં કે પછી ધારીમાં ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2699,10 +2767,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1 hour for Kashtabhanjan Hanumanji Temple. Allow additional time for the separate BAPS Swaminarayan Mandir visit and queues.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ કષ્ટભંજન હનુમાનજી મંદિર માટે આશરે 1 કલાક રાખો. અલગ આવેલા BAPS સ્વામિનારાયણ મંદિરના દર્શન અને કતાર માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The BAPS campus has a vegetarian Premvati Food Centre (snacks and food), listed as open 9:00 AM–8:30 PM. Food and drinks are not allowed inside the Mandir, Haveli or Exhibition. Recheck hours on the official visitor page before travelling.",
+          "gu": "BAPS પરિસરમાં શાકાહારી પ્રેમવતી ફૂડ સેન્ટર (નાસ્તો અને ભોજન) છે; સત્તાવાર માહિતી મુજબ સમય સવારે 9:00 થી રાત્રે 8:30 છે. મંદિર, હવેલી અને પ્રદર્શનની અંદર ખોરાક-પીણાં લઈ જવાની મંજૂરી નથી. પ્રવાસ પહેલાં સત્તાવાર મુલાકાત પેજ પર સમય ફરી તપાસો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2776,7 +2852,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; steps can be slippery",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -2800,7 +2888,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official heritage page does not list food outlets or menus for the monuments. Plan meals in Morbi town and check local opening hours.",
+          "gu": "સત્તાવાર હેરિટેજ પેજ સ્મારકો માટે ભોજનની દુકાનો કે મેનૂ દર્શાવતું નથી. મોરબી શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2887,10 +2979,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours; allow extra time for safari transfers and wildlife viewing.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ આશરે 1.25 કલાક; સફારી સુધી આવવા-જવા અને વન્યજીવ જોવા વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official sanctuary page does not confirm a restaurant or meal service inside the sanctuary. Arrange food with your safari operator or stay in advance and carry water; do not rely on finding food during the safari.",
+          "gu": "સત્તાવાર અભયારણ્ય પેજમાં અંદર રેસ્ટોરન્ટ કે ભોજન સેવાની પુષ્ટિ નથી. સફારી ઓપરેટર અથવા રોકાણની જગ્યાએ અગાઉથી ભોજન ગોઠવો અને પાણી સાથે રાખો; સફારી દરમિયાન ભોજન મળી જશે એવું માની ન લો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -2990,7 +3090,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official park page does not confirm a food outlet or meal service inside the park. Carry drinking water and confirm food arrangements before entering.",
+          "gu": "સત્તાવાર પાર્ક પેજમાં પાર્કની અંદર ભોજનની દુકાન કે ભોજન સેવાની પુષ્ટિ નથી. પીવાનું પાણી સાથે રાખો અને પ્રવેશ પહેલાં ભોજનની વ્યવસ્થા પૂછો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3095,10 +3199,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "અડધો દિવસ થી 1 દિવસ (અંદાજ); રાત્રિ રોકાણ કરવું હોય તો અગાઉથી બુકિંગ.",
+          "en": "Half day to 1 day (estimate); book in advance if you plan to stay overnight."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official page lists a separate kitchen and dining area, but does not confirm whether meals are currently served to visitors. Confirm meal service, timings and rates before booking; do not assume food is included with a stay.",
+          "gu": "સત્તાવાર પેજમાં અલગ રસોડું અને ભોજન વિસ્તાર દર્શાવેલ છે, પરંતુ મુલાકાતીઓને હાલ ભોજન પીરસાય છે કે નહીં તેની પુષ્ટિ નથી. બુકિંગ પહેલાં ભોજન સેવા, સમય અને દર પૂછો; રોકાણ સાથે ભોજન સામેલ છે એવું ન માનો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3197,10 +3309,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ).",
+          "en": "1 to 2 hours (estimate)."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
+          "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3274,7 +3394,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: green, but check entry first",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: લીલોતરી, પણ પ્રવેશ પહેલાં ચકાસો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3298,7 +3430,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
+          "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3410,7 +3546,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Diu’s food blends Gujarati and Portuguese influences. Seafood such as prawn curry and fried bangda is popular; vegetarian choices include Gujarati kadhi and local vegetable dishes. Menus and availability vary by restaurant.",
+          "gu": "દીવના ભોજનમાં ગુજરાતી અને પોર્ટુગીઝ સ્વાદનું મિશ્રણ જોવા મળે છે. પ્રૉન કરી અને તળેલી બાંગડા જેવી સીફૂડ વાનગીઓ લોકપ્રિય છે; શાકાહારી વિકલ્પોમાં ગુજરાતી કઢી અને સ્થાનિક શાકભાજીની વાનગીઓ મળે છે. મેનૂ અને ઉપલબ્ધતા રેસ્ટોરન્ટ પ્રમાણે બદલાય છે."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3496,7 +3636,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; allow extra travel time",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પ્રવાસ માટે વધુ સમય રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3634,7 +3786,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "items": {
+          "en": [
+            "October to March: most pleasant (Incredible India).",
+            "Early morning or late afternoon.",
+            "April to June is very hot; July to September has some rain."
+          ],
+          "gu": [
+            "ઑક્ટોબર થી માર્ચ: સૌથી ખુશનુમા (Incredible India).",
+            "વહેલી સવારે કે નમતી બપોરે.",
+            "એપ્રિલ–જૂન ખૂબ ગરમ; જુલાઈ–સપ્ટેમ્બર થોડો વરસાદ."
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3658,7 +3822,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The monument information does not confirm a food outlet inside the site. Plan meals in Patan town and check local opening hours; no specific restaurant or menu is verified here.",
+          "gu": "સ્મારકની માહિતીમાં સ્થળની અંદર ભોજનની દુકાનની પુષ્ટિ નથી. પાટણ શહેરમાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો; અહીં કોઈ ચોક્કસ રેસ્ટોરન્ટ કે મેનૂ ચકાસેલું નથી."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3736,7 +3904,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "January: Dance Festival (third weekend; confirm)",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જાન્યુઆરી: નૃત્ય મહોત્સવ (ત્રીજું અઠવાડિયું; ચકાસો)",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -3877,10 +4057,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner gives about 2 hours as a general site estimate. Exploring both Champaner monuments and the Pavagadh hill/temple can take longer, especially with the climb or ropeway queues.",
+          "gu": "ગુજરાત ટૂરિઝમનો ટ્રિપ-પ્લાનર સ્થળ માટે સામાન્ય અંદાજે 2 કલાક આપે છે. ચાંપાનેરનાં સ્મારકો અને પાવાગઢ ટેકરી/મંદિર બંને જોવા, ખાસ કરીને ચઢાણ કે રોપવેની કતાર સાથે, વધુ સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food options inside the archaeological park are not confirmed in the reviewed official information. Check facilities around Champaner and Pavagadh/Machi before starting the visit; carry water.",
+          "gu": "ચકાસેલી સત્તાવાર માહિતીમાં પુરાતત્ત્વીય પાર્કની અંદર ભોજનના વિકલ્પોની પુષ્ટિ નથી. મુલાકાત શરૂ કરતાં પહેલાં ચાંપાનેર અને પાવાગઢ/માચી વિસ્તારની સગવડો તપાસો; પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -3966,7 +4154,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; allow extra travel time",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પ્રવાસ માટે વધુ સમય રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4106,7 +4306,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official brochure mentions accommodation at Dholavira but does not confirm a public restaurant or regular meal service. Arrange meals with your stay provider in advance and carry drinking water and essentials for the remote journey.",
+          "gu": "સત્તાવાર બ્રોશરમાં ધોળાવીરા ખાતે રોકાણની વ્યવસ્થા દર્શાવાય છે, પરંતુ જાહેર રેસ્ટોરન્ટ કે નિયમિત ભોજન સેવાની પુષ્ટિ નથી. રહેવાની જગ્યા સાથે ભોજનની અગાઉથી વ્યવસ્થા કરો અને લાંબી/દૂરની મુસાફરી માટે પાણી તથા જરૂરી સામાન રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4222,7 +4426,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Junagadh city has Gujarati and Kathiawadi meal options; common regional choices include bajra rotla, sev-tameta shaak, kadhi and Gujarati thali. Food availability near the Girnar steps and individual menus are not verified; plan meals in the city and carry water for the climb.",
+          "gu": "જૂનાગઢ શહેરમાં ગુજરાતી અને કાઠિયાવાડી ભોજનના વિકલ્પો મળે છે; બાજરીનો રોટલો, સેવ-ટમેટાનું શાક, કઢી અને ગુજરાતી થાળી જેવા પ્રાદેશિક વિકલ્પો પૂછો. ગિરનારનાં પગથિયાં પાસે ભોજનની ઉપલબ્ધતા અને ચોક્કસ મેનૂ ચકાસેલા નથી; શહેરમાં ભોજનનું આયોજન કરો અને ચઢાણ માટે પાણી રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4329,7 +4537,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 2 hours for the ascent to the temple complex and additional time to explore the hundreds of shrines; a full-day visit may be needed at a relaxed pace.",
+          "gu": "મંદિર સંકુલ સુધી ચઢાણ માટે આશરે 2 કલાક અને સેંકડો મંદિરો જોવા વધારાનો સમય રાખો; આરામથી ફરવું હોય તો આખો દિવસ લાગી શકે."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -4435,10 +4647,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "અડધો દિવસ (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "Half a day (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "નાગલી (રાગી)નો રોટલો ચાખો: નાગલી ડાંગના ડુંગરાળ જિલ્લામાં ઊગે છે. ભોજન સાથે અથવા ગોળ-માખણ સાથે ખવાય છે. ક્યાં મળે તે સ્થળ પર પૂછો.",
+          "en": "Try nagli (ragi) rotla: nagli is grown in hilly Dang district. It is eaten with meals, or with jaggery and butter. Ask locally who serves it."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4529,7 +4749,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "રાત્રિ રોકાણ સાથે 1 દિવસ (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 day with an overnight stay (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -4606,7 +4830,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4623,10 +4859,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 to 2 hours (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "No reliable official information confirms food outlets at the temple or kunds. Plan meals in Vansda or nearby towns and carry drinking water.",
+          "gu": "મંદિર કે કુંડ પાસે ભોજનની દુકાનો હોવાની વિશ્વસનીય સત્તાવાર માહિતી નથી. વાંસદા અથવા નજીકનાં નગરોમાં ભોજનનું આયોજન કરો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4723,10 +4967,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 to 2 hours (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food stalls are mentioned at the fort top and foothill during the Dussehra fair. Regular food service outside the fair is not confirmed; carry water and plan meals in Songadh town.",
+          "gu": "દશેરાના મેળા દરમિયાન કિલ્લાની ટોચે અને તળેટીમાં ખાણી-પીણીના સ્ટૉલનો ઉલ્લેખ છે. મેળા સિવાય નિયમિત ભોજન સેવાની પુષ્ટિ નથી; પાણી સાથે રાખો અને સોનગઢ નગરમાં ભોજનનું આયોજન કરો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4808,7 +5060,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; steps can be slippery",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4825,10 +5089,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official Lothal page does not confirm a food outlet at the archaeological site. Arrange food before leaving Ahmedabad or check local facilities; carry drinking water.",
+          "gu": "સત્તાવાર લોથલ પેજમાં પુરાતત્ત્વીય સ્થળે ભોજનની દુકાનની પુષ્ટિ નથી. અમદાવાદથી નીકળતાં પહેલાં ભોજનની વ્યવસ્થા કરો અથવા સ્થાનિક સગવડો તપાસો; પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -4906,7 +5178,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -4923,7 +5207,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1 hour for the lake and temple complex; add time if you also visit Koteshwar Mahadev Temple or the wildlife sanctuary.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સરોવર અને મંદિર સંકુલ માટે આશરે 1 કલાક રાખો; કોટેશ્વર મહાદેવ મંદિર અથવા વન્યજીવ અભયારણ્ય પણ જોવું હોય તો વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -5040,7 +5328,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official beach page does not confirm specific food outlets or menus. Check local options in Madhavpur village before visiting; carry drinking water and do not assume every stall is open year-round.",
+          "gu": "સત્તાવાર બીચ પેજમાં ચોક્કસ ભોજનની દુકાનો કે મેનૂની પુષ્ટિ નથી. મુલાકાત પહેલાં માધવપુર ગામમાં સ્થાનિક વિકલ્પો તપાસો; પીવાનું પાણી સાથે રાખો અને દરેક સ્ટૉલ આખું વર્ષ ખુલ્લો હશે એવું ન માનો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5122,7 +5414,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rough sea; do not swim",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: તોફાની દરિયો; તરવું નહીં",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5139,10 +5443,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 થી 2 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "1 to 2 hours (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official beach page does not confirm food stalls or restaurants at the beach. Check food options in Chorwad village or Somnath before visiting and carry drinking water.",
+          "gu": "સત્તાવાર બીચ પેજમાં બીચ પર ખાણી-પીણીના સ્ટૉલ કે રેસ્ટોરન્ટની પુષ્ટિ નથી. મુલાકાત પહેલાં ચોરવાડ ગામ અથવા સોમનાથમાં ભોજનના વિકલ્પો તપાસો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5229,10 +5541,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "2 થી 3 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "2 to 3 hours (estimate); no duration on the official pages."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The reviewed district page does not confirm regular food outlets on the hill. Food stalls may be present during the Navratri fair, but availability outside the fair is not confirmed; carry water and plan meals in Valsad or Pardi.",
+          "gu": "ચકાસેલા જિલ્લા પેજમાં ટેકરી પર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. નવરાત્રિના મેળામાં ખાણી-પીણીના સ્ટૉલ હોઈ શકે, પરંતુ મેળા સિવાય ઉપલબ્ધતા પુષ્ટિ થયેલી નથી; પાણી સાથે રાખો અને વલસાડ અથવા પારડીમાં ભોજનનું આયોજન કરો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5327,10 +5647,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "gu": "1 કલાક (અંદાજ); સત્તાવાર પેજ પર સમય નથી.",
+          "en": "About 1 hour (estimate); no duration on the official page."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official museum page does not list a food outlet inside the museum. Somnath town is nearby; plan meals there and check local opening hours.",
+          "gu": "સત્તાવાર મ્યુઝિયમ પેજમાં મ્યુઝિયમની અંદર ભોજનની દુકાન દર્શાવેલી નથી. સોમનાથ નગર નજીક છે; ત્યાં ભોજનનું આયોજન કરો અને સ્થાનિક સમય તપાસો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5428,7 +5756,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The reviewed museum and district pages do not confirm a public food counter or meal service during the tour. Check with Amul before visiting and plan meals in Anand town.",
+          "gu": "ચકાસેલા મ્યુઝિયમ અને જિલ્લા પેજમાં ટૂર દરમિયાન જાહેર ભોજન કાઉન્ટર કે ભોજન સેવાની પુષ્ટિ નથી. મુલાકાત પહેલાં અમૂલ પાસે પૂછો અને આણંદ શહેરમાં ભોજનનું આયોજન કરો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5494,7 +5826,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5511,10 +5855,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 1 hour for the temple visit, according to Gujarat Tourism’s trip planner; festival queues may take longer.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર મુલાકાત માટે આશરે 1 કલાક રાખો; તહેવારોની કતારમાં વધુ સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official temple page does not confirm a meal service inside the temple. Dakor’s main bazaar is around the temple; check local eateries and opening hours before visiting.",
+          "gu": "સત્તાવાર મંદિર પેજમાં મંદિરની અંદર ભોજન સેવાની પુષ્ટિ નથી. ડાકોરનું મુખ્ય બજાર મંદિરની આસપાસ છે; મુલાકાત પહેલાં સ્થાનિક ભોજનાલય અને સમય તપાસો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5601,10 +5953,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general exploration estimate. Allow extra time for forest walks and wildlife observation.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. જંગલમાં ચાલવા અને વન્યજીવ નિરીક્ષણ માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official sanctuary page does not confirm food outlets inside the sanctuary. Arrange meals in Devgadh Baria or your accommodation and carry drinking water.",
+          "gu": "સત્તાવાર અભયારણ્ય પેજમાં અભયારણ્યની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. દેવગઢ બારિયા અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5672,7 +6032,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "February to March: Khakhra (palash) trees bloom",
+            "July to September: green, but check entry first",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ફેબ્રુઆરી થી માર્ચ: ખાખરા (પલાશ) ખીલે",
+            "જુલાઈ થી સપ્ટેમ્બર: લીલોતરી, પણ પ્રવેશ પહેલાં ચકાસો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5689,10 +6061,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Gujarat Tourism’s trip planner suggests about 1.25 hours as a general visit estimate. Longer forest walks or treks need additional time; organised ecotourism is not listed.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ સામાન્ય મુલાકાત માટે આશરે 1.25 કલાકનો અંદાજ છે. લાંબી જંગલ-વોક કે ટ્રેક માટે વધારાનો સમય રાખો; સંગઠિત ઇકો-ટુરિઝમ સેવા દર્શાવેલી નથી."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official sanctuary information does not confirm food outlets inside the forest. Arrange meals in Palanpur, Danta or Ambaji before entering and carry sufficient drinking water.",
+          "gu": "સત્તાવાર અભયારણ્ય માહિતીમાં જંગલની અંદર ભોજનની દુકાનોની પુષ્ટિ નથી. પ્રવેશ પહેલાં પાલનપુર, દાંતા અથવા અંબાજીમાં ભોજન ગોઠવો અને પૂરતું પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5786,7 +6166,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official forest page does not confirm regular food outlets inside Polo Forest. Arrange meals in Vijaynagar or at your accommodation and carry drinking water.",
+          "gu": "સત્તાવાર જંગલ પેજમાં પોળો ફોરેસ્ટની અંદર નિયમિત ભોજનની દુકાનોની પુષ્ટિ નથી. વિજયનગર અથવા રોકાણની જગ્યાએ ભોજન ગોઠવો અને પીવાનું પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5852,7 +6236,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "November (Kartik Poonam): Shamlaji fair; confirm",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "નવેમ્બર (કારતક પૂનમ): શામળાજી મેળો; ચકાસો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -5869,10 +6265,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "About 1 hour for the temple visit according to Gujarat Tourism’s trip planner; allow extra time during festivals.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ મંદિર દર્શન માટે આશરે 1 કલાક; તહેવારો દરમિયાન વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "The official temple page does not confirm food service inside the temple complex. Check local eateries in Shamlaji village and carry water, especially during the fair.",
+          "gu": "સત્તાવાર મંદિર પેજમાં મંદિર સંકુલની અંદર ભોજન સેવાની પુષ્ટિ નથી. શામળાજી ગામમાં સ્થાનિક ભોજન વિકલ્પો તપાસો અને ખાસ કરીને મેળા દરમિયાન પાણી સાથે રાખો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -5970,7 +6374,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Beachside snack stalls are mentioned by Gujarat Tourism. Check stall availability and prices on arrival.",
+          "gu": "ગુજરાત ટૂરિઝમ મુજબ બીચ પાસે નાસ્તાના સ્ટોલ મળે છે. ઉપલબ્ધતા અને ભાવ સ્થળ પર તપાસો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -6036,7 +6444,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; steps can be slippery",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -6053,10 +6473,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow about 2 hours for the palace visit; extra time may be needed for the estate and beach.",
+          "gu": "મહેલ જોવા આશરે 2 કલાક રાખો; એસ્ટેટ અને બીચ માટે વધારાનો સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "A multi-cuisine restaurant is listed at the heritage beach resort in the palace estate. Confirm access, opening hours and rates before visiting.",
+          "gu": "મહેલ એસ્ટેટના હેરિટેજ બીચ રિસોર્ટમાં મલ્ટી-ક્યુઝિન રેસ્ટોરન્ટ દર્શાવ્યું છે. જતાં પહેલાં પ્રવેશ, સમય અને ભાવ પૂછો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -6120,7 +6548,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; steps can be slippery",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -6137,10 +6577,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow around 2 hours for the fort ramparts and the historic gurdwara.",
+          "gu": "કિલ્લાની દીવાલો અને ઐતિહાસિક ગુરુદ્વારા જોવા આશરે 2 કલાક રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food options are limited in this remote area. Gujarat Tourism notes food at the Lakhpat gurdwara; carry drinking water and confirm arrangements locally.",
+          "gu": "આ દૂરના વિસ્તારમાં ભોજનની સગવડ મર્યાદિત છે. ગુજરાત ટૂરિઝમ લખપતના ગુરુદ્વારામાં ભોજનનો ઉલ્લેખ કરે છે; પીવાનું પાણી સાથે રાખો અને વ્યવસ્થા સ્થળ પર પૂછો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -6204,7 +6652,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -6221,10 +6681,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "About 1 hour for darshan and the coastal viewpoint; allow extra travel time from Bhuj.",
+          "gu": "દર્શન અને દરિયાકાંઠાનો નજારો જોવા આશરે 1 કલાક; ભુજથી મુસાફરી માટે વધારાનો સમય રાખો."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Gujarat Tourism lists food facilities at nearby Narayan Sarovar, not at the temple itself. Carry water and plan meals at Narayan Sarovar.",
+          "gu": "ગુજરાત ટૂરિઝમ નજીકના નારાયણ સરોવરમાં ભોજનની સગવડ દર્શાવે છે, મંદિરમાં નહીં. પાણી સાથે રાખો અને ભોજન નારાયણ સરોવરમાં ગોઠવો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -6286,7 +6754,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: rain; carry an umbrella",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; છત્રી રાખો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -6303,10 +6783,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow 1–2 hours for the temple visit; festival days may take longer.",
+          "gu": "મંદિર દર્શન માટે 1–2 કલાક રાખો; મેળા કે તહેવારના દિવસે વધુ સમય લાગી શકે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food availability is not confirmed in the reviewed official sources. Carry water and check locally.",
+          "gu": "ચકાસેલા સત્તાવાર સ્ત્રોતોમાં ભોજનની સગવડની પુષ્ટિ નથી. પાણી સાથે રાખો અને સ્થળ પર પૂછો."
+        }
       },
       "safety": {
         "status": "checked",
@@ -6376,7 +6864,19 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "estimate",
+        "items": {
+          "en": [
+            "October to March: cooler and comfortable",
+            "July to September: water can be rough; stay away from edges",
+            "April to June: hot; go early or late"
+          ],
+          "gu": [
+            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
+            "જુલાઈ થી સપ્ટેમ્બર: પાણી તોફાની હોઈ શકે; કિનારીથી દૂર રહો",
+            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
+          ]
+        }
       },
       "howToReach": {
         "status": "checked",
@@ -6393,7 +6893,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Allow 2–3 hours for the waterfall area, subject to seasonal access and forest permissions.",
+          "gu": "ધોધ વિસ્તાર માટે 2–3 કલાક રાખો; પ્રવેશ મોસમ અને વન વિભાગની પરવાનગી પર આધારિત છે."
+        }
       },
       "stayFood": {
         "status": "checked",
@@ -6483,10 +6987,18 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "estimate",
+        "text": {
+          "en": "Plan at least half a day; time varies by the forest area, route and activities you are permitted to visit.",
+          "gu": "ઓછામાં ઓછો અડધો દિવસ રાખો; સમય વન વિસ્તાર, માર્ગ અને મંજૂર પ્રવૃત્તિઓ પ્રમાણે બદલાય છે."
+        }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "en": "Food facilities inside the sanctuary are not confirmed. Carry water and food, and check with the Forest Department before entering.",
+          "gu": "અભયારણ્યની અંદર ભોજનની સગવડની પુષ્ટિ નથી. પાણી અને ભોજન સાથે રાખો તથા પ્રવેશ પહેલાં વન વિભાગને પૂછો."
+        }
       },
       "safety": {
         "status": "checked",
