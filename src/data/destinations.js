@@ -2440,7 +2440,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/south-zone/dang/waghai-botanical-gardens.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Waghai Botanical Garden Dang"
   },
   {
