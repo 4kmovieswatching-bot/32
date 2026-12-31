@@ -1209,7 +1209,7 @@ export const rich = {
     }
   },
   "rann-of-kutch": {
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "sources": [
       {
         "label": "Gujarat Tourism – Rann Utsav 2026–27 dates and White Rann booking",
@@ -1598,10 +1598,10 @@ export const rich = {
           "en": "Visit time"
         },
         "value": {
-          "gu": "વ્હાઇટ રણમાં પરમિટ મુજબ પ્રવેશ; સમય અને નિયમો તપાસો",
-          "en": "White Rann access is permit-controlled; check current entry hours"
+          "gu": "વ્હાઇટ રણમાં પ્રવેશ માટે પરમિટ જરૂરી; તારીખ મુજબનો સમય સત્તાવાર બુકિંગ પોર્ટલ પર તપાસો",
+          "en": "A permit is required for White Rann access; check date-specific entry hours on the official booking portal"
         },
-        "status": "pending"
+        "status": "checked"
       }
     ],
     "fee": {
@@ -8201,7 +8201,7 @@ export const rich = {
   },
   "girmal-waterfall": {
     "clean": true,
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "sources": [
       {
         "label": "Gujarat Tourism – Girmal Waterfalls",
@@ -8329,7 +8329,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "items": {
         "en": [
           "Gujarat Tourism does not publish a fixed entry fee or daily opening hours for Girmal Waterfall.",
@@ -14115,7 +14115,7 @@ export const rich = {
   },
   "chorwad-beach": {
     "clean": true,
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "sources": [
       {
         "label": "Gujarat Tourism – Chorwad Beach",
@@ -14232,7 +14232,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "pending",
+      "status": "checked",
       "items": {
         "en": [
           "Gujarat Tourism does not publish fixed visiting hours or an entry fee for Chorwad Beach.",
