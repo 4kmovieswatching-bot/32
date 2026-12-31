@@ -205,3 +205,15 @@
  .tp-stop-day-select{font-size:12px}
 }
 /* Print layout intentionally retains compact document typography. */
+
+
+/* Keep gold accents legible on light workbench panels. */
+.tp-panel-heading>div>span,.tp-workbench-day-head>div>span{color:#8b6a35}
+/* Secondary controls and helper copy should remain comfortably readable. */
+.tp-save-status,.tp-trip-meta-form label,.tp-booking-card label,.tp-workbench-tabs button,
+.tp-outline-button,.tp-workbench-hint,.tp-workbench-day-head a,.tp-stop-copy a,
+.tp-stop-actions button,.tp-budget-grid label,.tp-checklist label,.tp-add-task button,
+.tp-workbench-actions button,.tp-map-card-head,.tp-map-card-head b,.tp-map-place-list>div,
+.tp-map-open,.tp-map-card>p,.tp-stop-visit-tips summary,.tp-stop-visit-tips p{font-size:13px}
+.tp-workbench-privacy,.tp-map-day-control,.tp-map-empty,.tp-stop-day-select,
+.tp-stop-copy small,.tp-picker-grid small,.tp-place-picker>small{font-size:12px}
