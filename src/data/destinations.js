@@ -1062,10 +1062,10 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending",
-        "note": {
-          "gu": "ચોમાસામાં ઉદ્યાન બંધ રહે છે એવું જાણીતું છે; ચોક્કસ તારીખો ચકાસવી.",
-          "en": "The park is known to close during the monsoon; verify the exact dates."
+        "status": "checked",
+        "text": {
+          "gu": "ગીર જંગલ સફારીની સીઝન 16 ઑક્ટોબરથી 15 જૂન સુધી છે; 16 જૂનથી 15 ઑક્ટોબર સુધી સફારી બંધ રહે છે. શિયાળો આરામદાયક હવામાન માટે સારો સમય છે; ચોક્કસ સફારી સ્લોટ સત્તાવાર બુકિંગ પોર્ટલ પર તપાસો.",
+          "en": "Gir Jungle Safari operates from 16 October to 15 June and is closed from 16 June to 15 October. Winter is generally more comfortable for wildlife viewing; check the official booking portal for current safari slots."
         }
       },
       "howToReach": {
