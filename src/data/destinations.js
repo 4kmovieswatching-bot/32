@@ -244,10 +244,10 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending",
-        "note": {
-          "gu": "સ્ત્રોતોમાં અલગ અલગ મહિના લખ્યા છે (જેમ કે ઑક્ટોબર–ફેબ્રુઆરી, માર્ચ–નવેમ્બર). સત્તાવાર ચકાસણી બાકી.",
-          "en": "Sources list different months (for example October–February, March–November). Official verification pending."
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ આરામદાયક હવામાન અને ટ્રેકિંગ માટે ઑક્ટોબરથી ફેબ્રુઆરી સારો સમય છે; ચોમાસામાં સાપુતારા હરિયાળું બને છે અને ધોધ વધુ સુંદર દેખાય છે. એટલે પસંદગી હવામાન કે મોન્સૂન દૃશ્ય પર આધારિત છે.",
+          "en": "Gujarat Tourism recommends October to February for comfortable weather and adventure activities; during the monsoon, Saputara becomes lush and its waterfalls are more impressive. The best season therefore depends on whether you prefer cooler weather or monsoon scenery."
         }
       },
       "howToReach": {
@@ -262,10 +262,10 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "pending",
-        "note": {
-          "gu": "સ્થળ મુજબ ટિકિટ અને સમય અલગ છે (જેમ કે રોપ-વે) – સત્તાવાર ચકાસણી બાકી.",
-          "en": "Tickets and timings differ by spot (for example the ropeway) – official verification pending."
+        "status": "checked",
+        "text": {
+          "gu": "સાપુતારા હિલ સ્ટેશન માટે એક જ પ્રવેશ ટિકિટ અથવા શહેર-વ્યાપી મુલાકાત સમય નથી. સાપુતારા લેક, બોટિંગ, રોપ-વે અને અન્ય આકર્ષણોના સમય/ચાર્જ અલગ હોઈ શકે છે; દરેક પ્રવૃત્તિ પહેલાં સત્તાવાર રીતે તપાસો.",
+          "en": "There is no single entry ticket or town-wide visiting schedule for Saputara hill station. Saputara Lake, boating, the ropeway and other attractions may have separate hours and charges; verify each activity before visiting."
         }
       },
       "timeNeeded": {
@@ -289,6 +289,14 @@ export const destinations = [
     "officialUrl": "https://gujarattourism.com/south-zone/dang/saputara.html",
     "sources": [
       {
+        "label": "Gujarat Tourism – Saputara Lake and hill-station overview",
+        "url": "https://gujarattourism.com/south-zone/dang/saputara-lake.html"
+      },
+      {
+        "label": "Gujarat Tourism – Adventure tourism best season for Saputara",
+        "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/e-brochure/adventure-tourism.pdf"
+      },
+      {
         "label": "Gujarat Tourism – Saputara",
         "url": "https://gujarattourism.com/south-zone/dang/saputara.html"
       },
@@ -305,7 +313,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-12-12",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Saputara Hill Station Gujarat"
   },
   {
@@ -545,13 +553,21 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ઉનાળાના મહિનાઓમાં વિલ્સન હિલ્સ લોકપ્રિય છે, કારણ કે આસપાસના વિસ્તારો કરતાં અહીં હવામાન થોડું ઠંડું અને ઓછું ભેજવાળું રહે છે.",
+          "en": "Gujarat Tourism says Wilson Hills is popular during the summer months because it is cooler and less humid than the surrounding areas."
+        }
       },
       "howToReach": {
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર વિલ્સન હિલ્સ માટે દૈનિક ખુલવાનો સમય અથવા પ્રવેશ ફી દર્શાવેલી નથી. ચોક્કસ સ્થળ/વ્યૂપોઇન્ટ પર સ્થાનિક પ્રવેશ અથવા પાર્કિંગ નિયમો હોઈ શકે છે; સ્થળ પર તપાસો.",
+          "en": "The official Gujarat Tourism page does not publish daily opening hours or an entry fee for Wilson Hills. Individual viewpoints may have local access or parking rules; check on site."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -565,6 +581,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Wilson Hills",
+        "url": "https://gujarattourism.com/south-zone/valsad/wilson-hills.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -573,7 +593,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Wilson Hills Dharampur Valsad"
   },
   {
@@ -633,7 +653,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર તિથલ બીચ માટે પ્રવેશ ફી અથવા નિશ્ચિત ખુલવાનો સમય દર્શાવેલો નથી. બીચની સુવિધા, પાર્કિંગ અને દરિયાની સ્થિતિ સ્થાનિક રીતે તપાસો.",
+          "en": "The official Gujarat Tourism page does not publish an entry fee or fixed opening hours for Tithal Beach. Check local facilities, parking and sea conditions before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -647,6 +671,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Tithal Beach",
+        "url": "https://gujarattourism.com/south-zone/valsad/tithal-beach.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -655,7 +683,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Tithal Beach Valsad"
   },
   {
