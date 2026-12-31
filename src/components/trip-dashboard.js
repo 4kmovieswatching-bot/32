@@ -93,8 +93,10 @@ export default function TripDashboardPage() {
           {selected.length > 4 ? <p className="td-more-note">+ {selected.length - 4} {tx({ en: 'more destinations are included in your trip editor below.', gu: 'વધુ સ્થળો નીચેના ટ્રિપ એડિટરમાં છે.' })}</p> : null}
         </section>
       </main>
-      <div id="trip-builder" className="td-editor-heading"><span className="td-eyebrow">{tx({ en: 'BUILD & MANAGE', gu: 'બનાવો અને મેનેજ કરો' })}</span><h2>{tx({ en: 'Trip details & place manager', gu: 'ટ્રિપની વિગતો અને સ્થળોનું આયોજન' })}</h2><p>{tx({ en: 'Your existing trip controls are preserved below.', gu: 'તમારા હાલના ટ્રિપ કંટ્રોલ્સ નીચે યથાવત્ રાખ્યાં છે.' })}</p></div>
-      <MyTripPage />
+      <details id="trip-builder" className="td-manager">
+        <summary><span><small>{tx({ en: 'EDIT YOUR JOURNEY', gu: 'તમારી સફરમાં ફેરફાર કરો' })}</small><strong>{tx({ en: 'Trip details & place manager', gu: 'ટ્રિપની વિગતો અને સ્થળોનું આયોજન' })}</strong><em>{tx({ en: 'Open to add or remove places, set dates and manage saved city stops.', gu: 'સ્થળો ઉમેરવા-દૂર કરવા, તારીખ નક્કી કરવા અને City Explorer stops મેનેજ કરવા ખોલો.' })}</em></span><b>{tx({ en: 'Manage trip', gu: 'ટ્રિપ મેનેજ કરો' })} <ArrowUpRight size={16}/></b></summary>
+        <div className="td-manager-content"><MyTripPage /></div>
+      </details>
     </>
   );
 }
