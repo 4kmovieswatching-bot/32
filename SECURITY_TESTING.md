@@ -8,14 +8,14 @@ A limited, non-destructive baseline check was run against the production site at
 
 - `npm ci` completed successfully.
 - `npm audit --audit-level=high` reported **0 vulnerabilities** in the installed dependency tree at the time of testing.
-- `npm run build` completed successfully with Next.js 16.5.1 and generated 311 static pages.
+- The checked-in lockfile currently pins Next.js 16.5.3. The earlier build record reported Next.js 16.5.1 and 311 generated static pages; rerun `npm ci` and `npm run build` to refresh the recorded build result against the current lockfile.
 - The following production routes returned HTTP 200: `/`, `/gu`, `/my-trip`, `/destinations/surat-city`, and `/ai-assistant`.
 - `/robots.txt` and `/sitemap.xml` returned HTTP 200.
 - The tested production responses included HSTS, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, and the configured `Permissions-Policy`.
 - `TRACE`, `PUT`, and `DELETE` requests to the home route returned HTTP 405.
 - The tested paths `/.env`, `/package.json`, `/next.config.mjs`, `/.git/config`, and `/server.js` returned HTTP 404.
 - The unconfigured `/.well-known/security.txt` path previously returned HTTP 404; this PR adds a disclosure file.
-- No Content Security Policy was present in the production response before this PR. A `Content-Security-Policy-Report-Only` header is added as a non-enforcing first step. It does not block resources. A real browser-based CSP violation review is still required before enforcing CSP.
+- The production response includes `Content-Security-Policy-Report-Only`, which is non-enforcing and does not block resources. A real browser-based CSP violation review is still required before enforcing CSP.
 
 ## Repository security settings not verified
 
