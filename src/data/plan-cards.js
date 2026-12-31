@@ -1,8 +1,7 @@
-// Trip Plans page: regional route cards covering all 61 destination pages. Only the suggested ORDER of places is shown.
+// Trip Plans page: 22 compact cards. Only the suggested ORDER of places is shown.
 // Warnings and the Gir permit price come from official pages already used elsewhere on this site
 // (Gir forest department, Gujarat Tourism, Incredible India). Nothing else is added here.
 import { getTripPlan } from './trip-plans';
-import { destinations } from './destinations';
 
 export const PLAN_REGIONS = [
   { id: 'south', label: { gu: 'દક્ષિણ ગુજરાત', en: 'South' } },
@@ -25,7 +24,7 @@ const SOU_WARN = { gu: 'સ્ટેચ્યુ ઓફ યુનિટી સ�
 // r = route label (gu/en) shown with arrows; stops = destination slugs (also used for Map and My Trip).
 const P = (id, region, gu, en, stops, extra = {}) => ({ id, region, route: { gu, en }, stops, ...extra });
 
-const basePlanCards = [
+export const planCards = [
   // South Gujarat (9)
   P('saputara-weekend', 'south', ['સાપુતારા', 'ગીરા ધોધ', 'પદમ ડુંગરી'], ['Saputara', 'Gira Waterfall', 'Padam Dungri'], ['saputara', 'gira-waterfall', 'padam-dungri-eco-tourism'], { detail: 'saputara-weekend' }),
   P('dang-circuit', 'south', ['વઘઈ', 'ગીરા', 'ગિરમાળ', 'મહાલ', 'પૂર્ણા', 'સાપુતારા'], ['Waghai', 'Gira', 'Girmal', 'Mahal', 'Purna', 'Saputara'], ['waghai-botanical-garden', 'gira-waterfall', 'girmal-waterfall', 'mahal-eco-campsite', 'purna-wildlife-sanctuary', 'saputara']),
@@ -39,11 +38,12 @@ const basePlanCards = [
   // Central Gujarat (4)
   P('statue-of-unity-champaner', 'central', ['વડોદરા', 'ચાંપાનેર-પાવાગઢ', 'સ્ટેચ્યુ ઓફ યુનિટી'], ['Vadodara', 'Champaner-Pavagadh', 'Statue of Unity'], ['vadodara', 'champaner-pavagadh', 'statue-of-unity'], { detail: 'statue-of-unity-champaner', warn: SOU_WARN }),
   P('narmada-heritage', 'central', ['કબીરવડ', 'સ્ટેચ્યુ ઓફ યુનિટી'], ['Kabirvad', 'Statue of Unity'], ['kabirvad', 'statue-of-unity'], { warn: SOU_WARN }),
+  P('ahmedabad-lothal', 'central', ['અમદાવાદ', 'લોથલ'], ['Ahmedabad', 'Lothal'], ['ahmedabad', 'lothal']),
   P('anand-dakor', 'central', ['આણંદ', 'ડાકોર'], ['Anand', 'Dakor'], ['amul-dairy-museum', 'dakor-ranchhodraiji-temple']),
   // North Gujarat (1)
   P('north-gujarat-heritage', 'north', ['અડાલજ', 'રાણકી વાવ', 'મોઢેરા'], ['Adalaj', 'Rani ki Vav', 'Modhera'], ['adalaj-ni-vav', 'rani-ki-vav', 'modhera-sun-temple'], { detail: 'north-gujarat-heritage' }),
   // Saurashtra (7)
-  P('saurashtra-darshan', 'saurashtra', ['દ્વારકા', 'સોમનાથ', 'ગીર', 'આંબરડી', 'જૂનાગઢ'], ['Dwarka', 'Somnath', 'Gir', 'Ambardi', 'Junagadh'], ['dwarka', 'somnath', 'gir-national-park', 'ambardi-safari-park', 'junagadh-girnar'], { detail: 'saurashtra-somnath-gir-dwarka', warn: GIR_WARN, price: GIR_PRICE }),
+  P('saurashtra-darshan', 'saurashtra', ['દ્વારકા', 'સોમનાથ', 'ગીર', 'જૂનાગઢ'], ['Dwarka', 'Somnath', 'Gir', 'Junagadh'], ['dwarka', 'somnath', 'gir-national-park', 'junagadh-girnar'], { detail: 'saurashtra-somnath-gir-dwarka', warn: GIR_WARN, price: GIR_PRICE }),
   P('diu-gir-somnath', 'saurashtra', ['દીવ', 'ગીર', 'સોમનાથ'], ['Diu', 'Gir', 'Somnath'], ['diu', 'gir-national-park', 'somnath'], { warn: GIR_WARN, price: GIR_PRICE }),
   P('junagadh-gir', 'saurashtra', ['જૂનાગઢ', 'ગીર'], ['Junagadh', 'Gir'], ['junagadh-girnar', 'gir-national-park'], { warn: GIR_WARN, price: GIR_PRICE }),
   P('somnath-area', 'saurashtra', ['પ્રભાસ પાટણ મ્યુઝિયમ', 'સોમનાથ', 'ચોરવાડ'], ['Prabhas Patan Museum', 'Somnath', 'Chorwad'], ['prabhas-patan-museum', 'somnath', 'chorwad-beach'], { warn: { gu: 'ચોરવાડ બીચ દરિયામાં તરવા માટે સલામત નથી.', en: 'Chorwad Beach is unsafe for swimming.' } }),
@@ -52,41 +52,7 @@ const basePlanCards = [
   P('ambardi-somnath', 'saurashtra', ['આંબરડી સફારી પાર્ક', 'સોમનાથ'], ['Ambardi Safari Park', 'Somnath'], ['ambardi-safari-park', 'somnath'], { warn: { gu: 'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ.', en: 'Ambardi Safari Park is closed every Tuesday.' } }),
   // Kutch (1)
   P('kutch-dholavira', 'kutch', ['ગ્રેટ રણ', 'ધોળાવીરા', 'નારાયણ સરોવર'], ['Great Rann', 'Dholavira', 'Narayan Sarovar'], ['rann-of-kutch', 'dholavira', 'narayan-sarovar'], { detail: 'kutch-rann-dholavira' }),
-
-  // Added regional circuits: detail pages cover the remaining destination pages.
-  P('surat-city-coast', 'south', ['સુરત શહેર', 'ડુમસ બીચ'], ['Surat City', 'Dumas Beach'], ['surat-city', 'dumas-beach'], { detail: 'surat-city-coast' }),
-  P('valsad-coast-hills', 'south', ['તિથલ બીચ', 'પરનેરા હિલ', 'વિલ્સન હિલ્સ'], ['Tithal Beach', 'Parnera Hill', 'Wilson Hills'], ['tithal-beach', 'parnera-hill', 'wilson-hills'], { detail: 'valsad-coast-hills' }),
-  P('navsari-vansda-unai', 'south', ['વાંસદા નેશનલ પાર્ક', 'ઉનાઈ'], ['Vansda National Park', 'Unai Hot Springs'], ['vansda-national-park', 'unai-hot-springs'], { detail: 'navsari-vansda-unai' }),
-  P('dang-wilderness', 'south', ['ડાંગ', 'વઘઈ', 'ગિરમાળ', 'પૂર્ણા', 'મહાલ'], ['Dang', 'Waghai', 'Girmal', 'Purna', 'Mahal'], ['dang-region', 'waghai-botanical-garden', 'girmal-waterfall', 'purna-wildlife-sanctuary', 'mahal-eco-campsite'], { detail: 'dang-wilderness' }),
-  P('tapi-heritage', 'south', ['સોનગઢ કિલ્લો', 'ઉકાઈ ડેમ'], ['Songadh Fort', 'Ukai Dam'], ['songadh-fort', 'ukai-dam'], { detail: 'tapi-heritage' }),
-  P('bharuch-narmada-nature', 'central', ['કબીરવડ', 'ઝરવાણી ધોધ', 'શૂલપાણેશ્વર'], ['Kabirvad', 'Zarwani Waterfall', 'Shoolpaneshwar'], ['kabirvad', 'zarwani-waterfall', 'shoolpaneshwar-sanctuary'], { detail: 'bharuch-narmada-nature' }),
-  P('ahmedabad-lothal', 'central', ['અમદાવાદ', 'લોથલ'], ['Ahmedabad', 'Lothal'], ['ahmedabad', 'lothal'], { detail: 'ahmedabad-lothal' }),
-  P('central-gujarat-culture', 'central', ['અમૂલ ડેરી', 'ડાકોર', 'રતનમહાલ'], ['Amul Dairy', 'Dakor', 'Ratanmahal'], ['amul-dairy-museum', 'dakor-ranchhodraiji-temple', 'ratanmahal-sloth-bear-sanctuary'], { detail: 'central-gujarat-culture' }),
-  P('north-gujarat-forests', 'north', ['બાલારામ-અંબાજી', 'શામળાજી', 'પોલો ફોરેસ્ટ'], ['Balaram-Ambaji', 'Shamlaji', 'Polo Forest'], ['balaram-ambaji-wildlife-sanctuary', 'shamlaji-temple', 'polo-forest'], { detail: 'north-gujarat-forests' }),
-  P('little-rann-wild-ass', 'north', ['લિટલ રણ જંગલી ગધેડા અભયારણ્ય'], ['Little Rann Wild Ass Sanctuary'], ['little-rann-wild-ass-sanctuary'], { detail: 'little-rann-wild-ass' }),
-  P('dwarka-jamnagar-rajkot', 'saurashtra', ['બેટ દ્વારકા', 'નાગેશ્વર', 'રુક્મિણી', 'મરીન પાર્ક', 'મોરબી', 'રાજકોટ'], ['Bet Dwarka', 'Nageshwar', 'Rukmini', 'Marine Park', 'Morbi', 'Rajkot'], ['bet-dwarka', 'nageshwar-jyotirlinga', 'rukmini-temple', 'marine-national-park', 'morbi-heritage', 'watson-museum'], { detail: 'dwarka-jamnagar-rajkot' }),
-  P('saurashtra-coast-diu', 'saurashtra', ['પોરબંદર', 'માધવપુર', 'ચોરવાડ', 'પ્રભાસ પાટણ', 'દીવ', 'આંબરડી'], ['Porbandar', 'Madhavpur', 'Chorwad', 'Prabhas Patan', 'Diu', 'Ambardi'], ['kirti-mandir', 'madhavpur-ghed', 'chorwad-beach', 'prabhas-patan-museum', 'diu', 'ambardi-safari-park'], { detail: 'saurashtra-coast-diu' }),
-  P('palitana-sarangpur-pilgrimage', 'saurashtra', ['પાલિતાણા', 'સારંગપુર'], ['Palitana', 'Sarangpur'], ['palitana', 'sarangpur-swaminarayan-mandir'], { detail: 'palitana-sarangpur-pilgrimage' }),
-  P('kutch-western-coast', 'kutch', ['માંડવી', 'વિજય વિલાસ', 'માતાના મઢ', 'કોટેશ્વર', 'લખપત'], ['Mandvi', 'Vijay Vilas', 'Mata no Madh', 'Koteshwar', 'Lakhpat'], ['mandvi-beach', 'vijay-vilas-palace', 'mata-no-madh', 'koteshwar-temple', 'lakhpat-fort'], { detail: 'kutch-western-coast' }),
 ];
-
-// For cards linked to a detailed itinerary, derive stops and bilingual labels from the
-// itinerary data. New assigned destinations therefore appear in both places automatically.
-const destinationBySlug = new Map(destinations.map((d) => [d.slug, d]));
-export const planCards = basePlanCards.map((card) => {
-  if (!card.detail) return card;
-  const detailPlan = getTripPlan(card.detail);
-  if (!detailPlan) return card;
-  const names = detailPlan.destinations.map((slug) => destinationBySlug.get(slug));
-  return {
-    ...card,
-    stops: detailPlan.destinations,
-    route: {
-      gu: names.map((destination) => destination.name.gu),
-      en: names.map((destination) => destination.name.en),
-    },
-  };
-});
 
 // Check at build time: a detail page named here must exist.
 planCards.forEach((c) => {
