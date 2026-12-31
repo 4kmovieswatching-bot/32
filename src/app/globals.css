@@ -1065,3 +1065,27 @@ ul.category-set.district-home{margin:0;padding-left:0;list-style:none}
 @media(prefers-reduced-motion:reduce){.plans-hero-cta,.pg-plans .plan-card{transition:none}.pg-plans .plan-card:hover{transform:none}}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .plans-section-heading h2{color:#e9dfcf}:root:not([data-theme="light"]) .plans-section-heading>p{color:#b9b0a2}:root:not([data-theme="light"]) .pg-plans .pc-note{background:#29271f;color:#e3d7c1}:root:not([data-theme="light"]) .pg-plans .plan-card{border-color:#3b3b38;background:#171d29}:root:not([data-theme="light"]) .pg-plans .plan-card h3{color:#f0e5d2}:root:not([data-theme="light"]) .pg-plans .plan-card .pc-summary,:root:not([data-theme="light"]) .pg-plans .plan-card .pc-route{color:#c0b9ac}:root:not([data-theme="light"]) .pg-plans .pc-search{color:#e9dfcf}:root:not([data-theme="light"]) .pg-plans .pc-search input{border-color:#4b4942;background:#171d29;color:#f0e5d2}}
 :root[data-theme="dark"] .plans-section-heading h2{color:#e9dfcf}:root[data-theme="dark"] .plans-section-heading>p{color:#b9b0a2}:root[data-theme="dark"] .pg-plans .pc-note{background:#29271f;color:#e3d7c1}:root[data-theme="dark"] .pg-plans .plan-card{border-color:#3b3b38;background:#171d29}:root[data-theme="dark"] .pg-plans .plan-card h3{color:#f0e5d2}:root[data-theme="dark"] .pg-plans .plan-card .pc-summary,:root[data-theme="dark"] .pg-plans .plan-card .pc-route{color:#c0b9ac}:root[data-theme="dark"] .pg-plans .pc-search{color:#e9dfcf}:root[data-theme="dark"] .pg-plans .pc-search input{border-color:#4b4942;background:#171d29;color:#f0e5d2}
+
+
+/* Final luxury-card overrides: remove the legacy category tint strips on Trip Plans only. */
+.pg-plans ul.plans-grid > li.plan-card{
+  border:1px solid #e6dfd3;
+  border-top:1px solid #e6dfd3;
+  background-image:none;
+}
+.pg-plans ul.plans-grid > li.plan-card h3{color:#1b3047}
+.pg-plans .plan-card .pc-actions .pc-primary{background:#1b3047;border-color:#1b3047;color:#fff}
+.pg-plans .plan-card .pc-actions .out{border:1px solid #cfc4b1;background:#fffdf9;color:#4a443a}
+.pg-plans .plan-card .pc-actions .out:hover{border-color:#9d7b48;background:#f5efe4}
+.pg-plans .plan-card .pc-src-btn{color:#98713a}
+.pg-plans .plan-card .pc-src-btn:focus-visible,
+.pg-plans .plan-card .pc-actions .btn:focus-visible{outline:3px solid #bd965a;outline-offset:3px}
+.pg-plans .plan-card .pc-hero{background-color:#1b3047}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .pg-plans ul.plans-grid > li.plan-card{border-color:#3b3b38;border-top-color:#3b3b38;background-image:none}
+  :root:not([data-theme="light"]) .pg-plans ul.plans-grid > li.plan-card h3{color:#f0e5d2}
+  :root:not([data-theme="light"]) .pg-plans .plan-card .pc-actions .out{border-color:#625b4f;background:#171d29;color:#e4dac8}
+}
+:root[data-theme="dark"] .pg-plans ul.plans-grid > li.plan-card{border-color:#3b3b38;border-top-color:#3b3b38;background-image:none}
+:root[data-theme="dark"] .pg-plans ul.plans-grid > li.plan-card h3{color:#f0e5d2}
+:root[data-theme="dark"] .pg-plans .plan-card .pc-actions .out{border-color:#625b4f;background:#171d29;color:#e4dac8}
