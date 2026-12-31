@@ -21,7 +21,11 @@ const copy = {
   customize: { en: 'Customize this itinerary', gu: 'આ પ્રવાસ તમારી રીતે ગોઠવો' },
   suggested: { en: 'SUGGESTED ITINERARY', gu: 'સૂચિત પ્રવાસ કાર્યક્રમ' },
   disclaimer: { en: 'This is a suggested route, not an official or live-optimized itinerary. Confirm opening hours, permits, weather and local access before travelling.', gu: 'આ સૂચિત રૂટ છે, સત્તાવાર અથવા લાઇવ ઑપ્ટિમાઇઝ કરેલો પ્રવાસ કાર્યક્રમ નથી. પ્રવાસ પહેલાં સમય, પરમિટ, હવામાન અને સ્થાનિક પ્રવેશની ખાતરી કરો.' },
+  routeMap: { en: 'ROUTE OVERVIEW', gu: 'રૂટનો નકશો' },
+  mapHint: { en: 'Explore the places included in this trip. Open the full route for turn-by-turn directions.', gu: 'આ પ્રવાસમાં સામેલ સ્થળો નકશા પર જુઓ. વળાંક પ્રમાણેના માર્ગ માટે આખો રૂટ ખોલો.' },
+  stops: { en: 'stops on this trip', gu: 'સ્થળો આ પ્રવાસમાં' },
 };
+
 const tx = (value, lang) => value && typeof value === 'object' ? (value[lang] ?? value.en ?? '') : (value ?? '');
 
 export function TripPlannerDetailPage({ slug }) {
@@ -33,6 +37,9 @@ export function TripPlannerDetailPage({ slug }) {
   const fullMap = allQueries.length > 1
     ? 'https://www.google.com/maps/dir/?' + new URLSearchParams({ api: '1', origin: allQueries[0], destination: allQueries[allQueries.length - 1], travelmode: 'driving', ...(allQueries.length > 2 ? { waypoints: allQueries.slice(1, -1).join('|') } : {}) }).toString()
     : allQueries.length ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(allQueries[0]) : 'https://www.google.com/maps';
+  const mapQuery = allQueries.length ? allQueries.join(' to ') : 'Gujarat';
+  const mapEmbed = 'https://maps.google.com/maps?q=' + encodeURIComponent(mapQuery) + '&output=embed';
+
   return (
     <main className="tp-detail">
       <div className="tp-detail-hero">
@@ -53,33 +60,53 @@ export function TripPlannerDetailPage({ slug }) {
           <span>{tx(copy.itinerary, lang)}</span>
           <h2>{lang === 'gu' ? 'દિવસ પ્રમાણે પ્રવાસ' : 'Explore day by day'}</h2>
         </div>
-        <div className="tp-detail-days">
-          {plan.schedule.map((day, index) => (
-            <section className="tp-detail-day" key={index}>
-              <div className="tp-detail-day-number">{String(index + 1).padStart(2, '0')}</div>
-              <div className="tp-detail-day-main">
-                <h3>{tx(day.title, lang)}</h3>
-                <div className="tp-detail-stops">
-                  {day.stops.map((stop, stopIndex) => {
-                    const place = bySlug.get(stop.destination);
-                    return (
-                      <article className="tp-detail-stop" key={stop.destination + '-' + stopIndex}>
-                        <div className="tp-detail-stop-dot">{stopIndex + 1}</div>
-                        <div className="tp-detail-stop-copy">
-                          <h4>{tx(stop.text, lang)}</h4>
-                          {place?.summary ? <p>{tx(place.summary, lang)}</p> : null}
-                          {Array.isArray(stop.details) ? stop.details.map((detail, detailIndex) => <p className="tp-detail-small-note" key={detailIndex}>{tx(detail, lang)}</p>) : null}
-                          {place ? <Link href={lp(destPath(place.slug))}>{tx(copy.place, lang)} <ArrowUpRight size={13}/></Link> : null}
-                        </div>
-                      </article>
-                    );
-                  })}
+        <div className="tp-detail-layout">
+          <div className="tp-detail-days">
+            {plan.schedule.map((day, index) => (
+              <section className="tp-detail-day" key={index}>
+                <div className="tp-detail-day-number">{String(index + 1).padStart(2, '0')}</div>
+                <div className="tp-detail-day-main">
+                  <h3>{tx(day.title, lang)}</h3>
+                  <div className="tp-detail-stops">
+                    {day.stops.map((stop, stopIndex) => {
+                      const place = bySlug.get(stop.destination);
+                      return (
+                        <article className="tp-detail-stop" key={stop.destination + '-' + stopIndex}>
+                          <div className="tp-detail-stop-dot">{stopIndex + 1}</div>
+                          <div className="tp-detail-stop-copy">
+                            <h4>{tx(stop.text, lang)}</h4>
+                            {place?.summary ? <p>{tx(place.summary, lang)}</p> : null}
+                            {Array.isArray(stop.details) ? stop.details.map((detail, detailIndex) => <p className="tp-detail-small-note" key={detailIndex}>{tx(detail, lang)}</p>) : null}
+                            {place ? <Link href={lp(destPath(place.slug))}>{tx(copy.place, lang)} <ArrowUpRight size={13}/></Link> : null}
+                          </div>
+                        </article>
+                      );
+                    })}
+                  </div>
+                  {Array.isArray(day.notes) && day.notes.length ? <div className="tp-detail-notes">{day.notes.map((note, i) => <p key={i}>{tx(note, lang)}</p>)}</div> : null}
+                  {day.routeUrl ? <a className="tp-detail-map-link" href={day.routeUrl} target="_blank" rel="noreferrer"><MapPinned size={15}/>{tx(copy.map, lang)} <ArrowUpRight size={14}/></a> : null}
                 </div>
-                {Array.isArray(day.notes) && day.notes.length ? <div className="tp-detail-notes">{day.notes.map((note, i) => <p key={i}>{tx(note, lang)}</p>)}</div> : null}
-                {day.routeUrl ? <a className="tp-detail-map-link" href={day.routeUrl} target="_blank" rel="noreferrer"><MapPinned size={15}/>{tx(copy.map, lang)} <ArrowUpRight size={14}/></a> : null}
-              </div>
-            </section>
-          ))}
+              </section>
+            ))}
+          </div>
+          <aside className="tp-detail-map-panel">
+            <div className="tp-detail-map-heading">
+              <span>{tx(copy.routeMap, lang)}</span>
+              <h3>{tx(plan.title, lang)}</h3>
+              <p>{plan.destinations.length} {tx(copy.stops, lang)}</p>
+            </div>
+            <div className="tp-detail-map-frame">
+              <iframe
+                title={lang === 'gu' ? 'પ્રવાસનો નકશો' : 'Trip route map'}
+                src={mapEmbed}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
+            <p className="tp-detail-map-hint">{tx(copy.mapHint, lang)}</p>
+            <a className="tp-detail-map-cta" href={fullMap} target="_blank" rel="noreferrer"><MapPinned size={16}/>{tx(copy.fullMap, lang)} <ArrowUpRight size={15}/></a>
+          </aside>
         </div>
         <section className="tp-detail-info">
           <span>{tx(copy.budget, lang)}</span>
