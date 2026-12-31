@@ -73,8 +73,7 @@ export function tripRouteSegments(queries, origin) {
       stops: legStops,
       url: tripRouteUrl(legStops, legOrigin),
     });
-    if (end === stops.length) break;
-    start = end - 1;
+    start = end;
   }
   return legs;
 }
