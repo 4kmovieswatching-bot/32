@@ -788,7 +788,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તાપી જિલ્લા વહીવટીતંત્ર ઉકાઈ ડેમને તાપી જિલ્લાના સ્થળોમાં દર્શાવે છે, પરંતુ પ્રવાસીઓ માટેનો ચોક્કસ રૂટ અથવા જાહેર પરિવહનની વિગતો પ્રકાશિત કરતું નથી. ડેમની મુલાકાત પહેલાં સંબંધિત ડેમ/સિંચાઈ વિભાગ પાસેથી પ્રવેશની મંજૂરી અને માર્ગની ખાતરી કરો.",
+          "en": "Tapi District Administration lists Ukai Dam among the district’s places of interest but does not publish a specific visitor route or public-transport details. Confirm access permission and the route with the dam/irrigation authority before travelling."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -808,6 +812,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access information – ukai-dam",
+        "url": "https://tapi.nic.in/history/"
+      },
       {
         "label": "Tapi District Administration – Places of Interest",
         "url": "https://tapi.nic.in/history/"
@@ -2569,7 +2577,11 @@ export const destinations = [
         "status": "pending"
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ પદમ ડુંગરી વ્યારાથી આશરે 30 કિમી અને ઉનાઈથી 8 કિમી છે. નજીકનું નગર વઘઈ (4 કિમી) છે; આહવા 28 કિમી, બિલીમોરા 40 કિમી અને સાપુતારા 60 કિમી દૂર છે. સુરત/બિલીમોરા/વલસાડથી વાંસદા સુધી બસ અને ત્યાંથી જીપ મળી શકે છે. નજીકનું એરપોર્ટ સુરત (આશરે 120 કિમી) છે.",
+          "en": "Gujarat Tourism lists Padam Dungri about 30 km from Vyara and 8 km from Unai. Waghai is the nearest town (4 km); Ahwa is 28 km, Billimora 40 km and Saputara 60 km away. Buses run from Surat/Billimora/Valsad to Vansda, then hire a jeep. The nearest airport is Surat (about 120 km)."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -2589,6 +2601,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access information – padam-dungri-eco-tourism",
+        "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
+      },
       {
         "label": "Gujarat Tourism – Padam Dungri Eco Tourism",
         "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
@@ -3787,7 +3803,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "મહાલ પૂર્ણા અભયારણ્યની અંદરનું મુખ્ય ગામ છે. ગુજરાત ટુરિઝમ મુજબ નજીકનું બસ સ્ટેશન અને રેલવે સ્ટેશન વ્યારા (આશરે 20 કિમી) છે; નજીકનું એરપોર્ટ સુરત (આશરે 130 કિમી) છે. અભયારણ્યમાં પ્રવેશ અને છેલ્લો માર્ગ સ્થાનિક વન વિભાગ સાથે અગાઉથી ગોઠવો.",
+          "en": "Mahal is the main village within Purna Wildlife Sanctuary. Gujarat Tourism lists Vyara as the nearest bus and railway station (about 20 km) and Surat as the nearest airport (about 130 km). Arrange sanctuary access and the final road leg with the Forest Department in advance."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3807,6 +3827,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access information – mahal-eco-campsite",
+        "url": "https://gujarattourism.com/south-zone/dang/purna-wildlife-sanctuary.html"
+      },
       {
         "label": "Gujarat Tourism – Mahal Eco Campsite",
         "url": "https://gujarattourism.com/south-zone/dang/mahal-eco-campsite.html"
@@ -3945,7 +3969,11 @@ export const destinations = [
         }
       },
       "howToReach": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તાપી જિલ્લા વહીવટીતંત્રના સત્તાવાર રેકોર્ડમાં સ્થળનું સરનામું Fort Songadh, Taluka Songadh, District Tapi, Gujarat દર્શાવ્યું છે. સત્તાવાર પેજ વિગતવાર બસ/રેલ રૂટ આપતું નથી; Songadh નગરને આધાર બનાવી સ્થાનિક માર્ગ અને વાહનવ્યવસ્થા તપાસો.",
+          "en": "Tapi District Administration lists the location as Fort Songadh, Taluka Songadh, District Tapi, Gujarat. The official page does not provide a detailed bus or rail route; use Songadh town as the base and confirm local road transport."
+        }
       },
       "ticketTiming": {
         "status": "checked",
@@ -3965,6 +3993,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official visitor access information – songadh-fort",
+        "url": "https://tapi.nic.in/public-utility/songadhnp/"
+      },
       {
         "label": "Incredible India – Dussehra Fair at Songadh Fort",
         "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/dussehra-fair-songadh-fort"
