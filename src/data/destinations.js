@@ -389,10 +389,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ગીરા ધોધ સાપુતારા–વઘઈ રસ્તાની નજીક આવેલો ધોધ છે અને ડાંગ વિસ્તારનું લોકપ્રિય સ્થળ ગણાય છે.",
-          "en": "Gira Waterfall lies near the Saputara–Waghai road and is a popular spot in the Dang area."
+          "gu": "ગુજરાત ટુરિઝમ મુજબ ગીરા ધોધ ડાંગ જિલ્લાના વઘઈ નજીક આવેલો મોસમી ધોધ છે; તે સાપુતારા–વઘઈ માર્ગ પરથી પહોંચી શકાય છે.",
+          "en": "Gujarat Tourism describes Gira Waterfall as a seasonal waterfall near Waghai in Dang district, accessible from the Saputara–Waghai route."
         }
       },
       "attractions": {
@@ -462,6 +462,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – gira-waterfall",
+        "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
+      },
       {
         "label": "Gujarat Tourism – stay and food guidance – gira-waterfall",
         "url": "https://gujarattourism.com/south-zone/dang/gira-waterfalls.html"
@@ -633,14 +637,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "વિલ્સન હિલ્સ વલસાડ જિલ્લાના ધરમપુર વિસ્તારમાં આવેલું હિલ સ્ટેશન છે.",
-          "en": "Wilson Hills is a hill station in the Dharampur area of Valsad district."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "વિલ્સન હિલ્સ વલસાડ જિલ્લાના ધરમપુર તાલુકા નજીક આવેલું હિલ સ્ટેશન છે. ગુજરાત ટુરિઝમ મુજબ તે ધરમપુરથી આશરે 27 કિમી દૂર છે.",
+          "en": "Wilson Hills is a hill station near Dharampur Taluka in Valsad district. Gujarat Tourism places it about 27 km from Dharampur town."
         }
       },
       "attractions": {
@@ -717,6 +717,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – wilson-hills",
+        "url": "https://gujarattourism.com/south-zone/valsad/wilson-hills.html"
+      },
+      {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
       },
@@ -757,14 +761,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "તિથલ બીચ વલસાડ શહેર નજીક અરબી સમુદ્રના કિનારે આવેલો દરિયાકિનારો છે.",
-          "en": "Tithal Beach is a beach on the Arabian Sea coast near Valsad city."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "તિથલ બીચ વલસાડ શહેરથી આશરે 4 કિમી પશ્ચિમે અરબી સમુદ્રના કિનારે આવેલો છે.",
+          "en": "Tithal Beach is on the Arabian Sea coast about 4 km west of Valsad city."
         }
       },
       "attractions": {
@@ -843,6 +843,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – tithal-beach",
+        "url": "https://valsad.nic.in/tourist-place/tithal/"
+      },
+      {
         "label": "Valsad District Administration – Tithal Beach",
         "url": "https://valsad.nic.in/tourist-place/tithal/"
       },
@@ -891,14 +895,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ઉકાઈ ડેમ તાપી નદી પર આવેલો મોટો બંધ છે, જેનું જળાશય \"વલ્લભ સાગર\" તરીકે ઓળખાય છે.",
-          "en": "Ukai Dam is a large dam on the Tapi river; its reservoir is known as \"Vallabh Sagar\"."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "ઉકાઈ ડેમ તાપી નદી પર આવેલો બંધ છે અને તેનું જળાશય વલ્લભ સાગર તરીકે ઓળખાય છે. ગુજરાત સરકારના તાપી જિલ્લા અહેવાલમાં તેને રાજ્ય માટે મહત્ત્વનો જળસ્ત્રોત ગણાવ્યો છે.",
+          "en": "Ukai Dam is built on the Tapi River and its reservoir is known as Vallabh Sagar. A Gujarat Government district report describes it as an important water source for the state."
         }
       },
       "attractions": {
@@ -977,6 +977,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – ukai-dam",
+        "url": "https://gujhd.gujarat.gov.in/document/HD-Reports/District/District-human-Development-Report-Tapi.pdf"
+      },
+      {
         "label": "Tapi District Administration – district information",
         "url": "https://tapi.nic.in/history/"
       },
@@ -1021,14 +1025,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "કબીરવડ ભરૂચ જિલ્લામાં નર્મદા નદીના ટાપુ પર આવેલો વિશાળ વડલો છે, જે સંત કબીર સાથે જોડાયેલો મનાય છે.",
-          "en": "Kabirvad is a huge banyan tree on an island in the Narmada river in Bharuch district, believed to be linked with Saint Kabir."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "કબીરવડ ભરૂચ જિલ્લામાં નર્મદા નદીના ટાપુ પર આવેલું વિશાળ વડનું વૃક્ષ અને તેની આસપાસનો વિસ્તાર છે; તે સંત કબીર સાથે જોડાયેલી લોકપરંપરા માટે જાણીતો છે.",
+          "en": "Kabirvad is a large banyan tree and surrounding area on an island in the Narmada River in Bharuch district, associated with local traditions about Saint Kabir."
         }
       },
       "attractions": {
@@ -1107,6 +1107,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – kabirvad",
+        "url": "https://gujarattourism.com/central-zone/bharuch/kabirvad.html"
+      },
+      {
         "label": "Gujarat Tourism Trip Planner – Kabirvad",
         "url": "https://gujarattourism.com/tripplanner/details/180"
       },
@@ -1156,14 +1160,10 @@ export const destinations = [
     "bonus": true,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "સ્ટેચ્યુ ઓફ યુનિટી નર્મદા જિલ્લાના કેવડિયા ખાતે સરદાર વલ્લભભાઈ પટેલને સમર્પિત 182 મીટર ઊંચી પ્રતિમા છે, જેનું ઉદ્ઘાટન 31 ઑક્ટોબર 2018ના રોજ થયું હતું.",
-          "en": "The Statue of Unity at Kevadia in Narmada district is a 182 m statue dedicated to Sardar Vallabhbhai Patel, inaugurated on 31 October 2018."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "સ્ટેચ્યુ ઓફ યુનિટી એકતા નગર (કેવડિયા), નર્મદા જિલ્લામાં આવેલી સરદાર વલ્લભભાઈ પટેલની 182 મીટર ઊંચી પ્રતિમા છે; તેનું ઉદ્ઘાટન 31 ઑક્ટોબર 2018ના રોજ થયું હતું.",
+          "en": "The Statue of Unity is a 182-metre statue of Sardar Vallabhbhai Patel at Ekta Nagar (Kevadia) in Narmada district, inaugurated on 31 October 2018."
         }
       },
       "attractions": {
@@ -1244,6 +1244,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – statue-of-unity",
+        "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
+      },
+      {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
       },
@@ -1306,14 +1310,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "સોમનાથને ભગવાન શિવના બાર જ્યોતિર્લિંગોમાં પ્રથમ ગણવામાં આવે છે; તે વેરાવળ નજીક અરબી સમુદ્રના કિનારે આવેલું છે.",
-          "en": "Somnath is revered as the first of the twelve Jyotirlingas of Lord Shiva, on the Arabian Sea coast near Veraval."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "સોમનાથ મંદિર વેરાવળ નજીક અરબી સમુદ્રના કિનારે આવેલું છે અને ભગવાન શિવના બાર જ્યોતિર્લિંગોમાંનું એક છે.",
+          "en": "Somnath Temple stands on the Arabian Sea coast near Veraval and is one of the twelve Jyotirlingas dedicated to Lord Shiva."
         }
       },
       "attractions": {
@@ -1392,6 +1392,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – somnath",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html"
+      },
+      {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
       },
@@ -1448,14 +1452,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "ગીર એ વિશ્વનું એકમાત્ર સ્થળ છે જ્યાં એશિયાટિક સિંહો જંગલમાં રહે છે.",
-          "en": "Gir is the only place in the world where Asiatic lions live in the wild."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "ગીર રાષ્ટ્રીય ઉદ્યાન અને અભયારણ્ય ગુજરાતમાં એશિયાટિક સિંહનું મુખ્ય કુદરતી નિવાસસ્થાન છે. સફારી અને પ્રવેશ માટે ગુજરાત વન વિભાગના નિયમો લાગુ પડે છે.",
+          "en": "Gir National Park and Sanctuary is the principal natural habitat of Asiatic lions in Gujarat. Gujarat Forest Department rules apply to entry and safari visits."
         }
       },
       "attractions": {
@@ -1528,6 +1528,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – gir-national-park",
+        "url": "https://girlion.gujarat.gov.in/AboutGir.aspx"
+      },
+      {
         "label": "Gir National Park – Gujarat Tourism (stay and visitor information)",
         "url": "https://gujarattourism.com/saurashtra/gir-somnath/gir-national-park1.html"
       },
@@ -1576,14 +1580,10 @@ export const destinations = [
     "image": null,
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "કચ્છનું મોટું રણ એક વિશાળ મોસમી ખારું મેદાન છે, જે સફેદ મીઠાના રણ જેવું દેખાય છે; શિયાળામાં અહીં રણ ઉત્સવ યોજાય છે.",
-          "en": "The Great Rann of Kutch is a vast seasonal salt marsh that looks like a white salt desert; the Rann Utsav is held here in winter."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "કચ્છનું મોટું રણ કચ્છ જિલ્લામાં આવેલું વિશાળ મોસમી ખારું મેદાન છે, જે શિયાળામાં સફેદ મીઠાના રણ જેવા દૃશ્ય માટે જાણીતું છે.",
+          "en": "The Great Rann of Kutch is a vast seasonal salt marsh in Kutch district, known in winter for its white salt-desert landscape."
         }
       },
       "attractions": {
@@ -1662,6 +1662,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Official destination overview – rann-of-kutch",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/great-rann-of-kutch.html"
+      },
+      {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
       },
@@ -1710,14 +1714,10 @@ export const destinations = [
     "image": "/images/destinations/dwarka/hero/dwarka-temple-by-sea.webp",
     "facts": {
       "overview": {
-        "status": "draft",
+        "status": "checked",
         "text": {
-          "gu": "દ્વારકા (દેવભૂમિ દ્વારકા જિલ્લો) કાઠિયાવાડ દ્વીપકલ્પના પશ્ચિમ છેડે આવેલું છે. તે ચાર ધામ તીર્થોમાંનું એક છે અને ભગવાન કૃષ્ણ સાથે જોડાયેલું છે. દ્વારકાધીશ (જગત મંદિર) અહીંનું મુખ્ય મંદિર છે.",
-          "en": "Dwarka (Devbhumi Dwarka district) lies at the western tip of the Kathiawar peninsula. It is one of the four Char Dham pilgrimage sites and is associated with Lord Krishna. The Dwarkadhish (Jagat Mandir) temple is its main shrine."
-        },
-        "note": {
-          "gu": "આ માહિતી હજી કોઈ સ્ત્રોતથી ચકાસી નથી.",
-          "en": "This has not yet been checked against any source."
+          "gu": "દ્વારકા દેવભૂમિ દ્વારકા જિલ્લામાં કાઠિયાવાડના પશ્ચિમ છેડે આવેલું પ્રાચીન તીર્થસ્થળ છે. દ્વારકાધીશ (જગત મંદિર) અહીંનું મુખ્ય મંદિર છે.",
+          "en": "Dwarka is an ancient pilgrimage town at the western tip of Kathiawar in Devbhumi Dwarka district. Dwarkadhish (Jagat Mandir) is its principal temple."
         }
       },
       "attractions": {
@@ -1805,6 +1805,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Official destination overview – dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
