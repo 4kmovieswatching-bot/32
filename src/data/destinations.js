@@ -237,7 +237,7 @@ export const destinations = [
       }
     ],
     "lastChecked": "2026-12-31",
-    "mapsQuery": "Surat Castle Surat"
+    "mapsQuery": "Surat, Gujarat, India"
   },
   {
     "slug": "saputara",
