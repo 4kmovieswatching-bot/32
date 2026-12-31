@@ -27,6 +27,7 @@ const TEXT = {
   driving:{en:'Driving',gu:'કાર / બાઈક'},
   transit:{en:'Public transport',gu:'જાહેર પરિવહન'},
   walking:{en:'Walking',gu:'ચાલીને'},
+  bicycling:{en:'Cycling',gu:'સાઇકલ દ્વારા'},
   day:{en:'Day',gu:'દિવસ'},
   addPlaces:{en:'Add places',gu:'સ્થળો ઉમેરો'},
   search:{en:'Search all 61 destinations',gu:'બધા 61 સ્થળોમાં શોધો'},
@@ -239,7 +240,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             <label><span><CalendarDays size={14}/>{tx(TEXT.startDate)}</span><input type="date" value={startDate} onChange={(e)=>setStartDate(e.target.value)} /></label>
             <label>{tx(TEXT.travellers)}<input type="number" min="1" max="50" value={travellers} onChange={(e)=>setTravellers(Math.max(1,Math.min(50,Number(e.target.value)||1)))} /></label>
             <label>{tx(TEXT.days)}<select value={days} onChange={(e)=>changeDays(e.target.value)}>{Array.from({length:14},(_,i)=>i+1).map((n)=><option key={n} value={n}>{n} {tx(TEXT.daysCount)}</option>)}</select></label>
-            <label>{tx(TEXT.mode)}<select value={mode} onChange={(e)=>setMode(e.target.value)}><option value="driving">{tx(TEXT.driving)}</option><option value="transit">{tx(TEXT.transit)}</option><option value="walking">{tx(TEXT.walking)}</option></select></label>
+            <label>{tx(TEXT.mode)}<select value={mode} onChange={(e)=>setMode(e.target.value)}><option value="driving">{tx(TEXT.driving)}</option><option value="transit">{tx(TEXT.transit)}</option><option value="walking">{tx(TEXT.walking)}</option><option value="bicycling">{tx(TEXT.bicycling)}</option></select></label>
           </div>
         </div>
       </header>
