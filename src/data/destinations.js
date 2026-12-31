@@ -2261,7 +2261,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -2375,7 +2375,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -2491,7 +2491,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -2923,7 +2923,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -3865,7 +3865,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -3987,7 +3987,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -4115,7 +4115,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -5151,7 +5151,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -5273,7 +5273,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -6543,7 +6543,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
@@ -6643,7 +6643,7 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Archaeological Survey of India – Visitor Do's and Don'ts",
+        "label": "Archaeological Survey of India – Draft Do's and Don'ts for Protected Monuments",
         "url": "https://www.asi.nic.in/pdf/dosanddonts.pdf"
       },
       {
