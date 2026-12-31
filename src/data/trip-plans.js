@@ -87,13 +87,13 @@ const plans = [
   {
     slug: 'saurashtra-somnath-gir-dwarka',
     region: { gu: 'સૌરાષ્ટ્ર', en: 'Saurashtra' },
-    title: { gu: 'સૌરાષ્ટ્ર: દ્વારકા – સોમનાથ – ગીર – જૂનાગઢ', en: 'Saurashtra: Dwarka – Somnath – Gir – Junagadh' },
+    title: { gu: 'સૌરાષ્ટ્ર: દ્વારકા – સોમનાથ – ગીર – આંબરડી – જૂનાગઢ', en: 'Saurashtra: Dwarka – Somnath – Gir – Ambardi – Junagadh' },
     summary: {
-      gu: 'ગુજરાત ટુરિઝમના સૂચિત સૌરાષ્ટ્ર ટૂરનો ક્રમ. ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર બંધ; દેવળિયા સફારી પાર્ક દર બુધવારે બંધ.',
-      en: 'Order of the Gujarat Tourism suggested Saurashtra tour. Gir jungle safari is closed 16 June–15 October; Devalia Safari Park is closed every Wednesday.',
+      gu: 'દ્વારકા, સોમનાથ, ગીર, આંબરડી અને જૂનાગઢનો સૌરાષ્ટ્ર પ્રવાસ. ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર બંધ; દેવળિયા સફારી પાર્ક દર બુધવારે બંધ.',
+      en: 'A Saurashtra trip through Dwarka, Somnath, Gir, Ambardi and Junagadh. Gir jungle safari is closed 16 June–15 October; Devalia Safari Park is closed every Wednesday.',
     },
-    days: 4,
-    destinations: ['dwarka', 'somnath', 'gir-national-park', 'junagadh-girnar'],
+    days: 5,
+    destinations: ['dwarka', 'somnath', 'gir-national-park', 'ambardi-safari-park', 'junagadh-girnar'],
     schedule: [
       day({ gu: 'દિવસ 1 – દ્વારકા', en: 'Day 1 – Dwarka' }, ['dwarka']),
       day({ gu: 'દિવસ 2 – સોમનાથ', en: 'Day 2 – Somnath' }, ['somnath']),
@@ -104,7 +104,8 @@ const plans = [
       }]], {
         notes: [{ gu: '16 જૂનથી 15 ઓક્ટોબર સુધી ગીર જંગલ સફારી બંધ. દેવળિયા સફારી પાર્ક દર બુધવારે બંધ.', en: 'Gir jungle safari is closed from 16 June to 15 October. Devalia Safari Park is closed every Wednesday.' }],
       }),
-      day({ gu: 'દિવસ 4 – જૂનાગઢ અને ગિરનાર', en: 'Day 4 – Junagadh and Girnar' }, ['junagadh-girnar']),
+      day({ gu: 'દિવસ 4 – આંબરડી સફારી પાર્ક', en: 'Day 4 – Ambardi Safari Park' }, ['ambardi-safari-park']),
+      day({ gu: 'દિવસ 5 – જૂનાગઢ અને ગિરનાર', en: 'Day 5 – Junagadh and Girnar' }, ['junagadh-girnar']),
     ],
     budget: { items: [
       { gu: 'ગીર જીપ સફારી પરમિટ ₹800 (સોમ–શુક્ર) / ₹1,000 (શનિ, રવિ, તહેવાર) વાહન દીઠ, ગાઇડ અલગ (સત્તાવાર ગીર વન વિભાગ).', en: 'Gir jeep safari permit ₹800 (Mon–Fri) / ₹1,000 (Sat, Sun, festivals) per vehicle, guide extra (official Gir forest department).' },
@@ -302,16 +303,13 @@ const plans = [
     region: { gu: 'સૌરાષ્ટ્ર અને દીવ', en: 'Saurashtra & Diu' },
     title: { gu: 'સૌરાષ્ટ્રનો દરિયાકિનારો અને દીવ એક્સ્ટેન્શન', en: 'Saurashtra Coast & Diu Extension' },
     summary: { gu: 'પોરબંદરથી માધવપુર, ચોરવાડ અને પ્રભાસ પાટણ સુધીનો દરિયાઈ રૂટ; દીવ અલગ કેન્દ્રશાસિત પ્રદેશમાં વૈકલ્પિક એક્સ્ટેન્શન છે.', en: 'A coastal route from Porbandar through Madhavpur, Chorwad and Prabhas Patan, with Diu as an optional extension in a separate Union Territory.' },
-    days: 5,
-    destinations: ['kirti-mandir', 'madhavpur-ghed', 'chorwad-beach', 'prabhas-patan-museum', 'diu', 'ambardi-safari-park'],
+    days: 4,
+    destinations: ['kirti-mandir', 'madhavpur-ghed', 'chorwad-beach', 'prabhas-patan-museum', 'diu'],
     schedule: [
       day({ gu: 'દિવસ 1 – પોરબંદર કીર્તિ મંદિર', en: 'Day 1 – Kirti Mandir, Porbandar' }, ['kirti-mandir']),
       day({ gu: 'દિવસ 2 – માધવપુર ઘેડ', en: 'Day 2 – Madhavpur Ghed' }, ['madhavpur-ghed']),
       day({ gu: 'દિવસ 3 – ચોરવાડ અને પ્રભાસ પાટણ', en: 'Day 3 – Chorwad & Prabhas Patan' }, ['chorwad-beach', 'prabhas-patan-museum']),
       day({ gu: 'દિવસ 4 – દીવ (વૈકલ્પિક, ગુજરાત બહાર)', en: 'Day 4 – Diu (Optional, outside Gujarat)' }, [['diu', { details: [{ gu: 'દીવ ગુજરાત રાજ્યનો ભાગ નથી; તે કેન્દ્રશાસિત પ્રદેશ છે.', en: 'Diu is not part of Gujarat state; it is a Union Territory.' }] }]]),
-      day({ gu: 'દિવસ 5 – અંબાર્ડી સફારી પાર્ક', en: 'Day 5 – Ambardi Safari Park' }, ['ambardi-safari-park'], {
-        notes: [{ gu: 'સફારીના દિવસો, સમય અને પરમિટ ઉપલબ્ધતા સત્તાવાર રીતે તપાસો.', en: 'Confirm safari days, timings and permit availability with the official operator.' }],
-      }),
     ],
     note: NOT_OFFICIAL,
   },
