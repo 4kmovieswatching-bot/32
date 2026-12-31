@@ -26,8 +26,8 @@ const RAW_DAY_STOPS = {
       ticketPriceGu: "ASI પ્રવેશ ટિકિટ: હાલનો દર સત્તાવાર ASI બુકિંગ પોર્ટલ પર તપાસો. અલગ 3D પ્રોજેક્શન શો: ₹30 પ્રતિ વ્યક્તિ (ગુજરાત ટુરિઝમ).",
       openingHours: "Monument: 8:00 AM–6:00 PM daily (Gujarat Tourism brochure). The 3D projection show is a separate evening activity; Gujarat Tourism lists winter show slots 6:30–7:00 PM and 7:00–7:30 PM. Do not confuse show slots with daytime monument hours.",
       openingHoursGu: "સ્મારક: દરરોજ સવારે 8:00–સાંજે 6:00 (ગુજરાત ટુરિઝમ બ્રોશર). 3D પ્રોજેક્શન શો અલગ સાંજની પ્રવૃત્તિ છે; ગુજરાત ટુરિઝમ શિયાળામાં 6:30–7:00 અને 7:00–7:30 ના બે સ્લોટ દર્શાવે છે. શોના સમયને દિવસના સ્મારક સમય સાથે ગૂંચવશો નહીં.",
-      notes: "UNESCO World Heritage Site (inscribed 2014). Confirm ASI timings, fee and photography rules locally.",
-      notesGu: "UNESCO વર્લ્ડ હેરિટેજ સ્થળ (2014 માં સામેલ). ASI સમય, ફી અને ફોટોગ્રાફી નિયમો સ્થળ પર ચકાસો.",
+      notes: "UNESCO World Heritage Site (inscribed 2014). Monument hours are 8:00 AM–6:00 PM; the separate 3D show is ₹30/person in the published winter slots. Confirm the current ASI entry ticket rate and photography rules.",
+      notesGu: "UNESCO વર્લ્ડ હેરિટેજ સ્થળ (2014 માં સામેલ). સ્મારકનો સમય સવારે 8:00–સાંજે 6:00 છે; અલગ 3D શો પ્રકાશિત શિયાળાના સ્લોટમાં ₹30 પ્રતિ વ્યક્તિ છે. હાલનો ASI પ્રવેશ દર અને ફોટોગ્રાફી નિયમો ખાતરી કરો.",
       sourceUrlMonumentHours: "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/rani_ki_vav_stepwell_15.pdf",
        mapQuery: "Rani ki Vav, Patan, Gujarat",
       image: "",
@@ -422,8 +422,8 @@ export const ESSENTIALS = [
     openByDefault: true,
     title: { en: "ASI Timings, Craft Slots & Fee Notice", gu: "ASI સમય, ક્રાફ્ટ સ્લોટ અને ફી સૂચના" },
     body: {
-      en: "Confirm Rani ki Vav ASI timings and fee, the 3D show timings (₹30 per person per Gujarat Tourism), Patola museum fee and closed days, Hemchandracharya Gyan Mandir access, and Modhera and Sidhpur routing locally. Fees that are not stated count as ₹0 in the budget—NOT free entry.",
-      gu: "રાણી કી વાવના ASI સમય અને ફી, 3D શોનો સમય (ગુજરાત ટુરિઝમ મુજબ ₹30 પ્રતિ વ્યક્તિ), પટોળા મ્યુઝિયમની ફી અને બંધ દિવસ, હેમચંદ્રાચાર્ય જ્ઞાન મંદિર પ્રવેશ અને મોઢેરા/સિદ્ધપુર રૂટ સ્થળ પર ચકાસો. દર્શાવી ન હોય તેવી ફી બજેટમાં ₹0 ગણાય છે—મફત પ્રવેશ નથી.",
+      en: "Confirm the current Rani ki Vav ASI entry ticket rate and photography rules; the monument hours are 8:00 AM–6:00 PM and the separate 3D show is ₹30/person in the published winter slots. Confirm Patola museum fee/appointment, Hemchandracharya Gyan Mandir access, and Modhera/Sidhpur routing locally. Fees not stated are excluded from the budget—NOT free entry.",
+      gu: "રાણી કી વાવનો હાલનો ASI પ્રવેશ દર અને ફોટોગ્રાફી નિયમો ખાતરી કરો; સ્મારકનો સમય સવારે 8:00–સાંજે 6:00 અને અલગ 3D શો પ્રકાશિત શિયાળાના સ્લોટમાં ₹30 પ્રતિ વ્યક્તિ છે. પટોળા મ્યુઝિયમની ફી/એપોઇન્ટમેન્ટ, હેમચંદ્રાચાર્ય જ્ઞાન મંદિર પ્રવેશ અને મોઢેરા/સિદ્ધપુર રૂટ સ્થાનિક રીતે ખાતરી કરો. દર્શાવેલી ન હોય તેવી ફી બજેટમાંથી બહાર રાખી છે—તે મફત પ્રવેશ નથી.",
     },
   },
   {
