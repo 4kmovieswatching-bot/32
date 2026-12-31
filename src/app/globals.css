@@ -7,7 +7,7 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif;line-height:1.6}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:50}
-body:not(:has(.explorer-root)) a{color:var(--teal)}
+:where(body:not(:has(.explorer-root))) a{color:var(--teal)}
 .wrap{max-width:1100px;margin:0 auto;padding:0 16px}
 .top{background:var(--nav);color:#fff;font-size:13px}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:10px;flex-wrap:wrap}
@@ -196,7 +196,7 @@ details.faq summary{cursor:pointer;font-weight:600}details.faq p{margin:8px 0 0}
 .pc.attr{background:var(--ccream);border:1px solid var(--border)}
 .pc.reach{background:var(--cgreen)}.pc.fee{background:var(--cpink)}.pc.tips{background:var(--clav)}
 .chk{list-style:none;padding:0;margin:0;display:grid;gap:6px}.chk li{display:flex;gap:8px}
-.chk li::before{content:"✔";color:#fff;background:var(--org);border-radius:4px;width:18px;height:18px;flex:none;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.chk li::before{content:"âœ”";color:#fff;background:var(--org);border-radius:4px;width:18px;height:18px;flex:none;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:2px}
 .tips .chk li::before{background:none;color:var(--fg);width:auto}
 .pc .rb{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin-bottom:8px}.pc .rb .ic{font-size:20px;grid-row:span 2}.pc .rb b{font-size:14px}
 .cta2{border-radius:16px;margin:24px 0 8px;padding:26px;background:linear-gradient(135deg,#0b2350,#2d5bb5) center/cover;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -935,3 +935,6 @@ body:not(:has(.explorer-root)) .sbar input{
   border:0;
   color-scheme:light;
 }
+
+/* Hero search: keep the input see-through so its white text stays readable. */
+body .dhx-search input { background:transparent !important; color:#fff !important }
