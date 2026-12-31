@@ -112,3 +112,31 @@
 @media(max-width:700px){.tp-stop-actions{flex-wrap:wrap;justify-content:flex-end}.tp-stop-day-select{max-width:68px}}
 
 .tp-stop-visit-tips{margin-top:8px;color:#6e7e77}.tp-stop-visit-tips summary{font-size:9px;cursor:pointer;color:#557b78;font-weight:700}.tp-stop-visit-tips p{font-size:9px;line-height:1.6;color:#7c8781;margin:7px 0 0}.tp-stop-visit-tips p b{color:#586d65}
+
+/* Matching Gujarat palette and more readable labels/content. */
+.tp-workbench{--wb-ink:#25312c;--wb-muted:#5f6d65;--wb-paper:#fffdf8;--wb-line:#e4dfd4;background:#f8f4ea;color:var(--wb-ink)}
+.tp-workbench-header{background:#173f35}
+.tp-workbench-back{color:#f2d69e}
+.tp-workbench-kicker{color:#e9b85b}
+.tp-save-status{color:#f2d69e}
+.tp-workbench-tabs button.active{color:#173f35;border-color:#e9b85b}
+.tp-outline-button,.tp-workbench-actions button,.tp-add-day{color:#315f4d}
+.tp-workbench-day-head{background:#f0eee5}
+.tp-workbench-day-head>div>span,.tp-panel-heading>div>span,.tp-budget-summary b,.tp-stop-number{color:#b9852c}
+.tp-workbench-day-head a,.tp-stop-copy a,.tp-map-place-list{color:#315f4d}
+.tp-stop-number{border-color:#d7bd8a}
+.tp-workbench-day,.tp-workbench-panel,.tp-map-card,.tp-booking-card{border-color:#e4dfd4}
+.tp-place-picker,.tp-budget-summary>div,.tp-generated{background:#f0eee5}
+.tp-add-task button,.tp-map-open{background:#173f35}
+.tp-workbench-tabs button.active{border-color:#e9b85b}
+.tp-checklist input{accent-color:#315f4d}
+/* Small helper labels, notes and stop details are enlarged for readability. */
+.tp-workbench-back,.tp-save-status,.tp-workbench-title-row p,.tp-trip-meta-form label,.tp-booking-card label,.tp-notes-field{font-size:13px}
+.tp-workbench-kicker,.tp-trip-meta-form label>span,.tp-panel-heading>div>span,.tp-workbench-day-head>div>span{font-size:12px}
+.tp-trip-meta-form input,.tp-trip-meta-form select{font-size:14px}
+.tp-workbench-tabs button,.tp-outline-button,.tp-workbench-hint,.tp-workbench-day-head a,.tp-stop-copy small,.tp-stop-copy a,.tp-stop-actions button,.tp-picker-head,.tp-picker-grid b,.tp-picker-grid small,.tp-place-picker>small{font-size:13px}
+.tp-stop-copy b{font-size:18px}
+.tp-workbench-day-empty,.tp-workbench-empty,.tp-budget-grid label,.tp-budget-summary span,.tp-booking-card-head,.tp-checklist label,.tp-add-task button,.tp-workbench-actions button,.tp-workbench-privacy,.tp-map-card-head,.tp-map-card-head b,.tp-map-place-list>div,.tp-map-open,.tp-map-card>p,.tp-workbench-footer{font-size:13px}
+.tp-money-input input,.tp-booking-card input,.tp-notes-field textarea,.tp-add-task input,.tp-picker-search input{font-size:14px}
+.tp-budget-summary b{font-size:28px}
+.tp-stop-visit-tips summary,.tp-stop-visit-tips p{font-size:12px}
