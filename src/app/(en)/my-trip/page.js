@@ -1,9 +1,9 @@
 import { pageMetadata } from '../../../lib/seo';
 import { pageDescriptions } from '../../../data/seo-descriptions';
-import MyTripPage from '../../../components/mytrip';
+import TripDashboardPage from '../../../components/trip-dashboard';
 
 export const metadata = pageMetadata({ title: 'My Trip – મારી ટ્રિપ', description: pageDescriptions['my-trip'], path: '/my-trip' });
 
 export default function Page() {
-  return <MyTripPage />;
+  return <TripDashboardPage />;
 }
