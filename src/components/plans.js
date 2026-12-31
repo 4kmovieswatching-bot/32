@@ -156,6 +156,10 @@ function PlanCard({ c }) {
 export function PlansPage() {
   const { t, tx } = useLang();
   const [region, setRegion] = useState('all');
+  const plansHeroImage = thumb(IMG[CARD_IMG['statue-of-unity'] || 'statue-of-unity']) || thumb(IMG[REGION_HERO_IMAGES.south]);
+  const plansHeroStyle = plansHeroImage
+    ? { backgroundImage: `linear-gradient(90deg, rgba(9,24,43,.92) 0%, rgba(9,24,43,.76) 48%, rgba(9,24,43,.28) 100%), url("${plansHeroImage}")` }
+    : undefined;
   const [search, setSearch] = useState('');
   const list = region === 'all' ? planCards : planCards.filter((c) => c.region === region);
   const term = search.trim().toLocaleLowerCase();
@@ -172,8 +176,32 @@ export function PlansPage() {
   }) : list;
   return (
     <>
-      <Banner title={t('tpPageTitle')} subtitle={t('tpPageSub')} />
-      <div className="wrap pg-plans" style={{ padding: '30px 16px' }}>
+      <section className="plans-luxury-hero" style={plansHeroStyle} aria-labelledby="plans-luxury-title">
+        <div className="plans-luxury-inner">
+          <div className="plans-luxury-copy">
+            <span className="plans-eyebrow">{tx({ gu: 'ગુજરાતની ક્યુરેટેડ મુસાફરી', en: 'CURATED JOURNEYS THROUGH GUJARAT' })}</span>
+            <h1 id="plans-luxury-title">{tx({ gu: 'ગુજરાતને અનુભવો, તમારી રીતે.', en: 'Discover Gujarat, beautifully.' })}</h1>
+            <p>{tx({ gu: 'વિચારપૂર્વક તૈયાર કરેલા રૂટ, યાદગાર સ્થળો અને સરળ ટ્રિપ પ્લાનિંગ—તમારી આગામી સફર અહીંથી શરૂ થાય છે.', en: 'Thoughtfully curated routes, remarkable places and effortless trip planning—your next Gujarat escape starts here.' })}</p>
+            <a className="plans-hero-cta" href="#trip-routes">{tx({ gu: 'પ્રવાસના પ્લાન જુઓ', en: 'Explore trip plans' })} <span aria-hidden="true">↗</span></a>
+          </div>
+          <aside className="plans-concierge-card" aria-label={tx({ gu: 'ટ્રિપ પ્લાનની માહિતી', en: 'Trip planning highlights' })}>
+            <span className="plans-concierge-kicker">{tx({ gu: 'તમારી આગામી સફર', en: 'THE JOURNEY AWAITS' })}</span>
+            <strong>{tx({ gu: 'એક રાજ્ય. અનેક યાદગાર સફરો.', en: 'One state. Countless stories.' })}</strong>
+            <div className="plans-concierge-stats">
+              <span><b>{destinations.length}</b><small>{tx({ gu: 'સ્થળો', en: 'destinations' })}</small></span>
+              <span><b>{tripPlans.length}</b><small>{tx({ gu: 'વિગતવાર પ્લાન', en: 'full itineraries' })}</small></span>
+              <span><b>{planCards.length}</b><small>{tx({ gu: 'રૂટ્સ', en: 'curated routes' })}</small></span>
+            </div>
+            <div className="plans-concierge-foot"><span aria-hidden="true">✦</span> {tx({ gu: 'ગુજરાતી અને અંગ્રેજી બંનેમાં', en: 'Available in English & Gujarati' })}</div>
+          </aside>
+        </div>
+        <div className="plans-hero-bottom"><span>{tx({ gu: 'સંસ્કૃતિ · પ્રકૃતિ · વારસો · દરિયાકિનારો', en: 'CULTURE  ·  NATURE  ·  HERITAGE  ·  COAST' })}</span><span>{tx({ gu: 'તમારી સફર અહીંથી શરૂ થાય છે', en: 'YOUR JOURNEY BEGINS HERE' })}</span></div>
+      </section>
+      <div className="wrap pg-plans" style={{ padding: '38px 16px' }}>
+        <div className="plans-section-heading" id="trip-routes">
+          <div><span>{tx({ gu: 'તમારી સફર પસંદ કરો', en: 'FIND YOUR JOURNEY' })}</span><h2>{tx({ gu: 'ગુજરાતના ટ્રિપ પ્લાન', en: 'Explore curated trips' })}</h2></div>
+          <p>{tx({ gu: 'તમારા સમય અને રસ પ્રમાણે યોગ્ય રૂટ શોધો.', en: 'Find a route that matches your time and interests.' })}</p>
+        </div>
         <p className="note pc-note" style={{ marginTop: 0 }}>{tx({ gu: 'જતા પહેલાં ભાવ અને સમયની ખાતરી કરો.', en: 'Confirm prices and timings before you go.' })}</p>
         <label className="pc-search">
           <span>{tx({ gu: 'Trip Plan શોધો', en: 'Search trip plans' })}</span>
