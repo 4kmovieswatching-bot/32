@@ -145,3 +145,22 @@
 .tp-map-day-control{display:grid;grid-template-columns:1fr;gap:6px;margin:0 0 12px;color:#78817e;font-size:10px;font-weight:600}
 .tp-map-day-control select{width:100%;min-width:0;border:1px solid #e2ddd4;background:#fffdfa;color:#26394c;padding:10px 11px;font:inherit;font-size:12px;border-radius:3px}
 .tp-map-empty{padding:18px 10px;text-align:center;color:#7b8781;font-size:11px;background:#f7f4ee;border:1px dashed #ded8ce;margin-top:12px}
+
+/* Final approved Trip Planner palette: match discovery and itinerary detail pages. */
+.tp-workbench{--wb-ink:#172942;--wb-muted:#667386;--wb-paper:#fffdf8;--wb-line:#e5dfd4;background:#f8f4ea;color:var(--wb-ink)}
+.tp-workbench-header{background:#14243a}
+.tp-workbench-back{color:#f0d7a5}
+.tp-workbench-kicker{color:#e3bd79}
+.tp-save-status{color:#f0d7a5}
+.tp-workbench-tabs button.active{color:#172942;border-color:#e3bd79}
+.tp-outline-button,.tp-workbench-actions button,.tp-add-day{color:#314d6b}
+.tp-workbench-day-head{background:#f1eee7}
+.tp-workbench-day-head>div>span,.tp-panel-heading>div>span,.tp-budget-summary b,.tp-stop-number{color:#a77a32}
+.tp-workbench-day-head a,.tp-stop-copy a,.tp-map-place-list{color:#314d6b}
+.tp-stop-number{border-color:#d9c49b}
+.tp-workbench-day,.tp-workbench-panel,.tp-map-card,.tp-booking-card{border-color:#e5dfd4}
+.tp-place-picker,.tp-budget-summary>div,.tp-generated{background:#f1eee7}
+.tp-add-task button,.tp-map-open,.tp-mobile-map-toggle{background:#172942;color:#fff}
+.tp-checklist input{accent-color:#314d6b}
+.tp-stop-visit-tips summary{color:#314d6b}
+.tp-map-place-list span{background:#eee7d9;color:#8b6a35}
