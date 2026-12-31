@@ -47,11 +47,25 @@ At minimum:
 - avoid logging credentials, session cookies, access tokens, or personal data;
 - keep administrative routes and data inaccessible without a server-verified admin role.
 
-## Checks and known limitations
+## Automated checks and known limitations
 
-The current GitHub Actions workflow installs dependencies and runs a production build. The pull-request preview deployment for this documentation change completed successfully. These are useful build/deployment checks, but they are not substitutes for automated tests, dependency vulnerability review, secret scanning, browser security-header inspection, or a formal penetration test. A complete vulnerability scan of all source code and all deployed responses has not been performed.
+The repository now has the following automated checks:
 
-This document records the current design and observed configuration; it is not a claim that a formal penetration test has been performed.
+- **Pull request / main CI:** installs locked dependencies with `npm ci`, runs `npm audit --audit-level=high`, and runs the Next.js production build.
+- **Dependabot:** checks npm dependencies and GitHub Actions dependencies weekly and can open update pull requests.
+- **CodeQL:** analyzes JavaScript and TypeScript on pushes and pull requests to `main`, weekly, and on manual dispatch.
+
+The main-branch CI run and CodeQL analysis for the security-hardening commit completed successfully on 2026-12-31. This confirms those specific automated jobs passed; it does not prove that the application is free of vulnerabilities.
+
+Known limitations:
+
+- GitHub secret-scanning and push-protection settings have not been independently verified. Do not assume they are enabled.
+- A formal penetration test has not been performed.
+- A complete manual vulnerability review of every source file and every deployed response has not been performed.
+- A Content Security Policy is not configured. Add one only after testing a report-only policy against the site's scripts, fonts, images, maps, and other integrations.
+- Production HTTP security headers were spot-checked on selected live routes; this is not a comprehensive test of every route or response.
+
+This document records the current design, implemented automation, and checks actually performed. It is not a security certification or a claim that a formal penetration test has been performed.
 
 ## Reporting a vulnerability
 
