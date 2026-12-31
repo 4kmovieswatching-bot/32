@@ -815,8 +815,8 @@ export const destinations = [
         "url": "https://valsad.nic.in/tourist-place/tithal/"
       },
       {
-        "label": "Official visitor safety guidance",
-        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+        "label": "Official visitor and access information – tithal-beach",
+        "url": "https://valsad.nic.in/tourist-place/tithal/"
       },
       {
         "label": "Official transport guidance – tithal-beach",
@@ -1888,8 +1888,8 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Official visitor safety guidance",
-        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+        "label": "Official visitor and access information – bet-dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/bet-dwarka.html"
       },
       {
         "label": "Gujarat Tourism – stay and food guidance – bet-dwarka",
@@ -3426,8 +3426,8 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Official visitor safety guidance",
-        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+        "label": "Official visitor and access information – diu",
+        "url": "https://diu.gov.in/tourist-places/"
       },
       {
         "label": "Diu District Administration – Climate",
@@ -5056,8 +5056,8 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Official visitor safety guidance",
-        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+        "label": "Official visitor and access information – madhavpur-ghed",
+        "url": "https://gujarattourism.com/saurashtra/porbandar/madhavpur-beach.html"
       },
       {
         "label": "Gujarat Tourism – transport and access – madhavpur-ghed",
@@ -5986,8 +5986,8 @@ export const destinations = [
     },
     "sources": [
       {
-        "label": "Official visitor safety guidance",
-        "url": "https://gujarattourism.com/south-zone/surat/dumas-beach.html"
+        "label": "Official visitor and access information – mandvi-beach",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/mandvi-beach.html"
       },
       {
         "label": "Gujarat Tourism – Mandvi Beach",
