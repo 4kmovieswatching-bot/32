@@ -2,6 +2,7 @@
 // Google Maps shows live distance and time. The order of places is a suggestion, not an official itinerary.
 import { destinations } from './destinations';
 import { circuitRoute } from '../lib/format';
+import { TRIP_ROUTE_ASSIGNMENTS } from './trip-route-assignments';
 
 const D = (slug) => destinations.find((d) => d.slug === slug);
 
@@ -345,8 +346,70 @@ const plans = [
   },
 ];
 
+// New destinations are attached to a curated circuit with one small metadata entry.
+// We deliberately require a human to choose the circuit/day/position; geography is not guessed.
+const destinationSlugs = new Set(destinations.map((d) => d.slug));
+const existingPlanSlugs = new Set();
+const knownPlanSlugs = new Set(plans.map((p) => p.slug));
+const assignedSlugs = Object.keys(TRIP_ROUTE_ASSIGNMENTS);
+
+for (const plan of plans) {
+  for (const slug of plan.destinations) {
+    if (!destinationSlugs.has(slug)) throw new Error('trip-plans: unknown destination ' + slug + ' in ' + plan.slug);
+    if (existingPlanSlugs.has(slug)) throw new Error('trip-plans: destination appears in more than one itinerary: ' + slug);
+    existingPlanSlugs.add(slug);
+  }
+}
+
+for (const slug of assignedSlugs) {
+  const assignment = TRIP_ROUTE_ASSIGNMENTS[slug];
+  if (!destinationSlugs.has(slug)) throw new Error('trip-plans: route assignment references unknown destination ' + slug);
+  if (existingPlanSlugs.has(slug)) throw new Error('trip-plans: remove route assignment for already-planned destination ' + slug);
+  if (!knownPlanSlugs.has(assignment.plan)) throw new Error('trip-plans: unknown route plan ' + assignment.plan + ' for ' + slug);
+  const targetPlan = plans.find((p) => p.slug === assignment.plan);
+  if (!Number.isInteger(assignment.day) || assignment.day < 1 || assignment.day > targetPlan.schedule.length) {
+    throw new Error('trip-plans: invalid day for ' + slug + '; choose 1 to ' + targetPlan.schedule.length);
+  }
+  const targetDay = targetPlan.schedule[assignment.day - 1];
+  if (!Number.isInteger(assignment.position) || assignment.position < 1 || assignment.position > targetDay.stops.length + 1) {
+    throw new Error('trip-plans: invalid position for ' + slug + ' on day ' + assignment.day);
+  }
+}
+
+const missingAssignments = destinations.map((d) => d.slug).filter((slug) => !existingPlanSlugs.has(slug) && !Object.prototype.hasOwnProperty.call(TRIP_ROUTE_ASSIGNMENTS, slug));
+if (missingAssignments.length) {
+  throw new Error('trip-plans: destinations need a route assignment: ' + missingAssignments.join(', ') + '. Add them to src/data/trip-route-assignments.js.');
+}
+
+const plansWithAssignments = plans.map((plan) => {
+  const additions = assignedSlugs.filter((slug) => TRIP_ROUTE_ASSIGNMENTS[slug].plan === plan.slug);
+  if (!additions.length) return plan;
+  const schedule = plan.schedule.map((scheduledDay, dayIndex) => {
+    const dayAdditions = additions
+      .filter((slug) => TRIP_ROUTE_ASSIGNMENTS[slug].day === dayIndex + 1)
+      .sort((a, b) => TRIP_ROUTE_ASSIGNMENTS[a].position - TRIP_ROUTE_ASSIGNMENTS[b].position);
+    if (!dayAdditions.length) return scheduledDay;
+    const stops = [...scheduledDay.stops];
+    dayAdditions.forEach((slug) => {
+      const position = TRIP_ROUTE_ASSIGNMENTS[slug].position - 1;
+      stops.splice(position, 0, stop(slug));
+    });
+    const route = stops.map((s) => s.query);
+    return { ...scheduledDay, stops, route, routeUrl: circuitRoute(route) };
+  });
+  const itineraryDestinations = schedule.flatMap((scheduledDay) => scheduledDay.stops.map((s) => s.destination));
+  return { ...plan, schedule, destinations: itineraryDestinations };
+});
+
+const plannedCounts = new Map();
+plansWithAssignments.forEach((plan) => plan.destinations.forEach((slug) => plannedCounts.set(slug, (plannedCounts.get(slug) || 0) + 1)));
+const invalidCoverage = destinations.map((d) => d.slug).filter((slug) => plannedCounts.get(slug) !== 1);
+if (invalidCoverage.length) throw new Error('trip-plans: every destination must appear exactly once; invalid: ' + invalidCoverage.join(', '));
+const unrecognisedPlanDestinations = [...plannedCounts.keys()].filter((slug) => !destinationSlugs.has(slug));
+if (unrecognisedPlanDestinations.length) throw new Error('trip-plans: itinerary contains unknown destinations: ' + unrecognisedPlanDestinations.join(', '));
+
 // Route fields used by the "open route in Google Maps" button: the places in suggested order.
-export const tripPlans = plans.map((p) => {
+export const tripPlans = plansWithAssignments.map((p) => {
   const qs = p.destinations.map((s) => D(s).mapsQuery);
   return { ...p, mapsDestination: qs[qs.length - 1], mapsWaypoints: qs.slice(0, -1) };
 });
