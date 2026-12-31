@@ -300,7 +300,11 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર Saputaraમાં Toran Hill Resort રહેવાના વિકલ્પ તરીકે દર્શાવ્યું છે. ભોજન માટે Saputara townના હોટેલ/રેસ્ટોરન્ટ ઉપલબ્ધ હોય છે; ખાસ કરીને સપ્તાહાંત અને રજાઓમાં રૂમ તથા ભોજનની વ્યવસ્થા અગાઉથી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Toran Hill Resort as an accommodation option in Saputara. Hotels and restaurants are available in Saputara town; confirm room and meal arrangements in advance, especially on weekends and holidays."
+        }
       },
       "safety": {
         "status": "draft",
@@ -312,6 +316,10 @@ export const destinations = [
     },
     "officialUrl": "https://gujarattourism.com/south-zone/dang/saputara.html",
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and food information – saputara",
+        "url": "https://gujarattourism.com/south-zone/dang/saputara.html"
+      },
       {
         "label": "Gujarat Tourism – Saputara Lake and hill-station overview",
         "url": "https://gujarattourism.com/south-zone/dang/saputara-lake.html"
@@ -1060,13 +1068,21 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ એકતા ફૂડ કોર્ટમાં ભારતીય તથા આંતરરાષ્ટ્રીય વાનગીઓ મળે છે અને સ્ટેચ્યુ નજીક બસ શટલ પાર્કિંગ પાસે અમૂલ કેફે છે. ખાવા-પીવાની સુવિધા માટે આ સ્થળોનો ઉપયોગ કરી શકાય છે. એકતા નગરમાં રહેવાના વિકલ્પો અને રૂમ ઉપલબ્ધતા સત્તાવાર ટિકિટ/બુકિંગ પોર્ટલ પર તપાસો.",
+          "en": "Gujarat Tourism lists Ekta Food Court, serving Indian and international cuisine, and an Amul Cafe near the Statue bus-shuttle parking. These are on-site food options. Check the official ticket/booking portal for Ekta Nagar accommodation options and room availability."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and food information – statue-of-unity",
+        "url": "https://gujarattourism.com/central-zone/narmada/statue-of-unity.html"
+      },
       {
         "label": "Statue of Unity – Official ticket portal visitor duration",
         "url": "https://www.soutickets.in/attractions/statue-of-unity"
@@ -1188,13 +1204,21 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર Somnath વિસ્તારમાં Asiatic Lion Lodge અને LEO Resorts (Junagadh) રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. સોમનાથ શહેરમાં મંદિર અને બીચની આસપાસ ભોજનના વિકલ્પો મળે છે; ચોક્કસ રેસ્ટોરન્ટ, સમય અને રૂમ દર પ્રવાસ પહેલાં સીધા તપાસો.",
+          "en": "Gujarat Tourism lists Asiatic Lion Lodge and LEO Resorts (Junagadh) as accommodation options for the Somnath area. Food options are available around Somnath town near the temple and beach; confirm specific restaurants, hours and room rates directly before travelling."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and food information – somnath",
+        "url": "https://gujarattourism.com/saurashtra/gir-somnath/somnath-temple.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – somnath (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/262"
@@ -1438,13 +1462,21 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ગ્રેટ રણ ઓફ કચ્છ પેજ પર Vijay Vilas Palace (Mandvi) અને Mahefeel E Rann Resort રહેવાના વિકલ્પ તરીકે દર્શાવ્યાં છે. ધોરડો/રણ ઉત્સવ વિસ્તારમાં ભોજનની વ્યવસ્થા મોસમ અને પેકેજ પ્રમાણે બદલાઈ શકે છે; બુકિંગ પહેલાં ભોજન સામેલ છે કે નહીં અને રૂમ ઉપલબ્ધતા સીધી ખાતરી કરો.",
+          "en": "Gujarat Tourism lists Vijay Vilas Palace (Mandvi) and Mahefeel E Rann Resort as accommodation options for the Great Rann area. Food arrangements around Dhordo/Rann Utsav may vary by season and package; confirm whether meals are included and check room availability before booking."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and food information – rann-of-kutch",
+        "url": "https://gujarattourism.com/kutch-zone/kutch/great-rann-of-kutch.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – rann-of-kutch (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/607"
@@ -1562,13 +1594,21 @@ export const destinations = [
         }
       },
       "stayFood": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ દ્વારકા માટે Toran Tourist Bungalow અને Mercure Dwarka જેવા રહેવાના વિકલ્પો દર્શાવે છે; Jamnagarમાં Hotel Keshwara's Residency પણ યાદીમાં છે. દ્વારકામાં મંદિર વિસ્તારની આસપાસ ભોજનના વિકલ્પો છે. રૂમ ઉપલબ્ધતા, ભોજન અને દર સીધા હોટેલ સાથે ખાતરી કરો.",
+          "en": "Gujarat Tourism lists accommodation options for Dwarka including Toran Tourist Bungalow and Mercure Dwarka; Hotel Keshwara's Residency in Jamnagar is also listed. Food options are available around Dwarka's temple area. Confirm room availability, meals and rates directly with the property."
+        }
       },
       "safety": {
         "status": "pending"
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – accommodation and food information – dwarka",
+        "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html"
+      },
       {
         "label": "Gujarat Tourism Trip Planner – dwarka (transport)",
         "url": "https://gujarattourism.com/tripplanner/details/305"
