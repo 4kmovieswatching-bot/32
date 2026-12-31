@@ -70,8 +70,6 @@ const basePlanCards = [
   P('kutch-western-coast', 'kutch', ['માંડવી', 'વિજય વિલાસ', 'માતાના મઢ', 'કોટેશ્વર', 'લખપત'], ['Mandvi', 'Vijay Vilas', 'Mata no Madh', 'Koteshwar', 'Lakhpat'], ['mandvi-beach', 'vijay-vilas-palace', 'mata-no-madh', 'koteshwar-temple', 'lakhpat-fort'], { detail: 'kutch-western-coast' }),
 ];
 
-];
-
 // For cards linked to a detailed itinerary, derive stops and bilingual labels from the
 // itinerary data. New assigned destinations therefore appear in both places automatically.
 const destinationBySlug = new Map(destinations.map((d) => [d.slug, d]));
