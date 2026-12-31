@@ -1,6 +1,5 @@
 // Trip Plans page: regional route cards covering all 61 destination pages. Only the suggested ORDER of places is shown.
-// Warnings and the Gir permit price come from official pages already used elsewhere on this site
-// (Gir forest department, Gujarat Tourism, Incredible India). Nothing else is added here.
+// Seasonal warnings are based on official pages; verify live permits, fees and access before travel.
 import { getTripPlan } from './trip-plans';
 import { destinations } from './destinations';
 
@@ -17,8 +16,8 @@ const GIR_WARN = {
   en: 'Gir jungle safari is closed 16 June–15 October; Devalia Safari Park is closed every Wednesday.',
 };
 const GIR_PRICE = {
-  gu: 'ગીર જીપ સફારી પરમિટ: ₹800 (સોમ–શુક્ર) / ₹1,000 (શનિ, રવિ, તહેવાર) વાહન દીઠ.',
-  en: 'Gir jeep safari permit: ₹800 (Mon–Fri) / ₹1,000 (Sat, Sun, festivals) per vehicle.',
+  gu: 'ગીર સફારીનું ઇ-પરમિટ સત્તાવાર girlion.gujarat.gov.in પરથી બુક કરો. ગાઇડ અને વાહનનો ખર્ચ અલગ છે; હાલના દર બુકિંગ પહેલાં તપાસો.',
+  en: 'Book the Gir Safari e-permit through the official girlion.gujarat.gov.in portal. Guide and vehicle charges are separate; check current rates before booking.',
 };
 const SOU_WARN = { gu: 'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ.', en: 'Statue of Unity is closed on Mondays.' };
 
