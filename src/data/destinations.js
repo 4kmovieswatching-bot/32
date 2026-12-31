@@ -840,7 +840,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ કબીરવડ જોવા માટે આશરે 1 કલાક દર્શાવેલો છે. બોટની રાહ અને નર્મદા પારના પ્રવાસ માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner lists approximately 1 hour to explore Kabirvad. Allow extra time for waiting for the boat and the river crossing."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -850,6 +854,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – Kabirvad",
+        "url": "https://gujarattourism.com/tripplanner/details/180"
+      },
       {
         "label": "Gujarat Tourism – Kabirvad",
         "url": "https://gujarattourism.com/central-zone/bharuch/kabirvad.html"
@@ -1247,7 +1255,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ વ્હાઇટ રણ માટે આશરે 3 કલાકનો સમય દર્શાવેલો છે. પરમિટ, ધોરડો સુધીનો પ્રવાસ, સૂર્યાસ્ત અથવા પૂર્ણિમા અનુભવ માટે વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner lists approximately 3 hours for the Great Rann. Allow extra time for the permit process, travel to Dhordo, sunset or a full-moon visit."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -1257,6 +1269,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – Great Rann of Kutch",
+        "url": "https://gujarattourism.com/tripplanner/details/607"
+      },
       {
         "label": "Gujarat Tourism – Rann Utsav 2026–27 and White Rann booking",
         "url": "https://gujarattourism.com/fair-and-festival/rann-utsav.html"
@@ -2315,7 +2331,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ વાંસદા નેશનલ પાર્ક માટે સૂચિત ક્ષેત્ર-અનુભવ 2 દિવસનો છે. સફારી/નેચર વોક, પરમિટ અને વન વિભાગની ઉપલબ્ધતા પ્રમાણે સમય બદલાઈ શકે છે.",
+          "en": "Gujarat Tourism’s Trip Planner recommends 2 days for the Vansda National Park field experience. Actual time may vary with safari or nature-walk availability, permits and Forest Department arrangements."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -2325,6 +2345,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – Vansda National Park (recommended field time)",
+        "url": "https://gujarattourism.com/tripplanner/details/131"
+      },
       {
         "label": "Gujarat Tourism – Vansda National Park trip planner (seasons)",
         "url": "https://gujarattourism.com/tripplanner/details/131"
@@ -3135,7 +3159,11 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના ટ્રિપ પ્લાનર મુજબ સ્થળ જોવા માટે આશરે 40 મિનિટ દર્શાવ્યાં છે. મ્યુઝિયમ અને સમગ્ર પુરાતત્ત્વ વિસ્તાર વિગતે જોવા માટે વધુ સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner lists approximately 40 minutes to explore the site. Allow additional time if you want to visit the museum and explore the full archaeological area."
+        }
       },
       "stayFood": {
         "status": "pending"
@@ -3145,6 +3173,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism Trip Planner – Dholavira (approximate exploration time)",
+        "url": "https://gujarattourism.com/tripplanner/details/339"
+      },
       {
         "label": "Gujarat Tourism – Dholavira",
         "url": "https://gujarattourism.com/kutch-zone/kutch/dholavira.html"
