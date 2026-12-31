@@ -72,7 +72,7 @@ export default function MyTripPage() {
     t('tOrigin') + ': ' + (origin.trim() || '—') + '\n' +
     t('tDest') + ': ' + (sel.map((d) => tx(d.name)).join(' → ') || '—') +
     groups.filter((g) => g.stops.length).map((g) => '\n' + (lang === 'gu' ? g.meta.nameGu : g.meta.nameEn) + ': ' + g.stops.map((x) => (lang === 'gu' ? x.nameGu : x.name)).join(', ')).join('') +
-    (route ? '\n' + route : '');
+    routeSegments.map((leg, index) => '\n' + (lang === 'gu' ? 'રૂટ ભાગ ' : 'Route leg ') + (index + 1) + ': ' + leg.url).join('');
 
   const save = () => {
     const ok = saveTrip();
