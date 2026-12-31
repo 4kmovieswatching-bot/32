@@ -2862,7 +2862,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર મંદિર પેજ પર દૈનિક ખુલવાનો સમય અથવા પ્રવેશ ફી દર્શાવેલી નથી. વર્તમાન સમય અને ટિકિટ માટે ASI/સ્થળના સત્તાવાર કાઉન્ટર પર તપાસો; કોઈ દરનો અંદાજ ન લગાવો.",
+          "en": "The official Gujarat Tourism temple page does not publish daily opening hours or an entry fee. Check ASI or the official site counter for current hours and tickets; do not rely on an estimated rate."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -2884,7 +2888,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/fair-and-festival/modhera-dance-festival.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Sun Temple Modhera Mehsana"
   },
   {
@@ -3580,7 +3584,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તાપી જિલ્લા વહીવટીતંત્રના સત્તાવાર પેજમાં સોનગઢ કિલ્લાને સ્થળ તરીકે દર્શાવ્યો છે, પરંતુ મુલાકાત સમય, પ્રવેશ ફી અથવા પ્રવેશની શરતો આપેલી નથી. કિલ્લા સુધી જતાં પહેલાં સ્થાનિક વહીવટ/સંબંધિત વિભાગ પાસે પ્રવેશની ખાતરી કરો.",
+          "en": "The Tapi District Administration page lists Songadh Fort as a place of interest but does not publish visiting hours, an entry fee or access conditions. Confirm access with the local administration or relevant department before travelling."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3602,7 +3610,7 @@ export const destinations = [
         "url": "https://tapi.nic.in/history/"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Songadh Fort, Tapi"
   },
   {
@@ -3732,7 +3740,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર નારાયણ સરોવર મંદિર/અભયારણ્ય માટે મુલાકાત સમય અથવા પ્રવેશ ફી દર્શાવેલી નથી. અભયારણ્યમાં પ્રવેશ પહેલાં વન વિભાગ પાસેથી વર્તમાન પરમિટ અને નિયમો તપાસો.",
+          "en": "The official Gujarat Tourism page does not publish visiting hours or an entry fee for Narayan Sarovar Temple/Sanctuary. Check current permits and rules with the Forest Department before entering the sanctuary."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3754,7 +3766,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/kutch-zone/kutch/koteshwar-mahadev-temple.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Narayan Sarovar, Kutch"
   },
   {
@@ -3806,7 +3818,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ પર માધવપુર બીચ માટે પ્રવેશ ફી અથવા નિશ્ચિત મુલાકાત સમય દર્શાવેલો નથી. સ્થાનિક પાર્કિંગ, બીચ સુવિધા અને દરિયાની સ્થિતિ તપાસો.",
+          "en": "The official Gujarat Tourism page does not publish an entry fee or fixed visiting hours for Madhavpur Beach. Check local parking, beach facilities and sea conditions before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -3828,7 +3844,7 @@ export const destinations = [
         "url": "https://gujarattourism.com/fair-and-festival/madhavpur-fair.html"
       }
     ],
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Madhavpur Beach, Porbandar"
   },
   {
@@ -4856,7 +4872,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "કચ્છ જિલ્લા વહીવટીતંત્રના સત્તાવાર પેજ પર માતા નો મઢ મંદિરના દર્શન સમય અથવા પ્રવેશ ફી દર્શાવેલી નથી. મુલાકાત પહેલાં મંદિર વ્યવસ્થાપન પાસે સમય અને સ્થાનિક નિયમોની ખાતરી કરો.",
+          "en": "The Kachchh District Administration page does not publish darshan hours or an entry fee for Mata no Madh. Confirm timings and local rules with the temple management before visiting."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -4874,7 +4894,7 @@ export const destinations = [
         "url": "https://kachchh.nic.in/tourist-place/mata-na-madh/"
       }
     ],
-    "lastChecked": "2026-12-26",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ashapura Temple, Mata no Madh, Kutch"
   },
   {
