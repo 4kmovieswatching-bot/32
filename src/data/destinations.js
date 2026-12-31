@@ -743,7 +743,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "તાપી જિલ્લા વહીવટીતંત્રના સત્તાવાર પેજમાં ઉકાઈ ડેમને સ્થળ તરીકે દર્શાવ્યો છે, પરંતુ પ્રવાસીઓ માટેનો મુલાકાત સમય, પ્રવેશ ફી અથવા પ્રવેશની શરતો આપેલી નથી. જતાં પહેલાં સ્થાનિક ડેમ/સંબંધિત વિભાગ પાસે મુલાકાતની મંજૂરી અને નિયમો તપાસો.",
+          "en": "The Tapi District Administration lists Ukai Dam as a place of interest but does not publish visitor hours, an entry fee or access conditions. Confirm visitor permission and current rules with the local dam authority/relevant department before travelling."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -757,6 +761,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Tapi District Administration – Places of Interest",
+        "url": "https://tapi.nic.in/history/"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -765,7 +773,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Ukai Dam Tapi Gujarat"
   },
   {
@@ -825,7 +833,11 @@ export const destinations = [
         "status": "pending"
       },
       "ticketTiming": {
-        "status": "pending"
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ કબીરવડ ટાપુ સુધી શુકલતીર્થ શિવ મંદિર પાસેથી બોટ દ્વારા પહોંચી શકાય છે. સત્તાવાર પેજ બોટનો સમય અથવા ભાડું આપતું નથી; મુસાફરી પહેલાં શુકલતીર્થ જેટી પર બોટ સેવા, સમય અને ભાડું ખાતરી કરો.",
+          "en": "Gujarat Tourism says Kabirvad Island is reached by boat from Shuklatirth Shiva Temple. The official page does not publish boat timings or fares; confirm boat availability, schedule and fare at Shuklatirth jetty before travelling."
+        }
       },
       "timeNeeded": {
         "status": "pending"
@@ -839,6 +851,10 @@ export const destinations = [
     },
     "sources": [
       {
+        "label": "Gujarat Tourism – Kabirvad",
+        "url": "https://gujarattourism.com/central-zone/bharuch/kabirvad.html"
+      },
+      {
         "label": "Gujarat Tourism – Official destination listings",
         "url": "https://gujarattourism.com/"
       },
@@ -847,7 +863,7 @@ export const destinations = [
         "url": "https://www.incredibleindia.gov.in/en/gujarat"
       }
     ],
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-31",
     "mapsQuery": "Kabirvad Bharuch"
   },
   {
