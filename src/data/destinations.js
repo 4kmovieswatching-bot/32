@@ -3199,10 +3199,10 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "estimate",
+        "status": "checked",
         "text": {
-          "gu": "અડધો દિવસ થી 1 દિવસ (અંદાજ); રાત્રિ રોકાણ કરવું હોય તો અગાઉથી બુકિંગ.",
-          "en": "Half day to 1 day (estimate); book in advance if you plan to stay overnight."
+          "gu": "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર પદમ ડુંગરી ઇકો ટૂરિઝમ માટે આશરે 1 કલાક 15 મિનિટ દર્શાવે છે. ટ્રેઇલ, કેમ્પિંગ અથવા નદીની પ્રવૃત્તિ ઉમેરશો તો વધુ સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner suggests approximately 1 hour 15 minutes for Padam Dungri Eco Tourism. Allow additional time for trails, camping or river activities."
         }
       },
       "stayFood": {
@@ -3225,6 +3225,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – timeNeeded – padam-dungri-eco-tourism",
+        "url": "https://gujarattourism.com/tripplanner/details/1733"
+      },
       {
         "label": "Gujarat Tourism – Padam Dungri Eco Tourism",
         "url": "https://gujarattourism.com/south-zone/tapi/padam-dungri-eco-tourism.html"
@@ -6548,18 +6552,10 @@ export const destinations = [
         }
       },
       "bestTime": {
-        "status": "estimate",
-        "items": {
-          "en": [
-            "October to March: cooler and comfortable",
-            "July to September: rain; steps can be slippery",
-            "April to June: hot; go early or late"
-          ],
-          "gu": [
-            "ઓક્ટોબર થી માર્ચ: ઠંડું અને અનુકૂળ હવામાન",
-            "જુલાઈ થી સપ્ટેમ્બર: વરસાદ; પગથિયાં લપસણાં હોઈ શકે",
-            "એપ્રિલ થી જૂન: ગરમી; સવારે કે સાંજે જાઓ"
-          ]
+        "status": "checked",
+        "text": {
+          "gu": "ગુજરાત ટુરિઝમ મુજબ લખપત કિલ્લાની દીવાલો અને કચ્છના દરિયાકાંઠાનો નજારો સૂર્યાસ્ત સમયે ખાસ સુંદર લાગે છે. તેથી બપોર પછી પહોંચીને સૂર્યાસ્ત પહેલાં સ્થળ નિહાળવું યોગ્ય છે; પાછા ફરવાના લાંબા માર્ગ માટે દિવસનો પ્રકાશ અને સ્થાનિક રસ્તાની સ્થિતિ ધ્યાનમાં લો.",
+          "en": "Gujarat Tourism says the fort ramparts and coastal view are particularly striking at sunset. Arrive in the late afternoon to see the site before sunset, and plan the long return drive with daylight and local road conditions in mind."
         }
       },
       "howToReach": {
@@ -6577,10 +6573,10 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "estimate",
+        "status": "checked",
         "text": {
-          "en": "Allow around 2 hours for the fort ramparts and the historic gurdwara.",
-          "gu": "કિલ્લાની દીવાલો અને ઐતિહાસિક ગુરુદ્વારા જોવા આશરે 2 કલાક રાખો."
+          "gu": "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર લખપત કિલ્લા માટે આશરે 2 કલાકનો મુલાકાત સમય દર્શાવે છે. લખપત સુધીનો લાંબો રોડ પ્રવાસ આ સમયથી અલગ ગણવો.",
+          "en": "Gujarat Tourism’s Trip Planner suggests approximately 2 hours to explore Lakhpat Fort. The long road journey to Lakhpat is additional."
         }
       },
       "stayFood": {
@@ -6603,6 +6599,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – timeNeeded – lakhpat-fort",
+        "url": "https://gujarattourism.com/tripplanner/details/1712"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://gujarattourism.com/about-gujarat.html"
@@ -6987,10 +6987,10 @@ export const destinations = [
         }
       },
       "timeNeeded": {
-        "status": "estimate",
+        "status": "checked",
         "text": {
-          "en": "Plan at least half a day; time varies by the forest area, route and activities you are permitted to visit.",
-          "gu": "ઓછામાં ઓછો અડધો દિવસ રાખો; સમય વન વિસ્તાર, માર્ગ અને મંજૂર પ્રવૃત્તિઓ પ્રમાણે બદલાય છે."
+          "gu": "ગુજરાત ટુરિઝમ ટ્રિપ પ્લાનર શૂલપાણેશ્વર વન્યજીવ અભયારણ્ય માટે આશરે 3 કલાક દર્શાવે છે. ઝરવાણી ધોધ, ટ્રેક અથવા કેમ્પસાઇટ ઉમેરશો તો વધારાનો સમય રાખો.",
+          "en": "Gujarat Tourism’s Trip Planner suggests approximately 3 hours for Shoolpaneshwar Wildlife Sanctuary. Allow extra time if adding Zarwani Waterfall, a trek or the campsite."
         }
       },
       "stayFood": {
@@ -7013,6 +7013,10 @@ export const destinations = [
       }
     },
     "sources": [
+      {
+        "label": "Gujarat Tourism – timeNeeded – shoolpaneshwar-sanctuary",
+        "url": "https://gujarattourism.com/tripplanner/details/184"
+      },
       {
         "label": "Official visitor safety guidance",
         "url": "https://forests.gujarat.gov.in/wildlife-sanctuaries.htm"
