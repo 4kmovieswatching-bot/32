@@ -13240,7 +13240,7 @@ export const rich = {
           "gu": "હાલનું મ્યુઝિયમ કાર્યરત છે કે નહીં, તેનું સ્થળ અને સમય: ASI/સ્થાનિક અધિકારી પાસે પુષ્ટિ કરો.",
           "en": "Current museum operation, location and hours: confirm with ASI/local authorities."
         },
-        "status": "checked"
+        "status": "pending"
       },
       {
         "icon": "🚆",
@@ -13263,14 +13263,14 @@ export const rich = {
           "એક્રોપોલિસ અને નીચલું શહેર",
           "બીડ ફેક્ટરી, વેરહાઉસ અને ગટર વ્યવસ્થા",
           "નહેરો અને ડોકયાર્ડ સાથેનું બજાર-શહેર",
-          "આર્કિયોલોજિકલ મ્યુઝિયમ: ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદા વસ્તુઓ"
+          "આર્કિયોલોજિકલ મ્યુઝિયમ (હાલ જાહેર પ્રવેશની પુષ્ટિ નથી): ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદી વસ્તુઓ"
         ],
         "en": [
           "Ancient Dockyard: the world’s oldest known artificial dock, connected to an old course of the Sabarmati",
           "Acropolis and lower town",
           "Bead factory, warehouses and drainage system",
           "A township with canals, dockyards, a market and a dock",
-          "Archaeological Museum: jewellery, pottery, seals, religious symbols and everyday objects"
+          "Archaeological Museum (current public access unconfirmed): jewellery, pottery, seals, religious symbols and everyday objects"
         ]
       },
       "mapsUrl": [
@@ -13278,7 +13278,7 @@ export const rich = {
         "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad",
         "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad",
         "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad",
-        "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Museum%2C+Ahmedabad"
+        "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad"
       ],
       "summary": {
         "gu": "આ વિગતો લોથલ સાઇટ સાથે સંબંધિત છે; મ્યુઝિયમમાં હાલ પ્રવેશની પુષ્ટિ નથી.",
@@ -13309,7 +13309,7 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
           "Current museum operation, location, hours and fee are unconfirmed. An ASI order dated 11 June 2024 directed the old museum building to be vacated before demolition; confirm with ASI/local authorities.",
@@ -13375,8 +13375,8 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
-        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site. Museum access is unconfirmed, so do not assume it is included in the visit.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ માટે આશરે 2 કલાક રાખો. મ્યુઝિયમમાં પ્રવેશની પુષ્ટિ નથી, તેથી મુલાકાતમાં તે ખુલ્લું હશે એવું ન માનો."
       }
     },
     "food": {
@@ -13463,12 +13463,12 @@ export const rich = {
     ],
     "verify": [
       {
-        "en": "Fee: check the ASI ticket site.",
-        "gu": "ફી: ASI ટિકિટ સાઇટ જુઓ."
+        "en": "Current site/museum fee and access: confirm with ASI or local authorities.",
+        "gu": "હાલની સાઇટ/મ્યુઝિયમ ફી અને પ્રવેશ: ASI અથવા સ્થાનિક અધિકારી પાસે તપાસો."
       },
       {
-        "en": "Site hours: only museum hours given.",
-        "gu": "સાઇટ સમય: ફક્ત મ્યુઝિયમનો આપ્યો છે."
+        "en": "Site visiting hours are not published; confirm locally. Museum status and hours are unconfirmed.",
+        "gu": "સાઇટનો મુલાકાત સમય જાહેર નથી; સ્થાનિક રીતે તપાસો. મ્યુઝિયમની હાલની સ્થિતિ અને સમયની પુષ્ટિ નથી."
       },
       {
         "en": "Footwear: wear comfortable shoes for steps.",
