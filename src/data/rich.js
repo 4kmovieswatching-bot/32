@@ -3067,8 +3067,8 @@ export const rich = {
     "fee": {
       "status": "checked",
       "text": {
-        "en": "Dawn to dusk. No entry fee listed.",
-        "gu": "સવારથી સાંજ. પ્રવેશ ફી લખી નથી."
+        "en": "Public Dumas Beach access is free. Sea Face Zone-1 is a separate facility; confirm any current charge locally.",
+        "gu": "જાહેર ડુમસ બીચમાં પ્રવેશ મફત છે. સી ફેસ ઝોન-1 અલગ સુવિધા છે; ત્યાં કોઈ હાલનો ચાર્જ હોય તો સ્થાનિક રીતે તપાસો."
       }
     },
     "nearby": [
