@@ -63,8 +63,8 @@ export const destinations = [
       "ticketTiming": {
         "status": "checked",
         "text": {
-          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર ડુમસ બીચ પેજ પર પ્રવેશ ફી અથવા જાહેર મુલાકાત સમય દર્શાવેલો નથી. તેથી ફી/સમય અંગે નિશ્ચિત દાવો ન કરો; મુલાકાતના દિવસે સ્થાનિક સૂચના તપાસો અને દિવસના અજવાળામાં જ જાઓ.",
-          "en": "Gujarat Tourism's official Dumas Beach page does not publish an entry fee or public visiting hours. Do not assume a fee or 24-hour access; check local notices on the day and visit in daylight."
+          "gu": "જાહેર ડુમસ બીચમાં પ્રવેશ મફત છે. સી ફેસ ઝોન-1 અલગ સુવિધા છે; ત્યાં કોઈ હાલનો ચાર્જ હોય તો સ્થાનિક રીતે તપાસો. મુલાકાતના દિવસે સ્થાનિક સૂચનાઓ તપાસો અને દિવસના અજવાળામાં જાઓ.",
+          "en": "Public Dumas Beach access is free. Sea Face Zone-1 is a separate facility; confirm any current charge locally. Check local notices on the day and visit in daylight."
         }
       },
       "timeNeeded": {
