@@ -255,3 +255,7 @@
  .tp-route-grid:not(.tp-routes-expanded) .tp-route-card:nth-child(n+7){display:none}
  .tp-view-more-routes{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;margin:18px auto 0;padding:10px 18px;border:1px solid var(--tp-line);border-radius:999px;background:#fff;color:var(--tp-ink);font-weight:700;cursor:pointer}
 }
+
+
+/* Keep mobile Trip Planner links and controls comfortably tappable. */
+@media(max-width:620px){.tp-experience a,.tp-experience button{min-height:36px}}
