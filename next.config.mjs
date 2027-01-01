@@ -19,6 +19,9 @@ const nextConfig = {
       { source: '/gu/trip-plans/surat-tithal', destination: '/gu/trip-plans', permanent: true },
       { source: '/trip-plans/surat-wilson-hills', destination: '/trip-plans', permanent: true },
       { source: '/gu/trip-plans/surat-wilson-hills', destination: '/gu/trip-plans', permanent: true },
+      // Keep the current Trip Planner as the canonical route.
+      { source: '/trip-plans', destination: '/trip-planner', permanent: true },
+      { source: '/gu/trip-plans', destination: '/gu/trip-planner', permanent: true },
     ];
   },
   async headers() {
