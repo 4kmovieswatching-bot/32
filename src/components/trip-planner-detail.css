@@ -112,3 +112,26 @@
 
 /* Match the white page canvas used across the website. */
 .tp-detail{background:#fff;color:var(--tpd-ink,var(--fg,#0b2350))}
+
+
+/* Visual polish: stronger itinerary presentation without changing its structure. */
+.tp-detail{background:#fff}
+.tp-detail-hero{background:linear-gradient(118deg,#0b2350 0%,#173b78 72%,#1b3a7a 100%)}
+.tp-detail-hero h1{letter-spacing:-.025em}
+.tp-detail-back,.tp-detail-secondary,.tp-detail-primary,.tp-detail-map-cta,.tp-detail-budget-cta{border-radius:9px;min-height:44px}
+.tp-detail-primary{box-shadow:0 7px 18px rgba(242,140,27,.2)}
+.tp-detail-content{padding-top:48px}
+.tp-detail-day,.tp-detail-info,.tp-detail-map-panel{border-radius:14px;box-shadow:0 7px 22px rgba(11,35,80,.05)}
+.tp-detail-day{padding:26px}
+.tp-detail-day-number{display:grid;place-items:start center;background:#fff4e8;border-radius:10px;padding:7px 0;height:46px}
+.tp-detail-stop{padding:16px 0}
+.tp-detail-stop-dot{background:#fff7ed;border-color:#f2c58f;color:var(--fg,#0b2350)}
+.tp-detail-stop-copy h4{color:var(--fg,#0b2350)}
+.tp-detail-map-panel{padding:20px}
+.tp-detail-map-frame{border-radius:10px}
+.tp-detail-map-cta,.tp-detail-budget-cta{transition:transform .18s ease,box-shadow .18s ease}
+.tp-detail-map-cta:hover,.tp-detail-budget-cta:hover,.tp-detail-primary:hover{transform:translateY(-1px);box-shadow:0 7px 18px rgba(11,35,80,.16)}
+.tp-detail-info{padding:24px}
+.tp-detail-small-note,.tp-detail-notes{border-radius:8px}
+.tp-detail-back-bottom:focus-visible,.tp-detail-map-link:focus-visible,.tp-detail-primary:focus-visible,.tp-detail-secondary:focus-visible{outline:3px solid rgba(242,140,27,.55);outline-offset:3px}
+@media(max-width:700px){.tp-detail-content{padding-top:32px}.tp-detail-day{padding:17px}.tp-detail-map-panel{padding:14px}}
