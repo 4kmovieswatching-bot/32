@@ -131,15 +131,15 @@ if (smallBlock) {
 
 // 6. Trip Planner routes, sitemap entries and My Trip hand-off must stay connected.
 const plannerData = await readFile(path.join(root, 'src/data/trip-planner-trips.js'), 'utf8');
-const plannerSlugs = [...plannerData.matchAll(/slug:\\s*'([^']+)'/g)].map((match) => match[1]);
+const plannerSlugs = [...plannerData.matchAll(/slug:\s*'([^']+)'/g)].map((match) => match[1]);
 const plannerSitemap = await readFile(path.join(root, 'src/app/sitemap.js'), 'utf8');
 const builderEn = await readFile(path.join(root, 'src/app/(en)/trip-planner/build/page.js'), 'utf8');
 const builderGu = await readFile(path.join(root, 'src/app/(gu)/gu/trip-planner/build/page.js'), 'utf8');
 const workbench = await readFile(path.join(root, 'src/components/trip-planner-workbench.js'), 'utf8');
-if (!plannerSitemap.includes(\"'/trip-planner'\")) fail('Trip Planner discovery page missing from sitemap');
-if (!plannerSitemap.includes(\"curatedTripPlans.map((p) => '/trip-planner/' + p.slug)\")) fail('Ready-made Trip Planner details missing from sitemap');
+if (!plannerSitemap.includes("'/trip-planner'")) fail('Trip Planner discovery page missing from sitemap');
+if (!plannerSitemap.includes("curatedTripPlans.map((p) => '/trip-planner/' + p.slug)")) fail('Ready-made Trip Planner details missing from sitemap');
 if (!builderEn.includes('index: false') || !builderGu.includes('index: false')) fail('Custom Trip Builder should remain noindex');
-if (!workbench.includes('toggleMyTrip') || !workbench.includes(\"lp('/budget-calculator')\")) fail('Trip Builder hand-off links to My Trip / Budget Calculator are missing');
+if (!workbench.includes('toggleMyTrip') || !workbench.includes("lp('/budget-calculator')")) fail('Trip Builder hand-off links to My Trip / Budget Calculator are missing');
 say('Trip Planner: ' + plannerSlugs.length + ' curated plans; sitemap and tool hand-offs checked');
 
 // 7. AI Assistant must stay noindex and outside the sitemap.
