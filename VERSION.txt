@@ -1,3 +1,3 @@
-v209 candidate
-2026-12-29
-Gujarat Travel Assistant candidate: all destination pages in the Dumas design.
+v211 candidate
+2027-01-01
+Gujarat Travel Assistant candidate: Trip Planner date-aware closure warnings and verified information corrections.
