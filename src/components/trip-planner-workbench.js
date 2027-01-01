@@ -319,7 +319,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             <p className="tp-workbench-hint">{tx(TEXT.dragHint)}</p>
             {grouped.map((group,dayIndex)=> <section className="tp-workbench-day" key={dayIndex} onDragOver={(e)=>e.preventDefault()} onDrop={(e)=>{e.preventDefault();if(dragging)movePlace(dragging,dayIndex);setDragging(null);}}>
               <div className="tp-workbench-day-head"><div><span>{tx(TEXT.day)} {String(dayIndex+1).padStart(2,'0')}</span><h3>{lang==='gu'?'દિવસ '+(dayIndex+1):'Day '+(dayIndex+1)}</h3></div><a href={dayMap(dayIndex)} target="_blank" rel="noreferrer"><MapPinned size={14}/>{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a></div>
-              {startDate ? (() => { const dayDate = new Date(startDate + 'T00:00:00Z'); dayDate.setUTCDate(dayDate.getUTCDate() + dayIndex); const weekday = dayDate.getUTCDay(); const md = (dayDate.getUTCMonth()+1)*100+dayDate.getUTCDate(); const slugs = new Set(group.map((item)=>item.slug)); const warnings = []; if(slugs.has('statue-of-unity') && weekday===1) warnings.push(lang==='gu'?'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે.':'The Statue of Unity is closed on Mondays.'); if(slugs.has('gir-national-park') && md>=616 && md<=1015) warnings.push(lang==='gu'?'ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર સુધી બંધ છે.':'Gir Jungle Safari is closed 16 June–15 October.'); if(slugs.has('devalia-safari-park') && weekday===3) warnings.push(lang==='gu'?'દેવળિયા સફારી પાર્ક દર બુધવારે બંધ છે.':'Devalia Safari Park is closed every Wednesday.'); if(slugs.has('ambardi-safari-park') && weekday===2) warnings.push(lang==='gu'?'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ છે.':'Ambardi Safari Park is closed every Tuesday.'); return warnings.length ? <div className="tp-workbench-day-warning" role="alert">{warnings.map((w)=><p key={w}>{w}</p>)}</div> : null; })() : null}
+              {startDate ? (() => { const dayDate = new Date(startDate + 'T00:00:00Z'); dayDate.setUTCDate(dayDate.getUTCDate() + dayIndex); const weekday = dayDate.getUTCDay(); const md = (dayDate.getUTCMonth()+1)*100+dayDate.getUTCDate(); const slugs = new Set(group.map((item)=>item.slug)); const warnings = []; if(slugs.has('statue-of-unity') && weekday===1) warnings.push(lang==='gu'?'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે.':'The Statue of Unity is closed on Mondays.'); if(slugs.has('gir-national-park') && md>=616 && md<=1015) warnings.push(lang==='gu'?'ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર સુધી બંધ છે.':'Gir Jungle Safari is closed 16 June–15 October.'); if(slugs.has('gir-national-park') && weekday===3) warnings.push(lang==='gu'?'દેવળિયા સફારી પાર્ક દર બુધવારે બંધ છે; ગીર જંગલ સફારીની ઉપલબ્ધતા અલગથી સત્તાવાર પોર્ટલ પર તપાસો.':'Devalia Safari Park is closed every Wednesday; check Gir Jungle Safari availability separately on the official portal.'); if(slugs.has('ambardi-safari-park') && weekday===2) warnings.push(lang==='gu'?'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ છે.':'Ambardi Safari Park is closed every Tuesday.'); return warnings.length ? <div className="tp-workbench-day-warning" role="alert">{warnings.map((w)=><p key={w}>{w}</p>)}</div> : null; })() : null}
               {group.length ? group.map((stop,index)=>{
                 const place=bySlug.get(stop.slug);
                 if(!place) return null;
@@ -398,15 +398,13 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
         <p>{startDate ? startDate + ' · ' : ''}{travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p>
         <h2>{tx(TEXT.itinerary)}</h2>
         {grouped.map((group,i)=><section key={i}><h3>{tx(TEXT.day)} {i+1}</h3><ol>{group.map((s)=><li key={s.id}>{bySlug.get(s.slug)?.name[lang] || s.slug}</li>)}</ol></section>)}
-        <h2>{tx(TEXT.budget)}</h2>
-        <ul>{Object.keys(blankBudget).map((key)=><li key={key}>{tx(TEXT[key])}: {currency(budget[key])}</li>)}</ul>
-        <p><b>{tx(TEXT.total)}:</b> {currency(totalBudget)} · <b>{tx(TEXT.perPerson)}:</b> {currency(perPerson)}</p>
+        {totalBudget>0 ? <section className="tp-print-budget"><h2>{tx(TEXT.budget)}</h2><ul>{Object.keys(blankBudget).filter((key)=>Number(budget[key])>0).map((key)=><li key={key}>{tx(TEXT[key])}: {currency(budget[key])}</li>)}</ul><p><b>{tx(TEXT.total)}:</b> {currency(totalBudget)} · <b>{tx(TEXT.perPerson)}:</b> {currency(perPerson)}</p></section> : null}
         <h2>{tx(TEXT.bookings)}</h2>
         {bookings.map((b)=><p key={b.id}>{[b.name,b.reference,b.date,b.contact].filter(Boolean).join(' · ')}</p>)}
         <h2>{tx(TEXT.notes)}</h2><p>{notes || '—'}</p>
         <h2>{tx(TEXT.emergency)}</h2><p>{[emergencyName,emergencyPhone].filter(Boolean).join(' · ') || '—'}</p>
         <h2>{tx(TEXT.checklist)}</h2><ul>{tasks.map((task)=><li key={task.id}>{task.done?'☑ ':'☐ '}{typeof task.label==='string'?task.label:tx(task.label)}</li>)}</ul>
-        <p>{allMapUrl}</p>
+        <p className="tp-print-map-url">{allMapUrl}</p>
       </div>
       <div className="tp-workbench-footer"><div><Save size={15}/>{tx(TEXT.saved)}</div><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
     </main>
