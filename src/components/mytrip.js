@@ -89,7 +89,12 @@ export default function MyTripPage() {
         if (error && error.name === 'AbortError') return;
       }
     }
-    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+    const popup = window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+    if (popup) {
+      popup.opener = null;
+    } else {
+      await copy();
+    }
   };
 
   const copy = async () => {
