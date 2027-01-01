@@ -1,3 +1,11 @@
+# CHANGES (v211 candidate, 2027-01-01)
+
+- Trip Planner workbench: bilingual, date-aware closure warnings for Statue of Unity (Monday), Gir Jungle Safari (16 June–15 October), Devalia (Wednesday) and Ambardi (Tuesday). No Little Rann closure rule added without an official source.
+- Statue of Unity itinerary text aligned with the official ticket portal listing: monument 8 AM–7 PM, last entry 6 PM; Monday closure retained.
+- Dumas Beach: public beach access stated as free; Sea Face Zone-1 is identified separately and any current charge remains confirm-locally.
+- Canonical Trip Planner routing: /trip-plans and /gu/trip-plans redirect to /trip-planner and /gu/trip-planner; nested plan detail pages remain available.
+- Build, preview and language-specific metadata checks remain pending.
+
 # CHANGES (v209 candidate, 2026-12-29)
 
 - Built on v208. Food added from official pages: Saputara, Girmal, Purna, Mahal, Waghai Garden, Statue of Unity, Dwarka, Bet Dwarka, Nageshwar, Rukmini, Ahmedabad, Vadodara.
