@@ -2789,8 +2789,8 @@ export const rich = {
           "en": "Are there entry fees for Dumas Beach?"
         },
         "a": {
-          "en": "Public Dumas Beach access is free. Sea Face Zone-1 is a separate facility; confirm any current charge locally.",
-          "gu": "જાહેર ડુમસ બીચમાં પ્રવેશ મફત છે. સી ફેસ ઝોન-1 અલગ સુવિધા છે; ત્યાં કોઈ હાલનો ચાર્જ હોય તો સ્થાનિક રીતે તપાસો."
+          "en": "Gujarat Tourism and District Surat do not publish a separate public-beach entry fee. Do not assume entry is free; confirm any applicable fee and Sea Face Zone-1 or parking charges locally.",
+          "gu": "ગુજરાત ટુરિઝમ અને જિલ્લા સુરતની સાઇટ પર જાહેર બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. તેથી પ્રવેશ મફત છે એવું માની ન લો; લાગુ પડતી ફી તથા સી ફેસ ઝોન-1 અથવા પાર્કિંગના ચાર્જ સ્થાનિક રીતે તપાસો."
         }
       },
       {
@@ -3067,8 +3067,8 @@ export const rich = {
     "fee": {
       "status": "checked",
       "text": {
-        "en": "Public Dumas Beach access is free. Sea Face Zone-1 is a separate facility; confirm any current charge locally.",
-        "gu": "જાહેર ડુમસ બીચમાં પ્રવેશ મફત છે. સી ફેસ ઝોન-1 અલગ સુવિધા છે; ત્યાં કોઈ હાલનો ચાર્જ હોય તો સ્થાનિક રીતે તપાસો."
+        "en": "Gujarat Tourism and District Surat do not publish a separate public-beach entry fee. Do not assume entry is free; confirm any applicable fee and Sea Face Zone-1 or parking charges locally.",
+        "gu": "ગુજરાત ટુરિઝમ અને જિલ્લા સુરતની સાઇટ પર જાહેર બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. તેથી પ્રવેશ મફત છે એવું માની ન લો; લાગુ પડતી ફી તથા સી ફેસ ઝોન-1 અથવા પાર્કિંગના ચાર્જ સ્થાનિક રીતે તપાસો."
       }
     },
     "nearby": [
