@@ -2,7 +2,7 @@
 
 // Budget calculator page: travel (by transport mode), stay, food and tickets. Only numbers the visitor types are used.
 import { useState } from 'react';
-import { Car, BedDouble, Utensils, Printer, MessageCircle } from 'lucide-react';
+import { Car, BedDouble, Utensils, Printer, MessageCircle, Copy } from 'lucide-react';
 import { useLang } from '../lib/i18n';
 import { useTrip } from '../lib/trip';
 import { calcTrip } from '../lib/budget';
@@ -49,6 +49,7 @@ export function BudgetPage() {
   const [v, setV] = useState(EMPTY);
   const [dismissed, setDismissed] = useState(false);
   const [copiedMsg, setCopiedMsg] = useState('');
+  const [shareStatus, setShareStatus] = useState('');
   // Travellers chosen in the home search box are used as a starting value until the visitor edits or resets the form.
   const shown = !dismissed && v.travellers === '' && info.trav ? { ...v, travellers: String(info.trav) } : v;
   const set = (k) => (val) => { setDismissed(true); setV({ ...shown, [k]: val }); };
@@ -82,7 +83,36 @@ export function BudgetPage() {
     lines.push(t('calcDisclaimer'));
     return lines.join('\n');
   };
-  const share = () => window.open('https://wa.me/?text=' + encodeURIComponent(shareText()), '_blank', 'noopener,noreferrer');
+  const copyShare = async () => {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(shareText());
+      } else {
+        const field = document.createElement('textarea');
+        field.value = shareText();
+        field.setAttribute('readonly', '');
+        field.style.position = 'fixed';
+        field.style.opacity = '0';
+        document.body.appendChild(field);
+        field.select();
+        const copied = document.execCommand('copy');
+        field.remove();
+        if (!copied) throw new Error('Clipboard unavailable');
+      }
+      setShareStatus('copied');
+    } catch {
+      setShareStatus('failed');
+    }
+  };
+  const share = () => {
+    const popup = window.open('https://wa.me/?text=' + encodeURIComponent(shareText()), '_blank');
+    if (popup) {
+      popup.opener = null;
+      setShareStatus('opened');
+    } else {
+      copyShare();
+    }
+  };
   const modes = [['car', tx({ gu: 'કાર / બાઇક', en: 'Car / Bike' })], ['bus', tx({ gu: 'બસ / ટ્રેન', en: 'Bus / Train' })], ['taxi', tx({ gu: 'ટેક્સી / કેબ', en: 'Taxi / Cab' })]];
   const fuels = [['petrol', tx({ gu: 'પેટ્રોલ', en: 'Petrol' })], ['diesel', tx({ gu: 'ડીઝલ', en: 'Diesel' })], ['cng', 'CNG']];
   const barTotal = rows.reduce((a, [, , x]) => a + x, 0);
@@ -175,7 +205,9 @@ export function BudgetPage() {
             <div className="bc-btns">
               <button type="button" className="btn bc-wa" onClick={share}><MessageCircle size={18} aria-hidden="true" /> {tx({ gu: 'WhatsApp પર શેર કરો', en: 'Share on WhatsApp' })}</button>
               <button type="button" className="btn alt" onClick={() => window.print()}><Printer size={18} aria-hidden="true" /> {tx({ gu: 'PDF તરીકે સાચવો', en: 'Save as PDF' })}</button>
+              <button type="button" className="btn alt" onClick={copyShare}><Copy size={18} aria-hidden="true" /> {tx({ gu: 'ખર્ચની વિગતો કૉપી કરો', en: 'Copy budget summary' })}</button>
             </div>
+            {shareStatus ? <p className="bc-note" role="status" aria-live="polite">{shareStatus==='copied' ? tx({gu:'ખર્ચની વિગતો કૉપી થઈ.',en:'Budget summary copied.'}) : shareStatus==='opened' ? tx({gu:'WhatsApp ખોલવામાં આવ્યું.',en:'WhatsApp opened.'}) : tx({gu:'કૉપી થઈ શક્યું નથી. ફરી પ્રયાસ કરો.',en:'Could not copy. Please try again.'})}</p> : null}
             <p className="bc-note">{t('calcDisclaimer')}</p>
           </aside>
         </div>
