@@ -5117,7 +5117,7 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "checked",
+        "status": "pending",
         "text": {
           "gu": "લોથલ પુરાતત્ત્વ સંગ્રહાલય હાલમાં કાર્યરત છે કે નહીં તેની પુષ્ટિ ઉપલબ્ધ નથી. ASI મ્યુઝિયમ વિભાગના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને તોડી પાડતા પહેલાં ખાલી કરવાનો નિર્દેશ હતો. ગુજરાત ટુરિઝમની યાદીમાં શુક્રવારે બંધ દર્શાવ્યું છે; પરંતુ ASI અથવા સ્થાનિક અધિકારીઓ પાસેથી હાલનું મ્યુઝિયમ સ્થળ, સમય અને ફીની પુષ્ટિ કર્યા વગર જૂની સવારે 10થી સાંજે 5 અને ₹5ની માહિતી પર આધાર રાખશો નહીં.",
           "en": "The current operating status of the Lothal Archaeological Museum is unconfirmed. An ASI Museum Division order dated 11 June 2024 directed the old museum building to be vacated before demolition. Gujarat Tourism's listing says Friday closed, but do not rely on the older 10 AM–5 PM / ₹5 details until ASI or local authorities confirm the present museum location, hours and fee."
