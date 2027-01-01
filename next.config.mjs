@@ -9,7 +9,9 @@ const nextConfig = {
       // Veraval is now part of the Somnath – Veraval explorer.
       { source: '/veraval', destination: '/somnath', permanent: true },
       { source: '/gu/veraval', destination: '/gu/somnath', permanent: true },
-      { source: '/trip-plans/surat-local', destination: '/surat', permanent: true },
+      { source: '/trip-plans', destination: '/trip-planner', permanent: true },
+      { source: '/gu/trip-plans', destination: '/gu/trip-planner', permanent: true },
+      { source: '/trip-plans/surat-local', destination: '/surat', permanent: true }
       { source: '/gu/trip-plans/surat-local', destination: '/gu/surat', permanent: true },
       { source: '/trip-plans/surat-saputara', destination: '/trip-plans', permanent: true },
       { source: '/gu/trip-plans/surat-saputara', destination: '/gu/trip-plans', permanent: true },
