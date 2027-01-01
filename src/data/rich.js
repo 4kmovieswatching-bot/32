@@ -2790,7 +2790,7 @@ export const rich = {
         },
         "a": {
           "en": "Public Dumas Beach access is free. Sea Face Zone-1 is a separate facility; confirm any current charge locally.",
-          "gu": "ડુમસ બીચ અને સી ફેસ ઝોન-1 અલગ જગ્યાઓ છે. સી ફેસ માટે પ્રવેશ ફીના અહેવાલ છે; હાલનો દર પ્રવેશદ્વાર પર તપાસો."
+          "gu": "જાહેર ડુમસ બીચમાં પ્રવેશ મફત છે. સી ફેસ ઝોન-1 અલગ સુવિધા છે; ત્યાં કોઈ હાલનો ચાર્જ હોય તો સ્થાનિક રીતે તપાસો."
         }
       },
       {
