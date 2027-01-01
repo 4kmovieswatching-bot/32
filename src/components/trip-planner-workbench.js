@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Download, GripVertical, MapPin, MapPinned, MessageCircle, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Copy, Download, GripVertical, MapPin, MapPinned, MessageCircle, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
 import { useLang } from '../lib/i18n';
 import { useTrip } from '../lib/trip';
 import { destinations } from '../data/destinations';
@@ -58,8 +58,9 @@ const TEXT = {
   taskPlaceholder:{en:'Add an item…',gu:'કોઈ વસ્તુ ઉમેરો…'},
   save:{en:'Saved on this device',gu:'આ ડિવાઇસમાં સેવ થયું'},
   saveHint:{en:'Your draft is stored in this browser. It is not uploaded to an account.',gu:'તમારો ડ્રાફ્ટ આ બ્રાઉઝરમાં જ સંગ્રહાય છે. કોઈ એકાઉન્ટમાં અપલોડ થતો નથી.'},
-  pdf:{en:'Save as PDF',gu:'PDF તરીકે સેવ કરો'},
-  export:{en:'Export trip file',gu:'ટ્રિપ ફાઇલ ડાઉનલોડ કરો'},
+  pdf:{en:'Print trip',gu:'ટ્રિપ પ્રિન્ટ કરો'},
+  export:{en:'Export as PDF',gu:'PDF તરીકે ડાઉનલોડ કરો'},
+  copyShare:{en:'Copy share text',gu:'શેર લખાણ કૉપી કરો'},
   whatsapp:{en:'Share on WhatsApp',gu:'WhatsApp પર શેર કરો'},
   add:{en:'Add place',gu:'સ્થળ ઉમેરો'},
   added:{en:'Added',gu:'ઉમેર્યું'},
@@ -131,6 +132,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [dragging,setDragging] = useState(null);
   const [hydrated,setHydrated] = useState(false);
   const [saved,setSaved] = useState(false);
+  const [shareStatus,setShareStatus] = useState('');
   const [addedToMyTrip,setAddedToMyTrip] = useState(false);
   const [mapOpen,setMapOpen] = useState(false);
   const [mapDay,setMapDay] = useState('all');
@@ -221,17 +223,58 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const addTask = () => { if (!newTask.trim()) return; setTasks((current) => [...current,{id:'custom-'+Date.now(),label:{en:newTask,gu:newTask},done:false}]); setNewTask(''); };
   const toggleTask = (id) => setTasks((current) => current.map((task) => task.id===id ? {...task,done:!task.done} : task));
   const shareText = () => {
-    const lines = [tripName, startDate ? (lang==='gu'?'તારીખ: ':'Date: ')+startDate : '', (lang==='gu'?'પ્રવાસીઓ: ':'Travellers: ')+travellers, ...grouped.map((group,i) => (lang==='gu'?'દિવસ ':'Day ')+(i+1)+': '+group.map((s) => bySlug.get(s.slug)?.name[lang] || s.slug).join(', ')).filter((line) => line.split(': ')[1]), (lang==='gu'?'અંદાજિત બજેટ: ':'Estimated budget: ')+currency(totalBudget), notes];
+    const gu = lang === 'gu';
+    const lines = [
+      tripName,
+      startDate ? (gu ? 'તારીખ: ' : 'Start date: ') + startDate : '',
+      (gu ? 'પ્રવાસીઓ: ' : 'Travellers: ') + travellers,
+      ...grouped.map((group,i) => (gu ? 'દિવસ ' : 'Day ') + (i+1) + ': ' + group.map((s) => bySlug.get(s.slug)?.name[lang] || s.slug).join(', ')).filter((line) => line.split(': ')[1]),
+      gu ? 'બજેટની વિગત:' : 'Budget breakdown:',
+      ...Object.entries(budget).filter(([,value]) => Number(value) > 0).map(([key,value]) => tx(TEXT[key]) + ': ' + currency(value)),
+      (gu ? 'અંદાજિત કુલ: ' : 'Estimated total: ') + currency(totalBudget),
+      (gu ? 'દરેક વ્યક્તિ દીઠ: ' : 'Per person: ') + currency(perPerson),
+      bookings.length ? (gu ? 'બુકિંગ:' : 'Bookings:') : '',
+      ...bookings.map((b) => [b.name,b.reference,b.date,b.contact].filter(Boolean).join(' · ')).filter(Boolean),
+      notes ? (gu ? 'નોંધ: ' : 'Notes: ') + notes : '',
+      (gu ? 'Google Maps રૂટ: ' : 'Google Maps route: ') + allMapUrl,
+    ];
     return lines.filter(Boolean).join('\n');
   };
-  const shareWhatsApp = () => window.open('https://wa.me/?text='+encodeURIComponent(shareText()+'\n'+allMapUrl),'_blank','noopener,noreferrer');
-  const exportTrip = () => {
-    const data = {tripName,startDate,travellers,days,mode,stops:stops.map((s) => ({...s,name:bySlug.get(s.slug)?.name})),budget,totalBudget,perPerson,routeUrl:allMapUrl,bookings,notes,emergencyContact:{name:emergencyName,phone:emergencyPhone},tasks};
-    const blob = new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a'); a.href=url; a.download='gujarat-trip-plan.json'; a.click(); URL.revokeObjectURL(url);
+  const copyShareText = async () => {
+    const text = shareText();
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        const field = document.createElement('textarea');
+        field.value = text;
+        field.setAttribute('readonly', '');
+        field.style.position = 'fixed';
+        field.style.opacity = '0';
+        document.body.appendChild(field);
+        field.select();
+        const copied = document.execCommand('copy');
+        field.remove();
+        if (!copied) throw new Error('Clipboard unavailable');
+      }
+      setShareStatus('copied');
+    } catch {
+      setShareStatus('failed');
+    }
   };
+  const shareWhatsApp = () => {
+    const url = 'https://wa.me/?text=' + encodeURIComponent(shareText());
+    const popup = window.open(url, '_blank');
+    if (popup) {
+      popup.opener = null;
+      setShareStatus('opened');
+    } else {
+      copyShareText();
+    }
+  };
+  const exportTrip = () => window.print();
   const printTrip = () => window.print();
+
   const addToMyTrip = () => {
     const slugs = Array.from(new Set(stops.map((stop) => stop.slug)));
     if (!slugs.length) return;
@@ -328,10 +371,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           </section>:null}
 
           <div className="tp-workbench-actions">
-            <button type="button" onClick={printTrip}><Printer size={16}/>{tx(TEXT.pdf)}</button>
-            <button type="button" onClick={exportTrip}><Download size={16}/>{tx(TEXT.export)}</button>
-            <button type="button" onClick={shareWhatsApp}><MessageCircle size={16}/>{tx(TEXT.whatsapp)}</button>
+            <button type="button" className="tp-action-print" onClick={printTrip}><Printer size={16}/>{tx(TEXT.pdf)}</button>
+            <button type="button" className="tp-action-pdf" onClick={exportTrip}><Download size={16}/>{tx(TEXT.export)}</button>
+            <button type="button" className="tp-action-whatsapp" onClick={shareWhatsApp}><MessageCircle size={16}/>{tx(TEXT.whatsapp)}</button>
+            <button type="button" className="tp-action-copy" onClick={copyShareText}><Copy size={16}/>{tx(TEXT.copyShare)}</button>
           </div>
+          {shareStatus ? <p className="tp-share-status" role="status" aria-live="polite">{shareStatus==='copied' ? (lang==='gu'?'શેર લખાણ કૉપી થયું.':'Share text copied.') : shareStatus==='opened' ? (lang==='gu'?'WhatsApp ખોલવામાં આવ્યું.':'WhatsApp opened.') : (lang==='gu'?'કૉપી થઈ શક્યું નથી. કૃપા કરીને ફરી પ્રયાસ કરો.':'Could not copy the share text. Please try again.')}</p> : null}
           <p className="tp-workbench-privacy"><Save size={13}/>{tx(TEXT.saveHint)}</p>
         </section>
 
