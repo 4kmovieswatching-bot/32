@@ -230,7 +230,7 @@ const plans = [
     schedule: [
       day({ gu: 'દિવસ 1 – અમદાવાદ', en: 'Day 1 – Ahmedabad' }, ['ahmedabad']),
       day({ gu: 'દિવસ 2 – લોથલ', en: 'Day 2 – Lothal' }, ['lothal'], {
-        notes: [{ gu: 'લોથલ મ્યુઝિયમના હાલના સમય અને સાપ્તાહિક બંધનો દિવસ નીકળતાં પહેલાં સત્તાવાર રીતે તપાસો.', en: 'Confirm the museum’s current hours and weekly closing day before setting out.' }],
+        notes: [{ gu: 'લોથલ મ્યુઝિયમ હાલ કાર્યરત છે કે નહીં તેની પુષ્ટિ જરૂરી છે. ASIના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને તોડી પાડતા પહેલાં ખાલી કરવાનો નિર્દેશ હતો; પ્રવાસ પહેલાં ASI/સ્થાનિક અધિકારી પાસે હાલનું સ્થળ, સમય અને ફી તપાસો.', en: 'Lothal museum operation, location, hours and fee require confirmation. An ASI order dated 11 June 2024 directed the old museum building to be vacated before demolition; check with ASI/local authorities before travelling.' }],
       }),
     ],
     note: NOT_OFFICIAL,
