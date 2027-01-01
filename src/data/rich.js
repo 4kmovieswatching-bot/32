@@ -2789,7 +2789,7 @@ export const rich = {
           "en": "Are there entry fees for Dumas Beach?"
         },
         "a": {
-          "en": "Dumas Beach and Sea Face Zone-1 are separate areas. Entry charges have been reported for Sea Face; confirm the current rate at the gate.",
+          "en": "Public Dumas Beach access is free. Sea Face Zone-1 is a separate facility; confirm any current charge locally.",
           "gu": "ડુમસ બીચ અને સી ફેસ ઝોન-1 અલગ જગ્યાઓ છે. સી ફેસ માટે પ્રવેશ ફીના અહેવાલ છે; હાલનો દર પ્રવેશદ્વાર પર તપાસો."
         }
       },
