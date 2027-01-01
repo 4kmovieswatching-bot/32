@@ -62,7 +62,7 @@ const plans = [
     schedule: [
       day({ gu: 'દિવસ 1 – વડોદરા અને ચાંપાનેર-પાવાગઢ', en: 'Day 1 – Vadodara and Champaner-Pavagadh' }, ['vadodara', 'champaner-pavagadh']),
       day({ gu: 'દિવસ 2 – સ્ટેચ્યુ ઓફ યુનિટી', en: 'Day 2 – Statue of Unity' }, ['statue-of-unity'], {
-        notes: [{ gu: 'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે; સમય સવારે 8 થી સાંજે 6 (ગુજરાત ટુરિઝમ અને ઇન્ક્રેડિબલ ઇન્ડિયા). સોમવાર ટાળો.', en: 'The Statue of Unity is closed on Mondays and open 8 AM to 6 PM on other days (Gujarat Tourism and Incredible India). Avoid Mondays.' }],
+        notes: [{ gu: 'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે; સમય સવારે 8 થી સાંજે 6 (ગુજરાત ટુરિઝમ અને ઇન્ક્રેડિબલ ઇન્ડિયા). સોમવાર ટાળો.', en: 'The Statue of Unity is closed on Mondays. The official ticket portal currently lists monument hours as 8 AM–7 PM, with last entry at 6 PM; recheck before booking.' }],
       }),
     ],
     budget: { items: [{ gu: 'સ્ટેચ્યુ ઓફ યુનિટીના ટિકિટ દર સત્તાવાર સરકારી પેજ પર નથી: બાકી (soutickets.in ઓપરેટર સાઇટ છે, સરકારી નથી).', en: 'Statue of Unity ticket rates are not on an official government page: pending (soutickets.in is an operator site, not government).' }] },
