@@ -46,7 +46,7 @@ function groupOf(pathname) {
   if (pathname === '/' || pathname.startsWith('/category')) return 'home';
   if (pathname.startsWith('/destinations')) return 'destinations';
   if (['/cities', '/districts'].some((p) => pathname.startsWith(p))) return 'explore';
-  if (['/trip-plans', '/budget-calculator', '/my-trip'].some((p) => pathname.startsWith(p))) return 'plans';
+  if (['/trip-planner', '/trip-plans', '/budget-calculator', '/my-trip'].some((p) => pathname.startsWith(p))) return 'plans';
   if (pathname.startsWith('/ai-assistant')) return 'assistant';
   if (['/food-finder', '/travel-facilities', '/travel-safety', '/blog'].some((p) => pathname.startsWith(p))) return 'guide';
   return '';
@@ -69,7 +69,7 @@ export function buildNavItems(t, tx) {
         { label: tx({ en: 'District', gu: 'જિલ્લો' }), href: '/districts' },
       ],
     },
-    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('nPlans'), href: paths.plans }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
+    { id: 'plans', label: t('nPlanner'), kids: [{ label: tx({ en: 'New Trip Planner', gu: 'નવું Trip Planner' }), href: '/trip-planner' }, { label: t('nPlans'), href: paths.plans }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
     {
       id: 'guide',
       label: t('nGuide'),
