@@ -229,3 +229,21 @@
 .tp-workbench-integrations>span{font-size:.88rem;color:var(--tp-ink,#172942)}
 .tp-workbench-integrations a{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
 @media(max-width:640px){.tp-workbench-integrations>*{flex:1 1 100%;justify-content:center}.tp-workbench-integrations>span{text-align:center}}
+
+
+/* Final action colours, clear feedback and Gujarati-safe PDF output. */
+.tp-workbench-actions .tp-action-pdf{background:#e3bd79;border-color:#e3bd79;color:#172942}
+.tp-workbench-actions .tp-action-whatsapp{background:#187b4b;border-color:#187b4b;color:#fff}
+.tp-workbench-actions .tp-action-copy{background:#172942;border-color:#172942;color:#fff}
+.tp-workbench-actions .tp-action-print{background:#fffdf8;border-color:#cfc5b2;color:#172942}
+.tp-workbench-actions button{min-height:44px;font-size:14px}
+.tp-share-status{margin:12px 0 0;padding:10px 12px;border:1px solid #d9e7dc;background:#eef7f0;color:#245c3e;font-size:14px;line-height:1.6}
+.tp-workbench-integrations .tp-outline-button{min-height:42px;padding:10px 14px}
+@media print{
+ .tp-workbench .tp-print-only{font-family:var(--font-poppins),var(--font-gujarati),sans-serif;font-size:12pt;line-height:1.65}
+ .tp-print-only h1,.tp-print-only h2,.tp-print-only h3{font-family:var(--font-poppins),var(--font-gujarati),sans-serif}
+ .tp-print-only h1{font-size:25pt}
+ .tp-print-only h2{font-size:17pt}
+ .tp-print-only h3{font-size:14pt}
+ .tp-print-only p,.tp-print-only li{font-size:11pt;line-height:1.65}
+}
