@@ -63,8 +63,8 @@ export const destinations = [
       "ticketTiming": {
         "status": "checked",
         "text": {
-          "gu": "જાહેર ડુમસ બીચમાં પ્રવેશ મફત છે. સી ફેસ ઝોન-1 અલગ સુવિધા છે; ત્યાં કોઈ હાલનો ચાર્જ હોય તો સ્થાનિક રીતે તપાસો. મુલાકાતના દિવસે સ્થાનિક સૂચનાઓ તપાસો અને દિવસના અજવાળામાં જાઓ.",
-          "en": "Public Dumas Beach access is free. Sea Face Zone-1 is a separate facility; confirm any current charge locally. Check local notices on the day and visit in daylight."
+          "gu": "ગુજરાત ટુરિઝમ અને જિલ્લા સુરતની સાઇટ પર જાહેર બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. તેથી પ્રવેશ મફત છે એવું માની ન લો; લાગુ પડતી ફી તથા સી ફેસ ઝોન-1 અથવા પાર્કિંગના ચાર્જ સ્થાનિક રીતે તપાસો. મુલાકાતના દિવસે સ્થાનિક સૂચનાઓ તપાસો અને દિવસના અજવાળામાં જાઓ.",
+          "en": "Gujarat Tourism and District Surat do not publish a separate public-beach entry fee. Do not assume entry is free; confirm any applicable fee and Sea Face Zone-1 or parking charges locally. Check local notices on the day and visit in daylight."
         }
       },
       "timeNeeded": {
@@ -5119,8 +5119,8 @@ export const destinations = [
       "ticketTiming": {
         "status": "checked",
         "text": {
-          "gu": "ASIના લોથલ પુરાતત્ત્વ સંગ્રહાલયનો સમય સવારે 10:00 થી સાંજે 5:00 છે; દર શુક્રવારે બંધ રહે છે. પ્રવેશ ફી ₹5 પ્રતિ વ્યક્તિ છે અને 15 વર્ષ સુધીના બાળકો માટે મફત છે. આ સમય અને ફી સંગ્રહાલય માટે છે; સ્થળની અન્ય સુવિધાઓ અલગ હોઈ શકે છે.",
-          "en": "The ASI Archaeological Museum at Lothal is open 10:00 AM–5:00 PM and closed on Fridays. Entry is ₹5 per person; children up to 15 years enter free. These details apply to the museum; other site facilities may differ."
+          "gu": "લોથલ પુરાતત્ત્વ સંગ્રહાલય હાલમાં કાર્યરત છે કે નહીં તેની પુષ્ટિ ઉપલબ્ધ નથી. ASI મ્યુઝિયમ વિભાગના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને તોડી પાડતા પહેલાં ખાલી કરવાનો નિર્દેશ હતો. ગુજરાત ટુરિઝમની યાદીમાં શુક્રવારે બંધ દર્શાવ્યું છે; પરંતુ ASI અથવા સ્થાનિક અધિકારીઓ પાસેથી હાલનું મ્યુઝિયમ સ્થળ, સમય અને ફીની પુષ્ટિ કર્યા વગર જૂની સવારે 10થી સાંજે 5 અને ₹5ની માહિતી પર આધાર રાખશો નહીં.",
+          "en": "The current operating status of the Lothal Archaeological Museum is unconfirmed. An ASI Museum Division order dated 11 June 2024 directed the old museum building to be vacated before demolition. Gujarat Tourism's listing says Friday closed, but do not rely on the older 10 AM–5 PM / ₹5 details until ASI or local authorities confirm the present museum location, hours and fee."
         }
       },
       "timeNeeded": {
