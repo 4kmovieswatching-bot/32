@@ -253,3 +253,43 @@
 
 /* Match the white page canvas used across the website. */
 .tp-workbench{background:#fff;color:var(--wb-ink)}
+
+
+/* Visual polish: make the custom planner feel like one clear workspace. */
+.tp-workbench{background:#fff}
+.tp-workbench-header{background:linear-gradient(118deg,#0b2350 0%,#173b78 68%,#1b3a7a 100%);box-shadow:0 8px 26px rgba(11,35,80,.12)}
+.tp-workbench-back{color:#ffd39b}
+.tp-workbench-kicker{color:#ffbd70}
+.tp-trip-meta-form input,.tp-trip-meta-form select{border-radius:9px;min-height:44px}
+.tp-trip-meta-form input:focus,.tp-trip-meta-form select:focus{outline:2px solid #f28c1b;outline-offset:2px}
+.tp-workbench-layout{gap:24px;padding-top:28px}
+.tp-workbench-tabs{gap:7px;border-bottom:1px solid #e8edf4;padding-bottom:8px}
+.tp-workbench-tabs button{border:1px solid transparent;border-radius:999px;padding:11px 16px;min-height:42px}
+.tp-workbench-tabs button.active{background:#fff4e8;border-color:#f5c58e;color:var(--fg,#0b2350)}
+.tp-workbench-panel,.tp-map-card{border-radius:15px;box-shadow:0 8px 26px rgba(11,35,80,.055)}
+.tp-workbench-panel{padding:clamp(18px,2.2vw,26px)}
+.tp-panel-heading{padding-bottom:6px}
+.tp-workbench-day{border:1px solid #e7ebf1;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px rgba(11,35,80,.035)}
+.tp-workbench-day-head{background:#f5f7fb;padding:16px 18px}
+.tp-workbench-stop{padding:15px 16px;transition:background .16s ease}
+.tp-workbench-stop:hover{background:#f8faff}
+.tp-stop-number{border-color:#f28c1b;background:#fff7ed}
+.tp-outline-button,.tp-add-day,.tp-workbench-actions button,.tp-add-task button,.tp-map-open{border-radius:9px;min-height:42px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.tp-outline-button:hover,.tp-add-day:hover,.tp-workbench-actions button:hover,.tp-add-task button:hover,.tp-map-open:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(11,35,80,.10)}
+.tp-place-picker,.tp-booking-card,.tp-emergency-card{border-radius:12px}
+.tp-picker-search,.tp-picker-grid button,.tp-money-input,.tp-booking-card input,.tp-notes-field textarea,.tp-add-task input{border-radius:8px}
+.tp-picker-grid button{padding:11px;border-color:#e8edf4}
+.tp-picker-grid button:hover{border-color:#f28c1b;background:#fffaf4}
+.tp-budget-summary>div{border-radius:10px;background:#f5f7fb}
+.tp-budget-summary b{color:var(--fg,#0b2350)}
+.tp-workbench-actions{gap:10px}
+.tp-workbench-actions button{padding:11px 14px}
+.tp-action-pdf{box-shadow:0 5px 14px rgba(242,140,27,.18)}
+.tp-action-whatsapp{box-shadow:0 5px 14px rgba(24,123,75,.14)}
+.tp-share-status{border-radius:9px}
+.tp-map-card{padding:18px}
+.tp-map-frame{border-radius:10px}
+.tp-map-open{margin-top:12px}
+.tp-mobile-map-toggle{background:var(--org,#f28c1b);color:var(--fg,#0b2350);font-weight:700}
+.tp-workbench-footer{font-size:13px}
+@media(max-width:700px){.tp-workbench-header{padding:24px 0 28px}.tp-workbench-tabs button{padding:10px 13px}.tp-workbench-panel{border-radius:13px}.tp-workbench-actions button{min-height:46px}.tp-mobile-map-toggle{box-shadow:0 8px 22px rgba(11,35,80,.22)}}
