@@ -164,3 +164,61 @@
 .tp-checklist input{accent-color:#314d6b}
 .tp-stop-visit-tips summary{color:#314d6b}
 .tp-map-place-list span{background:#eee7d9;color:#8b6a35}
+
+
+/* Shared deep-navy / warm-cream / soft-gold palette and typography floor. */
+.tp-workbench{--wb-ink:#172942;--wb-muted:#667386;--wb-paper:#fffdf8;--wb-line:#e5dfd4;background:#f8f4ea;color:var(--wb-ink)}
+.tp-workbench-header{background:#14243a}
+.tp-workbench-back,.tp-save-status{color:#f0d7a5}
+.tp-workbench-kicker,.tp-panel-heading>div>span,.tp-workbench-day-head>div>span{color:#e3bd79}
+.tp-workbench-tabs button.active{color:#172942;border-color:#e3bd79}
+.tp-outline-button,.tp-workbench-actions button,.tp-add-day,.tp-workbench-day-head a,
+.tp-stop-copy a,.tp-map-place-list,.tp-stop-visit-tips summary{color:#314d6b}
+.tp-workbench-day-head{background:#f1eee7}
+.tp-workbench-day,.tp-workbench-panel,.tp-map-card,.tp-booking-card{border-color:#e5dfd4}
+.tp-place-picker,.tp-budget-summary>div,.tp-generated{background:#f1eee7}
+.tp-add-task button,.tp-map-open,.tp-mobile-map-toggle{background:#172942;color:#fff}
+.tp-checklist input{accent-color:#314d6b}
+.tp-workbench-kicker,.tp-save-status,.tp-trip-meta-form label,.tp-booking-card label,
+.tp-notes-field,.tp-workbench-tabs button,.tp-outline-button,.tp-workbench-hint,
+.tp-workbench-day-head a,.tp-stop-copy small,.tp-stop-copy a,.tp-stop-actions button,
+.tp-picker-head,.tp-picker-grid b,.tp-picker-grid small,.tp-place-picker>small,
+.tp-budget-grid label,.tp-budget-summary span,.tp-booking-card-head,.tp-checklist label,
+.tp-add-task button,.tp-workbench-actions button,.tp-workbench-privacy,.tp-map-card-head,
+.tp-map-card-head b,.tp-map-place-list>div,.tp-map-open,.tp-map-card>p,.tp-workbench-footer,
+.tp-stop-visit-tips summary,.tp-stop-visit-tips p,.tp-map-day-control,.tp-map-empty,
+.tp-stop-day-select{font-size:12px}
+.tp-trip-meta-form input,.tp-trip-meta-form select,.tp-money-input input,.tp-booking-card input,
+.tp-notes-field textarea,.tp-add-task input,.tp-picker-search input,.tp-map-day-control select{font-size:14px}
+.tp-stop-copy b{font-size:18px}
+.tp-stop-number{font-size:13px}
+.tp-budget-summary b{font-size:28px}
+.tp-workbench-title-row p,.tp-workbench-day-empty,.tp-workbench-empty{font-size:14px;line-height:1.65}
+.tp-picker-grid b{font-size:14px}
+.tp-picker-grid small,.tp-stop-copy small{font-size:12px}
+.tp-map-place-list span{font-size:12px}
+.tp-workbench-footer{color:#667386}
+@media(max-width:700px){
+ .tp-panel-heading h2{font-size:23px}
+ .tp-panel-heading .tp-outline-button{font-size:12px}
+ .tp-workbench-tabs button{font-size:13px}
+ .tp-stop-day-select{font-size:12px}
+}
+/* Print layout intentionally retains compact document typography. */
+
+
+/* Keep gold accents legible on light workbench panels. */
+.tp-panel-heading>div>span,.tp-workbench-day-head>div>span{color:#8b6a35}
+/* Secondary controls and helper copy should remain comfortably readable. */
+.tp-save-status,.tp-trip-meta-form label,.tp-booking-card label,.tp-workbench-tabs button,
+.tp-outline-button,.tp-workbench-hint,.tp-workbench-day-head a,.tp-stop-copy a,
+.tp-stop-actions button,.tp-budget-grid label,.tp-checklist label,.tp-add-task button,
+.tp-workbench-actions button,.tp-map-card-head,.tp-map-card-head b,.tp-map-place-list>div,
+.tp-map-open,.tp-map-card>p,.tp-stop-visit-tips summary,.tp-stop-visit-tips p{font-size:13px}
+.tp-workbench-privacy,.tp-map-day-control,.tp-map-empty,.tp-stop-day-select,
+.tp-stop-copy small,.tp-picker-grid small,.tp-place-picker>small{font-size:12px}
+
+
+/* Readability refinement after preview source audit: primary form labels and helper copy. */
+.tp-trip-meta-form label,.tp-booking-card label,.tp-budget-grid label,.tp-checklist label,.tp-map-day-control{font-size:14px}
+.tp-workbench-title-row p,.tp-workbench-day-empty,.tp-workbench-empty,.tp-stop-copy p,.tp-stop-visit-tips p,.tp-map-card>p{font-size:15px;line-height:1.7}

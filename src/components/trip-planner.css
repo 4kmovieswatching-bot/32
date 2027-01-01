@@ -176,3 +176,33 @@
 .tp-generated{background:#f1eee7}
 .tp-bottom-cta>div>span,.tp-card-index{color:#e3bd79}
 .tp-builder-cta .tp-button-outline{border-color:#cfc5b2;background:#fffdf8;color:#172942}
+
+
+/* Final typography floor: keep microcopy readable across desktop and mobile. */
+.tp-hero-foot,.tp-hero-stamp,.tp-search-field label,.tp-search-meta span,
+.tp-card-tag,.tp-card-meta,.tp-card-footer,.tp-route-count span,
+.tp-route-image>span,.tp-route-type,.tp-route-body>p,.tp-route-links>span,
+.tp-build-note,.tp-builder-top>div>span,.tp-generated-heading>span,
+.tp-place-name b,.tp-place-name small,.tp-builder-controls label,.tp-clear,
+.tp-generated-heading,.tp-generated-heading b,.tp-generated-stop,
+.tp-builder-empty span,.tp-bottom-cta>div>span,.tp-selection-hint{font-size:12px}
+.tp-trip-card h3{font-size:21px}
+.tp-route-body h3{font-size:19px}
+.tp-trip-card-body>p,.tp-route-body>p{font-size:14px;line-height:1.7}
+.tp-card-footer a,.tp-route-links>a,.tp-text-button,.tp-region-filters button,
+.tp-result-count{font-size:13px}
+.tp-search-field input,.tp-place-search input,.tp-builder-controls select{font-size:14px}
+.tp-place-name b{font-size:14px}
+.tp-place-name small{font-size:12px}
+.tp-generated-stop,.tp-place-option{font-size:13px}
+@media(max-width:620px){
+ .tp-hero h1{font-size:clamp(40px,11vw,52px)}
+ .tp-hero-content>p{font-size:15px}
+ .tp-region-filters button{font-size:12px}
+}
+
+
+/* Readability refinement after preview source audit: form labels and card copy. */
+.tp-search-field label,.tp-builder-controls label{font-size:14px}
+.tp-search-field input,.tp-place-search input,.tp-builder-controls select{font-size:15px}
+.tp-trip-card-body>p,.tp-route-body>p{font-size:15px;line-height:1.7}

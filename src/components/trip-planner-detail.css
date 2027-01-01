@@ -75,3 +75,31 @@
 .tp-detail-stop-copy a,.tp-detail-map-link,.tp-detail-back-bottom{color:#314d6b}
 .tp-detail-map-cta{background:#172942;color:#fff}
 .tp-detail-day,.tp-detail-info,.tp-detail-map-panel{border-color:#e5dfd4}
+
+
+/* Shared Trip Planner palette and readable itinerary-detail typography. */
+.tp-detail{--tpd-ink:#172942;--tpd-muted:#667386;--tpd-paper:#fffdf8;--tpd-cream:#f8f4ea;--tpd-line:#e5dfd4;--tpd-gold:#e3bd79;background:var(--tpd-cream);color:var(--tpd-ink)}
+.tp-detail-hero{background:#14243a}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#e3bd79}
+.tp-detail-back{color:#f0d7a5}
+.tp-detail-primary{background:#e3bd79;color:#172942}
+.tp-detail-section-heading h2,.tp-detail-day-number{color:#172942}
+.tp-detail-day,.tp-detail-info,.tp-detail-map-card{background:#fffdf8;border-color:#e5dfd4}
+.tp-detail-kicker,.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span,
+.tp-detail-stop-dot,.tp-detail-stop-copy a,.tp-detail-disclaimer,.tp-detail-map-heading p,
+.tp-detail-map-hint,.tp-detail-map-cta{font-size:13px}
+.tp-detail-back,.tp-detail-meta,.tp-detail-primary{font-size:14px}
+.tp-detail-hero>div>p,.tp-detail-stop-copy p,.tp-detail-info p,.tp-detail-info li{font-size:15px;line-height:1.7}
+.tp-detail-stop-copy h4{font-size:18px}
+@media(max-width:640px){
+ .tp-detail-shell{width:calc(100% - 28px)}
+ .tp-detail-hero h1{font-size:clamp(34px,9vw,48px)}
+ .tp-detail-day{padding:16px;grid-template-columns:42px minmax(0,1fr);gap:10px}
+ .tp-detail-day-main h3{font-size:21px}
+}
+
+
+/* Contrast correction: gold labels on light cards use a darker gold-brown. */
+.tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#8b6a35}
+.tp-detail-kicker{color:#f0d7a5}
+.tp-detail-day,.tp-detail-info,.tp-detail-map-panel{background:#fffdf8;border-color:#e5dfd4}
