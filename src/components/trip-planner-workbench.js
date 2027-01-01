@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Download, GripVertical, MapPin, MapPinned, MessageCircle, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
 import { useLang } from '../lib/i18n';
+import { useTrip } from '../lib/trip';
 import { destinations } from '../data/destinations';
 import { destPath } from '../lib/paths';
 
@@ -76,6 +77,10 @@ const TEXT = {
   clear:{en:'Clear trip',gu:'ટ્રિપ સાફ કરો'},
   noBudget:{en:'No budget entered yet',gu:'હજુ બજેટ દાખલ કર્યું નથી'},
   copied:{en:'Share link copied',gu:'શેર લિંક કૉપી થઈ'},
+  addToMyTrip:{en:'Add places to My Trip',gu:'સ્થળો My Trip માં ઉમેરો'},
+  addedToMyTrip:{en:'Places added to My Trip.',gu:'સ્થળો My Trip માં ઉમેરાઈ ગયાં.'},
+  myTrip:{en:'Open My Trip',gu:'My Trip ખોલો'},
+  budgetCalculator:{en:'Detailed Budget Calculator',gu:'વિગતવાર બજેટ કેલ્ક્યુલેટર'},
 };
 const t = (obj,lang) => obj[lang] || obj.en;
 const currency = (value) => '₹' + Math.round(Number(value || 0)).toLocaleString('en-IN');
@@ -104,6 +109,7 @@ const blankBudget = {transport:'',stay:'',food:'',tickets:'',other:''};
 
 export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle=null,initialPlanSlug=''}) {
   const {lang,lp} = useLang();
+  const {toggle:toggleMyTrip,setInfo:setMyTripInfo} = useTrip();
   const tx = (obj) => t(obj,lang);
   const validInitial = initialStops.filter((s) => destinations.some((d) => d.slug === s.slug));
   const [stops,setStops] = useState(validInitial.map((s,i) => ({slug:s.slug,day:Math.max(0,Number(s.day)||0),id:s.slug+'-'+i})));
@@ -125,6 +131,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [dragging,setDragging] = useState(null);
   const [hydrated,setHydrated] = useState(false);
   const [saved,setSaved] = useState(false);
+  const [addedToMyTrip,setAddedToMyTrip] = useState(false);
   const [mapOpen,setMapOpen] = useState(false);
   const [mapDay,setMapDay] = useState('all');
   const storageKey = 'gujarat-trip-planner-v2-' + (initialPlanSlug || (initialStops.length ? initialStops.map((s)=>s.slug).join('-') : 'custom'));
@@ -225,6 +232,13 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
     const a = document.createElement('a'); a.href=url; a.download='gujarat-trip-plan.json'; a.click(); URL.revokeObjectURL(url);
   };
   const printTrip = () => window.print();
+  const addToMyTrip = () => {
+    const slugs = Array.from(new Set(stops.map((stop) => stop.slug)));
+    if (!slugs.length) return;
+    slugs.forEach((slug) => toggleMyTrip(slug, true));
+    setMyTripInfo({date:startDate,trav:String(travellers)});
+    setAddedToMyTrip(true);
+  };
 
   return (
     <main className="tp-workbench">
@@ -241,6 +255,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             <label>{tx(TEXT.travellers)}<input type="number" min="1" max="50" value={travellers} onChange={(e)=>setTravellers(Math.max(1,Math.min(50,Number(e.target.value)||1)))} /></label>
             <label>{tx(TEXT.days)}<select value={days} onChange={(e)=>changeDays(e.target.value)}>{Array.from({length:14},(_,i)=>i+1).map((n)=><option key={n} value={n}>{n} {tx(TEXT.daysCount)}</option>)}</select></label>
             <label>{tx(TEXT.mode)}<select value={mode} onChange={(e)=>setMode(e.target.value)}><option value="driving">{tx(TEXT.driving)}</option><option value="transit">{tx(TEXT.transit)}</option><option value="walking">{tx(TEXT.walking)}</option><option value="bicycling">{tx(TEXT.bicycling)}</option></select></label>
+          </div>
+          <div className="tp-workbench-integrations">
+            <button type="button" className="tp-outline-button" onClick={addToMyTrip} disabled={!stops.length}>{tx(TEXT.addToMyTrip)}</button>
+            <Link className="tp-outline-button" href={lp('/my-trip')}>{tx(TEXT.myTrip)} <ArrowUpRight size={14}/></Link>
+            <Link className="tp-outline-button" href={lp('/budget-calculator')}>{tx(TEXT.budgetCalculator)} <ArrowUpRight size={14}/></Link>
+            {addedToMyTrip ? <span role="status">{tx(TEXT.addedToMyTrip)}</span> : null}
           </div>
         </div>
       </header>
