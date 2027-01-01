@@ -250,3 +250,6 @@
 
 /* Shared Gujarat Travel Assistant palette: navy, orange and cream. */
 .tp-workbench{--wb-ink:var(--fg,#0b2350);--wb-muted:var(--muted,#55617a);--wb-paper:var(--card,#fff);--wb-line:var(--border,#e8e2d6);background:var(--cream,#fdf1dc);color:var(--fg,#0b2350)}
+
+/* Match the white page canvas used across the website. */
+.tp-workbench{background:#fff;color:var(--wb-ink)}
