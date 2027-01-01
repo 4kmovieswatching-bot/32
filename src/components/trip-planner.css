@@ -212,3 +212,39 @@
 
 /* Match the white page canvas used by Home, Destination and City pages. */
 .tp-experience{--tp-cream:#fff;background:#fff;color:var(--tp-ink)}
+
+
+/* Visual polish: clearer hierarchy, consistent cards and calmer interactions. */
+.tp-experience{background:#fff}
+.tp-search-panel{border-radius:16px;box-shadow:0 16px 42px rgba(11,35,80,.10)}
+.tp-search-icon,.tp-search-go{border-radius:12px}
+.tp-search-go,.tp-button{transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
+.tp-button{border-radius:10px;min-height:46px}
+.tp-button:hover,.tp-search-go:hover{box-shadow:0 9px 20px rgba(11,35,80,.16)}
+.tp-trip-card,.tp-route-card,.tp-builder{border-radius:16px;overflow:hidden;box-shadow:0 5px 18px rgba(11,35,80,.045)}
+.tp-trip-card:hover,.tp-route-card:hover{box-shadow:0 16px 34px rgba(11,35,80,.13)}
+.tp-card-image,.tp-route-image{background-color:#eef1f5}
+.tp-trip-card-body{display:flex;flex-direction:column;min-height:210px}
+.tp-trip-card-body>p{flex:1}
+.tp-route-body{display:flex;flex-direction:column;min-height:178px}
+.tp-route-links{margin-top:auto;padding-top:14px}
+.tp-route-section,.tp-build-section{border-color:#edf0f4}
+.tp-region-filters button{border-radius:999px;min-height:38px;padding-inline:16px;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.tp-region-filters button:not(.active):hover{border-color:var(--nav,#0b2350);color:var(--nav,#0b2350);background:#f5f7fb}
+.tp-builder{padding:clamp(18px,2.4vw,28px);box-shadow:0 12px 32px rgba(11,35,80,.075)}
+.tp-builder-top{padding-bottom:8px}
+.tp-place-search{border-radius:10px;background:#fff;min-height:48px}
+.tp-place-list{gap:9px}
+.tp-place-option{border-radius:10px;padding:9px;min-height:62px;transition:border-color .18s ease,background .18s ease,transform .18s ease}
+.tp-place-option:hover{border-color:#9aabc6;transform:translateY(-1px)}
+.tp-place-option.selected{border-color:var(--org,#f28c1b);background:#fff7ed}
+.tp-place-option.selected .tp-place-check{background:var(--org,#f28c1b);border-color:var(--org,#f28c1b);color:var(--fg,#0b2350)}
+.tp-place-thumb{border-radius:8px}
+.tp-place-name b{color:var(--fg,#0b2350)}
+.tp-builder-controls select{border-radius:8px;min-height:42px}
+.tp-generated{border-radius:12px;background:#fff8ef;padding:18px}
+.tp-generated-stop{border-radius:999px;padding:8px 11px;color:var(--fg,#0b2350)}
+.tp-builder-empty{border-radius:12px;background:#fafbfd}
+.tp-bottom-cta{border-radius:16px;overflow:hidden}
+.tp-button:focus-visible,.tp-text-button:focus-visible,.tp-region-filters button:focus-visible,.tp-place-option:focus-visible,.tp-search-go:focus-visible{outline:3px solid rgba(242,140,27,.55);outline-offset:3px}
+@media(max-width:620px){.tp-trip-card-body{min-height:0}.tp-route-body{min-height:0}.tp-search-panel{border-radius:14px}.tp-builder{border-radius:14px}.tp-bottom-cta{border-radius:14px}}
