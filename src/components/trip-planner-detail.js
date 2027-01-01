@@ -14,6 +14,7 @@ const copy = {
   itinerary: { en: 'YOUR JOURNEY', gu: 'તમારી સફર' },
   map: { en: 'Open this day in Google Maps', gu: 'આ દિવસનો રૂટ Google Maps માં ખોલો' },
   budget: { en: 'Budget notes', gu: 'બજેટ નોંધ' },
+  budgetCalculator: { en: 'Open Budget Calculator', gu: 'બજેટ કેલ્ક્યુલેટર ખોલો' },
   budgetPending: { en: 'A verified total budget is not available for this itinerary yet. Check current ticket rates and add your own transport, stay and food costs before travelling.', gu: 'આ પ્રવાસ માટે ચકાસેલું કુલ બજેટ હજી ઉપલબ્ધ નથી. પ્રવાસ પહેલાં હાલની ટિકિટ ફી તપાસો અને મુસાફરી, રહેવા તથા જમવાના તમારા ખર્ચ ઉમેરો.' },
   note: { en: 'Before you go', gu: 'પ્રવાસ પહેલાં ધ્યાનમાં રાખો' },
   place: { en: 'Explore place', gu: 'સ્થળની વિગત' },
@@ -111,6 +112,7 @@ export function TripPlannerDetailPage({ slug }) {
         <section className="tp-detail-info">
           <span>{tx(copy.budget, lang)}</span>
           <ul>{plan.budget?.items?.length ? plan.budget.items.map((item, i) => <li key={i}>{tx(item, lang)}</li>) : <li>{tx(copy.budgetPending, lang)}</li>}</ul>
+          <Link className="tp-detail-budget-cta" href={lp('/budget-calculator')}>{tx(copy.budgetCalculator, lang)} <ArrowUpRight size={15}/></Link>
         </section>
         {plan.note ? <section className="tp-detail-info">
           <span>{tx(copy.note, lang)}</span>
