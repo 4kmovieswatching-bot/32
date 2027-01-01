@@ -1,6 +1,5 @@
-import Page, { metadata as baseMetadata } from '../../../(en)/trip-plans/page';
-import { guMetadata } from '../../../../lib/gu';
-import { pageDescriptionsGu } from '../../../../data/seo-descriptions-gu';
+import { redirect } from 'next/navigation';
 
-export const metadata = guMetadata(baseMetadata, pageDescriptionsGu['trip-plans']);
-export default Page;
+export default function Page() {
+  redirect('/gu/trip-planner');
+}
