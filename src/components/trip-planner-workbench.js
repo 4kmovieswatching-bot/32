@@ -58,7 +58,7 @@ const TEXT = {
   taskPlaceholder:{en:'Add an item…',gu:'કોઈ વસ્તુ ઉમેરો…'},
   save:{en:'Saved on this device',gu:'આ ડિવાઇસમાં સેવ થયું'},
   saveHint:{en:'Your draft is stored in this browser. It is not uploaded to an account.',gu:'તમારો ડ્રાફ્ટ આ બ્રાઉઝરમાં જ સંગ્રહાય છે. કોઈ એકાઉન્ટમાં અપલોડ થતો નથી.'},
-  pdf:{en:'Save as PDF',gu:'PDF તરીકે સેવ કરો'},
+  pdf:{en:'Print trip',gu:'ટ્રિપ પ્રિન્ટ કરો'},
   export:{en:'Export as PDF',gu:'PDF તરીકે ડાઉનલોડ કરો'},
   copyShare:{en:'Copy share text',gu:'શેર લખાણ કૉપી કરો'},
   whatsapp:{en:'Share on WhatsApp',gu:'WhatsApp પર શેર કરો'},
@@ -371,10 +371,10 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           </section>:null}
 
           <div className="tp-workbench-actions">
-            <button type="button" onClick={printTrip}><Printer size={16}/>{tx(TEXT.pdf)}</button>
-            <button type="button" onClick={exportTrip}><Download size={16}/>{tx(TEXT.export)}</button>
-            <button type="button" onClick={shareWhatsApp}><MessageCircle size={16}/>{tx(TEXT.whatsapp)}</button>
-            <button type="button" onClick={copyShareText}><Copy size={16}/>{tx(TEXT.copyShare)}</button>
+            <button type="button" className="tp-action-print" onClick={printTrip}><Printer size={16}/>{tx(TEXT.pdf)}</button>
+            <button type="button" className="tp-action-pdf" onClick={exportTrip}><Download size={16}/>{tx(TEXT.export)}</button>
+            <button type="button" className="tp-action-whatsapp" onClick={shareWhatsApp}><MessageCircle size={16}/>{tx(TEXT.whatsapp)}</button>
+            <button type="button" className="tp-action-copy" onClick={copyShareText}><Copy size={16}/>{tx(TEXT.copyShare)}</button>
           </div>
           {shareStatus ? <p className="tp-share-status" role="status" aria-live="polite">{shareStatus==='copied' ? (lang==='gu'?'શેર લખાણ કૉપી થયું.':'Share text copied.') : shareStatus==='opened' ? (lang==='gu'?'WhatsApp ખોલવામાં આવ્યું.':'WhatsApp opened.') : (lang==='gu'?'કૉપી થઈ શક્યું નથી. કૃપા કરીને ફરી પ્રયાસ કરો.':'Could not copy the share text. Please try again.')}</p> : null}
           <p className="tp-workbench-privacy"><Save size={13}/>{tx(TEXT.saveHint)}</p>
