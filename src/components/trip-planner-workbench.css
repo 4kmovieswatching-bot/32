@@ -293,3 +293,5 @@
 .tp-mobile-map-toggle{background:var(--org,#f28c1b);color:var(--fg,#0b2350);font-weight:700}
 .tp-workbench-footer{font-size:13px}
 @media(max-width:700px){.tp-workbench-header{padding:24px 0 28px}.tp-workbench-tabs button{padding:10px 13px}.tp-workbench-panel{border-radius:13px}.tp-workbench-actions button{min-height:46px}.tp-mobile-map-toggle{box-shadow:0 8px 22px rgba(11,35,80,.22)}}
+
+.tp-workbench-day-warning{margin:0 0 14px;padding:12px 14px;border:1px solid #d97706;border-left:4px solid #d97706;border-radius:10px;background:#fff7ed;color:#7c2d12;font-size:.92rem;line-height:1.5}.tp-workbench-day-warning p{margin:0}.tp-workbench-day-warning p+p{margin-top:6px}
