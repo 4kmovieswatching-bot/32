@@ -1,6 +1,6 @@
 # CHANGES (v211 candidate, 2027-01-01)
 
-- Trip Planner workbench: bilingual, date-aware closure warnings for Statue of Unity (Monday), Gir Jungle Safari (16 June–15 October), Devalia (Wednesday), Ambardi (Tuesday), Watson Museum (Wednesday and 2nd/4th Saturday), and Little Rann seasonal access (16 June–15 October).
+- Trip Planner workbench: bilingual, date-aware closure warnings for Statue of Unity (Monday), Gir Jungle Safari (16 June–15 October), Devalia (Wednesday), Ambardi (Tuesday), Watson Museum and Prabhas Patan Museum (Wednesday and 2nd/4th Saturday), Surat Fort and Science Centre (Monday), Kankaria Lakefront and Kamla Nehru Zoo (Monday), Laxmi Vilas Palace (Monday), Girnar Nature Safari (16 June–15 October), and Little Rann seasonal access (16 June–15 October).
 - Lothal museum status corrected to confirmation-required: an ASI Museum Division order dated 11 June 2024 directed the old museum building to be vacated before demolition; older timings/fees are not presented as current facts.
 - Statue of Unity hours aligned with the authorised ticket portal: monument 8 AM–7 PM, last entry 6 PM; Monday closure retained. Recheck before booking.
 - Dumas Beach wording corrected: official Gujarat Tourism and District Surat pages do not publish a separate public-beach fee; do not claim free entry. Sea Face Zone-1 and parking charges require local confirmation.
