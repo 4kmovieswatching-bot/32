@@ -200,3 +200,9 @@
  .tp-hero-content>p{font-size:15px}
  .tp-region-filters button{font-size:12px}
 }
+
+
+/* Readability refinement after preview source audit: form labels and card copy. */
+.tp-search-field label,.tp-builder-controls label{font-size:14px}
+.tp-search-field input,.tp-place-search input,.tp-builder-controls select{font-size:15px}
+.tp-trip-card-body>p,.tp-route-body>p{font-size:15px;line-height:1.7}
