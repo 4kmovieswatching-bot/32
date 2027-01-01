@@ -13428,7 +13428,7 @@ export const rich = {
         }
       },
       {
-        "status": "checked",
+        "status": "pending",
         "q": {
           "gu": "મ્યુઝિયમ ક્યારે ખુલ્લું હોય છે?",
           "en": "When is the museum open?"
