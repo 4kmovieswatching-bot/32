@@ -217,3 +217,8 @@
 .tp-map-open,.tp-map-card>p,.tp-stop-visit-tips summary,.tp-stop-visit-tips p{font-size:13px}
 .tp-workbench-privacy,.tp-map-day-control,.tp-map-empty,.tp-stop-day-select,
 .tp-stop-copy small,.tp-picker-grid small,.tp-place-picker>small{font-size:12px}
+
+
+/* Readability refinement after preview source audit: primary form labels and helper copy. */
+.tp-trip-meta-form label,.tp-booking-card label,.tp-budget-grid label,.tp-checklist label,.tp-map-day-control{font-size:14px}
+.tp-workbench-title-row p,.tp-workbench-day-empty,.tp-workbench-empty,.tp-stop-copy p,.tp-stop-visit-tips p,.tp-map-card>p{font-size:15px;line-height:1.7}
