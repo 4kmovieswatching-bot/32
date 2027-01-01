@@ -239,7 +239,7 @@ export const DAY_STOPS = {
       openingHours: "Best visited before sunset; follow local police/SMC coastal advisory",
       openingHoursGu: "સૂર્યાસ્ત પહેલાં મુલાકાત લેવી ઉત્તમ; સ્થાનિક પોલીસ/SMC સૂચનાઓનું પાલન કરો",
       notes: "Final evening destination of Day 2. Public Dumas Beach access is free. The developed Dumas Sea Face Zone-1 is a separate facility; confirm any current charge locally. Avoid deep water and restricted areas after dark.",
-      notesGu: "દિવસ 2 નું અંતિમ સાંજનું સ્થળ. જાહેર બીચ પ્રવેશ અને વિકસિત ડુમસ સી ફેસ ઝોન-1 સુવિધા અલગ છે. બંનેમાંથી કોઈની વર્તમાન ફી અહીં પુષ્ટિ થયેલી નથી. અંધારું થયા પછી ઊંડા પાણી અને પ્રતિબંધિત વિસ્તારોમાં ન જશો.",
+      notesGu: "દિવસ 2 નું અંતિમ સાંજનું સ્થળ. જાહેર ડુમસ બીચમાં પ્રવેશ મફત છે. વિકસિત ડુમસ સી ફેસ ઝોન-1 અલગ સુવિધા છે; ત્યાં કોઈ હાલનો ચાર્જ હોય તો સ્થાનિક રીતે તપાસો. અંધારું થયા પછી ઊંડા પાણી અને પ્રતિબંધિત વિસ્તારોમાં ન જશો.",
       mapQuery: "Dumas Beach, Surat, Gujarat",
       image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
     },
