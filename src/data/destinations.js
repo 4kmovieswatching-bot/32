@@ -5167,6 +5167,10 @@ export const destinations = [
         "url": "https://asi.nic.in/search?searchText=Lothal"
       },
       {
+        "label": "ASI Museum Division – 11 June 2024 order on Lothal Archaeological Site Museum",
+        "url": "https://asi.nic.in/admin/whatsnew/download/1050"
+      },
+      {
         "label": "Gujarat Tourism – Lothal",
         "url": "https://gujarattourism.com/central-zone/ahmedabad/lothal.html"
       }
