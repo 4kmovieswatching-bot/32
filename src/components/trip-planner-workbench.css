@@ -306,7 +306,9 @@
  .tp-stop-actions{order:3;flex:1 1 100%;display:flex;align-items:center;gap:8px;justify-content:flex-start;padding-left:0}
  .tp-stop-day-select{width:auto;max-width:none;min-width:118px;min-height:36px;flex:1 1 auto}
  .tp-stop-actions button{width:36px;height:36px;min-width:36px;min-height:36px;border:1px solid var(--wb-line);border-radius:8px;background:#fff}
- .tp-mobile-map-toggle{top:12px;bottom:auto;right:12px;min-height:40px}
+ .tp-mobile-map-toggle{top:auto;bottom:calc(12px + env(safe-area-inset-bottom));right:14px;left:14px;width:calc(100% - 28px);min-height:48px;border-radius:14px}
+ .tp-workbench{padding-bottom:84px}
+ .tp-workbench a,.tp-workbench button{min-height:36px}
  .tp-workbench-actions button,.tp-outline-button,.tp-workbench-tabs button,.tp-add-task button,.tp-map-open,.tp-workbench-day-head a{min-height:36px}
 }
 .tp-print-map-url{overflow-wrap:anywhere;word-break:break-word;white-space:normal}
