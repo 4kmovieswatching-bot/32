@@ -1,5 +1,6 @@
 import { destinations } from '../data/destinations';
 import { tripPlans } from '../data/trip-plans';
+import { tripPlans as curatedTripPlans } from '../data/trip-planner-trips';
 import { cats } from '../data/home';
 import { districts } from '../data/districts';
 import { rich } from '../data/rich';
@@ -9,7 +10,7 @@ import { SITE_URL } from '../lib/seo';
 export default function sitemap() {
   const base = SITE_URL;
   const staticPaths = [
-    paths.home, paths.destinations, paths.plans, paths.trip, paths.budget,
+    paths.home, paths.destinations, paths.plans, paths.trip, paths.budget, '/trip-planner',
     paths.food, paths.facilities, paths.safety, paths.blog, paths.about,
     paths.contact, paths.privacy, paths.disclaimer, paths.terms, '/districts', '/road-trips', '/festivals', '/cities', '/surat', '/ahmedabad', '/vadodara', '/porbandar', '/valsad', '/vapi', '/rajkot', '/jamnagar', '/amreli', '/botad', '/gondal', '/kalol', '/jetpur', '/bhavnagar', '/gandhinagar', '/somnath', '/junagadh', '/anand', '/nadiad', '/bhuj', '/gandhidham', '/bharuch', '/godhra', '/palanpur', '/mahesana', '/patan', '/surendranagar', '/navsari', '/morbi', '/dwarka',
   ];
@@ -27,6 +28,7 @@ export default function sitemap() {
     ...destinations.map((d) => destPath(d.slug)),
     ...districtPaths,
     ...tripPlans.map((p) => planPath(p.slug)),
+    ...curatedTripPlans.map((p) => '/trip-planner/' + p.slug),
     ...cats.filter((c) => c.slugs).map((c) => catPath(c.id)),
   ];
   // Every page is listed in English and Gujarati (/gu), each pointing at the other with hreflang.
