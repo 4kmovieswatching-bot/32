@@ -103,3 +103,6 @@
 .tp-detail-section-heading>span,.tp-detail-info>span,.tp-detail-map-heading>span{color:#8b6a35}
 .tp-detail-kicker{color:#f0d7a5}
 .tp-detail-day,.tp-detail-info,.tp-detail-map-panel{background:#fffdf8;border-color:#e5dfd4}
+
+.tp-detail-budget-cta{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:11px 16px;border-radius:999px;background:#172942;color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+.tp-detail-budget-cta:hover{background:#263d5b}

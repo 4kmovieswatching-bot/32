@@ -6,7 +6,7 @@ import { destinations } from '../../../../data/destinations';
 export const metadata = {
   title: 'Build Your Gujarat Trip – Trip Planner',
   description: 'Arrange your Gujarat itinerary, budget, bookings, notes and packing checklist in one place.',
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: true },
 };
 
 export default async function Page({ searchParams }) {
