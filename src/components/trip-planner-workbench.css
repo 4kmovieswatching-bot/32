@@ -295,3 +295,19 @@
 @media(max-width:700px){.tp-workbench-header{padding:24px 0 28px}.tp-workbench-tabs button{padding:10px 13px}.tp-workbench-panel{border-radius:13px}.tp-workbench-actions button{min-height:46px}.tp-mobile-map-toggle{box-shadow:0 8px 22px rgba(11,35,80,.22)}}
 
 .tp-workbench-day-warning{margin:0 0 14px;padding:12px 14px;border:1px solid #d97706;border-left:4px solid #d97706;border-radius:10px;background:#fff7ed;color:#7c2d12;font-size:.92rem;line-height:1.5}.tp-workbench-day-warning p{margin:0}.tp-workbench-day-warning p+p{margin-top:6px}
+
+/* Mobile stop layout: keep full place names visible and controls on their own row. */
+@media(max-width:700px){
+ .tp-workbench-stop{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 10px}
+ .tp-stop-copy{flex:1 1 calc(100% - 48px);min-width:0;order:2}
+ .tp-stop-copy b{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;line-height:1.35}
+ .tp-stop-number{order:1;margin-top:2px}
+ .tp-stop-grip{order:0}
+ .tp-stop-actions{order:3;flex:1 1 100%;display:flex;align-items:center;gap:8px;justify-content:flex-start;padding-left:34px}
+ .tp-stop-day-select{width:auto;max-width:none;min-width:118px;min-height:36px;flex:1 1 auto}
+ .tp-stop-actions button{width:36px;height:36px;min-width:36px;min-height:36px;border:1px solid var(--wb-line);border-radius:8px;background:#fff}
+ .tp-mobile-map-toggle{top:12px;bottom:auto;right:12px;min-height:40px}
+ .tp-workbench-actions button,.tp-outline-button,.tp-workbench-tabs button,.tp-add-task button,.tp-map-open,.tp-workbench-day-head a{min-height:36px}
+}
+.tp-print-map-url{overflow-wrap:anywhere;word-break:break-word;white-space:normal}
+@media print{.tp-print-map-url{overflow-wrap:anywhere;word-break:break-all}.tp-print-budget{break-inside:avoid}}
