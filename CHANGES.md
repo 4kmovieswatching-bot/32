@@ -6,7 +6,7 @@
 - Dumas Beach wording corrected: official Gujarat Tourism and District Surat pages do not publish a separate public-beach fee; do not claim free entry. Sea Face Zone-1 and parking charges require local confirmation.
 - Mobile map preview changed to a bottom dock with reserved page space; mobile buttons and links have at least 36 px minimum height.
 - Canonical Trip Planner routing: /trip-plans and /gu/trip-plans redirect to /trip-planner and /gu/trip-planner; legacy detail slugs with matching new plans redirect to matching new detail routes; special Surat aliases keep their dedicated destinations. Internal path helpers and sitemap use canonical URLs.
-- GitHub CI production build, dependency audit, site integrity audit and CodeQL passed on the previous commit. Re-run after the latest corrections; fresh Vercel Preview and browser screenshots remain blocked by deployment rate limit.
+- GitHub CI production build, dependency audit, site integrity audit and CodeQL all passed on commit 56923fc. Fresh Vercel Preview and browser screenshots remain blocked by the deployment rate limit.
 
 # CHANGES (v209 candidate, 2026-12-29)
 
