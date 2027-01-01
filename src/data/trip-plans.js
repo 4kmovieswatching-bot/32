@@ -242,7 +242,7 @@ const plans = [
     schedule: [
       day({ gu: 'દિવસ 1 – અમદાવાદ', en: 'Day 1 – Ahmedabad' }, ['ahmedabad']),
       day({ gu: 'દિવસ 2 – લોથલ', en: 'Day 2 – Lothal' }, ['lothal'], {
-        notes: [{ gu: 'ગુજરાત ટુરિઝમ મુજબ લોથલ આર્કિયોલોજિકલ મ્યુઝિયમ સવારે 10થી સાંજે 5 વાગ્યા સુધી ખુલ્લું રહે છે અને દર શુક્રવારે બંધ રહે છે. રવાના થતાં પહેલાં ASI/સ્થળ પર સમય ફરી તપાસો.', en: 'Gujarat Tourism lists Lothal Archaeological Museum hours as 10 AM–5 PM, closed every Friday. Reconfirm with ASI or locally before travelling.' }],
+        notes: [{ gu: 'લોથલ મ્યુઝિયમની હાલની સ્થિતિ, સ્થળ, સમય અને ફીની પુષ્ટિ જરૂરી છે. ASIના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને તોડી પાડતા પહેલાં ખાલી કરવાનો નિર્દેશ હતો; પ્રવાસ પહેલાં ASI/સ્થાનિક અધિકારી પાસે તપાસો.', en: 'Lothal museum status, location, hours and fee require confirmation. An ASI order dated 11 June 2024 directed the old museum building to be vacated before demolition; check with ASI/local authorities before travelling.' }],
       }),
     ],
     note: NOT_OFFICIAL,
