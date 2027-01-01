@@ -5083,14 +5083,14 @@ export const destinations = [
             "એક્રોપોલિસ અને નીચલું શહેર",
             "બીડ ફેક્ટરી, વેરહાઉસ અને ગટર વ્યવસ્થા",
             "નહેરો અને ડોકયાર્ડ સાથેનું બજાર-શહેર",
-            "આર્કિયોલોજિકલ મ્યુઝિયમ: ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદા વસ્તુઓ"
+            "આર્કિયોલોજિકલ મ્યુઝિયમ (હાલ જાહેર પ્રવેશની પુષ્ટિ નથી): ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદી વસ્તુઓ"
           ],
           "en": [
             "Ancient Dockyard: the world’s oldest known artificial dock, connected to an old course of the Sabarmati",
             "Acropolis and lower town",
             "Bead factory, warehouses and drainage system",
             "A township with canals, dockyards, a market and a dock",
-            "Archaeological Museum: jewellery, pottery, seals, religious symbols and everyday objects"
+            "Archaeological Museum (current public access unconfirmed): jewellery, pottery, seals, religious symbols and everyday objects"
           ]
         }
       },
@@ -5126,8 +5126,8 @@ export const destinations = [
       "timeNeeded": {
         "status": "estimate",
         "text": {
-          "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
-          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
+          "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site. Museum access is unconfirmed, so do not assume it is included in the visit.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ માટે આશરે 2 કલાક રાખો. મ્યુઝિયમમાં પ્રવેશની પુષ્ટિ નથી, તેથી મુલાકાતમાં તે ખુલ્લું હશે એવું ન માનો."
         }
       },
       "stayFood": {
