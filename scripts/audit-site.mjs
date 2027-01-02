@@ -143,8 +143,8 @@ const cityExplorer = await readFile(path.join(root, 'src/components/city/CityExp
 const cityChrome = await readFile(path.join(root, 'src/components/city/CityChrome.jsx'), 'utf8');
 const facilityData = await readFile(path.join(root, 'src/data/food-facilities.js'), 'utf8');
 const simpleComponents = await readFile(path.join(root, 'src/components/simple.js'), 'utf8');
-const cityDataFiles = (await readdir(path.join(root, 'src/data'))).filter((file) => /Data\\.js$/.test(file));
-const cityDataCopy = (await Promise.all(cityDataFiles.map((file) => readFile(path.join(root, 'src/data', file), 'utf8')))).join('\\n');
+const cityDataFiles = (await readdir(path.join(root, 'src/data'))).filter((file) => /Data\.js$/.test(file));
+const cityDataCopy = (await Promise.all(cityDataFiles.map((file) => readFile(path.join(root, 'src/data', file), 'utf8')))).join('\n');
 const shareBlock = workbench.match(/const shareText = \(\) => \{([\s\S]*?)\n  \};/);
 if (!plannerSitemap.includes('paths.plans') || !plannerPaths.includes("plans: '/trip-planner'")) fail('Trip Planner discovery page missing from sitemap');
 if (!plannerSitemap.includes("curatedTripPlans.map((p) => '/trip-planner/' + p.slug)")) fail('Ready-made Trip Planner details missing from sitemap');
@@ -161,7 +161,7 @@ if (!/booking references/i.test(privacy) || !/emergency contacts/i.test(privacy)
 if (!cityExplorer.includes('cityStops') || !cityExplorer.includes('cityToggle') || !cityChrome.includes('/trip-planner/build')) fail('City Explorer saved-stop functionality must remain available after My Trip page removal');
 if (simpleComponents.includes('paths.trip') || !simpleComponents.includes('href=\"/trip-planner/build\"')) fail('Destination trip note must open the Custom Trip Builder, not the removed My Trip route');
 if (cityDataFiles.length !== 30) fail('Expected 30 City Explorer data files, found ' + cityDataFiles.length);
-if (/myTrip:\\s*\\{[^}]*My Trip|myTripModalTitle:\\s*\\{[^}]*My Trip|addAll:\\s*\\{[^}]*My Trip|toastSaved:\\s*\\{[^}]*My Trip|toastRemoved:\\s*\\{[^}]*My Trip|toastAddedAll:\\s*\\{[^}]*My Trip|toastCleared:\\s*\\{[^}]*My Trip|મારી ટ્રિપ/i.test(cityDataCopy)) fail('City Explorer saved-stop copy must not refer to the removed My Trip experience');
+if (/myTrip:\s*\{[^}]*My Trip|myTripModalTitle:\s*\{[^}]*My Trip|addAll:\s*\{[^}]*My Trip|toastSaved:\s*\{[^}]*My Trip|toastRemoved:\s*\{[^}]*My Trip|toastAddedAll:\s*\{[^}]*My Trip|toastCleared:\s*\{[^}]*My Trip|મારી ટ્રિપ/i.test(cityDataCopy)) fail('City Explorer saved-stop copy must not refer to the removed My Trip experience');
 if (!facilityData.includes('Unified national emergency number') || !facilityData.includes('Emergency ambulance') || !facilityData.includes('Basic patient-transport ambulance') || facilityData.includes('"number": "1091"') || !facilityData.includes('wcd.gov.in/public/child/child-helpline') || !facilityData.includes('nhai.gov.in')) fail('Emergency numbers need verified bilingual descriptions and official source links; remove unverified numbers');
 say('Trip Planner: ' + plannerSlugs.length + ' curated plans; builder migration, redirects, privacy-safe sharing and emergency labels checked');
 
