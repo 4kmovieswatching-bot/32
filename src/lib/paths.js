@@ -2,7 +2,7 @@
 export const paths = {
   home: '/',
   destinations: '/destinations',
-  plans: '/trip-plans',
+  plans: '/trip-planner',
   budget: '/budget-calculator',
   food: '/food-finder',
   facilities: '/travel-facilities',
@@ -18,5 +18,5 @@ export const paths = {
   terms: '/terms',
 };
 export const destPath = (slug) => '/destinations/' + slug;
-export const planPath = (slug) => '/trip-plans/' + slug;
+export const planPath = (slug) => '/trip-planner/' + slug;
 export const catPath = (id) => '/category/' + id;

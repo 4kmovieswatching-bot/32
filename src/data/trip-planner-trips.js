@@ -62,7 +62,7 @@ const plans = [
     schedule: [
       day({ gu: 'દિવસ 1 – વડોદરા અને ચાંપાનેર-પાવાગઢ', en: 'Day 1 – Vadodara and Champaner-Pavagadh' }, ['vadodara', 'champaner-pavagadh']),
       day({ gu: 'દિવસ 2 – સ્ટેચ્યુ ઓફ યુનિટી', en: 'Day 2 – Statue of Unity' }, ['statue-of-unity'], {
-        notes: [{ gu: 'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે; સમય સવારે 8 થી સાંજે 6 (ગુજરાત ટુરિઝમ અને ઇન્ક્રેડિબલ ઇન્ડિયા). સોમવાર ટાળો.', en: 'The Statue of Unity is closed on Mondays and open 8 AM to 6 PM on other days (Gujarat Tourism and Incredible India). Avoid Mondays.' }],
+        notes: [{ gu: 'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે. સત્તાવાર ટિકિટ પોર્ટલ મુજબ પ્રતિમાનો સમય સવારે 8 થી સાંજે 7 અને છેલ્લો પ્રવેશ સાંજે 6 વાગ્યે છે; બુકિંગ પહેલાં ફરી તપાસો.', en: 'The Statue of Unity is closed on Mondays. The official ticket portal currently lists monument hours as 8 AM–7 PM, with last entry at 6 PM; recheck before booking.' }],
       }),
     ],
     budget: { items: [{ gu: 'સ્ટેચ્યુ ઓફ યુનિટીના ટિકિટ દર સત્તાવાર સરકારી પેજ પર નથી: બાકી (soutickets.in ઓપરેટર સાઇટ છે, સરકારી નથી).', en: 'Statue of Unity ticket rates are not on an official government page: pending (soutickets.in is an operator site, not government).' }] },
@@ -230,7 +230,7 @@ const plans = [
     schedule: [
       day({ gu: 'દિવસ 1 – અમદાવાદ', en: 'Day 1 – Ahmedabad' }, ['ahmedabad']),
       day({ gu: 'દિવસ 2 – લોથલ', en: 'Day 2 – Lothal' }, ['lothal'], {
-        notes: [{ gu: 'લોથલ મ્યુઝિયમના હાલના સમય અને સાપ્તાહિક બંધનો દિવસ નીકળતાં પહેલાં સત્તાવાર રીતે તપાસો.', en: 'Confirm the museum’s current hours and weekly closing day before setting out.' }],
+        notes: [{ gu: 'લોથલ મ્યુઝિયમ હાલ કાર્યરત છે કે નહીં તેની પુષ્ટિ જરૂરી છે. ASIના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને તોડી પાડતા પહેલાં ખાલી કરવાનો નિર્દેશ હતો; પ્રવાસ પહેલાં ASI/સ્થાનિક અધિકારી પાસે હાલનું સ્થળ, સમય અને ફી તપાસો.', en: 'Lothal museum operation, location, hours and fee require confirmation. An ASI order dated 11 June 2024 directed the old museum building to be vacated before demolition; check with ASI/local authorities before travelling.' }],
       }),
     ],
     note: NOT_OFFICIAL,

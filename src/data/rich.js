@@ -2789,8 +2789,8 @@ export const rich = {
           "en": "Are there entry fees for Dumas Beach?"
         },
         "a": {
-          "en": "Dumas Beach and Sea Face Zone-1 are separate areas. Entry charges have been reported for Sea Face; confirm the current rate at the gate.",
-          "gu": "ડુમસ બીચ અને સી ફેસ ઝોન-1 અલગ જગ્યાઓ છે. સી ફેસ માટે પ્રવેશ ફીના અહેવાલ છે; હાલનો દર પ્રવેશદ્વાર પર તપાસો."
+          "en": "Gujarat Tourism and District Surat do not publish a separate public-beach entry fee. Do not assume entry is free; confirm any applicable fee and Sea Face Zone-1 or parking charges locally.",
+          "gu": "ગુજરાત ટુરિઝમ અને જિલ્લા સુરતની સાઇટ પર જાહેર બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. તેથી પ્રવેશ મફત છે એવું માની ન લો; લાગુ પડતી ફી તથા સી ફેસ ઝોન-1 અથવા પાર્કિંગના ચાર્જ સ્થાનિક રીતે તપાસો."
         }
       },
       {
@@ -3067,8 +3067,8 @@ export const rich = {
     "fee": {
       "status": "checked",
       "text": {
-        "en": "Dawn to dusk. No entry fee listed.",
-        "gu": "સવારથી સાંજ. પ્રવેશ ફી લખી નથી."
+        "en": "Gujarat Tourism and District Surat do not publish a separate public-beach entry fee. Do not assume entry is free; confirm any applicable fee and Sea Face Zone-1 or parking charges locally.",
+        "gu": "ગુજરાત ટુરિઝમ અને જિલ્લા સુરતની સાઇટ પર જાહેર બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. તેથી પ્રવેશ મફત છે એવું માની ન લો; લાગુ પડતી ફી તથા સી ફેસ ઝોન-1 અથવા પાર્કિંગના ચાર્જ સ્થાનિક રીતે તપાસો."
       }
     },
     "nearby": [
@@ -13184,6 +13184,11 @@ export const rich = {
         "official": true
       },
       {
+        "label": "ASI Museum Division – 11 June 2024 order on Lothal Archaeological Site Museum",
+        "url": "https://asi.nic.in/admin/whatsnew/download/1050",
+        "official": true
+      },
+      {
         "label": "Gujarat Tourism Trip Planner – Lothal (approx. 2 hours)",
         "url": "https://gujarattourism.com/tripplanner/details/1719",
         "official": true
@@ -13232,10 +13237,10 @@ export const rich = {
           "en": "Museum"
         },
         "value": {
-          "gu": "સવારે 10 થી સાંજે 5, શુક્રવારે બંધ",
-          "en": "10 AM – 5 PM, closed Friday"
+          "gu": "હાલનું મ્યુઝિયમ કાર્યરત છે કે નહીં, તેનું સ્થળ અને સમય: ASI/સ્થાનિક અધિકારી પાસે પુષ્ટિ કરો.",
+          "en": "Current museum operation, location and hours: confirm with ASI/local authorities."
         },
-        "status": "checked"
+        "status": "pending"
       },
       {
         "icon": "🚆",
@@ -13258,14 +13263,14 @@ export const rich = {
           "એક્રોપોલિસ અને નીચલું શહેર",
           "બીડ ફેક્ટરી, વેરહાઉસ અને ગટર વ્યવસ્થા",
           "નહેરો અને ડોકયાર્ડ સાથેનું બજાર-શહેર",
-          "આર્કિયોલોજિકલ મ્યુઝિયમ: ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદા વસ્તુઓ"
+          "આર્કિયોલોજિકલ મ્યુઝિયમ (હાલ જાહેર પ્રવેશની પુષ્ટિ નથી): ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદી વસ્તુઓ"
         ],
         "en": [
           "Ancient Dockyard: the world’s oldest known artificial dock, connected to an old course of the Sabarmati",
           "Acropolis and lower town",
           "Bead factory, warehouses and drainage system",
           "A township with canals, dockyards, a market and a dock",
-          "Archaeological Museum: jewellery, pottery, seals, religious symbols and everyday objects"
+          "Archaeological Museum (current public access unconfirmed): jewellery, pottery, seals, religious symbols and everyday objects"
         ]
       },
       "mapsUrl": [
@@ -13273,11 +13278,11 @@ export const rich = {
         "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad",
         "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad",
         "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad",
-        "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Museum%2C+Ahmedabad"
+        "https://www.google.com/maps/search/?api=1&query=Lothal+Archaeological+Site%2C+Ahmedabad"
       ],
       "summary": {
-        "gu": "આ સ્થળો લોથલ સાઇટ અને મ્યુઝિયમમાં છે.",
-        "en": "These are at the Lothal site and museum."
+        "gu": "આ વિગતો લોથલ સાઇટ સાથે સંબંધિત છે; મ્યુઝિયમમાં હાલ પ્રવેશની પુષ્ટિ નથી.",
+        "en": "These relate to the Lothal site; current museum access is unconfirmed."
       }
     },
     "reach": {
@@ -13304,18 +13309,18 @@ export const rich = {
       }
     },
     "fee": {
-      "status": "checked",
+      "status": "pending",
       "items": {
         "en": [
-          "Museum: 10 AM–5 PM; closed Friday.",
-          "Tickets online: asi.payumoney.com.",
-          "Museum entry: ₹5 per person; children up to 15 years free (ASI listing). Site hours: verify locally.",
+          "Current museum operation, location, hours and fee are unconfirmed. An ASI order dated 11 June 2024 directed the old museum building to be vacated before demolition; confirm with ASI/local authorities.",
+          "Do not rely on older online ticket links until current site and museum access arrangements are confirmed.",
+          "Older ASI/Gujarat Tourism listings mention ₹5 entry, but current museum status, location and fee are unconfirmed; verify before travel.",
           "Gujarat Tourism toll free: 1800 203 1111."
         ],
         "gu": [
-          "મ્યુઝિયમ: 10 થી 5; શુક્રવારે બંધ.",
-          "ઑનલાઇન ટિકિટ: asi.payumoney.com.",
-          "મ્યુઝિયમ પ્રવેશ: પ્રતિ વ્યક્તિ ₹5; 15 વર્ષ સુધીનાં બાળકો મફત (ASI માહિતી). સ્થળના સમય સ્થાનિક રીતે ચકાસો.",
+          "મ્યુઝિયમનું હાલનું કાર્યરત હોવું, સ્થળ, સમય અને ફી: ASI/સ્થાનિક અધિકારી પાસે પુષ્ટિ કરો.",
+          "હાલની સાઇટ અને મ્યુઝિયમ પ્રવેશ વ્યવસ્થા પુષ્ટિ કર્યા વગર જૂની ઑનલાઇન ટિકિટ લિંક પર આધાર રાખશો નહીં.",
+          "જૂની ASI/ગુજરાત ટુરિઝમ યાદીમાં ₹5 ફી દર્શાવેલી છે, પરંતુ હાલની મ્યુઝિયમ સ્થિતિ, સ્થળ અને ફી પુષ્ટિ થયેલી નથી; પ્રવાસ પહેલાં તપાસો.",
           "ગુજરાત ટૂરિઝમ ટોલ ફ્રી: 1800 203 1111."
         ]
       }
@@ -13324,12 +13329,12 @@ export const rich = {
       "status": "checked",
       "items": {
         "en": [
-          "Avoid Fridays: museum closed.",
+          "Confirm whether the museum is currently operating and its location before planning a visit.",
           "Confirm best time, fee and photo rules on site.",
           "Station is 6 km away; plan transport."
         ],
         "gu": [
-          "શુક્રવાર ટાળો: મ્યુઝિયમ બંધ.",
+          "મુલાકાત ગોઠવતાં પહેલાં મ્યુઝિયમ હાલ કાર્યરત છે કે નહીં અને તેનું સ્થળ તપાસો.",
           "ઋતુ, ફી અને ફોટો નિયમ સ્થળ પર પૂછો.",
           "સ્ટેશન 6 કિમી દૂર; વાહનનું આયોજન કરો."
         ]
@@ -13341,13 +13346,13 @@ export const rich = {
         "en": [
           "Dockyard: oldest known artificial dock.",
           "Acropolis, lower town, bead factory, warehouses.",
-          "Museum: jewellery, seals, pottery.",
+          "Museum collections are described in older records; current public display/access is unconfirmed.",
           "Nearby: Nalsarovar, Thol Lake, Sabarmati Ashram."
         ],
         "gu": [
           "ગોદી: સૌથી જૂની કૃત્રિમ ગોદી.",
           "એક્રોપોલિસ, નીચલું નગર, મણકા કારખાનું, કોઠાર.",
-          "મ્યુઝિયમ: ઘરેણાં, મુદ્રા, વાસણ.",
+          "જૂના રેકોર્ડમાં મ્યુઝિયમના સંગ્રહનું વર્ણન છે; હાલ જાહેર પ્રદર્શન/પ્રવેશની પુષ્ટિ નથી.",
           "નજીકમાં: નળસરોવર, થોળ તળાવ, સાબરમતી આશ્રમ."
         ]
       }
@@ -13370,8 +13375,8 @@ export const rich = {
     "duration": {
       "status": "estimate",
       "text": {
-        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
-        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
+        "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site. Museum access is unconfirmed, so do not assume it is included in the visit.",
+        "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ માટે આશરે 2 કલાક રાખો. મ્યુઝિયમમાં પ્રવેશની પુષ્ટિ નથી, તેથી મુલાકાતમાં તે ખુલ્લું હશે એવું ન માનો."
       }
     },
     "food": {
@@ -13382,8 +13387,8 @@ export const rich = {
       }
     },
     "lastNote": {
-      "gu": "ગુજરાત ટુરિઝમના સત્તાવાર પેજ મુજબ તપાસેલું; પ્રવેશ ફી, શ્રેષ્ઠ સમય અને સાઇટનો સમય ત્યાં પ્રકાશિત નથી, તેથી મુલાકાત પહેલાં ખાતરી કરો.",
-      "en": "Reviewed against the official Gujarat Tourism page; entry fee, best time and the site’s own hours are not published there, so confirm before you visit."
+      "gu": "પુરાતત્ત્વીય સ્થળની માહિતી ગુજરાત ટુરિઝમ સામે તપાસેલી છે. મ્યુઝિયમ હાલ કાર્યરત છે કે નહીં, તેનું સ્થળ, સમય અને ફી પુષ્ટિ થયેલી નથી; ASIના 11 જૂન 2024ના આદેશમાં જૂનું મ્યુઝિયમ ભવન ખાલી કરવાનો નિર્દેશ હતો. મુલાકાત પહેલાં ASI/સ્થાનિક અધિકારી પાસે તપાસો.",
+      "en": "The archaeological site information was checked against Gujarat Tourism. The current museum operation, location, hours and fee are unconfirmed; an ASI order dated 11 June 2024 directed the old museum building to be vacated before demolition. Confirm with ASI/local authorities before visiting."
     },
     "nearby": [
       {
@@ -13423,14 +13428,14 @@ export const rich = {
         }
       },
       {
-        "status": "checked",
+        "status": "pending",
         "q": {
           "gu": "મ્યુઝિયમ ક્યારે ખુલ્લું હોય છે?",
           "en": "When is the museum open?"
         },
         "a": {
-          "en": "10 AM–5 PM; closed Friday.",
-          "gu": "10 થી 5; શુક્રવારે બંધ."
+          "en": "Current museum status and opening hours are unconfirmed; check with ASI before visiting.",
+          "gu": "મ્યુઝિયમની હાલની સ્થિતિ અને સમયની પુષ્ટિ નથી; મુલાકાત પહેલાં ASI પાસે તપાસો."
         }
       },
       {
@@ -13458,12 +13463,12 @@ export const rich = {
     ],
     "verify": [
       {
-        "en": "Fee: check the ASI ticket site.",
-        "gu": "ફી: ASI ટિકિટ સાઇટ જુઓ."
+        "en": "Current site/museum fee and access: confirm with ASI or local authorities.",
+        "gu": "હાલની સાઇટ/મ્યુઝિયમ ફી અને પ્રવેશ: ASI અથવા સ્થાનિક અધિકારી પાસે તપાસો."
       },
       {
-        "en": "Site hours: only museum hours given.",
-        "gu": "સાઇટ સમય: ફક્ત મ્યુઝિયમનો આપ્યો છે."
+        "en": "Site visiting hours are not published; confirm locally. Museum status and hours are unconfirmed.",
+        "gu": "સાઇટનો મુલાકાત સમય જાહેર નથી; સ્થાનિક રીતે તપાસો. મ્યુઝિયમની હાલની સ્થિતિ અને સમયની પુષ્ટિ નથી."
       },
       {
         "en": "Footwear: wear comfortable shoes for steps.",

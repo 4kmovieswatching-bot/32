@@ -248,3 +248,14 @@
 .tp-bottom-cta{border-radius:16px;overflow:hidden}
 .tp-button:focus-visible,.tp-text-button:focus-visible,.tp-region-filters button:focus-visible,.tp-place-option:focus-visible,.tp-search-go:focus-visible{outline:3px solid rgba(242,140,27,.55);outline-offset:3px}
 @media(max-width:620px){.tp-trip-card-body{min-height:0}.tp-route-body{min-height:0}.tp-search-panel{border-radius:14px}.tp-builder{border-radius:14px}.tp-bottom-cta{border-radius:14px}}
+
+/* Mobile route list: initially show six cards, with an explicit expand control. */
+.tp-view-more-routes{display:none}
+@media(max-width:620px){
+ .tp-route-grid:not(.tp-routes-expanded) .tp-route-card:nth-child(n+7){display:none}
+ .tp-view-more-routes{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;margin:18px auto 0;padding:10px 18px;border:1px solid var(--tp-line);border-radius:999px;background:#fff;color:var(--tp-ink);font-weight:700;cursor:pointer}
+}
+
+
+/* Keep mobile Trip Planner links and controls comfortably tappable. */
+@media(max-width:620px){.tp-experience a,.tp-experience button{min-height:36px}}

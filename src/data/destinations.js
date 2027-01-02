@@ -63,8 +63,8 @@ export const destinations = [
       "ticketTiming": {
         "status": "checked",
         "text": {
-          "gu": "ગુજરાત ટુરિઝમના સત્તાવાર ડુમસ બીચ પેજ પર પ્રવેશ ફી અથવા જાહેર મુલાકાત સમય દર્શાવેલો નથી. તેથી ફી/સમય અંગે નિશ્ચિત દાવો ન કરો; મુલાકાતના દિવસે સ્થાનિક સૂચના તપાસો અને દિવસના અજવાળામાં જ જાઓ.",
-          "en": "Gujarat Tourism's official Dumas Beach page does not publish an entry fee or public visiting hours. Do not assume a fee or 24-hour access; check local notices on the day and visit in daylight."
+          "gu": "ગુજરાત ટુરિઝમ અને જિલ્લા સુરતની સાઇટ પર જાહેર બીચની અલગ પ્રવેશ ફી દર્શાવેલી નથી. તેથી પ્રવેશ મફત છે એવું માની ન લો; લાગુ પડતી ફી તથા સી ફેસ ઝોન-1 અથવા પાર્કિંગના ચાર્જ સ્થાનિક રીતે તપાસો. મુલાકાતના દિવસે સ્થાનિક સૂચનાઓ તપાસો અને દિવસના અજવાળામાં જાઓ.",
+          "en": "Gujarat Tourism and District Surat do not publish a separate public-beach entry fee. Do not assume entry is free; confirm any applicable fee and Sea Face Zone-1 or parking charges locally. Check local notices on the day and visit in daylight."
         }
       },
       "timeNeeded": {
@@ -5083,14 +5083,14 @@ export const destinations = [
             "એક્રોપોલિસ અને નીચલું શહેર",
             "બીડ ફેક્ટરી, વેરહાઉસ અને ગટર વ્યવસ્થા",
             "નહેરો અને ડોકયાર્ડ સાથેનું બજાર-શહેર",
-            "આર્કિયોલોજિકલ મ્યુઝિયમ: ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદા વસ્તુઓ"
+            "આર્કિયોલોજિકલ મ્યુઝિયમ (હાલ જાહેર પ્રવેશની પુષ્ટિ નથી): ઘરેણાં, માટીનાં વાસણો, મુદ્રાઓ, ધાર્મિક પ્રતીકો અને રોજિંદી વસ્તુઓ"
           ],
           "en": [
             "Ancient Dockyard: the world’s oldest known artificial dock, connected to an old course of the Sabarmati",
             "Acropolis and lower town",
             "Bead factory, warehouses and drainage system",
             "A township with canals, dockyards, a market and a dock",
-            "Archaeological Museum: jewellery, pottery, seals, religious symbols and everyday objects"
+            "Archaeological Museum (current public access unconfirmed): jewellery, pottery, seals, religious symbols and everyday objects"
           ]
         }
       },
@@ -5117,17 +5117,17 @@ export const destinations = [
         }
       },
       "ticketTiming": {
-        "status": "checked",
+        "status": "pending",
         "text": {
-          "gu": "ASIના લોથલ પુરાતત્ત્વ સંગ્રહાલયનો સમય સવારે 10:00 થી સાંજે 5:00 છે; દર શુક્રવારે બંધ રહે છે. પ્રવેશ ફી ₹5 પ્રતિ વ્યક્તિ છે અને 15 વર્ષ સુધીના બાળકો માટે મફત છે. આ સમય અને ફી સંગ્રહાલય માટે છે; સ્થળની અન્ય સુવિધાઓ અલગ હોઈ શકે છે.",
-          "en": "The ASI Archaeological Museum at Lothal is open 10:00 AM–5:00 PM and closed on Fridays. Entry is ₹5 per person; children up to 15 years enter free. These details apply to the museum; other site facilities may differ."
+          "gu": "લોથલ પુરાતત્ત્વ સંગ્રહાલય હાલમાં કાર્યરત છે કે નહીં તેની પુષ્ટિ ઉપલબ્ધ નથી. ASI મ્યુઝિયમ વિભાગના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને તોડી પાડતા પહેલાં ખાલી કરવાનો નિર્દેશ હતો. ગુજરાત ટુરિઝમની યાદીમાં શુક્રવારે બંધ દર્શાવ્યું છે; પરંતુ ASI અથવા સ્થાનિક અધિકારીઓ પાસેથી હાલનું મ્યુઝિયમ સ્થળ, સમય અને ફીની પુષ્ટિ કર્યા વગર જૂની સવારે 10થી સાંજે 5 અને ₹5ની માહિતી પર આધાર રાખશો નહીં.",
+          "en": "The current operating status of the Lothal Archaeological Museum is unconfirmed. An ASI Museum Division order dated 11 June 2024 directed the old museum building to be vacated before demolition. Gujarat Tourism's listing says Friday closed, but do not rely on the older 10 AM–5 PM / ₹5 details until ASI or local authorities confirm the present museum location, hours and fee."
         }
       },
       "timeNeeded": {
         "status": "estimate",
         "text": {
-          "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site and museum. Allow extra time for travel from Ahmedabad and the walk between the site and museum.",
-          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ અને મ્યુઝિયમ માટે આશરે 2 કલાક રાખો. અમદાવાદથી મુસાફરી અને સ્થળ તથા મ્યુઝિયમ વચ્ચે ચાલવા માટે વધારાનો સમય રાખો."
+          "en": "Gujarat Tourism’s trip planner suggests about 2 hours for the archaeological site. Museum access is unconfirmed, so do not assume it is included in the visit.",
+          "gu": "ગુજરાત ટૂરિઝમના ટ્રિપ-પ્લાનર મુજબ પુરાતત્ત્વીય સ્થળ માટે આશરે 2 કલાક રાખો. મ્યુઝિયમમાં પ્રવેશની પુષ્ટિ નથી, તેથી મુલાકાતમાં તે ખુલ્લું હશે એવું ન માનો."
         }
       },
       "stayFood": {
@@ -5165,6 +5165,10 @@ export const destinations = [
       {
         "label": "Archaeological Survey of India – Archaeological Museum, Lothal",
         "url": "https://asi.nic.in/search?searchText=Lothal"
+      },
+      {
+        "label": "ASI Museum Division – 11 June 2024 order on Lothal Archaeological Site Museum",
+        "url": "https://asi.nic.in/admin/whatsnew/download/1050"
       },
       {
         "label": "Gujarat Tourism – Lothal",

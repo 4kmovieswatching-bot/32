@@ -41,6 +41,8 @@ const COPY = {
   noResults: { en: 'No matching routes. Try another search or region.', gu: 'આ શોધમાં રૂટ મળ્યો નથી. બીજી શોધ અથવા વિસ્તાર અજમાવો.' },
   viewPlan: { en: 'View itinerary', gu: 'પ્રવાસની વિગત' },
   viewRoute: { en: 'View route', gu: 'રૂટ જુઓ' },
+  viewMoreRoutes: { en: 'View more routes', gu: 'વધુ રૂટ જુઓ' },
+  viewFewerRoutes: { en: 'View fewer routes', gu: 'ઓછા રૂટ જુઓ' },
   places: { en: 'places', gu: 'સ્થળો' },
   daysWord: { en: 'days', gu: 'દિવસ' },
   detail: { en: 'DAY-BY-DAY ITINERARY', gu: 'દિવસવાર પ્રવાસ' },
@@ -69,6 +71,7 @@ export function TripPlannerPage() {
   const [days, setDays] = useState(2);
   const [placeQuery, setPlaceQuery] = useState('');
   const [showAllTrips, setShowAllTrips] = useState(false);
+  const [showAllRoutes, setShowAllRoutes] = useState(false);
 
   const readyTrips = useMemo(() => tripPlans.filter((p) => {
     const q = query.trim().toLowerCase();
@@ -116,7 +119,7 @@ export function TripPlannerPage() {
       <div className="tp-shell">
         <section className="tp-search-panel" aria-label={tx(COPY.search)}>
           <div className="tp-search-icon"><Search size={19}/></div>
-          <div className="tp-search-field"><label htmlFor="tp-route-search">{tx(COPY.search)}</label><input id="tp-route-search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={lang === 'gu' ? 'જેમ કે કચ્છ, સાપુતારા, દરિયાકિનારો...' : 'Try Kutch, Saputara, coastal escapes...'} /></div>
+          <div className="tp-search-field"><label htmlFor="tp-route-search">{tx(COPY.search)}</label><input id="tp-route-search" value={query} onChange={(e) => setQuery(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('tp-ready')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }} placeholder={lang === 'gu' ? 'જેમ કે કચ્છ, સાપુતારા, દરિયાકિનારો...' : 'Try Kutch, Saputara, coastal escapes...'} /></div>
           <div className="tp-search-divider" />
           <div className="tp-search-meta"><span>{lang === 'gu' ? 'તૈયાર પ્રવાસ' : 'READY-MADE'}</span><b>{tripPlans.length.toString().padStart(2, '0')}</b></div>
           <div className="tp-search-meta"><span>{lang === 'gu' ? 'પ્રાદેશિક રૂટ્સ' : 'ROUTES'}</span><b>{planCards.length.toString().padStart(2, '0')}</b></div>
@@ -166,7 +169,7 @@ export function TripPlannerPage() {
             </div>
             <span className="tp-result-count">{visibleRoutes.length} {lang === 'gu' ? 'રૂટ્સ' : 'routes'}</span>
           </div>
-          <div className="tp-route-grid">
+          <div className={"tp-route-grid "+(showAllRoutes?"tp-routes-expanded":"")}>
             {visibleRoutes.map((c, index) => {
               const first = c.stops.find((slug) => IMG[slug] || destinationBySlug.get(slug)?.image) || c.stops[0];
               const image = IMG[CARD_IMG[first] || first] || destinationBySlug.get(first)?.image;
@@ -193,6 +196,7 @@ export function TripPlannerPage() {
             })}
           </div>
           {visibleRoutes.length === 0 ? <p className="tp-empty">{tx(COPY.noResults)}</p> : null}
+          {visibleRoutes.length > 6 ? <button type="button" className="tp-view-more-routes" onClick={() => setShowAllRoutes((v) => !v)}>{showAllRoutes ? tx(COPY.viewFewerRoutes) : tx(COPY.viewMoreRoutes)} <ArrowUpRight size={15}/></button> : null}
         </section>
 
         <section className="tp-build-section" id="tp-build">
