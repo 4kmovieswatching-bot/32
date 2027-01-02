@@ -58,6 +58,16 @@ const TEXT = {
   taskPlaceholder:{en:'Add an item…',gu:'કોઈ વસ્તુ ઉમેરો…'},
   save:{en:'Saved on this device only',gu:'ફક્ત આ ડિવાઇસમાં સેવ થયું'},
   saveHint:{en:'Saving on this device…',gu:'આ ડિવાઇસમાં સેવ થઈ રહ્યું છે…'},
+  saveError:{en:'Could not save on this device. Check browser storage settings.',gu:'આ ડિવાઇસમાં સેવ થઈ શક્યું નથી. બ્રાઉઝરની સ્ટોરેજ સેટિંગ તપાસો.'},
+  summarySelected:{en:'Places selected',gu:'પસંદ કરેલ સ્થળો'},
+  summaryDays:{en:'Trip days',gu:'પ્રવાસના દિવસો'},
+  summaryRemaining:{en:'Places you can still add',gu:'હજુ ઉમેરી શકાય તેવા સ્થળો'},
+  plannedPlaces:{en:'places planned',gu:'સ્થળો ગોઠવ્યાં'},
+  previewTrip:{en:'Preview trip',gu:'પ્રવાસની ઝલક'},
+  hidePreview:{en:'Hide preview',gu:'ઝલક બંધ કરો'},
+  previewDateMissing:{en:'Date not set',gu:'તારીખ નક્કી નથી'},
+  addPlacesMobile:{en:'Add places',gu:'સ્થળો ઉમેરો'},
+  saveMyTrip:{en:'Save to My Trip',gu:'My Trip માં સેવ કરો'},
   print:{en:'Print',gu:'પ્રિન્ટ'},
   pdf:{en:'PDF',gu:'PDF'},
   sharePlan:{en:'Share your plan',gu:'તમારો પ્લાન શેર કરો'},
@@ -134,6 +144,8 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [dragging,setDragging] = useState(null);
   const [hydrated,setHydrated] = useState(false);
   const [saved,setSaved] = useState(false);
+  const [saveState,setSaveState] = useState('saving');
+  const [showTripPreview,setShowTripPreview] = useState(false);
   const [shareStatus,setShareStatus] = useState('');
   const [addedToMyTrip,setAddedToMyTrip] = useState(false);
   const [mapOpen,setMapOpen] = useState(false);
@@ -178,10 +190,18 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   useEffect(() => {
     if (!hydrated) return;
     const data = {stops,days,tripName,startDate,travellers,mode,budget,bookings,notes,emergencyName,emergencyPhone,tasks};
-    try {
-      window.localStorage.setItem(storageKey,JSON.stringify(data));
-      setSaved(true);
-    } catch { setSaved(false); }
+    setSaveState('saving');
+    const timer = window.setTimeout(() => {
+      try {
+        window.localStorage.setItem(storageKey,JSON.stringify(data));
+        setSaved(true);
+        setSaveState('saved');
+      } catch {
+        setSaved(false);
+        setSaveState('error');
+      }
+    },180);
+    return () => window.clearTimeout(timer);
   },[hydrated,storageKey,stops,days,tripName,startDate,travellers,mode,budget,bookings,notes,emergencyName,emergencyPhone,tasks]);
 
   const changeDays = (next) => {
@@ -220,6 +240,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
     const next=[...current]; [next[i],next[j]]=[next[j],next[i]]; return next;
   });
   const dayMap = (dayIndex) => mapUrl(grouped[dayIndex].map((s) => bySlug.get(s.slug)?.mapsQuery),mode);
+  const dayDateLabel = (dayIndex) => {
+    if (!startDate) return tx(TEXT.previewDateMissing);
+    const date = new Date(startDate + 'T00:00:00Z');
+    date.setUTCDate(date.getUTCDate() + dayIndex);
+    return formatDate(date.toISOString().slice(0,10));
+  };
   const addBooking = () => setBookings((current) => [...current,{id:String(Date.now()),name:'',reference:'',date:'',contact:''}]);
   const updateBooking = (id,key,value) => setBookings((current) => current.map((b) => b.id===id ? {...b,[key]:value} : b));
   const addTask = () => { if (!newTask.trim()) return; setTasks((current) => [...current,{id:'custom-'+Date.now(),label:{en:newTask,gu:newTask},done:false}]); setNewTask(''); };
@@ -268,7 +294,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           <Link href={lp('/trip-planner')} className="tp-workbench-back"><ArrowLeft size={16}/>{tx(TEXT.back)}</Link>
           <div className="tp-workbench-title-row">
             <div><span className="tp-workbench-kicker">YOUR TRIP, BEAUTIFULLY ORGANISED</span><h1>{tx(TEXT.title)}</h1><p>{tx(TEXT.intro)}</p></div>
-            <div className="tp-save-status"><Save size={16}/><span>{saved ? tx(TEXT.save) : tx(TEXT.saveHint)}</span></div>
+            <div className="tp-save-status" role="status" aria-live="polite"><Save size={16}/><span>{saveState==='saved' ? tx(TEXT.save) : saveState==='error' ? tx(TEXT.saveError) : tx(TEXT.saveHint)}</span></div>
           </div>
           <div className="tp-trip-meta-form">
             <label>{tx(TEXT.tripName)}<input value={tripName} onChange={(e)=>setTripName(e.target.value)} /></label>
@@ -295,8 +321,13 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           {tab==='itinerary' ? <section className="tp-workbench-panel">
             <div className="tp-panel-heading"><div><span>01 / YOUR ROUTE</span><h2>{tx(TEXT.itinerary)}</h2></div>{stops.length ? <button type="button" className="tp-outline-button" onClick={()=>setShowPlaces((v)=>!v)}><Plus size={15}/>{tx(TEXT.addPlaces)}</button> : null}</div>
             <p className="tp-workbench-hint">{tx(TEXT.dragHint)}</p>
+            <div className="tp-trip-summary" aria-label={lang==='gu'?'પ્રવાસનો સારાંશ':'Trip summary'}>
+              <div><b>{stops.length}</b><span>{tx(TEXT.summarySelected)}</span></div>
+              <div><b>{days}</b><span>{tx(TEXT.summaryDays)}</span></div>
+              <div><b>{Math.max(0,10-stops.length)}</b><span>{tx(TEXT.summaryRemaining)}</span></div>
+            </div>
             {grouped.map((group,dayIndex)=> <section className="tp-workbench-day" key={dayIndex} onDragOver={(e)=>e.preventDefault()} onDrop={(e)=>{e.preventDefault();if(dragging)movePlace(dragging,dayIndex);setDragging(null);}}>
-              <div className="tp-workbench-day-head"><div><span>{tx(TEXT.day)} {String(dayIndex+1).padStart(2,'0')}</span><h3>{lang==='gu'?'દિવસ '+(dayIndex+1):'Day '+(dayIndex+1)}</h3></div><a className={!group.length?'is-disabled':''} href={group.length ? dayMap(dayIndex) : undefined} aria-disabled={!group.length} tabIndex={group.length ? 0 : -1} onClick={(e)=>{if(!group.length)e.preventDefault();}} target="_blank" rel="noreferrer"><MapPinned size={14}/>{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a></div>
+              <div className="tp-workbench-day-head"><div><span>{tx(TEXT.day)} {String(dayIndex+1).padStart(2,'0')}</span><h3>{lang==='gu'?'દિવસ '+(dayIndex+1):'Day '+(dayIndex+1)}</h3></div><div className="tp-day-progress"><b>{group.length} {tx(TEXT.plannedPlaces)}</b><span className="tp-day-progress-track"><i style={{width:(stops.length ? (group.length/stops.length)*100 : 0)+'%'}} /></span></div><a className={!group.length?'is-disabled':''} href={group.length ? dayMap(dayIndex) : undefined} aria-disabled={!group.length} tabIndex={group.length ? 0 : -1} onClick={(e)=>{if(!group.length)e.preventDefault();}} target="_blank" rel="noreferrer"><MapPinned size={14}/>{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a></div>
               {startDate ? (() => { const dayDate = new Date(startDate + 'T00:00:00Z'); dayDate.setUTCDate(dayDate.getUTCDate() + dayIndex); const weekday = dayDate.getUTCDay(); const md = (dayDate.getUTCMonth()+1)*100+dayDate.getUTCDate(); const slugs = new Set(group.map((item)=>item.slug)); const warnings = []; if(slugs.has('statue-of-unity') && weekday===1) warnings.push(lang==='gu'?'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે.':'The Statue of Unity is closed on Mondays.'); if(slugs.has('gir-national-park') && md>=616 && md<=1015) warnings.push(lang==='gu'?'ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર સુધી બંધ છે.':'Gir Jungle Safari is closed 16 June–15 October.'); if(slugs.has('gir-national-park') && weekday===3) warnings.push(lang==='gu'?'દેવળિયા સફારી પાર્ક દર બુધવારે બંધ છે; ગીર જંગલ સફારીની ઉપલબ્ધતા અલગથી સત્તાવાર પોર્ટલ પર તપાસો.':'Devalia Safari Park is closed every Wednesday; check Gir Jungle Safari availability separately on the official portal.'); if(slugs.has('ambardi-safari-park') && weekday===2) warnings.push(lang==='gu'?'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ છે.':'Ambardi Safari Park is closed every Tuesday.'); if(slugs.has('surat-city') && weekday===1) warnings.push(lang==='gu'?'સુરતનો કિલ્લો અને સાયન્સ સેન્ટર સોમવારે બંધ રહે છે; કિલ્લો કેટલીક જાહેર રજાઓએ પણ બંધ હોઈ શકે છે.':'Surat Fort and Science Centre are closed on Mondays; the Fort may also close on some public holidays.'); if(slugs.has('ahmedabad') && weekday===1) warnings.push(lang==='gu'?'કાંકરિયા લેકફ્રન્ટ અને કમલા નેહરુ ઝૂ સોમવારે બંધ રહે છે.':'Kankaria Lakefront and Kamla Nehru Zoo are closed on Mondays.'); if(slugs.has('vadodara') && weekday===1) warnings.push(lang==='gu'?'લક્ષ્મી વિલાસ પેલેસ સોમવારે બંધ રહે છે.':'Laxmi Vilas Palace is closed on Mondays.'); if(slugs.has('prabhas-patan-museum') && (weekday===3 || (weekday===6 && [2,4].includes(Math.ceil(dayDate.getUTCDate()/7)))) ) warnings.push(lang==='gu'?'પ્રભાસ પાટણ મ્યુઝિયમ દર બુધવારે અને મહિનાના બીજા તથા ચોથા શનિવારે બંધ રહે છે.':'Prabhas Patan Museum is closed every Wednesday and on the second and fourth Saturday of each month.'); if(slugs.has('junagadh-girnar') && md>=616 && md<=1015) warnings.push(lang==='gu'?'ગિરનાર નેચર સફારી 16 જૂનથી 15 ઑક્ટોબર સુધી બંધ રહે છે; ગિરનાર ટેકરી/મંદિરોના નિયમો અલગ છે.':'Girnar Nature Safari is closed 16 June–15 October; Girnar Hill and temple access have separate rules.'); if(slugs.has('watson-museum') && (weekday===3 || (weekday===6 && [2,4].includes(Math.ceil(dayDate.getUTCDate()/7)))) ) warnings.push(lang==='gu'?'વૉટસન મ્યુઝિયમ દર બુધવારે અને મહિનાના બીજા તથા ચોથા શનિવારે બંધ રહે છે.':'Watson Museum is closed every Wednesday and on the second and fourth Saturday of each month.'); if(slugs.has('little-rann-wild-ass-sanctuary') && md>=616 && md<=1015) warnings.push(lang==='gu'?'નાનું રણ જંગલી ગધેડા અભયારણ્ય માટે સાઇટની માહિતી મુજબ મુલાકાતની ઋતુ 16 ઑક્ટોબરથી 15 જૂન છે; 16 જૂનથી 15 ઑક્ટોબર માટે સ્થાનિક વન વિભાગ પાસે પ્રવેશની પુષ્ટિ કરો.':'The site lists the Little Rann Wild Ass Sanctuary visiting season as 16 October–15 June; confirm access with the Forest Department for 16 June–15 October.'); if(slugs.has('lothal')) warnings.push(lang==='gu'?'લોથલ મ્યુઝિયમની હાલની સ્થિતિની પુષ્ટિ જરૂરી છે: ASIના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને ખાલી કરવાનો નિર્દેશ હતો. ગુજરાત ટુરિઝમની યાદી શુક્રવારે બંધ બતાવે છે; મુલાકાત પહેલાં હાલનું સ્થળ, સમય અને ફી ASI/સ્થાનિક અધિકારી પાસેથી તપાસો.':'Lothal museum status needs confirmation: an ASI order dated 11 June 2024 directed the old museum building to be vacated. Gujarat Tourism lists Friday closure; confirm the current location, hours and fee with ASI/local authorities before visiting.'); return warnings.length ? <div className="tp-workbench-day-warning" role="alert">{warnings.map((w)=><p key={w}>{w}</p>)}</div> : null; })() : null}
               {group.length ? group.map((stop,index)=>{
                 const place=bySlug.get(stop.slug);
@@ -318,6 +349,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             {days<14 ? <button type="button" className="tp-add-day" onClick={()=>changeDays(days+1)}><Plus size={15}/>{tx(TEXT.addDay)}</button> : null}
             {stops.length>=10 ? <p className="tp-workbench-hint">{tx(TEXT.max)}</p> : null}
             {showPlaces ? <div className="tp-place-picker"><div className="tp-picker-head"><b>{tx(TEXT.addPlaces)}</b><button type="button" onClick={()=>setShowPlaces(false)} aria-label="Close"><X size={17}/></button></div><div className="tp-picker-search"><MapPin size={16}/><input value={placeQuery} onChange={(e)=>setPlaceQuery(e.target.value)} placeholder={tx(TEXT.search)}/></div><div className="tp-picker-grid">{availablePlaces.map((place)=><button type="button" key={place.slug} onClick={()=>addPlace(place.slug)} disabled={stops.length>=10}><span><b>{place.name[lang]}</b><small>{place.district[lang]}</small></span><Plus size={16}/></button>)}</div>{availablePlaces.length===0?<p>{tx(TEXT.noPlaces)}</p>:null}<small>{tx(TEXT.max)}</small></div>:null}
+            <div className="tp-trip-preview-control"><button type="button" onClick={()=>setShowTripPreview((value)=>!value)}>{showTripPreview ? tx(TEXT.hidePreview) : tx(TEXT.previewTrip)} <ChevronDown size={16}/></button></div>
+            {showTripPreview && stops.length ? <section className="tp-trip-preview" aria-label={tx(TEXT.previewTrip)}>
+              <div className="tp-trip-preview-top"><div><span>{tx(TEXT.previewTrip)}</span><h3>{tripName}</h3><p>{startDate ? formatDate(startDate) : tx(TEXT.previewDateMissing)} · {travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p></div><b>{stops.length} {tx(TEXT.placesCount)}</b></div>
+              {grouped.map((group,index)=><div className="tp-preview-day" key={index}><div><b>{tx(TEXT.day)} {index+1}</b><span>{dayDateLabel(index)}</span></div>{group.length ? <ol>{group.map((stop)=><li key={stop.id}>{bySlug.get(stop.slug)?.name[lang] || stop.slug}</li>)}</ol> : <p>{tx(TEXT.dayEmpty)}</p>}{group.length ? <a href={dayMap(index)} target="_blank" rel="noreferrer">{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a> : null}</div>)}
+              <a className="tp-preview-full-map" href={allMapUrl} target="_blank" rel="noreferrer"><MapPinned size={15}/>{tx(TEXT.openMaps)} <ArrowUpRight size={13}/></a>
+            </section> : null}
             <div className="tp-share-plan">
               <b>{tx(TEXT.sharePlan)}</b>
               <div className="tp-share-plan-actions">
@@ -387,6 +424,10 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
         <p className="tp-print-map-url">{allMapUrl}</p>
       </div>
       <div className="tp-workbench-footer"><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
+      <div className="tp-mobile-actions" role="group" aria-label={lang==='gu'?'પ્રવાસના ઝડપી વિકલ્પો':'Quick trip actions'}>
+        <button type="button" onClick={()=>{setTab('itinerary');setShowPlaces(true);}}><Plus size={17}/>{tx(TEXT.addPlacesMobile)}</button>
+        <button type="button" onClick={addToMyTrip} disabled={!stops.length}><Save size={17}/>{tx(TEXT.saveMyTrip)}</button>
+      </div>
     </main>
   );
 }
