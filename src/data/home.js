@@ -180,16 +180,7 @@ export const cats = [
       "en": "Festivals & Fairs"
     }
   },
-  {
-    "id": "assistant",
-    "href": "/ai-assistant",
-    "img": "cat-ai-assistant",
-    "icon": "💬",
-    "label": {
-      "gu": "AI સહાયક",
-      "en": "AI Assistant"
-    }
-  }
+
 ];
 
 export const trust = [
