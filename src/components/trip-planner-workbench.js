@@ -88,7 +88,7 @@ const TEXT = {
   clear:{en:'Clear trip',gu:'ટ્રિપ સાફ કરો'},
   noBudget:{en:'No budget entered yet',gu:'હજુ બજેટ દાખલ કર્યું નથી'},
   copied:{en:'Share link copied',gu:'શેર લિંક કૉપી થઈ'},
-  addToMyTrip:{en:'Add places to My Trip',gu:'સ્થળો My Trip માં ઉમેરો'},
+  addToMyTrip:{en:'Save to My Trip',gu:'My Trip માં સેવ કરો'},
   addedToMyTrip:{en:'Places added to My Trip.',gu:'સ્થળો My Trip માં ઉમેરાઈ ગયાં.'},
   myTrip:{en:'Open My Trip',gu:'My Trip ખોલો'},
   budgetCalculator:{en:'Detailed Budget Calculator',gu:'વિગતવાર બજેટ કેલ્ક્યુલેટર'},
@@ -291,7 +291,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           <Link href={lp('/trip-planner')} className="tp-workbench-back"><ArrowLeft size={16}/>{tx(TEXT.back)}</Link>
           <div className="tp-workbench-title-row">
             <div><span className="tp-workbench-kicker">YOUR TRIP, BEAUTIFULLY ORGANISED</span><h1>{tx(TEXT.title)}</h1><p>{tx(TEXT.intro)}</p></div>
-            <div className="tp-save-status" role="status" aria-live="polite"><Save size={16}/><span>{saveState==='saved' ? tx(TEXT.save) : saveState==='error' ? tx(TEXT.saveError) : tx(TEXT.saveHint)}</span></div>
+            <div className={'tp-save-status tp-save-status-'+saveState} role="status" aria-live="polite"><Save size={16}/><span>{saveState==='saved' ? tx(TEXT.save) : saveState==='error' ? tx(TEXT.saveError) : tx(TEXT.saveHint)}</span></div>
           </div>
           <div className="tp-trip-meta-form">
             <label>{tx(TEXT.tripName)}<input value={tripName} onChange={(e)=>setTripName(e.target.value)} /></label>
@@ -355,12 +355,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             <div className="tp-share-plan">
               <b>{tx(TEXT.sharePlan)}</b>
               <div className="tp-share-plan-actions">
-                <button type="button" onClick={printTrip} disabled={!stops.length}><Printer size={18}/><span>{tx(TEXT.print)}</span></button>
-                <button type="button" onClick={exportPdf} disabled={!stops.length}><FileDown size={18}/><span>{tx(TEXT.pdf)}</span></button>
-                <button type="button" onClick={shareWhatsApp} disabled={!stops.length}><WhatsAppBrandIcon/><span>{tx(TEXT.whatsapp)}</span></button>
+                <button type="button" className="tp-share-print" onClick={printTrip} disabled={!stops.length}><Printer size={18}/><span>{tx(TEXT.print)}</span></button>
+                <button type="button" className="tp-share-pdf" onClick={exportPdf} disabled={!stops.length}><FileDown size={18}/><span>{tx(TEXT.pdf)}</span></button>
+                <button type="button" className="tp-share-whatsapp" onClick={shareWhatsApp} disabled={!stops.length}><WhatsAppBrandIcon/><span>{tx(TEXT.whatsapp)}</span></button>
               </div>
             </div>
-            {shareStatus ? <p className="tp-share-status" role="status" aria-live="polite">{shareStatus==='opened' ? (lang==='gu'?'WhatsApp ખોલવામાં આવ્યું.':'WhatsApp opened.') : (lang==='gu'?'WhatsApp ખોલી શકાયું નથી. ફરી પ્રયાસ કરો.':'WhatsApp could not be opened. Please try again.')}</p> : null}
+            {shareStatus ? <p className={'tp-share-status '+(shareStatus==='opened'?'is-success':'is-error')} role="status" aria-live="polite">{shareStatus==='opened' ? (lang==='gu'?'WhatsApp ખોલવામાં આવ્યું.':'WhatsApp opened.') : (lang==='gu'?'WhatsApp ખોલી શકાયું નથી. ફરી પ્રયાસ કરો.':'WhatsApp could not be opened. Please try again.')}</p> : null}
           </section> : null}
 
           {tab==='budget' ? <section className="tp-workbench-panel">
