@@ -35,10 +35,40 @@ const HOME_EVENTS = [
     title: { en: 'Uttarayan', gu: 'ઉત્તરાયણ' },
     place: { en: 'Across Gujarat', gu: 'સમગ્ર ગુજરાતમાં' },
     date: { en: '14 January 2027', gu: '14 જાન્યુઆરી 2027' },
-    note: { en: 'International Kite Festival: 10–15 January 2027 in Ahmedabad', gu: 'આંતરરાષ્ટ્રીય પતંગ મહોત્સવ: અમદાવાદમાં 10–15 જાન્યુઆરી 2027' },
-    ends: '2027-01-15',
+    note: { en: 'Makar Sankranti celebration across Gujarat', gu: 'સમગ્ર ગુજરાતમાં મકર સંક્રાંતિની ઉજવણી' },
+    ends: '2027-01-14',
     url: 'https://gujarattourism.com/fair-and-festival/international-kite-festival.html',
     tone: 'kite',
+  },
+  {
+    id: 'international-kite-festival',
+    title: { en: 'International Kite Festival', gu: 'આંતરરાષ્ટ્રીય પતંગ મહોત્સવ' },
+    place: { en: 'Ahmedabad', gu: 'અમદાવાદ' },
+    date: { en: '10–15 January 2027', gu: '10–15 જાન્યુઆરી 2027' },
+    note: { en: 'Six-day festival at the official Ahmedabad venue', gu: 'અમદાવાદના સત્તાવાર સ્થળે છ દિવસનો મહોત્સવ' },
+    ends: '2027-01-15',
+    url: 'https://ikf.gujarattourism.com/',
+    tone: 'kite',
+  },
+  {
+    id: 'surat-litfest',
+    title: { en: 'Surat LitFest', gu: 'સુરત લિટફેસ્ટ' },
+    place: { en: 'Science Centre, Citylight, Surat', gu: 'સાયન્સ સેન્ટર, સિટી લાઇટ, સુરત' },
+    date: { en: '8–10 January 2027 · 10 AM–6 PM', gu: '8–10 જાન્યુઆરી 2027 · સવારે 10–સાંજે 6' },
+    note: { en: 'Three days of literature, conversations, arts and cultural programmes; free entry.', gu: 'સાહિત્ય, ચર્ચા, કલા અને સાંસ્કૃતિક કાર્યક્રમોના ત્રણ દિવસ; પ્રવેશ નિઃશુલ્ક.' },
+    ends: '2027-01-10',
+    url: 'https://srtlitfest.com/',
+    tone: 'culture',
+  },
+  {
+    id: 'somnath-mahotsav',
+    title: { en: 'Somnath Mahotsav', gu: 'સોમનાથ મહોત્સવ' },
+    place: { en: 'Somnath', gu: 'સોમનાથ' },
+    date: { en: '5–6 March 2027', gu: '5–6 માર્ચ 2027' },
+    note: { en: 'A cultural and devotional celebration at the sacred Somnath destination.', gu: 'પવિત્ર સોમનાથ ખાતે સાંસ્કૃતિક અને ભક્તિમય ઉજવણી.' },
+    ends: '2027-03-06',
+    url: 'https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/somnath-mahotsav-2027',
+    tone: 'culture',
   },
 ];
 
@@ -140,6 +170,7 @@ export default function HomePage() {
   const { t, tx, lp } = useLang();
   const [paused, setPaused] = useState(false);
   const [todayKey, setTodayKey] = useState('');
+  const [eventsPaused, setEventsPaused] = useState(false);
   useEffect(() => {
     const now = new Date();
     setTodayKey(`${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`);
@@ -210,11 +241,27 @@ export default function HomePage() {
 
         {activeEvents.length ? <section className="home-events" aria-labelledby="home-events-title">
           <div className="ph-head"><div><h2 id="home-events-title">{tx({ en: 'Now & upcoming in Gujarat', gu: 'ગુજરાતમાં અત્યારે અને આવનારા કાર્યક્રમો' })}</h2><p>{tx({ en: 'Seasonal events with dates checked against official Gujarat Tourism information.', gu: 'સત્તાવાર ગુજરાત ટૂરિઝમ માહિતી મુજબ ચકાસેલી તારીખો સાથેના ઉત્સવો.' })}</p></div></div>
-          <div className="home-events-grid">
-            {activeEvents.map((event) => <article className={'home-event-card ' + event.tone} key={event.id}>
-              <div className="home-event-art" aria-hidden="true"><span>{event.id === 'rann-utsav' ? 'KUTCH' : 'GUJARAT'}</span></div>
-              <div className="home-event-copy"><span className="home-event-status">{tx({ en: 'NOW / UPCOMING', gu: 'ચાલુ / આવનાર' })}</span><h3>{tx(event.title)}</h3><p className="home-event-place">{tx(event.place)}</p><p className="home-event-date">{tx(event.date)}</p><p className="home-event-note">{tx(event.note)}</p><a className="home-event-source" href={event.url} target="_blank" rel="noreferrer">{tx({ en: 'Official details', gu: 'સત્તાવાર માહિતી' })} →</a></div>
-            </article>)}
+          <div
+            className={'home-events-carousel' + (eventsPaused ? ' is-paused' : '')}
+            onMouseEnter={() => setEventsPaused(true)}
+            onMouseLeave={() => setEventsPaused(false)}
+            onFocusCapture={() => setEventsPaused(true)}
+            onBlurCapture={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget)) setEventsPaused(false);
+            }}
+            onTouchStart={() => setEventsPaused(true)}
+            onTouchEnd={() => setEventsPaused(false)}
+          >
+            <div className="home-events-track">
+              {[0, 1].map((copy) => (
+                <div className="home-events-set" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
+                  {activeEvents.map((event) => <article className={'home-event-card ' + event.tone} key={event.id}>
+                    <div className="home-event-art" aria-hidden="true"><span>{event.id === 'rann-utsav' ? 'KUTCH' : event.id === 'international-kite-festival' ? 'AHMEDABAD' : 'GUJARAT'}</span></div>
+                    <div className="home-event-copy"><span className="home-event-status">{tx({ en: 'NOW / UPCOMING', gu: 'ચાલુ / આવનાર' })}</span><h3>{tx(event.title)}</h3><p className="home-event-place">{tx(event.place)}</p><p className="home-event-date">{tx(event.date)}</p><p className="home-event-note">{tx(event.note)}</p><a className="home-event-source" href={event.url} target="_blank" rel="noreferrer" tabIndex={copy === 1 ? -1 : undefined}>{tx({ en: 'Official details', gu: 'સત્તાવાર માહિતી' })} →</a></div>
+                  </article>)}
+                </div>
+              ))}
+            </div>
           </div>
         </section> : null}
 

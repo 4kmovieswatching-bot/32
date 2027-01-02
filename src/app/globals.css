@@ -1159,3 +1159,33 @@ nav.links>a,.nb,.menu a{font-family:var(--font-poppins),var(--font-gujarati),sys
 
 /* One consistent heading family across Home, Destination, City and Trip Planner pages. */
 body :is(h1,h2,h3,h4,h5,h6){font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif!important}
+
+
+/* Homepage events: seamless auto-moving cards, matching the other home carousels. */
+.home-events-carousel{position:relative;overflow:hidden;margin:0 0 26px;padding:2px 2px 10px}
+.home-events-track{display:flex;width:max-content;animation:home-events-marquee 42s linear infinite;will-change:transform}
+.home-events-set{display:flex;flex:none;align-items:stretch;gap:16px;width:max-content;padding-right:16px}
+.home-events-card,.home-event-card{flex:0 0 clamp(330px,39vw,470px);min-width:0}
+.home-events-carousel.is-paused .home-events-track,.home-events-carousel:focus-within .home-events-track{animation-play-state:paused}
+.home-events-carousel:hover .home-events-track{animation-play-state:paused}
+@keyframes home-events-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.home-event-card{min-height:190px;grid-template-columns:minmax(105px,.58fr) 1fr}
+.home-event-art{min-height:100%;font-size:12px}
+.home-event-copy{display:flex;flex-direction:column;align-items:flex-start}
+.home-event-copy h3{font-size:20px;line-height:1.25}
+.home-event-source{margin-top:auto;padding-top:8px}
+@media(max-width:760px){
+  .home-events-carousel{margin:0 -2px 22px}
+  .home-events-track{animation-duration:36s}
+  .home-events-set{gap:12px;padding-right:12px}
+  .home-event-card,.home-events-card{flex-basis:min(86vw,390px);grid-template-columns:104px minmax(0,1fr);min-height:176px}
+  .home-event-copy{padding:12px}
+  .home-event-copy h3{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-events-carousel{overflow-x:auto;scrollbar-width:thin;scroll-snap-type:x mandatory}
+  .home-events-track{animation:none!important;will-change:auto}
+  .home-events-set[aria-hidden="true"]{display:none}
+  .home-events-set{width:max-content}
+  .home-event-card{scroll-snap-align:start}
+}
