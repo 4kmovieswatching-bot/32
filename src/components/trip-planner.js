@@ -21,7 +21,14 @@ const COPY = {
   readySub: { en: 'Handpicked day-by-day journeys. Choose one, then make it yours.', gu: 'પહેલેથી ગોઠવેલા દિવસવાર પ્રવાસ. પસંદ કરો અને તમારી રીતે બદલો.' },
   allTrips: { en: 'All ready-made trips', gu: 'બધા તૈયાર પ્રવાસ' },
   routes: { en: 'ROUTES TO EXPLORE', gu: 'શોધવા જેવા રૂટ્સ' },
-  routesTitle: { en: 'One state. A hundred ways to explore.', gu: 'એક ગુજરાત, ફરવાની અનેક રીતો.' },
+  routesTitle: { en: 'One state. 33 ways to explore.', gu: 'એક ગુજરાત, ફરવાની 33 રીતો.' },
+  readyPlan: { en: 'READY PLAN', gu: 'તૈયાર પ્લાન' },
+  viewAllRoutes: { en: 'View all', gu: 'બધા' },
+  viewNineRoutes: { en: 'Show 9 routes', gu: '9 રૂટ બતાવો' },
+  stopsLabel: { en: 'Places on this route', gu: 'આ રૂટનાં સ્થળો' },
+  routeTrail: { en: 'Trail', gu: 'સફર' },
+  readyTripsLabel: { en: 'READY TRIPS', gu: 'તૈયાર પ્રવાસ' },
+  routesLabel: { en: 'ROUTES', gu: 'રૂટ્સ' },
   routesSub: { en: 'Browse regional circuits and discover how Gujarat connects.', gu: 'વિસ્તાર પ્રમાણે રૂટ્સ જુઓ અને ગુજરાતને નવી રીતે જાણો.' },
   all: { en: 'All regions', gu: 'બધા વિસ્તાર' },
   search: { en: 'Search a place or route', gu: 'સ્થળ અથવા રૂટ શોધો' },
@@ -61,6 +68,7 @@ const routeUrl = (queries) => {
 };
 const destinationBySlug = new Map(destinations.map((d) => [d.slug, d]));
 const plannerPath = (slug) => '/trip-planner/' + slug;
+const placeWord = (count, lang) => lang === 'gu' ? 'સ્થળો' : count === 1 ? 'place' : 'places';
 
 export function TripPlannerPage() {
   const { lang, lp } = useLang();
