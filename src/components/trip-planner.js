@@ -92,6 +92,18 @@ export function TripPlannerPage() {
     const routeText = [...(c.route?.en || []), ...(c.route?.gu || []), c.id, ...c.stops.flatMap((slug) => [slug, destinationBySlug.get(slug)?.name?.en, destinationBySlug.get(slug)?.name?.gu])].join(' ').toLowerCase();
     return regionMatch && (!q || routeText.includes(q));
   }), [region, query]);
+  const visibleRouteCards = showAllRoutes ? visibleRoutes : visibleRoutes.slice(0, 9);
+  const routeImages = useMemo(() => {
+    const used = new Set();
+    return visibleRoutes.map((route) => {
+      for (const slug of route.stops) {
+        const raw = IMG[CARD_IMG[slug] || slug] || destinationBySlug.get(slug)?.image;
+        const image = raw ? thumb(raw) : null;
+        if (image && !used.has(image)) { used.add(image); return image; }
+      }
+      return null;
+    });
+  }, [visibleRoutes]);
   const placeList = useMemo(() => destinations.filter((d) => {
     const q = placeQuery.trim().toLowerCase();
     return !q || [d.name.en, d.name.gu, d.district.en, d.district.gu].join(' ').toLowerCase().includes(q);
@@ -129,8 +141,8 @@ export function TripPlannerPage() {
           <div className="tp-search-icon"><Search size={19}/></div>
           <div className="tp-search-field"><label htmlFor="tp-route-search">{tx(COPY.search)}</label><input id="tp-route-search" value={query} onChange={(e) => setQuery(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('tp-ready')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }} placeholder={lang === 'gu' ? 'જેમ કે કચ્છ, સાપુતારા, દરિયાકિનારો...' : 'Try Kutch, Saputara, coastal escapes...'} /></div>
           <div className="tp-search-divider" />
-          <div className="tp-search-meta"><span>{lang === 'gu' ? 'તૈયાર પ્રવાસ' : 'READY-MADE'}</span><b>{tripPlans.length.toString().padStart(2, '0')}</b></div>
-          <div className="tp-search-meta"><span>{lang === 'gu' ? 'પ્રાદેશિક રૂટ્સ' : 'ROUTES'}</span><b>{planCards.length.toString().padStart(2, '0')}</b></div>
+          <div className="tp-search-meta"><span>{tx(COPY.readyTripsLabel)}</span><b>{tripPlans.length}</b></div>
+          <div className="tp-search-meta"><span>{tx(COPY.routesLabel)}</span><b>{planCards.length}</b></div>
           <a href="#tp-ready" className="tp-search-go" aria-label={tx(COPY.explore)}><ArrowRight size={20}/></a>
         </section>
 
@@ -153,7 +165,8 @@ export function TripPlannerPage() {
                     </div>
                   </Link>
                   <div className="tp-trip-card-body">
-                    <div className="tp-card-meta"><span><CalendarDays size={14}/>{p.days} {tx(COPY.daysWord)}</span><span><MapPin size={14}/>{p.destinations.length} {tx(COPY.places)}</span></div>
+                    <span className="tp-ready-plan-label">{tx(COPY.readyPlan)}</span>
+                    <div className="tp-card-meta"><span><CalendarDays size={14}/>{p.days} {tx(COPY.daysWord)}</span><span><MapPin size={14}/>{p.destinations.length} {placeWord(p.destinations.length, lang)}</span></div>
                     <h3><Link href={lp(plannerPath(p.slug))}>{title}</Link></h3>
                     <p>{tx(p.summary)}</p>
                     <div className="tp-card-footer"><span>{tx(p.region)}</span><Link href={lp(plannerPath(p.slug))}>{tx(COPY.viewPlan)} <ArrowUpRight size={15}/></Link></div>
