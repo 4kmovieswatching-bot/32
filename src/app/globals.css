@@ -1134,3 +1134,6 @@ footer#ft .fcol h2{font-size:16px}
 .tile .im{transform-origin:center;will-change:transform}
 @media(max-width:760px){.home-events-grid{grid-template-columns:1fr}.home-event-card{grid-template-columns:112px 1fr;min-height:160px}.home-event-copy{padding:12px}.home-event-copy h3{font-size:19px}.home-event-note,.home-event-place,.home-event-date{font-size:12px}.category-carousel{margin:16px 0 20px}}
 @media(prefers-reduced-motion:reduce){.tile .im{transition:none!important;transform:none!important}}
+
+.home-event-source{display:inline-flex;margin-top:8px;color:#0b4a80;font-size:13px;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+.home-event-source:hover{color:#d9730a}
