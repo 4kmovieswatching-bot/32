@@ -143,7 +143,6 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [newTask,setNewTask] = useState('');
   const [dragging,setDragging] = useState(null);
   const [hydrated,setHydrated] = useState(false);
-  const [saved,setSaved] = useState(false);
   const [saveState,setSaveState] = useState('saving');
   const [showTripPreview,setShowTripPreview] = useState(false);
   const [shareStatus,setShareStatus] = useState('');
@@ -194,10 +193,8 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
     const timer = window.setTimeout(() => {
       try {
         window.localStorage.setItem(storageKey,JSON.stringify(data));
-        setSaved(true);
         setSaveState('saved');
       } catch {
-        setSaved(false);
         setSaveState('error');
       }
     },180);
