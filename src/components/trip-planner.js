@@ -21,7 +21,7 @@ const COPY = {
   readySub: { en: 'Handpicked day-by-day journeys. Choose one, then make it yours.', gu: 'પહેલેથી ગોઠવેલા દિવસવાર પ્રવાસ. પસંદ કરો અને તમારી રીતે બદલો.' },
   allTrips: { en: 'All ready-made trips', gu: 'બધા તૈયાર પ્રવાસ' },
   routes: { en: 'ROUTES TO EXPLORE', gu: 'શોધવા જેવા રૂટ્સ' },
-  routesTitle: { en: 'One state. 33 ways to explore.', gu: 'એક ગુજરાત, ફરવાની 33 રીતો.' },
+  routesTitle: { en: 'One state.', gu: 'એક ગુજરાત,' },
   readyPlan: { en: 'READY PLAN', gu: 'તૈયાર પ્લાન' },
   viewAllRoutes: { en: 'View all', gu: 'બધા' },
   viewNineRoutes: { en: 'Show 9 routes', gu: '9 રૂટ બતાવો' },
@@ -73,6 +73,7 @@ const placeWord = (count, lang) => lang === 'gu' ? (count === 1 ? 'સ્થળ'
 export function TripPlannerPage() {
   const { lang, lp } = useLang();
   const tx = (obj) => text(obj, lang);
+  const routeCount = planCards.length;
   const [region, setRegion] = useState('all');
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState([]);
@@ -180,7 +181,7 @@ export function TripPlannerPage() {
 
         <section className="tp-route-section">
           <div className="tp-section-heading tp-route-heading">
-            <div><div className="tp-kicker">{tx(COPY.routes)}</div><h2>{tx(COPY.routesTitle)}</h2><p>{tx(COPY.routesSub)}</p></div>
+            <div><div className="tp-kicker">{tx(COPY.routes)}</div><h2>{lang === 'gu' ? `${tx(COPY.routesTitle)} ફરવાની ${routeCount} રીતો.` : `${tx(COPY.routesTitle)} ${routeCount} ways to explore.`}</h2><p>{tx(COPY.routesSub)}</p></div>
             <div className="tp-route-count"><b>{planCards.length}</b><span>CURATED<br/>ROUTES</span></div>
           </div>
           <div className="tp-filter-row">
@@ -203,7 +204,8 @@ export function TripPlannerPage() {
               const detailHref = c.detail ? lp(plannerPath(c.detail)) : null;
               return (
                 <article className="tp-route-card" key={c.id}>
-                  <div className="tp-route-image" style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}>
+                  <div className={'tp-route-image' + (!image ? ' tp-route-image-empty' : '')} style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}>
+                    {!image ? <strong>{names[0]}{names.length > 1 ? ' → ' + names[names.length - 1] : ''}</strong> : null}
                     <span>{tx(PLAN_REGIONS.find((r) => r.id === c.region)?.label)}</span>
                     <b>{String(index + 1).padStart(2, '0')}</b>
                   </div>
