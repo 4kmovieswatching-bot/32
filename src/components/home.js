@@ -15,6 +15,32 @@ import { cards, cats, trust } from '../data/home';
 import { districts, regions } from '../data/districts';
 import { DistrictCard } from './districts';
 import { HOME_CITIES } from './cities';
+import { planCards } from '../data/trip-planner-plan-cards';
+import { tripPlans } from '../data/trip-planner-trips';
+
+// Festival dates verified against the linked official Gujarat Tourism event pages.
+const HOME_EVENTS = [
+  {
+    id: 'rann-utsav',
+    title: { en: 'Rann Utsav', gu: 'રણ ઉત્સવ' },
+    place: { en: 'Dhordo, Kutch', gu: 'ધોરડો, કચ્છ' },
+    date: { en: '1 November 2026 – 7 March 2027', gu: '1 નવેમ્બર 2026 – 7 માર્ચ 2027' },
+    note: { en: 'Official 2026–27 festival season', gu: 'સત્તાવાર 2026–27 ઉત્સવ સીઝન' },
+    ends: '2027-03-07',
+    url: 'https://gujarattourism.com/fair-and-festival/rann-utsav.html',
+    tone: 'rann',
+  },
+  {
+    id: 'uttarayan',
+    title: { en: 'Uttarayan', gu: 'ઉત્તરાયણ' },
+    place: { en: 'Across Gujarat', gu: 'સમગ્ર ગુજરાતમાં' },
+    date: { en: '14 January 2027', gu: '14 જાન્યુઆરી 2027' },
+    note: { en: 'International Kite Festival: 10–15 January 2027 in Ahmedabad', gu: 'આંતરરાષ્ટ્રીય પતંગ મહોત્સવ: અમદાવાદમાં 10–15 જાન્યુઆરી 2027' },
+    ends: '2027-01-15',
+    url: 'https://gujarattourism.com/fair-and-festival/international-kite-festival.html',
+    tone: 'kite',
+  },
+];
 
 // Region of a destination for the dropdown groups. Diu (Union Territory) is on the Saurashtra coast.
 function regionOf(d) {
@@ -100,6 +126,10 @@ function Hero() {
             </select>
           </label>
           <button type="submit">🔍 {t('searchBtn')}</button>
+          <div className="sbar-stats" aria-label={tx({ en: 'Trip and route totals', gu: 'પ્રવાસ અને રૂટની સંખ્યા' })}>
+            <span><b>{tripPlans.length}</b> {tx({ en: 'ready trips', gu: 'તૈયાર પ્રવાસ' })}</span>
+            <span><b>{planCards.length}</b> {tx({ en: 'routes', gu: 'રૂટ્સ' })}</span>
+          </div>
         </form>
       </div>
     </>
@@ -109,6 +139,19 @@ function Hero() {
 export default function HomePage() {
   const { t, tx, lp } = useLang();
   const [paused, setPaused] = useState(false);
+  const [todayKey, setTodayKey] = useState('');
+  useEffect(() => {
+    const now = new Date();
+    setTodayKey(`${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`);
+  }, []);
+  const activeEvents = HOME_EVENTS.filter((event) => todayKey && todayKey <= event.ends);
+  const usedPopularImages = new Set();
+  const popularImages = new Map(cards.map((card) => {
+    const image = thumb(IMG[CARD_IMG[card.slug] || card.img]);
+    if (!image || usedPopularImages.has(image)) return [card.slug, null];
+    usedPopularImages.add(image);
+    return [card.slug, image];
+  }));
   return (
     <>
       <Hero />
@@ -129,17 +172,17 @@ export default function HomePage() {
             {[0, 1].map((copy) => (
               <div className="category-set" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
                 {cats.map((c) => {
-                  const isAi = c.id === 'assistant';
-                  const noImg = !c.img && !isAi;
+                  const categoryImage = c.img && IMG[c.img] ? thumb(IMG[c.img]) : null;
+                  const noImg = !categoryImage;
                   return (
                     <Link
                       key={`${copy}-${c.id}`}
-                      className={'tile' + (isAi ? ' ai' : '') + (noImg ? ' noimg' : '')}
+                      className={'tile' + (noImg ? ' noimg' : '')}
                       href={c.href}
                       tabIndex={copy === 1 ? -1 : undefined}
                     >
-                      <div className="im" style={c.img && IMG[c.img] && !isAi ? { backgroundImage: `url(${thumb(IMG[c.img])})` } : undefined}>
-                        {isAi ? <img src={IMG[c.img]} alt="" loading="eager" decoding="async" /> : noImg ? '🌆' : ''}
+                      <div className="im" style={categoryImage ? { backgroundImage: `url(${categoryImage})` } : undefined}>
+                        {noImg ? tp(tx(c.label)) : ''}
                       </div>
                       <span className="ic" aria-hidden="true">{c.icon}</span>
                       <div className="lb">{tp(tx(c.label))}</div>
@@ -165,6 +208,16 @@ export default function HomePage() {
           ))}
         </div>
 
+        {activeEvents.length ? <section className="home-events" aria-labelledby="home-events-title">
+          <div className="ph-head"><div><h2 id="home-events-title">{tx({ en: 'Now & upcoming in Gujarat', gu: 'ગુજરાતમાં અત્યારે અને આવનારા કાર્યક્રમો' })}</h2><p>{tx({ en: 'Seasonal events with dates checked against official Gujarat Tourism information.', gu: 'સત્તાવાર ગુજરાત ટૂરિઝમ માહિતી મુજબ ચકાસેલી તારીખો સાથેના ઉત્સવો.' })}</p></div></div>
+          <div className="home-events-grid">
+            {activeEvents.map((event) => <article className={'home-event-card ' + event.tone} key={event.id}>
+              <div className="home-event-art" aria-hidden="true"><span>{event.id === 'rann-utsav' ? 'KUTCH' : 'GUJARAT'}</span></div>
+              <div className="home-event-copy"><span className="home-event-status">{tx({ en: 'NOW / UPCOMING', gu: 'ચાલુ / આવનાર' })}</span><h3>{tx(event.title)}</h3><p className="home-event-place">{tx(event.place)}</p><p className="home-event-date">{tx(event.date)}</p><p className="home-event-note">{tx(event.note)}</p><a className="home-event-source" href={event.url} target="_blank" rel="noreferrer">{tx({ en: 'Official details', gu: 'સત્તાવાર માહિતી' })} →</a></div>
+            </article>)}
+          </div>
+        </section> : null}
+
         <div className="ph-head">
           <div>
             <h2>{t('popularDestinations')}</h2>
@@ -179,10 +232,10 @@ export default function HomePage() {
             {[0, 1].map((copy) => (
               <div className="category-set" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
                 {cards.map((c) => {
-                  const im = thumb(IMG[CARD_IMG[c.slug] || c.img]);
+                  const im = popularImages.get(c.slug);
                   return (
                     <Link key={c.slug} className={'tile' + (im ? '' : ' noimg')} href={destPath(c.slug)} tabIndex={copy === 1 ? -1 : undefined}>
-                      <div className="im" style={im ? { backgroundImage: `url(${im})`, ...CARD_STYLE[c.slug] } : undefined} />
+                      <div className="im" style={im ? { backgroundImage: `url(${im})`, ...CARD_STYLE[c.slug] } : undefined}>{im ? '' : tp(tx(c.name))}</div>
                       <span className="ic" aria-hidden="true">📍</span>
                       <div className="lb">
                         {tp(tx(c.name))}

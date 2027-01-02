@@ -1,7 +1,6 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Inter, Noto_Sans_Gujarati } from 'next/font/google';
 import { useLang } from '../../lib/i18n';
 import { useTrip } from '../../lib/trip';
 import { createCityHelpers } from '../../lib/cityHelpers';
@@ -13,9 +12,6 @@ import BudgetEstimator from './BudgetEstimator';
 import TripSidebar from './TripSidebar';
 import { FoodFinderModal } from './CityModals';
 import Toasts from './Toasts';
-
-const inter = Inter({ subsets: ['latin'], variable: '--font-city-inter', display: 'swap' });
-const gujarati = Noto_Sans_Gujarati({ subsets: ['gujarati'], variable: '--font-city-gu', display: 'swap' });
 
 // One explorer for every city. The city data (a module with DAY_STOPS, I18N, RATES, ...) comes in as `city`.
 export default function CityExplorer({ city }) {
@@ -172,14 +168,14 @@ export default function CityExplorer({ city }) {
 
   return (
     <CityProvider value={city}>
-    <div className={`explorer-root ${inter.variable} ${gujarati.variable}`} data-print={printMode}>
+    <div className="explorer-root" data-print={printMode}>
       <div
         className="min-h-screen flex flex-col bg-cream text-slate-800"
         style={{
           fontFamily: gu
-            ? 'var(--font-city-gu, "Noto Sans Gujarati"), var(--font-city-inter, Inter), system-ui, "Segoe UI", Arial, sans-serif'
-            : 'var(--font-city-inter, Inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans Gujarati", sans-serif',
-          lineHeight: gu ? 1.7 : undefined,
+            ? 'var(--font-gujarati), var(--font-poppins), system-ui, sans-serif'
+            : 'var(--font-poppins), var(--font-gujarati), system-ui, sans-serif',
+          lineHeight: gu ? 1.7 : 1.6,
         }}
         lang={gu ? 'gu' : 'en'}
       >

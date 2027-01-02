@@ -1095,3 +1095,67 @@ ul.category-set.district-home{margin:0;padding-left:0;list-style:none}
 .pg-plans .plan-card .pc-plan-type{display:inline-flex;align-self:flex-start;margin:0 0 8px;padding:4px 8px;border:1px solid #c9b58f;border-radius:2px;color:#80643a;font-size:10px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
 :root:not([data-theme="light"]) .pg-plans .plan-card .pc-plan-type,
 :root[data-theme="dark"] .pg-plans .plan-card .pc-plan-type{border-color:#806d4d;color:#e4c995}
+
+
+/* Readability touch-ups for shared navigation and footer. */
+nav.links>a,.nb{font-size:15px;font-weight:650;color:#172b45}
+.menu a{font-size:15px;font-weight:600;color:#172b45}
+footer#ft{font-size:15px;color:rgba(255,255,255,.96)}
+footer#ft .fbrand p,footer#ft .fbot p{font-size:14px;line-height:1.7;color:rgba(255,255,255,.94)}
+footer#ft .fcol a{font-size:15px;color:rgba(255,255,255,.96);line-height:1.6}
+footer#ft .fcol h2{font-size:16px}
+
+
+/* Homepage refinements: keep the existing navy/orange look and hero artwork. */
+.hpanel{background:linear-gradient(90deg,rgba(5,20,40,.70) 0%,rgba(5,20,40,.48) 43%,rgba(5,20,40,.08) 78%,transparent 100%),linear-gradient(to top,rgba(1,25,52,.84) 0%,rgba(1,25,52,.34) 48%,transparent 100%);text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.hpanel .btn{text-decoration:none;border:0;box-shadow:none}
+@media(max-width:760px){.hpanel{padding:18px 16px 30px;background:linear-gradient(90deg,rgba(1,28,57,.92),rgba(1,28,57,.78));}.hpanel h1{margin-bottom:14px}}
+.sbar-stats{display:flex;align-items:center;justify-content:center;gap:12px;padding:0 12px;color:#3f4d60;font-size:12px;white-space:nowrap}
+.sbar-stats span+span{border-left:1px solid #d9dee6;padding-left:12px}
+.sbar-stats b{color:#0b2350;font-size:14px}
+@media(max-width:760px){.sbar-stats{width:100%;padding:7px 4px 2px;justify-content:flex-start;white-space:normal}}
+.nav-language{display:flex;align-items:center;gap:5px;padding:6px 10px;border-left:1px solid var(--border);margin-left:4px}
+.nav-language button{border:1px solid var(--border);border-radius:99px;background:transparent;color:var(--fg);padding:7px 10px;font:600 12px var(--font-poppins),var(--font-gujarati),sans-serif;cursor:pointer}
+.nav-language button[aria-pressed="true"]{background:var(--org);border-color:var(--org);color:#fff}
+@media(max-width:960px){.nav-language{border-left:0;border-top:1px solid var(--border);margin:8px 0 0;padding:12px 0 4px}.nav-language button{min-height:40px;min-width:92px}}
+.home-events{margin:12px 0 32px}
+.home-events-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.home-event-card{display:grid;grid-template-columns:minmax(110px,.62fr) 1fr;min-height:178px;overflow:hidden;border:1px solid var(--border);border-radius:16px;background:#fff;box-shadow:0 6px 20px rgba(11,35,80,.07)}
+.home-event-art{display:flex;align-items:flex-end;padding:14px;background:linear-gradient(145deg,#e5b56c,#8d542c 58%,#3c3144);color:#fff;font-size:12px;font-weight:800;letter-spacing:.12em}
+.home-event-card.kite .home-event-art{background:linear-gradient(145deg,#78b6ec,#e9a34d 55%,#d45c36)}
+.home-event-copy{padding:16px 18px;min-width:0}
+.home-event-status{font-size:11px;font-weight:800;letter-spacing:.1em;color:#a45a13}
+.home-event-copy h3{margin:4px 0;color:#0b2350;font:700 22px Georgia,serif}
+.home-event-place,.home-event-date,.home-event-note{margin:3px 0;color:#394b63;font-size:13px;line-height:1.5}
+.home-event-date{font-weight:750;color:#0b2350}
+.home-event-note{color:#647186}
+.tile.noimg .im{background:linear-gradient(135deg,#0b2350,#2d5bb5);display:flex;align-items:center;justify-content:center;padding:14px;color:#fff;font-size:17px;font-weight:750;text-align:center;line-height:1.3}
+.tile:hover .im{transform:scale(1.035);filter:saturate(1.05)}
+.tile .im{transform-origin:center;will-change:transform}
+@media(max-width:760px){.home-events-grid{grid-template-columns:1fr}.home-event-card{grid-template-columns:112px 1fr;min-height:160px}.home-event-copy{padding:12px}.home-event-copy h3{font-size:19px}.home-event-note,.home-event-place,.home-event-date{font-size:12px}.category-carousel{margin:16px 0 20px}}
+@media(prefers-reduced-motion:reduce){.tile .im{transition:none!important;transform:none!important}}
+
+.home-event-source{display:inline-flex;margin-top:8px;color:#0b4a80;font-size:13px;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+.home-event-source:hover{color:#d9730a}
+
+
+/* Site-wide typography and contrast baseline: Poppins + Noto Sans Gujarati. */
+body{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif}
+nav.links>a,.nb,.menu a{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif}
+.home-events-copy h3{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif}
+.home-event-status{font-size:12px}
+.home-event-place,.home-event-date,.home-event-note{font-size:14px;color:#34455b;line-height:1.55}
+.sbar-stats{font-size:13px;color:#34455b}
+.trust .it{font-size:14px;color:#34455b;line-height:1.45}
+.tile .lb small{display:block;margin-top:3px;font-size:13px;line-height:1.4;color:#45556b}
+.ph-head p,.sub,.card p{color:var(--muted)}
+/* City Explorer uses the same global font files and white page canvas as destination pages. */
+.explorer-root{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif;color:var(--fg)}
+.explorer-root>.min-h-screen{background-color:#fff}
+.explorer-root [class*="text-[10px]"],.explorer-root [class*="text-[11px]"]{font-size:12px!important;line-height:1.45}
+.explorer-root [class*="text-slate-500"],.explorer-root [class*="text-slate-600"]{color:#4b5b70!important}
+@media(max-width:760px){.home-event-place,.home-event-date,.home-event-note{font-size:13px}}
+
+
+/* One consistent heading family across Home, Destination, City and Trip Planner pages. */
+body :is(h1,h2,h3,h4,h5,h6){font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif!important}

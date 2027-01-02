@@ -19,27 +19,8 @@ const LANGS = [
 ];
 
 export function TopBar() {
-  const { lang, setLang, t } = useLang();
-  return (
-    <>
-    <a className="skip" href="#app">{t('skipLink')}</a>
-    <div className="top">
-      <div className="wrap">
-        <span>📍 Gujarat, India</span>
-        <span role="group" aria-label={t('language')}>
-          {LANGS.map((l, i) => (
-            <span key={l.code}>
-              {i > 0 ? ' / ' : ''}
-              <button type="button" aria-pressed={lang === l.code} onClick={() => setLang(l.code)}>
-                {l.label}
-              </button>
-            </span>
-          ))}
-        </span>
-      </div>
-    </div>
-    </>
-  );
+  const { t } = useLang();
+  return <a className="skip" href="#app">{t('skipLink')}</a>;
 }
 
 function groupOf(pathname) {
@@ -69,7 +50,7 @@ export function buildNavItems(t, tx) {
         { label: tx({ en: 'District', gu: 'જિલ્લો' }), href: '/districts' },
       ],
     },
-    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('tripPlannerHome'), href: '/trip-planner' }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nPlans'), href: paths.plans }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
+    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('tripPlannerHome'), href: '/trip-planner' }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nBudget'), href: paths.budget }] },
     {
       id: 'guide',
       label: t('nGuide'),
@@ -80,12 +61,11 @@ export function buildNavItems(t, tx) {
         { label: t('nBlog'), href: paths.blog },
       ],
     },
-    { id: 'assistant', label: tx({ gu: 'AI સહાયક', en: 'AI Assistant' }), href: paths.assistant },
   ];
 }
 
 export function Header() {
-  const { t, tx } = useLang();
+  const { t, tx, lang, setLang } = useLang();
   const { tripCount } = useTrip();
   const pathname = stripGu(usePathname() || '/');
   const [open, setOpen] = useState(false);
@@ -140,8 +120,15 @@ export function Header() {
               </Link>
             ),
           )}
+          <div className="nav-language" role="group" aria-label={t('language')}>
+            {LANGS.map((item) => (
+              <button key={item.code} type="button" aria-pressed={lang === item.code} onClick={() => setLang(item.code)}>
+                {item.label}
+              </button>
+            ))}
+          </div>
         </nav>
-        <Link className="btn cta" id="cta" href={paths.trip}>
+        <Link className="btn cta" id="cta" href="/trip-planner/build">
           <CalIcon /> {t('plan')}
           {tripCount ? ' (' + tripCount + ')' : ''}
         </Link>
@@ -177,13 +164,12 @@ export function Footer() {
               <img src={IMG.logo} alt="Gujarat Travel Assistant" />
             </Link>
             <p>{t('footerAbout')}</p>
-            <Link className="btn sm" href={paths.trip}>
+            <Link className="btn sm" href="/trip-planner/build">
               <CalIcon /> {t('plan')}
             </Link>
           </div>
           {col(t('fExplore'), [
             { label: t('nDest'), href: paths.destinations },
-            { label: t('nPlans'), href: paths.plans },
             { label: tx({ en: 'Explore by City', gu: 'શહેર પ્રમાણે એક્સપ્લોર' }), href: '/cities' },
             { label: t('nBudget'), href: paths.budget },
             { label: t('nFood'), href: paths.food },
@@ -191,7 +177,6 @@ export function Footer() {
           ])}
           {col(t('topDestinations'), [...cards, ...navExtra].map((c) => ({ label: tx(c.name), href: destPath(c.slug) })))}
           {col(t('moreLinks'), [
-            { label: t('myTrip'), href: paths.trip },
             { label: t('nSafety'), href: paths.safety },
             { label: t('nBlog'), href: paths.blog },
             { label: t('nAbout'), href: paths.about },
