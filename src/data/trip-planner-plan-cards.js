@@ -31,8 +31,6 @@ const basePlanCards = [
   P('dang-circuit', 'south', ['વઘઈ', 'ગીરા', 'ગિરમાળ', 'મહાલ', 'પૂર્ણા', 'સાપુતારા'], ['Waghai', 'Gira', 'Girmal', 'Mahal', 'Purna', 'Saputara'], ['waghai-botanical-garden', 'gira-waterfall', 'girmal-waterfall', 'mahal-eco-campsite', 'purna-wildlife-sanctuary', 'saputara']),
   P('waghai-vansda', 'south', ['વઘઈ', 'વાંસદા નેશનલ પાર્ક'], ['Waghai', 'Vansda National Park'], ['waghai-botanical-garden', 'vansda-national-park']),
   P('saputara-padam-unai', 'south', ['સાપુતારા', 'પદમ ડુંગરી', 'ઉનાઈ'], ['Saputara', 'Padam Dungri', 'Unai'], ['saputara', 'padam-dungri-eco-tourism', 'unai-hot-springs']),
-  P('ukai-songadh', 'south', ['ઉકાઈ ડેમ', 'સોનગઢ કિલ્લો'], ['Ukai Dam', 'Songadh Fort'], ['ukai-dam', 'songadh-fort']),
-  P('surat-dumas', 'south', ['સુરત', 'ડુમસ બીચ'], ['Surat', 'Dumas Beach'], ['surat-city', 'dumas-beach']),
   P('saputara-surat', 'south', ['સુરત', 'સાપુતારા'], ['Surat', 'Saputara'], ['surat-city', 'saputara']),
   P('tithal-wilson-hills', 'south', ['તિથલ બીચ', 'પદમ ડુંગરી', 'પૂર્ણા', 'વિલ્સન હિલ્સ'], ['Tithal Beach', 'Padam Dungri', 'Purna', 'Wilson Hills'], ['tithal-beach', 'padam-dungri-eco-tourism', 'purna-wildlife-sanctuary', 'wilson-hills']),
   P('valsad-tithal-parnera', 'south', ['તિથલ બીચ', 'પારનેરા ટેકરી'], ['Tithal Beach', 'Parnera Hill'], ['tithal-beach', 'parnera-hill']),
@@ -54,10 +52,12 @@ const basePlanCards = [
   P('kutch-dholavira', 'kutch', ['ગ્રેટ રણ', 'ધોળાવીરા', 'નારાયણ સરોવર'], ['Great Rann', 'Dholavira', 'Narayan Sarovar'], ['rann-of-kutch', 'dholavira', 'narayan-sarovar'], { detail: 'kutch-rann-dholavira' }),
 
   // Added regional circuits: detail pages cover the remaining destination pages.
+  // Merged the duplicate Surat–Dumas route into its detailed itinerary card.
   P('surat-city-coast', 'south', ['સુરત શહેર', 'ડુમસ બીચ'], ['Surat City', 'Dumas Beach'], ['surat-city', 'dumas-beach'], { detail: 'surat-city-coast' }),
   P('valsad-coast-hills', 'south', ['તિથલ બીચ', 'પરનેરા હિલ', 'વિલ્સન હિલ્સ'], ['Tithal Beach', 'Parnera Hill', 'Wilson Hills'], ['tithal-beach', 'parnera-hill', 'wilson-hills'], { detail: 'valsad-coast-hills' }),
   P('navsari-vansda-unai', 'south', ['વાંસદા નેશનલ પાર્ક', 'ઉનાઈ'], ['Vansda National Park', 'Unai Hot Springs'], ['vansda-national-park', 'unai-hot-springs'], { detail: 'navsari-vansda-unai' }),
   P('dang-wilderness', 'south', ['ડાંગ', 'વઘઈ', 'ગિરમાળ', 'પૂર્ણા', 'મહાલ'], ['Dang', 'Waghai', 'Girmal', 'Purna', 'Mahal'], ['dang-region', 'waghai-botanical-garden', 'girmal-waterfall', 'purna-wildlife-sanctuary', 'mahal-eco-campsite'], { detail: 'dang-wilderness' }),
+  // Merged the reverse-order Ukai Dam–Songadh Fort duplicate into this detailed itinerary.
   P('tapi-heritage', 'south', ['સોનગઢ કિલ્લો', 'ઉકાઈ ડેમ'], ['Songadh Fort', 'Ukai Dam'], ['songadh-fort', 'ukai-dam'], { detail: 'tapi-heritage' }),
   P('bharuch-narmada-nature', 'central', ['કબીરવડ', 'ઝરવાણી ધોધ', 'શૂલપાણેશ્વર'], ['Kabirvad', 'Zarwani Waterfall', 'Shoolpaneshwar'], ['kabirvad', 'zarwani-waterfall', 'shoolpaneshwar-sanctuary'], { detail: 'bharuch-narmada-nature' }),
   P('ahmedabad-lothal', 'central', ['અમદાવાદ', 'લોથલ'], ['Ahmedabad', 'Lothal'], ['ahmedabad', 'lothal'], { detail: 'ahmedabad-lothal' }),
