@@ -93,8 +93,8 @@ async function migrateLegacy(current) {
   return { merged, changed, done };
 }
 
-// "My trip": the destinations and the city-guide stops the visitor picked, the travel date and number of travellers.
-// Saved only in this browser (localStorage). There is no server or account.
+// Saved trip selections: destination picks and city-guide stops, plus travel date and traveller count.
+// Saved only in this browser (localStorage). There is no server-side account sync.
 // Destinations are saved by destination slug; city stops by city slug + stop id, so the two kinds never mix.
 export function TripProvider({ children }) {
   const [trip, setTrip] = useState([]);
