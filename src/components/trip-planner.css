@@ -292,3 +292,5 @@
   .tp-bottom-cta h2{font-size:30px}
 }
 @media(prefers-reduced-motion:reduce){.tp-card-image,.tp-route-image{transition:none}}
+
+@media(max-width:620px){.tp-route-grid:not(.tp-routes-expanded) .tp-route-card:nth-child(n+7){display:flex}}
