@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, FileDown, GripVertical, MapPin, MapPinned, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Eye, FileDown, GripVertical, MapPin, MapPinned, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
 import { useLang } from '../lib/i18n';
 import { useTrip } from '../lib/trip';
 import { destinations } from '../data/destinations';
@@ -450,7 +450,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       <div className="tp-workbench-footer"><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
       <div className="tp-mobile-actions" role="group" aria-label={lang==='gu'?'પ્રવાસના ઝડપી વિકલ્પો':'Quick trip actions'}>
         <button type="button" onClick={()=>{setTab('itinerary');setShowPlaces(true);document.querySelector('.tp-workbench-main')?.scrollIntoView({behavior:'smooth',block:'start'});}}><Plus size={17}/>{tx(TEXT.addPlacesMobile)}</button>
-        <button type="button" onClick={addToMyTrip} disabled={!stops.length}><Save size={17}/>{tx(TEXT.saveMyTrip)}</button>
+        <button type="button" onClick={()=>{setTab('itinerary');setShowTripPreview(true);document.querySelector('.tp-workbench-main')?.scrollIntoView({behavior:'smooth',block:'start'});}} disabled={!stops.length}><Eye size={17}/>{tx(TEXT.previewTrip)}</button>
       </div>
     </main>
   );
