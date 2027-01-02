@@ -232,7 +232,7 @@ export function TripPlannerPage() {
             <div className="tp-build-note"><Sparkles size={17}/><span>{lang === 'gu' ? 'પસંદગી બદલશો તો પ્રવાસનો ક્રમ તરત અપડેટ થશે.' : 'Your outline updates as you choose places.'}</span></div>
           </div>
           <div className="tp-builder">
-            <div className="tp-builder-top"><div><span>01 / SELECT</span><h3>{tx(COPY.choose)}</h3></div><b>{selected.length.toString().padStart(2, '0')} <small>{tx(COPY.selected)}</small></b></div>
+            <div className="tp-builder-top"><div><span>01 / SELECT</span><h3>{tx(COPY.choose)}</h3></div><b>{selected.length.toString().padStart(2, '0')} <small>{lang === 'gu' ? tx(COPY.selected) : `${placeWord(selected.length, lang)} selected`}</small></b></div>
             <div className="tp-place-search"><Search size={17}/><input value={placeQuery} onChange={(e) => setPlaceQuery(e.target.value)} placeholder={lang === 'gu' ? 'ગુજરાતનાં 61 સ્થળોમાં શોધો...' : 'Search across 61 Gujarat destinations...'} /></div>
             <div className="tp-place-list">
               {placeList.map((d) => {
@@ -250,7 +250,7 @@ export function TripPlannerPage() {
               <button type="button" className="tp-clear" onClick={() => setSelected([])}><X size={15}/>{tx(COPY.clear)}</button>
             </div>
             {selected.length > 0 ? <div className="tp-generated">
-              <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {tx(COPY.places)} · {Math.min(days, selected.length)} {tx(COPY.daysWord)}</b></div>
+              <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {placeWord(selected.length, lang)} · {Math.min(days, selected.length)} {tx(COPY.daysWord)}</b></div>
               <p className="tp-selection-hint">{selected.length >= 10 ? tx(COPY.maxReached) : selected.length === 1 ? tx(COPY.addOneMore) : tx(COPY.selectionHint)}</p>
               {dayGroups.map((group, i) => group.length ? <div className="tp-generated-day" key={i}><span className="tp-day-label">{tx(COPY.day)} {i + 1}</span><div>{group.map((d) => <span className="tp-generated-stop" key={d.slug}><MapPin size={13}/>{d.name[lang]}</span>)}</div></div> : null)}
               {selected.length >= 2 ? <div className="tp-builder-cta"><a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a><Link className="tp-button tp-button-outline" href={lp('/trip-planner/build?places='+encodeURIComponent(selected.join(','))+'&days='+days)}>{tx(COPY.fullPlanner)} <ArrowUpRight size={16}/></Link></div> : null}
