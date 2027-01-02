@@ -59,7 +59,7 @@ const TEXT = {
   save:{en:'Saved on this device',gu:'આ ડિવાઇસમાં સેવ થયું'},
   saveHint:{en:'Your draft is stored in this browser. It is not uploaded to an account.',gu:'તમારો ડ્રાફ્ટ આ બ્રાઉઝરમાં જ સંગ્રહાય છે. કોઈ એકાઉન્ટમાં અપલોડ થતો નથી.'},
   pdf:{en:'Print trip',gu:'ટ્રિપ પ્રિન્ટ કરો'},
-  export:{en:'Export as PDF',gu:'PDF તરીકે ડાઉનલોડ કરો'},
+  export:{en:'Download trip details (.txt)',gu:'ટ્રિપની વિગતો ડાઉનલોડ કરો (.txt)'},
   copyShare:{en:'Copy share text',gu:'શેર લખાણ કૉપી કરો'},
   whatsapp:{en:'Share on WhatsApp',gu:'WhatsApp પર શેર કરો'},
   add:{en:'Add place',gu:'સ્થળ ઉમેરો'},
@@ -272,7 +272,28 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       copyShareText();
     }
   };
-  const exportTrip = () => window.print();
+  const exportTrip = () => {
+    const checklist = tasks.map((task) => (task.done ? '[x] ' : '[ ] ') + (typeof task.label === 'string' ? task.label : tx(task.label)));
+    const emergency = [emergencyName, emergencyPhone].filter(Boolean).join(' · ');
+    const content = [
+      shareText(),
+      '',
+      tx(TEXT.emergency) + ': ' + (emergency || '—'),
+      '',
+      tx(TEXT.checklist) + ':',
+      ...(checklist.length ? checklist : ['—']),
+    ].join('\n');
+    const blob = new Blob(['﻿', content], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement('a');
+    const safeName = (tripName || 'gujarat-trip').trim().replace(/[^a-z0-9-]+/gi, '-').replace(/^-+|-+$/g, '') || 'gujarat-trip';
+    anchor.href = url;
+    anchor.download = safeName + '.txt';
+    document.body.appendChild(anchor);
+    anchor.click();
+    anchor.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
   const printTrip = () => window.print();
 
   const addToMyTrip = () => {
