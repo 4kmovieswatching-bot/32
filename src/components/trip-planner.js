@@ -121,8 +121,8 @@ export function TripPlannerPage() {
     return !q || [d.name.en, d.name.gu, d.district.en, d.district.gu].join(' ').toLowerCase().includes(q);
   }), [placeQuery]);
   const chosenPlaces = selected.map((slug) => destinationBySlug.get(slug)).filter(Boolean);
-  const dayGroups = Array.from({ length: Math.min(days, Math.max(1, chosenPlaces.length)) }, (_, i) => []);
-  chosenPlaces.forEach((place, i) => dayGroups[Math.min(dayGroups.length - 1, Math.floor(i * dayGroups.length / chosenPlaces.length))].push(place));
+  const dayGroups = Array.from({ length: days }, () => []);
+  chosenPlaces.forEach((place, i) => dayGroups[Math.min(days - 1, Math.floor(i * days / chosenPlaces.length))].push(place));
   const chosenMap = routeUrl(chosenPlaces.map((d) => d.mapsQuery));
   const togglePlace = (slug) => setSelected((current) => {
     if (current.includes(slug)) return current.filter((x) => x !== slug);
@@ -218,7 +218,7 @@ export function TripPlannerPage() {
               <button type="button" className="tp-clear" onClick={() => setSelected([])}><X size={15}/>{tx(COPY.clear)}</button>
             </div>
             {selected.length > 0 ? <div className="tp-generated">
-              <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {placeWord(selected.length, lang)} · {Math.min(days, selected.length)} {tx(COPY.daysWord)}</b></div>
+              <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {placeWord(selected.length, lang)} · {days} {tx(COPY.daysWord)}</b></div>
               <p className="tp-selection-hint">{selected.length >= 10 ? tx(COPY.maxReached) : selected.length === 1 ? tx(COPY.addOneMore) : tx(COPY.selectionHint)}</p>
               {dayGroups.map((group, i) => group.length ? <div className="tp-generated-day" key={i}><span className="tp-day-label">{tx(COPY.day)} {i + 1}</span><div>{group.map((d) => <span className="tp-generated-stop" key={d.slug}><MapPin size={13}/>{d.name[lang]}</span>)}</div></div> : null)}
               {selected.length > 0 ? <div className="tp-builder-cta">{selected.length >= 2 ? <a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a> : null}<Link className="tp-button tp-button-outline" href={lp('/trip-planner/build?places='+encodeURIComponent(selected.join(','))+'&days='+days)}>{tx(COPY.fullPlanner)} <ArrowUpRight size={16}/></Link></div> : null}
