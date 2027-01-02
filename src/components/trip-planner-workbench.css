@@ -389,3 +389,30 @@
  .tp-mobile-map-toggle{bottom:calc(78px + env(safe-area-inset-bottom))!important}
 }
 @media print{.tp-trip-preview-control,.tp-mobile-actions{display:none!important}}
+
+
+/* Action colour system: restrained site orange, navy and WhatsApp green. */
+.tp-share-plan-actions .tp-share-print{background:#fff;border-color:#cbd5e1;color:#0b2350}
+.tp-share-plan-actions .tp-share-print:hover:not(:disabled){background:#f2f5fa;border-color:#0b2350}
+.tp-share-plan-actions .tp-share-pdf{background:#f28c1b;border-color:#f28c1b;color:#0b2350;font-weight:750}
+.tp-share-plan-actions .tp-share-pdf:hover:not(:disabled){background:#e77d0b;border-color:#e77d0b}
+.tp-share-plan-actions .tp-share-whatsapp{background:#16834a;border-color:#16834a;color:#fff;font-weight:750}
+.tp-share-plan-actions .tp-share-whatsapp:hover:not(:disabled){background:#116b3c;border-color:#116b3c}
+.tp-share-plan-actions .tp-share-whatsapp svg{color:currentColor}
+.tp-share-plan-actions .tp-share-whatsapp:disabled{background:#edf0f4;border-color:#d9dee6;color:#9aa1ab}
+.tp-save-status-saved{color:#b7f0cb!important}
+.tp-save-status-saving{color:#ffcf83!important}
+.tp-save-status-error{color:#ffb4b4!important}
+.tp-share-status.is-success{border-color:#b8dec5;background:#edf8f0;color:#17623b}
+.tp-share-status.is-error{border-color:#f2c3c3;background:#fff1f1;color:#a12b2b}
+.tp-trip-summary>div{padding:10px;border:1px solid #e7ebf1;border-radius:9px;background:#fff}
+.tp-trip-summary>div:first-child{border-top:3px solid #f28c1b}
+.tp-trip-summary>div:nth-child(2){border-top:3px solid #1b3a7a}
+.tp-trip-summary>div:nth-child(3){border-top:3px solid #16834a}
+.tp-trip-preview{background:linear-gradient(180deg,#fffaf3 0%,#fff 100%);border-color:#ead9bf}
+.tp-trip-preview-top>div>span{color:#a85c0a}
+.tp-preview-day{border-color:#e8e3da}
+.tp-trip-preview-control button:focus-visible,.tp-share-plan-actions button:focus-visible,.tp-mobile-actions button:focus-visible{outline:3px solid rgba(242,140,27,.55);outline-offset:3px}
+@media(max-width:700px){
+ .tp-share-plan-actions .tp-share-whatsapp{box-shadow:0 4px 12px rgba(22,131,74,.2)}
+}
