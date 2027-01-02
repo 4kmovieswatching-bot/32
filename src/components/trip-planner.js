@@ -87,6 +87,17 @@ export function TripPlannerPage() {
     return !q || [p.title.en, p.title.gu, p.summary.en, p.summary.gu, ...p.destinations.flatMap((slug) => [slug, destinationBySlug.get(slug)?.name?.en, destinationBySlug.get(slug)?.name?.gu])].join(' ').toLowerCase().includes(q);
   }), [query]);
   const visibleTrips = showAllTrips ? readyTrips : readyTrips.slice(0, 6);
+  const tripImages = useMemo(() => {
+    const used = new Set();
+    return readyTrips.map((plan) => {
+      for (const slug of plan.destinations) {
+        const raw = IMG[CARD_IMG[slug] || slug] || destinationBySlug.get(slug)?.image;
+        const key = raw ? thumb(raw) : null;
+        if (key && !used.has(key)) { used.add(key); return raw; }
+      }
+      return null;
+    });
+  }, [readyTrips]);
   const visibleRoutes = useMemo(() => planCards.filter((c) => {
     const regionMatch = region === 'all' || c.region === region;
     const q = query.trim().toLowerCase();
@@ -154,13 +165,15 @@ export function TripPlannerPage() {
           </div>
           <div className="tp-trip-grid">
             {visibleTrips.map((p, index) => {
-              const first = p.destinations.find((slug) => IMG[slug] || destinationBySlug.get(slug)?.image) || p.destinations[0];
-              const image = IMG[CARD_IMG[first] || first] || destinationBySlug.get(first)?.image;
+              const first = p.destinations[0];
+              const tripIndex = readyTrips.findIndex((plan) => plan.slug === p.slug);
+              const image = tripImages[tripIndex];
               const title = tx(p.title);
               return (
                 <article className={'tp-trip-card ' + (index === 0 ? 'tp-trip-featured' : '')} key={p.slug}>
                   <Link href={lp(plannerPath(p.slug))} className="tp-card-image-link">
-                    <div className="tp-card-image" style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}>
+                    <div className={'tp-card-image' + (!image ? ' tp-card-image-empty' : '')} style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}>
+                      {!image ? <strong>{tx(destinationBySlug.get(first)?.name || p.title)}</strong> : null}
                       <span className="tp-card-index">{String(index + 1).padStart(2, '0')}</span>
                       <span className="tp-card-tag">{tx(COPY.detail)}</span>
                     </div>
