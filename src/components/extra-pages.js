@@ -62,7 +62,7 @@ export function PrivacyPage() {
           en: 'These trip details are not sent to our server, and this site does not encrypt its localStorage data. Someone with access to your browser profile or device may be able to view it, so do not store passwords or payment-card details here.',
         },
         {
-          gu: 'બ્રાઉઝરનું site data સાફ કરવાથી આ ઉપકરણમાં સચવાયેલો પ્રવાસ ડેટા કાઢી શકાય છે. ડેટા બીજા ઉપકરણ સાથે આપમેળે sync કે cloud backup થતો નથી. અગાઉ અલગ યાદીમાં સચવાયેલા સ્થળો Custom Trip Builder ખોલતાં ત્યાં ખસેડાય છે; City Explorer ના સ્ટોપ્સ સંબંધિત શહેરના પેજમાં જ રહે છે.',
+          gu: 'બ્રાઉઝરનું site data સાફ કરવાથી આ ઉપકરણમાં સચવાયેલો પ્રવાસ ડેટા કાઢી શકાય છે. ડેટા બીજા ઉપકરણ સાથે આપમેળે સમન્વય (sync) કે ક્લાઉડ બેકઅપ થતો નથી. અગાઉ અલગ યાદીમાં સચવાયેલા સ્થળો Custom Trip Builder ખોલતાં ત્યાં ખસેડાય છે; City Explorer ના સ્ટોપ્સ સંબંધિત શહેરના પેજમાં જ રહે છે.',
           en: 'Clearing this site’s browser data can remove trip information saved on this device. There is no automatic cross-device sync or cloud backup. Previously saved destination selections are moved into the Custom Trip Builder when it is opened; City Explorer stops remain associated with their city pages.',
         },
       ],
@@ -71,8 +71,8 @@ export function PrivacyPage() {
       h: { gu: 'સંપર્ક કરતી વખતે', en: 'When you contact us' },
       p: [
         {
-          gu: 'Contact પેજ પરનું ફોર્મ તમારા ઉપકરણની ઇમેઇલ એપ ખોલે છે. તમે જે લખો અને મોકલો તે ફક્ત તમારા ઇમેઇલ સરનામા સાથે અમને મળે છે. અમે તેનો ઉપયોગ ફક્ત તમારા સંદેશનો જવાબ આપવા અથવા સુધારો કરવા માટે કરીએ છીએ.',
-          en: 'The form on the Contact page opens your device’s email app. What you write and send reaches us along with your email address. We use it only to reply to your message or to make a correction.',
+          gu: 'Contact પેજ પર સંપર્ક ઇમેઇલ સેટ હોય ત્યારે જ ઇમેઇલ લિંક દેખાય છે; તે તમારા ઉપકરણની ઇમેઇલ એપ ખોલે છે. તમે મોકલવાનું નક્કી કરેલો સંદેશ જ અમને મળે છે.',
+          en: 'An email contact link appears on the Contact page only when a contact address is configured. It opens your device’s email app; we receive only what you choose to send.',
         },
       ],
     },

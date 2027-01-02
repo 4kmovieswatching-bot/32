@@ -159,6 +159,7 @@ if (!workbench.includes('legacyTrip') || !workbench.includes('legacyLoaded') || 
 if (!workbench.includes('Print / Save as PDF') || !workbench.includes('sharePrivacyNote')) fail('Print/PDF behavior and WhatsApp privacy notice must be clearly labelled');
 if (!shareBlock || /bookings|notes|emergencyPhone|emergencyName|\.reference|\.contact/.test(shareBlock[1])) fail('WhatsApp share text must exclude booking references, contact details, notes and emergency contacts');
 if (!/booking references/i.test(privacy) || !/emergency contacts/i.test(privacy) || !privacy.includes('localStorage') || !/cloud backup/i.test(privacy)) fail('Privacy Policy must describe browser-stored trip details and private fields excluded from sharing');
+if (!privacy.includes('ક્લાઉડ બેકઅપ') || !privacy.includes('સંપર્ક ઇમેઇલ સેટ હોય ત્યારે જ') || !privacy.includes('only when a contact address is configured')) fail('Gujarati and English Privacy Policy must accurately describe no cloud sync and conditional contact email');
 if (!cityExplorer.includes('cityStops') || !cityExplorer.includes('cityToggle') || !cityChrome.includes('/trip-planner/build')) fail('City Explorer saved-stop functionality must remain available after My Trip page removal');
 if (simpleComponents.includes('paths.trip') || !simpleComponents.includes('href=\"/trip-planner/build\"')) fail('Destination trip note must open the Custom Trip Builder, not the removed My Trip route');
 if (cityDataFiles.length !== 30) fail('Expected 30 City Explorer data files, found ' + cityDataFiles.length);
