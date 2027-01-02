@@ -400,7 +400,7 @@ export function AboutPage() {
     {
       h: { gu: 'તમે અહીં શું કરી શકો', en: 'What you can do here' },
       list: [
-        { gu: 'સ્થળો જુઓ અને પોતાની “My Trip” યાદી બનાવો.', en: 'Browse places and build your own “My Trip” list.' },
+        { gu: 'સ્થળો જુઓ અને Custom Trip Builder માં તમારી પ્રવાસ યાદી બનાવો.', en: 'Browse places and build your itinerary in the Custom Trip Builder.' },
         { gu: 'તૈયાર ટ્રિપ પ્લાનમાંથી પ્રવાસ પસંદ કરો.', en: 'Pick a journey from ready-made trip plans.' },
         { gu: 'બજેટ કેલ્ક્યુલેટરથી ખર્ચનો અંદાજ કાઢો.', en: 'Estimate costs with the budget calculator.' },
         { gu: 'ખોરાક, સુવિધાઓ અને મુસાફરી સલામતીની માહિતી જુઓ.', en: 'Read about food, facilities and travel safety.' },
