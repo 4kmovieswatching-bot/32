@@ -98,8 +98,8 @@ export function TripPlannerPage() {
     return visibleRoutes.map((route) => {
       for (const slug of route.stops) {
         const raw = IMG[CARD_IMG[slug] || slug] || destinationBySlug.get(slug)?.image;
-        const image = raw ? thumb(raw) : null;
-        if (image && !used.has(image)) { used.add(image); return image; }
+        const imageKey = raw ? thumb(raw) : null;
+        if (imageKey && !used.has(imageKey)) { used.add(imageKey); return raw; }
       }
       return null;
     });
