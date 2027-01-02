@@ -68,7 +68,7 @@ const routeUrl = (queries) => {
 };
 const destinationBySlug = new Map(destinations.map((d) => [d.slug, d]));
 const plannerPath = (slug) => '/trip-planner/' + slug;
-const placeWord = (count, lang) => lang === 'gu' ? 'સ્થળો' : count === 1 ? 'place' : 'places';
+const placeWord = (count, lang) => lang === 'gu' ? (count === 1 ? 'સ્થળ' : 'સ્થળો') : count === 1 ? 'place' : 'places';
 
 export function TripPlannerPage() {
   const { lang, lp } = useLang();
