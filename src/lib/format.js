@@ -42,7 +42,7 @@ export function circuitRoute(queries) {
   return 'https://www.google.com/maps/dir/?' + p.toString();
 }
 
-/** Google Maps route through the destinations chosen in "My trip". */
+/** Google Maps route through the destinations saved in the Custom Trip Builder. */
 export function tripRouteUrl(queries, origin) {
   const stops = Array.isArray(queries) ? queries.filter((q) => typeof q === 'string' && q.trim()) : [];
   if (!stops.length) return '';
@@ -53,7 +53,7 @@ export function tripRouteUrl(queries, origin) {
 }
 
 /**
- * Split long My Trip routes into mobile-friendly legs.
+ * Split long saved-trip routes into mobile-friendly legs.
  * Each leg has at most three intermediate waypoints plus its destination.
  * Adjacent legs share an endpoint so the complete route stays connected.
  */

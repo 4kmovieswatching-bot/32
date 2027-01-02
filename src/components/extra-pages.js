@@ -54,12 +54,16 @@ export function PrivacyPage() {
       h: { gu: 'તમારા બ્રાઉઝરમાં શું સચવાય છે', en: 'What is saved in your browser' },
       p: [
         {
-          gu: 'જ્યારે તમે “My Trip” માં સ્થળો ઉમેરો છો, ત્યારે તમારી પસંદ કરેલી જગ્યાઓ, મુસાફરોની વિગતો અને શરૂઆતનું સ્થળ તમારા ઉપકરણના બ્રાઉઝર સ્ટોરેજ (localStorage) માં સચવાય છે. આ માહિતી અમારા સુધી પહોંચતી નથી.',
-          en: 'When you add places to “My Trip”, your chosen places, traveller details and starting point are saved in your device’s browser storage (localStorage). This information never reaches us.',
+          gu: 'Custom Trip Builder માં પસંદ કરેલા સ્થળો, પ્રવાસનું નામ, તારીખો, પ્રવાસીઓની સંખ્યા, મુસાફરીનું માધ્યમ, તમે દાખલ કરેલા બજેટના અંદાજ, બુકિંગના નામ/રેફરન્સ/તારીખ/સંપર્ક, પ્રવાસ નોંધ, ઇમરજન્સી સંપર્કનું નામ અને ફોન નંબર તથા ચેકલિસ્ટ તમારા ઉપકરણના browser localStorage માં સચવાય છે. City Explorer માં પસંદ કરેલા સ્ટોપ્સ પણ સ્થાનિક સ્ટોરેજમાં સચવાય છે.',
+          en: 'The Custom Trip Builder stores selected places, trip name, dates, traveller count, travel mode, your budget estimates, booking names/references/dates/contact details, travel notes, emergency contact name and phone number, and checklist items in browser localStorage on your device. City Explorer selections are also stored locally.',
         },
         {
-          gu: 'તમે બ્રાઉઝરનો ડેટા સાફ કરશો તો આ માહિતી કાઢી નંખાશે. અન્ય ઉપકરણ સાથે તે આપમેળે સમન્વયિત થતી નથી.',
-          en: 'If you clear your browser data, this information is removed. It does not sync automatically to other devices.',
+          gu: 'આ પ્રવાસની વિગતો અમારા સર્વર પર મોકલાતી નથી અને આ સાઇટ localStorage ડેટાને પોતે એન્ક્રિપ્ટ કરતી નથી. તમારા બ્રાઉઝર પ્રોફાઇલ અથવા ઉપકરણનો ઍક્સેસ ધરાવતી વ્યક્તિ આ માહિતી જોઈ શકે છે; તેથી પાસવર્ડ અથવા પેમેન્ટ કાર્ડની વિગતો અહીં સંગ્રહશો નહીં.',
+          en: 'These trip details are not sent to our server, and this site does not encrypt its localStorage data. Someone with access to your browser profile or device may be able to view it, so do not store passwords or payment-card details here.',
+        },
+        {
+          gu: 'બ્રાઉઝરનું site data સાફ કરવાથી આ ઉપકરણમાં સચવાયેલો પ્રવાસ ડેટા કાઢી શકાય છે. ડેટા બીજા ઉપકરણ સાથે આપમેળે સમન્વય (sync) કે ક્લાઉડ બેકઅપ થતો નથી. અગાઉ અલગ યાદીમાં સચવાયેલા સ્થળો Custom Trip Builder ખોલતાં ત્યાં ખસેડાય છે; City Explorer ના સ્ટોપ્સ સંબંધિત શહેરના પેજમાં જ રહે છે.',
+          en: 'Clearing this site’s browser data can remove trip information saved on this device. There is no automatic cross-device sync or cloud backup. Previously saved destination selections are moved into the Custom Trip Builder when it is opened; City Explorer stops remain associated with their city pages.',
         },
       ],
     },
@@ -67,17 +71,26 @@ export function PrivacyPage() {
       h: { gu: 'સંપર્ક કરતી વખતે', en: 'When you contact us' },
       p: [
         {
-          gu: 'Contact પેજ પરનું ફોર્મ તમારા ઉપકરણની ઇમેઇલ એપ ખોલે છે. તમે જે લખો અને મોકલો તે ફક્ત તમારા ઇમેઇલ સરનામા સાથે અમને મળે છે. અમે તેનો ઉપયોગ ફક્ત તમારા સંદેશનો જવાબ આપવા અથવા સુધારો કરવા માટે કરીએ છીએ.',
-          en: 'The form on the Contact page opens your device’s email app. What you write and send reaches us along with your email address. We use it only to reply to your message or to make a correction.',
+          gu: 'Contact પેજ પર સંપર્ક ઇમેઇલ સેટ હોય ત્યારે જ ઇમેઇલ લિંક દેખાય છે; તે તમારા ઉપકરણની ઇમેઇલ એપ ખોલે છે. તમે મોકલવાનું નક્કી કરેલો સંદેશ જ અમને મળે છે.',
+          en: 'An email contact link appears on the Contact page only when a contact address is configured. It opens your device’s email app; we receive only what you choose to send.',
         },
       ],
     },
     {
-      h: { gu: 'Google Maps અને WhatsApp વાપરતી વખતે', en: 'When you use Google Maps or WhatsApp' },
+      h: { gu: 'Google Maps વાપરતી વખતે', en: 'When you use Google Maps' },
       p: [
         {
-          gu: 'કેટલાંક સ્થળોના પેજ પર Google Maps નો નકશો સીધો દેખાય છે. નકશો લોડ થાય ત્યારે તમારું બ્રાઉઝર Google સાથે જોડાય છે અને Google ને તમારું IP સરનામું તથા ઉપકરણ સંબંધિત તકનીકી માહિતી મળી શકે છે. નકશો અથવા રૂટ ખોલતાં પસંદ કરેલું સ્થળ Google ને મોકલાય છે અને Google ની પોતાની ગોપનીયતા નીતિ લાગુ પડે છે.',
-          en: 'Some destination pages display an embedded Google Maps map. When it loads, your browser connects directly to Google, which may receive your IP address and device-related technical information. Opening a map or route sends the selected place to Google, and Google’s own privacy policy applies.',
+          gu: 'કેટલાંક સ્થળોના પેજ પર Google Maps નો નકશો સીધો દેખાય છે. નકશો લોડ થાય ત્યારે તમારું બ્રાઉઝર Google સાથે જોડાય છે અને Google ને તમારું IP સરનામું તથા ઉપકરણ સંબંધિત તકનીકી માહિતી મળી શકે છે. નકશો અથવા રૂટ ખોલતાં પસંદ કરેલું સ્થળ અને રૂટની વિગતો Google ને મોકલાય છે અને Google ની પોતાની ગોપનીયતા નીતિ લાગુ પડે છે.',
+          en: 'Some destination pages display an embedded Google Maps map. When it loads, your browser connects directly to Google, which may receive your IP address and device-related technical information. Opening a map or route sends the selected place and route details to Google, and Google’s own privacy policy applies.',
+        },
+      ],
+    },
+    {
+      h: { gu: 'WhatsApp પર પ્રવાસ શેર કરવો', en: 'Sharing a trip through WhatsApp' },
+      p: [
+        {
+          gu: 'તમે Custom Trip Builder માં WhatsApp બટન દબાવો ત્યારે WhatsApp માં મોકલવા માટે પ્રવાસનું નામ, તારીખ, પ્રવાસીઓની સંખ્યા, દિવસ પ્રમાણે પસંદ કરેલા સ્થળો, બજેટના આંકડા અને Google Maps રૂટની લિંક તૈયાર થાય છે. બુકિંગ રેફરન્સ, બુકિંગ સંપર્ક, પ્રવાસ નોંધ, ઇમરજન્સી સંપર્ક અને ચેકલિસ્ટ આ શેર ટેક્સ્ટમાં સામેલ થતા નથી. WhatsApp ખોલવું અને સંદેશ મોકલવો બંને તમે જાતે શરૂ કરો છો; મોકલતાં પહેલાં તૈયાર કરેલો સંદેશ જોઈ શકો છો. મોકલ્યા પછી WhatsApp ની પોતાની નીતિ લાગુ પડે છે.',
+          en: 'When you press the WhatsApp button in the Custom Trip Builder, the prepared message contains your trip name, date, traveller count, day-by-day selected places, budget figures and a Google Maps route link. Booking references, booking contacts, travel notes, emergency contacts and checklist items are excluded. You initiate opening WhatsApp and sending the message yourself, and can review the prepared text before sending. WhatsApp’s own policies apply after you send it.',
         },
       ],
     },
@@ -227,8 +240,8 @@ export function TermsPage() {
       h: { gu: 'યુઝર સામગ્રી', en: 'User content' },
       p: [
         {
-          gu: 'આ સાઇટ પર ખાતું, કોમેન્ટ કે યુઝર દ્વારા મૂકેલી સામગ્રી નથી. “My Trip” ની વિગતો ફક્ત તમારા બ્રાઉઝરમાં સચવાય છે (ગોપનીયતા નીતિ જુઓ).',
-          en: 'There are no accounts, comments or user-submitted content on this site. “My Trip” details are saved only in your own browser (see the Privacy Policy).',
+          gu: 'આ સાઇટ પર ખાતું, કોમેન્ટ કે યુઝર દ્વારા મૂકેલી સામગ્રી નથી. Custom Trip Builder ની વિગતો ફક્ત તમારા બ્રાઉઝરમાં સચવાય છે (ગોપનીયતા નીતિ જુઓ).',
+          en: 'There are no accounts, comments or user-submitted content on this site. Custom Trip Builder details are saved only in your own browser (see the Privacy Policy).',
         },
       ],
     },
@@ -387,7 +400,7 @@ export function AboutPage() {
     {
       h: { gu: 'તમે અહીં શું કરી શકો', en: 'What you can do here' },
       list: [
-        { gu: 'સ્થળો જુઓ અને પોતાની “My Trip” યાદી બનાવો.', en: 'Browse places and build your own “My Trip” list.' },
+        { gu: 'સ્થળો જુઓ અને Custom Trip Builder માં તમારી પ્રવાસ યાદી બનાવો.', en: 'Browse places and build your itinerary in the Custom Trip Builder.' },
         { gu: 'તૈયાર ટ્રિપ પ્લાનમાંથી પ્રવાસ પસંદ કરો.', en: 'Pick a journey from ready-made trip plans.' },
         { gu: 'બજેટ કેલ્ક્યુલેટરથી ખર્ચનો અંદાજ કાઢો.', en: 'Estimate costs with the budget calculator.' },
         { gu: 'ખોરાક, સુવિધાઓ અને મુસાફરી સલામતીની માહિતી જુઓ.', en: 'Read about food, facilities and travel safety.' },

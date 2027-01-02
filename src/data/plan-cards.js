@@ -21,7 +21,7 @@ const GIR_PRICE = {
 };
 const SOU_WARN = { gu: 'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ.', en: 'Statue of Unity is closed on Mondays.' };
 
-// r = route label (gu/en) shown with arrows; stops = destination slugs (also used for Map and My Trip).
+// r = route label (gu/en) shown with arrows; stops = destination slugs (also used for Map and Custom Trip Builder).
 const P = (id, region, gu, en, stops, extra = {}) => ({ id, region, route: { gu, en }, stops, ...extra });
 
 const basePlanCards = [

@@ -841,25 +841,19 @@ const extra = {
     "en": "Entry / permit / other total (₹)"
   },
   "addTrip": {
-    "gu": "મારી ટ્રિપમાં ઉમેરો",
-    "en": "Add to my trip"
+    "gu": "કસ્ટમ ટ્રિપમાં ઉમેરો",
+    "en": "Add to custom trip"
   },
   "inTrip": {
-    "gu": "મારી ટ્રિપમાં છે",
-    "en": "In my trip"
+    "gu": "કસ્ટમ ટ્રિપમાં ઉમેર્યું",
+    "en": "In custom trip"
   },
   "removeTrip": {
     "gu": "કાઢો",
     "en": "Remove"
   },
-  "myTrip": {
-    "gu": "મારી ટ્રિપ",
-    "en": "My trip"
-  },
-  "myTripSub": {
-    "gu": "સ્થળો પસંદ કરો, તારીખ અને પ્રવાસીઓ નક્કી કરો, રૂટ જુઓ.",
-    "en": "Choose destinations, set the date and travellers, and view the route."
-  },
+  "myTrip": { "gu": "કસ્ટમ ટ્રિપ બિલ્ડર", "en": "Custom Trip Builder" },
+  "myTripSub": { "gu": "તમારો ગુજરાત પ્રવાસ કાર્યક્રમ બનાવો અને સાચવો", "en": "Build and save your Gujarat itinerary" },
   "tripDetails": {
     "gu": "ટ્રિપની વિગતો",
     "en": "Trip details"

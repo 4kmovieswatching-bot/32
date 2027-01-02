@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, FileDown, GripVertical, MapPin, MapPinned, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Eye, FileDown, GripVertical, MapPin, MapPinned, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
 import { useLang } from '../lib/i18n';
 import { useTrip } from '../lib/trip';
 import { destinations } from '../data/destinations';
@@ -67,7 +67,6 @@ const TEXT = {
   hidePreview:{en:'Hide preview',gu:'ઝલક બંધ કરો'},
   previewDateMissing:{en:'Date not set',gu:'તારીખ નક્કી નથી'},
   addPlacesMobile:{en:'Add places',gu:'સ્થળો ઉમેરો'},
-  saveMyTrip:{en:'Save to My Trip',gu:'My Trip માં સેવ કરો'},
   kicker:{en:'YOUR TRIP, BEAUTIFULLY ORGANISED',gu:'તમારી સફર, સુંદર રીતે ગોઠવેલી'},
   sectionNav:{en:'Trip planning sections',gu:'પ્રવાસ આયોજન વિભાગો'},
   routeKicker:{en:'01 / YOUR ROUTE',gu:'01 / તમારો રૂટ'},
@@ -82,8 +81,9 @@ const TEXT = {
   dragToReorder:{en:'Drag to reorder',gu:'ક્રમ બદલવા ખેંચો'},
   removeBooking:{en:'Remove booking',gu:'બુકિંગ દૂર કરો'},
   print:{en:'Print',gu:'પ્રિન્ટ'},
-  pdf:{en:'PDF',gu:'PDF'},
+  pdf:{en:'Print / Save as PDF',gu:'પ્રિન્ટ / PDF તરીકે સાચવો'},
   sharePlan:{en:'Share your plan',gu:'તમારો પ્લાન શેર કરો'},
+  sharePrivacyNote:{en:'WhatsApp shares your trip name, dates, travellers, places and budget only. Booking references, contact details, notes, emergency contacts and checklist items stay on this device.',gu:'WhatsApp પર ફક્ત પ્રવાસનું નામ, તારીખ, પ્રવાસીઓ, સ્થળો અને બજેટ શેર થાય છે. બુકિંગ રેફરન્સ, સંપર્ક વિગતો, નોંધ, ઇમરજન્સી સંપર્ક અને ચેકલિસ્ટ આ ડિવાઇસમાં જ રહે છે.'},
   whatsapp:{en:'WhatsApp',gu:'WhatsApp'},
   add:{en:'Add place',gu:'સ્થળ ઉમેરો'},
   added:{en:'Added',gu:'ઉમેર્યું'},
@@ -101,9 +101,6 @@ const TEXT = {
   clear:{en:'Clear trip',gu:'ટ્રિપ સાફ કરો'},
   noBudget:{en:'No budget entered yet',gu:'હજુ બજેટ દાખલ કર્યું નથી'},
   copied:{en:'Share link copied',gu:'શેર લિંક કૉપી થઈ'},
-  addToMyTrip:{en:'Save to My Trip',gu:'My Trip માં સેવ કરો'},
-  addedToMyTrip:{en:'Places added to My Trip.',gu:'સ્થળો My Trip માં ઉમેરાઈ ગયાં.'},
-  myTrip:{en:'Open My Trip',gu:'My Trip ખોલો'},
   budgetCalculator:{en:'Detailed Budget Calculator',gu:'વિગતવાર બજેટ કેલ્ક્યુલેટર'},
 };
 const t = (obj,lang) => obj[lang] || obj.en;
@@ -135,7 +132,7 @@ const blankBudget = {transport:'',stay:'',food:'',tickets:'',other:''};
 
 export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle=null,initialPlanSlug=''}) {
   const {lang,lp} = useLang();
-  const {toggle:toggleMyTrip,setInfo:setMyTripInfo} = useTrip();
+  const {trip:legacyTrip,info:legacyInfo,loaded:legacyLoaded,toggle:clearLegacyTrip} = useTrip();
   const tx = (obj) => t(obj,lang);
   const validInitial = initialStops.filter((s) => destinations.some((d) => d.slug === s.slug));
   const [stops,setStops] = useState(validInitial.map((s,i) => ({slug:s.slug,day:Math.max(0,Number(s.day)||0),id:s.slug+'-'+i})));
@@ -159,7 +156,6 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [saveState,setSaveState] = useState('saving');
   const [showTripPreview,setShowTripPreview] = useState(false);
   const [shareStatus,setShareStatus] = useState('');
-  const [addedToMyTrip,setAddedToMyTrip] = useState(false);
   const [mapOpen,setMapOpen] = useState(false);
   const [mapDay,setMapDay] = useState('all');
   const storageKey = 'gujarat-trip-planner-v2-' + (initialPlanSlug || (initialStops.length ? initialStops.map((s)=>s.slug+'-'+s.day).join('-')+'-'+initialDays : 'custom'));
@@ -177,27 +173,58 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const perPerson = travellers > 0 ? totalBudget/travellers : totalBudget;
 
   useEffect(() => {
+    if (!legacyLoaded) return;
     try {
       const raw = window.localStorage.getItem(storageKey);
-      if (raw) {
-        const data = JSON.parse(raw);
-        const storedDays = Number.isFinite(Number(data.days)) ? Math.max(1,Math.min(14,Number(data.days))) : Math.max(1,Math.min(14,Number(initialDays)||2));
-        if (Array.isArray(data.stops)) setStops(data.stops.filter((s) => s && bySlug.has(s.slug)).map((s,i) => ({slug:s.slug,day:Math.max(0,Math.min(storedDays-1,Number(s.day)||0)),id:s.id || s.slug+'-'+i})));
-        setDays(storedDays);
-        if (typeof data.tripName==='string') setTripName(data.tripName);
-        if (typeof data.startDate==='string') setStartDate(data.startDate);
-        if (Number.isFinite(Number(data.travellers))) setTravellers(Math.max(1,Math.min(50,Number(data.travellers))));
-        if (['driving','transit','walking','bicycling'].includes(data.mode)) setMode(data.mode);
-        if (data.budget && typeof data.budget==='object') setBudget(Object.fromEntries(Object.keys(blankBudget).map((key)=>[key,String(data.budget[key] ?? '')])));
-        if (Array.isArray(data.bookings)) setBookings(data.bookings.filter((b)=>b && typeof b==='object').map((b,i)=>({id:String(b.id || 'booking-'+i),name:String(b.name || ''),reference:String(b.reference || ''),date:String(b.date || ''),contact:String(b.contact || '')})));
-        if (typeof data.notes==='string') setNotes(data.notes);
-        if (typeof data.emergencyName==='string') setEmergencyName(data.emergencyName);
-        if (typeof data.emergencyPhone==='string') setEmergencyPhone(data.emergencyPhone);
-        if (Array.isArray(data.tasks)) setTasks(data.tasks.filter((task)=>task && typeof task==='object' && task.id).map((task)=>({...task,done:!!task.done,label:task.label || ''})));
+      const data = raw ? JSON.parse(raw) : null;
+      const storedDays = Number.isFinite(Number(data?.days)) ? Math.max(1,Math.min(14,Number(data.days))) : Math.max(1,Math.min(14,Number(initialDays)||2));
+      let restoredStops = Array.isArray(data?.stops)
+        ? data.stops.filter((s) => s && bySlug.has(s.slug)).map((s,i) => ({slug:s.slug,day:Math.max(0,Math.min(storedDays-1,Number(s.day)||0)),id:s.id || s.slug+'-'+i}))
+        : validInitial.map((s,i) => ({slug:s.slug,day:Math.max(0,Math.min(storedDays-1,Number(s.day)||0)),id:s.slug+'-'+i}));
+      // Move old destination picks into the default builder only; City Explorer stop IDs stay untouched.
+      if (storageKey === 'gujarat-trip-planner-v2-custom' && legacyTrip.length) {
+        const present = new Set(restoredStops.map((s) => s.slug));
+        const additions = legacyTrip.filter((slug) => bySlug.has(slug) && !present.has(slug)).slice(0, Math.max(0, 10 - restoredStops.length));
+        restoredStops = [...restoredStops, ...additions.map((slug,i) => ({slug,day:0,id:'legacy-'+slug+'-'+i}))];
+        const migratedSlugs = legacyTrip.filter((slug) => restoredStops.some((s) => s.slug === slug));
+        if (migratedSlugs.length) {
+          const migratedData = {
+            ...(data && typeof data === 'object' ? data : {}),
+            stops: restoredStops, days: storedDays,
+            tripName: typeof data?.tripName === 'string' ? data.tripName : (lang === 'gu' ? 'મારી ગુજરાત સફર' : 'My Gujarat Journey'),
+            startDate: typeof data?.startDate === 'string' ? data.startDate : (legacyInfo?.date || ''),
+            travellers: Number.isFinite(Number(data?.travellers)) && Number(data.travellers) > 0 ? Math.max(1,Math.min(50,Number(data.travellers))) : Math.max(1,Math.min(50,Number(legacyInfo?.trav) || 2)),
+            mode: ['driving','transit','walking','bicycling'].includes(data?.mode) ? data.mode : 'driving',
+            budget: data?.budget && typeof data.budget === 'object' ? data.budget : blankBudget,
+            bookings: Array.isArray(data?.bookings) ? data.bookings : [],
+            notes: typeof data?.notes === 'string' ? data.notes : '',
+            emergencyName: typeof data?.emergencyName === 'string' ? data.emergencyName : '',
+            emergencyPhone: typeof data?.emergencyPhone === 'string' ? data.emergencyPhone : '',
+            tasks: Array.isArray(data?.tasks) ? data.tasks : defaultTasks,
+          };
+          // Save the new copy before clearing only the migrated old destination picks.
+          window.localStorage.setItem(storageKey, JSON.stringify(migratedData));
+          migratedSlugs.forEach((slug) => clearLegacyTrip(slug, false));
+        }
       }
+      setStops(restoredStops);
+      setDays(storedDays);
+      if (typeof data?.tripName === 'string') setTripName(data.tripName);
+      else if (storageKey === 'gujarat-trip-planner-v2-custom' && legacyTrip.length) setTripName(lang === 'gu' ? 'મારી ગુજરાત સફર' : 'My Gujarat Journey');
+      if (typeof data?.startDate === 'string') setStartDate(data.startDate);
+      else if (storageKey === 'gujarat-trip-planner-v2-custom' && legacyTrip.length) setStartDate(legacyInfo?.date || '');
+      if (Number.isFinite(Number(data?.travellers)) && Number(data.travellers) > 0) setTravellers(Math.max(1,Math.min(50,Number(data.travellers))));
+      else if (storageKey === 'gujarat-trip-planner-v2-custom' && legacyTrip.length) setTravellers(Math.max(1,Math.min(50,Number(legacyInfo?.trav) || 2)));
+      if (['driving','transit','walking','bicycling'].includes(data?.mode)) setMode(data.mode);
+      if (data?.budget && typeof data.budget === 'object') setBudget(Object.fromEntries(Object.keys(blankBudget).map((key)=>[key,String(data.budget[key] ?? '')])));
+      if (Array.isArray(data?.bookings)) setBookings(data.bookings.filter((b)=>b && typeof b==='object').map((b,i)=>({id:String(b.id || 'booking-'+i),name:String(b.name || ''),reference:String(b.reference || ''),date:String(b.date || ''),contact:String(b.contact || '')})));
+      if (typeof data?.notes==='string') setNotes(data.notes);
+      if (typeof data?.emergencyName==='string') setEmergencyName(data.emergencyName);
+      if (typeof data?.emergencyPhone==='string') setEmergencyPhone(data.emergencyPhone);
+      if (Array.isArray(data?.tasks)) setTasks(data.tasks.filter((task)=>task && typeof task==='object' && task.id).map((task)=>({...task,done:!!task.done,label:task.label || ''})));
     } catch {}
     setHydrated(true);
-  },[storageKey,bySlug]);
+  },[storageKey,bySlug,legacyLoaded,legacyTrip,legacyInfo,clearLegacyTrip,lang]);
 
   useEffect(() => {
     if (!hydrated) return;
@@ -271,9 +298,6 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       ...Object.entries(budget).filter(([,value]) => Number(value) > 0).map(([key,value]) => tx(TEXT[key]) + ': ' + currency(value)),
       (gu ? 'અંદાજિત કુલ: ' : 'Estimated total: ') + currency(totalBudget),
       (gu ? 'દરેક વ્યક્તિ દીઠ: ' : 'Per person: ') + currency(perPerson),
-      bookings.length ? (gu ? 'બુકિંગ:' : 'Bookings:') : '',
-      ...bookings.map((b) => [b.name,b.reference,b.date,b.contact].filter(Boolean).join(' · ')).filter(Boolean),
-      notes ? (gu ? 'નોંધ: ' : 'Notes: ') + notes : '',
       (gu ? 'Google Maps રૂટ: ' : 'Google Maps route: ') + allMapUrl,
     ];
     return lines.filter(Boolean).join('\n');
@@ -288,14 +312,6 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const printTrip = () => { if (stops.length) window.print(); };
   // Browsers can create a real PDF from the print dialog (Save as PDF).
   const exportPdf = () => { if (stops.length) window.print(); };
-
-  const addToMyTrip = () => {
-    const slugs = Array.from(new Set(stops.map((stop) => stop.slug)));
-    if (!slugs.length) return;
-    slugs.forEach((slug) => toggleMyTrip(slug, true));
-    setMyTripInfo({date:startDate,trav:String(travellers)});
-    setAddedToMyTrip(true);
-  };
 
   return (
     <main className="tp-workbench">
@@ -314,10 +330,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             <label>{tx(TEXT.mode)}<select value={mode} onChange={(e)=>setMode(e.target.value)}><option value="driving">{tx(TEXT.driving)}</option><option value="transit">{tx(TEXT.transit)}</option><option value="walking">{tx(TEXT.walking)}</option><option value="bicycling">{tx(TEXT.bicycling)}</option></select></label>
           </div>
           <div className="tp-workbench-integrations">
-            <button type="button" className="tp-outline-button tp-save-to-my-trip" onClick={addToMyTrip} disabled={!stops.length}>{tx(TEXT.addToMyTrip)}</button>
-            <Link className="tp-outline-button" href={lp('/my-trip')}>{tx(TEXT.myTrip)} <ArrowUpRight size={14}/></Link>
             <Link className="tp-outline-button" href={lp('/budget-calculator')}>{tx(TEXT.budgetCalculator)} <ArrowUpRight size={14}/></Link>
-            {addedToMyTrip ? <span role="status">{tx(TEXT.addedToMyTrip)}</span> : null}
           </div>
         </div>
       </header>
@@ -372,6 +385,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
                 <button type="button" className="tp-share-pdf" onClick={exportPdf} disabled={!stops.length}><FileDown size={18}/><span>{tx(TEXT.pdf)}</span></button>
                 <button type="button" className="tp-share-whatsapp" onClick={shareWhatsApp} disabled={!stops.length}><WhatsAppBrandIcon/><span>{tx(TEXT.whatsapp)}</span></button>
               </div>
+              <p className="tp-workbench-hint">{tx(TEXT.sharePrivacyNote)}</p>
             </div>
             {shareStatus ? <p className={'tp-share-status '+(shareStatus==='opened'?'is-success':'is-error')} role="status" aria-live="polite">{shareStatus==='opened' ? (lang==='gu'?'WhatsApp ખોલવામાં આવ્યું.':'WhatsApp opened.') : (lang==='gu'?'WhatsApp ખોલી શકાયું નથી. ફરી પ્રયાસ કરો.':'WhatsApp could not be opened. Please try again.')}</p> : null}
           </section> : null}
@@ -436,7 +450,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       <div className="tp-workbench-footer"><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
       <div className="tp-mobile-actions" role="group" aria-label={lang==='gu'?'પ્રવાસના ઝડપી વિકલ્પો':'Quick trip actions'}>
         <button type="button" onClick={()=>{setTab('itinerary');setShowPlaces(true);document.querySelector('.tp-workbench-main')?.scrollIntoView({behavior:'smooth',block:'start'});}}><Plus size={17}/>{tx(TEXT.addPlacesMobile)}</button>
-        <button type="button" onClick={addToMyTrip} disabled={!stops.length}><Save size={17}/>{tx(TEXT.saveMyTrip)}</button>
+        <button type="button" onClick={()=>{setTab('itinerary');setShowTripPreview(true);document.querySelector('.tp-workbench-main')?.scrollIntoView({behavior:'smooth',block:'start'});}} disabled={!stops.length}><Eye size={17}/>{tx(TEXT.previewTrip)}</button>
       </div>
     </main>
   );

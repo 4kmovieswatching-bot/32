@@ -239,7 +239,7 @@ export function NotFoundView() {
         <div className="actions">
           <Link className="btn" href={paths.home}>{t('goHome')}</Link>
           <Link className="btn alt" href={paths.destinations}>{t('nDest')}</Link>
-          <Link className="btn alt" href={paths.trip}>{t('myTrip')}</Link>
+          <Link className="btn alt" href="/trip-planner/build">{t('myTrip')}</Link>
         </div>
       </div>
     </>

@@ -1,11 +1,11 @@
 // The City Explorer pages and how their saved stops are stored.
-// Saved city stops now live in the shared My Trip store (lib/trip.js). The old per-city keys below
+// Saved city stops now live in the shared browser trip store (lib/trip.js). The old per-city keys below
 // are only read once, to move earlier saves across.
 export const CITY_SLUGS = ['ahmedabad', 'anand', 'bharuch', 'bhavnagar', 'bhuj', 'dwarka', 'gandhidham', 'gandhinagar', 'godhra', 'jamnagar', 'amreli', 'botad', 'gondal', 'kalol', 'jetpur', 'junagadh', 'mahesana', 'morbi', 'nadiad', 'navsari', 'palanpur', 'porbandar', 'patan', 'rajkot', 'somnath', 'surat', 'surendranagar', 'vadodara', 'vapi', 'valsad'];
 
 export const legacyKey = (slug) => `gujarat_travel_my_trip_${slug}_v1`;
 
-// City data is loaded only when needed (migration, My Trip page), so it is not part of every page.
+// City data is loaded only when needed (legacy-key migration), so it is not part of every page.
 const LOADERS = {
   ahmedabad: () => import('../data/ahmedabadData'),
   anand: () => import('../data/anandData'),

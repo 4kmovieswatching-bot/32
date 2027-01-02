@@ -466,10 +466,7 @@ export const I18N = {
     en: "Budget & Maps",
     gu: "બજેટ અને મેપ્સ",
   },
-  myTrip: {
-    en: "My Trip",
-    gu: "મારી ટ્રિપ",
-  },
+  myTrip: { en: "Saved stops", gu: "સાચવેલા સ્ટોપ્સ" },
   langBtn: {
     en: "ગુજરાતી",
     gu: "EN",
@@ -862,10 +859,7 @@ export const I18N = {
     en: "QUICK TRIP TOOLS",
     gu: "ઝડપી ટ્રિપ ટૂલ્સ",
   },
-  addAll: {
-    en: "+ Add All Places to My Trip",
-    gu: "+ બધાં સ્થળો મારી ટ્રિપમાં ઉમેરો",
-  },
+  addAll: { en: "+ Save all stops", gu: "+ બધા સ્ટોપ્સ સાચવો" },
   savedWord: {
     en: "saved",
     gu: "સેવ",
@@ -998,10 +992,7 @@ export const I18N = {
     en: "Find on Maps",
     gu: "મેપ્સ પર શોધો",
   },
-  myTripModalTitle: {
-    en: "My Saved Surat Trip",
-    gu: "મારી સેવ કરેલી સુરત ટ્રિપ",
-  },
+  myTripModalTitle: { en: "Saved stops", gu: "સાચવેલા સ્ટોપ્સ" },
   noSaved: {
     en: "No attractions saved yet.",
     gu: "હજી કોઈ સ્થળ સેવ કર્યું નથી.",
@@ -1026,22 +1017,10 @@ export const I18N = {
     en: "Remove",
     gu: "દૂર કરો",
   },
-  toastSaved: {
-    en: "Saved to My Trip",
-    gu: "મારી ટ્રિપમાં સેવ કર્યું",
-  },
-  toastRemoved: {
-    en: "Removed from My Trip",
-    gu: "મારી ટ્રિપમાંથી દૂર કર્યું",
-  },
-  toastAddedAll: {
-    en: "All places added to My Trip",
-    gu: "બધાં સ્થળો મારી ટ્રિપમાં ઉમેર્યાં",
-  },
-  toastCleared: {
-    en: "My Trip cleared",
-    gu: "મારી ટ્રિપ ખાલી કરી",
-  },
+  ttoastSaved: { en: "Stop saved", gu: "સ્ટોપ સાચવાયો" },
+  ttoastRemoved: { en: "Stop removed", gu: "સ્ટોપ દૂર કર્યો" },
+  ttoastAddedAll: { en: "All stops saved", gu: "બધા સ્ટોપ્સ સાચવ્યા" },
+  ttoastCleared: { en: "Saved stops cleared", gu: "સાચવેલા સ્ટોપ્સ સાફ કર્યા" },
   toastCopied: {
     en: "Plan copied to clipboard",
     gu: "પ્લાન કોપી થયો",

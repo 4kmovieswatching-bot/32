@@ -27,7 +27,7 @@ function groupOf(pathname) {
   if (pathname === '/' || pathname.startsWith('/category')) return 'home';
   if (pathname.startsWith('/destinations')) return 'destinations';
   if (['/cities', '/districts'].some((p) => pathname.startsWith(p))) return 'explore';
-  if (['/trip-planner', '/trip-plans', '/budget-calculator', '/my-trip'].some((p) => pathname.startsWith(p))) return 'plans';
+  if (['/trip-planner', '/budget-calculator'].some((p) => pathname.startsWith(p))) return 'plans';
   if (pathname.startsWith('/ai-assistant')) return 'assistant';
   if (['/food-finder', '/travel-facilities', '/travel-safety', '/blog'].some((p) => pathname.startsWith(p))) return 'guide';
   return '';
@@ -66,7 +66,7 @@ export function buildNavItems(t, tx) {
 
 export function Header() {
   const { t, tx, lang, setLang } = useLang();
-  const { tripCount } = useTrip();
+  const { trip } = useTrip();
   const pathname = stripGu(usePathname() || '/');
   const [open, setOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState('');
@@ -130,7 +130,7 @@ export function Header() {
         </nav>
         <Link className="btn cta" id="cta" href="/trip-planner/build">
           <CalIcon /> {t('plan')}
-          {tripCount ? ' (' + tripCount + ')' : ''}
+          {trip.length ? ' (' + trip.length + ')' : ''}
         </Link>
         <button className="burger" id="burger" type="button" aria-expanded={open} aria-controls="nav" aria-label={t('menuLbl')} onClick={() => setOpen((v) => !v)}>
           ☰

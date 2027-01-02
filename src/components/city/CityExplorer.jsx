@@ -39,9 +39,9 @@ export default function CityExplorer({ city }) {
     setTimeout(() => setToasts((list) => list.filter((x) => x.id !== id)), 2800);
   }, []);
 
-  // ---- saved places: one shared My Trip store (lib/trip.js), so /my-trip and both headers show the same stops ----
+  // ---- saved places: per-city selections remain in the shared browser store ----
   const slug = CITY_META.slug;
-  const { cityStops, cityToggle, cityAdd, cityClear, cityPrune, tripCount, loaded } = useTrip();
+  const { cityStops, cityToggle, cityAdd, cityClear, cityPrune, loaded } = useTrip();
   const validIds = useMemo(() => new Set(ALL_STOPS.map((x) => x.id)), [ALL_STOPS]);
   const stored = cityStops[slug];
   const savedIds = useMemo(() => (stored || []).filter((id) => validIds.has(id)), [stored, validIds]);
@@ -179,7 +179,7 @@ export default function CityExplorer({ city }) {
         }}
         lang={gu ? 'gu' : 'en'}
       >
-        <CityHeader homeHref="/" t={t} tripCount={tripCount} onToggleLang={toggleLang} onOpenFood={openFood} stayUrl={stayUrl} onStay={() => notify('toastStay')} />
+        <CityHeader homeHref="/" t={t} onToggleLang={toggleLang} onOpenFood={openFood} stayUrl={stayUrl} onStay={() => notify('toastStay')} />
         <div className="max-w-[1240px] mx-auto px-4 pt-3 text-sm text-left print:hidden">
           <a href={gu ? '/gu/cities' : '/cities'} className="text-navy font-semibold hover:text-gold transition">← {gu ? 'શહેર પ્રમાણે એક્સપ્લોર' : 'Explore by City'}</a>
         </div>

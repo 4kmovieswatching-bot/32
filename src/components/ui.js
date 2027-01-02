@@ -121,7 +121,7 @@ export function PlanCard({ plan }) {
   );
 }
 
-/** "Add to my trip" + "Plan Your Trip" buttons for a destination. */
+/** Save a destination for the Custom Trip Builder and open the builder. */
 export function TripButtons({ slug }) {
   const { t, lp } = useLang();
   const { has, toggle } = useTrip();
@@ -137,7 +137,7 @@ export function TripButtons({ slug }) {
         className="btn sm"
         onClick={() => {
           toggle(slug, true);
-          router.push(lp(paths.trip));
+          router.push(lp('/trip-planner/build'));
         }}
       >
         <CalIcon /> {t('plan')}

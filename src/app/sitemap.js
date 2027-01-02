@@ -9,7 +9,7 @@ import { SITE_URL } from '../lib/seo';
 export default function sitemap() {
   const base = SITE_URL;
   const staticPaths = [
-    paths.home, paths.destinations, paths.plans, paths.trip, paths.budget,
+    paths.home, paths.destinations, paths.plans, paths.budget,
     paths.food, paths.facilities, paths.safety, paths.blog, paths.about,
     paths.contact, paths.privacy, paths.disclaimer, paths.terms, '/districts', '/road-trips', '/festivals', '/cities', '/surat', '/ahmedabad', '/vadodara', '/porbandar', '/valsad', '/vapi', '/rajkot', '/jamnagar', '/amreli', '/botad', '/gondal', '/kalol', '/jetpur', '/bhavnagar', '/gandhinagar', '/somnath', '/junagadh', '/anand', '/nadiad', '/bhuj', '/gandhidham', '/bharuch', '/godhra', '/palanpur', '/mahesana', '/patan', '/surendranagar', '/navsari', '/morbi', '/dwarka',
   ];
