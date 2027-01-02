@@ -18,6 +18,7 @@ import { HOME_CITIES } from './cities';
 import { planCards } from '../data/trip-planner-plan-cards';
 import { tripPlans } from '../data/trip-planner-trips';
 
+// Festival dates verified against the linked official Gujarat Tourism event pages.
 const HOME_EVENTS = [
   {
     id: 'rann-utsav',
@@ -26,6 +27,7 @@ const HOME_EVENTS = [
     date: { en: '1 November 2026 – 7 March 2027', gu: '1 નવેમ્બર 2026 – 7 માર્ચ 2027' },
     note: { en: 'Official 2026–27 festival season', gu: 'સત્તાવાર 2026–27 ઉત્સવ સીઝન' },
     ends: '2027-03-07',
+    url: 'https://gujarattourism.com/fair-and-festival/rann-utsav.html',
     tone: 'rann',
   },
   {
@@ -35,6 +37,7 @@ const HOME_EVENTS = [
     date: { en: '14 January 2027', gu: '14 જાન્યુઆરી 2027' },
     note: { en: 'International Kite Festival: 10–15 January 2027 in Ahmedabad', gu: 'આંતરરાષ્ટ્રીય પતંગ મહોત્સવ: અમદાવાદમાં 10–15 જાન્યુઆરી 2027' },
     ends: '2027-01-15',
+    url: 'https://gujarattourism.com/fair-and-festival/international-kite-festival.html',
     tone: 'kite',
   },
 ];
@@ -209,7 +212,7 @@ export default function HomePage() {
           <div className="home-events-grid">
             {activeEvents.map((event) => <article className={'home-event-card ' + event.tone} key={event.id}>
               <div className="home-event-art" aria-hidden="true"><span>{event.id === 'rann-utsav' ? 'KUTCH' : 'GUJARAT'}</span></div>
-              <div className="home-event-copy"><span className="home-event-status">{tx({ en: 'NOW / UPCOMING', gu: 'ચાલુ / આવનાર' })}</span><h3>{tx(event.title)}</h3><p className="home-event-place">{tx(event.place)}</p><p className="home-event-date">{tx(event.date)}</p><p className="home-event-note">{tx(event.note)}</p></div>
+              <div className="home-event-copy"><span className="home-event-status">{tx({ en: 'NOW / UPCOMING', gu: 'ચાલુ / આવનાર' })}</span><h3>{tx(event.title)}</h3><p className="home-event-place">{tx(event.place)}</p><p className="home-event-date">{tx(event.date)}</p><p className="home-event-note">{tx(event.note)}</p><a className="home-event-source" href={event.url} target="_blank" rel="noreferrer">{tx({ en: 'Official details', gu: 'સત્તાવાર માહિતી' })} →</a></div>
             </article>)}
           </div>
         </section> : null}
