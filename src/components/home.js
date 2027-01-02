@@ -50,6 +50,26 @@ const HOME_EVENTS = [
     url: 'https://ikf.gujarattourism.com/',
     tone: 'kite',
   },
+  {
+    id: 'surat-litfest',
+    title: { en: 'Surat LitFest', gu: 'સુરત લિટફેસ્ટ' },
+    place: { en: 'Science Centre, Citylight, Surat', gu: 'સાયન્સ સેન્ટર, સિટી લાઇટ, સુરત' },
+    date: { en: '8–10 January 2027 · 10 AM–6 PM', gu: '8–10 જાન્યુઆરી 2027 · સવારે 10–સાંજે 6' },
+    note: { en: 'Three days of literature, conversations, arts and cultural programmes; free entry.', gu: 'સાહિત્ય, ચર્ચા, કલા અને સાંસ્કૃતિક કાર્યક્રમોના ત્રણ દિવસ; પ્રવેશ નિઃશુલ્ક.' },
+    ends: '2027-01-10',
+    url: 'https://srtlitfest.com/',
+    tone: 'culture',
+  },
+  {
+    id: 'somnath-mahotsav',
+    title: { en: 'Somnath Mahotsav', gu: 'સોમનાથ મહોત્સવ' },
+    place: { en: 'Somnath', gu: 'સોમનાથ' },
+    date: { en: '5–6 March 2027', gu: '5–6 માર્ચ 2027' },
+    note: { en: 'A cultural and devotional celebration at the sacred Somnath destination.', gu: 'પવિત્ર સોમનાથ ખાતે સાંસ્કૃતિક અને ભક્તિમય ઉજવણી.' },
+    ends: '2027-03-06',
+    url: 'https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/somnath-mahotsav-2027',
+    tone: 'culture',
+  },
 ];
 
 // Region of a destination for the dropdown groups. Diu (Union Territory) is on the Saurashtra coast.
