@@ -68,6 +68,19 @@ const TEXT = {
   previewDateMissing:{en:'Date not set',gu:'તારીખ નક્કી નથી'},
   addPlacesMobile:{en:'Add places',gu:'સ્થળો ઉમેરો'},
   saveMyTrip:{en:'Save to My Trip',gu:'My Trip માં સેવ કરો'},
+  kicker:{en:'YOUR TRIP, BEAUTIFULLY ORGANISED',gu:'તમારી સફર, સુંદર રીતે ગોઠવેલી'},
+  sectionNav:{en:'Trip planning sections',gu:'પ્રવાસ આયોજન વિભાગો'},
+  routeKicker:{en:'01 / YOUR ROUTE',gu:'01 / તમારો રૂટ'},
+  budgetKicker:{en:'02 / COST PLANNING',gu:'02 / ખર્ચ આયોજન'},
+  bookingsKicker:{en:'03 / TRAVEL DETAILS',gu:'03 / પ્રવાસની વિગતો'},
+  checklistKicker:{en:'04 / GET READY',gu:'04 / તૈયારી કરો'},
+  close:{en:'Close',gu:'બંધ કરો'},
+  moveToDay:{en:'Move to day',gu:'દિવસમાં ખસેડો'},
+  moveUp:{en:'Move up',gu:'ઉપર ખસેડો'},
+  moveDown:{en:'Move down',gu:'નીચે ખસેડો'},
+  removePlace:{en:'Remove place',gu:'સ્થળ દૂર કરો'},
+  dragToReorder:{en:'Drag to reorder',gu:'ક્રમ બદલવા ખેંચો'},
+  removeBooking:{en:'Remove booking',gu:'બુકિંગ દૂર કરો'},
   print:{en:'Print',gu:'પ્રિન્ટ'},
   pdf:{en:'PDF',gu:'PDF'},
   sharePlan:{en:'Share your plan',gu:'તમારો પ્લાન શેર કરો'},
@@ -290,7 +303,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
         <div className="tp-workbench-shell">
           <Link href={lp('/trip-planner')} className="tp-workbench-back"><ArrowLeft size={16}/>{tx(TEXT.back)}</Link>
           <div className="tp-workbench-title-row">
-            <div><span className="tp-workbench-kicker">YOUR TRIP, BEAUTIFULLY ORGANISED</span><h1>{tx(TEXT.title)}</h1><p>{tx(TEXT.intro)}</p></div>
+            <div><span className="tp-workbench-kicker">{tx(TEXT.kicker)}</span><h1>{tx(TEXT.title)}</h1><p>{tx(TEXT.intro)}</p></div>
             <div className={'tp-save-status tp-save-status-'+saveState} role="status" aria-live="polite"><Save size={16}/><span>{saveState==='saved' ? tx(TEXT.save) : saveState==='error' ? tx(TEXT.saveError) : tx(TEXT.saveHint)}</span></div>
           </div>
           <div className="tp-trip-meta-form">
@@ -311,12 +324,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
 
       <div className="tp-workbench-shell tp-workbench-layout">
         <section className="tp-workbench-main">
-          <nav className="tp-workbench-tabs" aria-label="Trip planning sections">
+          <nav className="tp-workbench-tabs" aria-label={tx(TEXT.sectionNav)}>
             {['itinerary','budget','bookings','checklist'].map((id)=> <button key={id} type="button" className={tab===id?'active':''} onClick={()=>setTab(id)}>{tx(TEXT[id])}</button>)}
           </nav>
 
           {tab==='itinerary' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>01 / YOUR ROUTE</span><h2>{tx(TEXT.itinerary)}</h2></div>{stops.length ? <button type="button" className="tp-outline-button" onClick={()=>setShowPlaces((v)=>!v)}><Plus size={15}/>{tx(TEXT.addPlaces)}</button> : null}</div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.routeKicker)}</span><h2>{tx(TEXT.itinerary)}</h2></div>{stops.length ? <button type="button" className="tp-outline-button" onClick={()=>setShowPlaces((v)=>!v)}><Plus size={15}/>{tx(TEXT.addPlaces)}</button> : null}</div>
             <p className="tp-workbench-hint">{tx(TEXT.dragHint)}</p>
             <div className="tp-trip-summary" aria-label={lang==='gu'?'પ્રવાસનો સારાંશ':'Trip summary'}>
               <div><b>{stops.length}</b><span>{tx(TEXT.summarySelected)}</span></div>
@@ -335,17 +348,17 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
                   {label:lang==='gu'?'સલામતી':'Safety',value:factText(place.facts?.safety,lang)},
                 ].filter((item)=>item.value);
                 return <article className={'tp-workbench-stop '+(dragging===stop.slug?'dragging':'')} key={stop.id} draggable onDragStart={()=>setDragging(stop.slug)} onDragEnd={()=>setDragging(null)} onDragOver={(e)=>e.preventDefault()} onDrop={(e)=>{e.preventDefault();e.stopPropagation();if(dragging)movePlace(dragging,dayIndex,stop.slug);setDragging(null);}}>
-                  <span className="tp-stop-grip" aria-label="Drag to reorder"><GripVertical size={16}/></span>
+                  <span className="tp-stop-grip" aria-label={tx(TEXT.dragToReorder)}><GripVertical size={16}/></span>
                   <div className="tp-stop-number">{index+1}</div>
                   <div className="tp-stop-copy"><b>{place.name[lang]}</b><small>{place.district[lang]}</small><Link href={lp(destPath(place.slug))}>{lang==='gu'?'સ્થળની વિગત જુઓ':'Explore destination'} <ArrowUpRight size={12}/></Link>{visitNotes.length ? <details className="tp-stop-visit-tips"><summary>{lang==='gu'?'મુલાકાત પહેલાંની માહિતી':'Timing, season & safety notes'}</summary>{visitNotes.map((note)=><p key={note.label}><b>{note.label}:</b> {note.value}</p>)}</details> : null}</div>
-                  <div className="tp-stop-actions"><select className="tp-stop-day-select" aria-label="Move to day" value={stop.day} onChange={(e)=>movePlace(stop.slug,Number(e.target.value))}>{Array.from({length:days},(_,dayIndex)=><option key={dayIndex} value={dayIndex}>{tx(TEXT.day)} {dayIndex+1}</option>)}</select><button type="button" aria-label="Move up" onClick={()=>shiftPlace(stop.slug,-1)}><ChevronUp size={15}/></button><button type="button" aria-label="Move down" onClick={()=>shiftPlace(stop.slug,1)}><ChevronDown size={15}/></button><button type="button" aria-label="Remove place" onClick={()=>removePlace(stop.slug)}><X size={15}/></button></div>
+                  <div className="tp-stop-actions"><select className="tp-stop-day-select" aria-label={tx(TEXT.moveToDay)} value={stop.day} onChange={(e)=>movePlace(stop.slug,Number(e.target.value))}>{Array.from({length:days},(_,dayIndex)=><option key={dayIndex} value={dayIndex}>{tx(TEXT.day)} {dayIndex+1}</option>)}</select><button type="button" aria-label={tx(TEXT.moveUp)} onClick={()=>shiftPlace(stop.slug,-1)}><ChevronUp size={15}/></button><button type="button" aria-label={tx(TEXT.moveDown)} onClick={()=>shiftPlace(stop.slug,1)}><ChevronDown size={15}/></button><button type="button" aria-label={tx(TEXT.removePlace)} onClick={()=>removePlace(stop.slug)}><X size={15}/></button></div>
                 </article>;
               }) : <div className="tp-workbench-day-empty">{tx(TEXT.dayEmpty)}</div>}
             </section>)}
             {stops.length===0 ? <div className="tp-workbench-empty"><button type="button" className="tp-add-places-primary" onClick={()=>setShowPlaces(true)}><Plus size={22}/><span>{tx(TEXT.addPlaces)}</span></button></div> : null}
             {days<14 ? <button type="button" className="tp-add-day" onClick={()=>changeDays(days+1)}><Plus size={15}/>{tx(TEXT.addDay)}</button> : null}
             {stops.length>=10 ? <p className="tp-workbench-hint">{tx(TEXT.max)}</p> : null}
-            {showPlaces ? <div className="tp-place-picker"><div className="tp-picker-head"><b>{tx(TEXT.addPlaces)}</b><button type="button" onClick={()=>setShowPlaces(false)} aria-label="Close"><X size={17}/></button></div><div className="tp-picker-search"><MapPin size={16}/><input value={placeQuery} onChange={(e)=>setPlaceQuery(e.target.value)} placeholder={tx(TEXT.search)}/></div><div className="tp-picker-grid">{availablePlaces.map((place)=><button type="button" key={place.slug} onClick={()=>addPlace(place.slug)} disabled={stops.length>=10}><span><b>{place.name[lang]}</b><small>{place.district[lang]}</small></span><Plus size={16}/></button>)}</div>{availablePlaces.length===0?<p>{tx(TEXT.noPlaces)}</p>:null}<small>{tx(TEXT.max)}</small></div>:null}
+            {showPlaces ? <div className="tp-place-picker"><div className="tp-picker-head"><b>{tx(TEXT.addPlaces)}</b><button type="button" onClick={()=>setShowPlaces(false)} aria-label={tx(TEXT.close)}><X size={17}/></button></div><div className="tp-picker-search"><MapPin size={16}/><input value={placeQuery} onChange={(e)=>setPlaceQuery(e.target.value)} placeholder={tx(TEXT.search)}/></div><div className="tp-picker-grid">{availablePlaces.map((place)=><button type="button" key={place.slug} onClick={()=>addPlace(place.slug)} disabled={stops.length>=10}><span><b>{place.name[lang]}</b><small>{place.district[lang]}</small></span><Plus size={16}/></button>)}</div>{availablePlaces.length===0?<p>{tx(TEXT.noPlaces)}</p>:null}<small>{tx(TEXT.max)}</small></div>:null}
             <div className="tp-trip-preview-control"><button type="button" disabled={!stops.length} onClick={()=>setShowTripPreview((value)=>!value)}>{showTripPreview ? tx(TEXT.hidePreview) : tx(TEXT.previewTrip)} <ChevronDown size={16}/></button></div>
             {showTripPreview && stops.length ? <section className="tp-trip-preview" aria-label={tx(TEXT.previewTrip)}>
               <div className="tp-trip-preview-top"><div><span>{tx(TEXT.previewTrip)}</span><h3>{tripName}</h3><p>{startDate ? formatDate(startDate) : tx(TEXT.previewDateMissing)} · {travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p></div><b>{stops.length} {tx(TEXT.placesCount)}</b></div>
@@ -364,7 +377,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           </section> : null}
 
           {tab==='budget' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>02 / COST PLANNING</span><h2>{tx(TEXT.budget)}</h2></div><Wallet size={22}/></div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.budgetKicker)}</span><h2>{tx(TEXT.budget)}</h2></div><Wallet size={22}/></div>
             <p className="tp-workbench-hint">{tx(TEXT.budgetNote)}</p>
             <div className="tp-budget-grid">
               {Object.keys(blankBudget).map((key)=><label key={key}>{tx(TEXT[key])}<div className="tp-money-input"><span>₹</span><input type="number" min="0" step="100" value={budget[key]} onChange={(e)=>setBudget((b)=>({...b,[key]:e.target.value}))} placeholder="0"/></div></label>)}
@@ -374,9 +387,9 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           </section>:null}
 
           {tab==='bookings' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>03 / TRAVEL DETAILS</span><h2>{tx(TEXT.bookings)}</h2></div><ClipboardList size={22}/></div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.bookingsKicker)}</span><h2>{tx(TEXT.bookings)}</h2></div><ClipboardList size={22}/></div>
             {bookings.map((booking)=><div className="tp-booking-card" key={booking.id}>
-              <div className="tp-booking-card-head"><b>{booking.name || (lang==='gu'?'નવું બુકિંગ':'New booking')}</b><button type="button" onClick={()=>setBookings((b)=>b.filter((x)=>x.id!==booking.id))} aria-label="Remove booking"><Trash2 size={15}/></button></div>
+              <div className="tp-booking-card-head"><b>{booking.name || (lang==='gu'?'નવું બુકિંગ':'New booking')}</b><button type="button" onClick={()=>setBookings((b)=>b.filter((x)=>x.id!==booking.id))} aria-label={tx(TEXT.removeBooking)}><Trash2 size={15}/></button></div>
               <label>{tx(TEXT.bookingName)}<input value={booking.name} onChange={(e)=>updateBooking(booking.id,'name',e.target.value)}/></label>
               <div className="tp-booking-fields"><label>{tx(TEXT.confirmation)}<input value={booking.reference} onChange={(e)=>updateBooking(booking.id,'reference',e.target.value)}/></label><label>{tx(TEXT.bookingDate)}<input value={booking.date} onChange={(e)=>updateBooking(booking.id,'date',e.target.value)}/></label></div>
               <label>{tx(TEXT.bookingContact)}<input value={booking.contact} onChange={(e)=>updateBooking(booking.id,'contact',e.target.value)}/></label>
@@ -387,7 +400,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           </section>:null}
 
           {tab==='checklist' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>04 / GET READY</span><h2>{tx(TEXT.checklist)}</h2></div><Check size={22}/></div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.checklistKicker)}</span><h2>{tx(TEXT.checklist)}</h2></div><Check size={22}/></div>
             <div className="tp-checklist">{tasks.map((task)=><label key={task.id} className={task.done?'done':''}><input type="checkbox" checked={!!task.done} onChange={()=>toggleTask(task.id)}/><span>{typeof task.label==='string'?task.label:tx(task.label)}</span></label>)}</div>
             <div className="tp-add-task"><input value={newTask} onChange={(e)=>setNewTask(e.target.value)} placeholder={tx(TEXT.taskPlaceholder)} onKeyDown={(e)=>{if(e.key==='Enter'){e.preventDefault();addTask();}}}/><button type="button" onClick={addTask}><Plus size={15}/>{tx(TEXT.addTask)}</button></div>
           </section>:null}
