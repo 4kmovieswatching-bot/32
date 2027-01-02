@@ -1155,3 +1155,7 @@ nav.links>a,.nb,.menu a{font-family:var(--font-poppins),var(--font-gujarati),sys
 .explorer-root [class*="text-[10px]"],.explorer-root [class*="text-[11px]"]{font-size:12px!important;line-height:1.45}
 .explorer-root [class*="text-slate-500"],.explorer-root [class*="text-slate-600"]{color:#4b5b70!important}
 @media(max-width:760px){.home-event-place,.home-event-date,.home-event-note{font-size:13px}}
+
+
+/* One consistent heading family across Home, Destination, City and Trip Planner pages. */
+body :is(h1,h2,h3,h4,h5,h6){font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif!important}
