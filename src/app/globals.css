@@ -1095,3 +1095,12 @@ ul.category-set.district-home{margin:0;padding-left:0;list-style:none}
 .pg-plans .plan-card .pc-plan-type{display:inline-flex;align-self:flex-start;margin:0 0 8px;padding:4px 8px;border:1px solid #c9b58f;border-radius:2px;color:#80643a;font-size:10px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
 :root:not([data-theme="light"]) .pg-plans .plan-card .pc-plan-type,
 :root[data-theme="dark"] .pg-plans .plan-card .pc-plan-type{border-color:#806d4d;color:#e4c995}
+
+
+/* Readability touch-ups for shared navigation and footer. */
+nav.links>a,.nb{font-size:15px;font-weight:650;color:#172b45}
+.menu a{font-size:15px;font-weight:600;color:#172b45}
+footer#ft{font-size:15px;color:rgba(255,255,255,.96)}
+footer#ft .fbrand p,footer#ft .fbot p{font-size:14px;line-height:1.7;color:rgba(255,255,255,.94)}
+footer#ft .fcol a{font-size:15px;color:rgba(255,255,255,.96);line-height:1.6}
+footer#ft .fcol h2{font-size:16px}
