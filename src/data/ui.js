@@ -648,8 +648,8 @@ const extra = {
     "en": "Trip Planner"
   },
   "tripPlannerHome": {
-    "gu": "ટ્રિપ પ્લાનર ખોલો",
-    "en": "Open Trip Planner"
+    "gu": "ટ્રિપ પ્લાનર",
+    "en": "Trip Planner"
   },
   "customTripBuilder": {
     "gu": "કસ્ટમ ટ્રિપ બનાવો",
