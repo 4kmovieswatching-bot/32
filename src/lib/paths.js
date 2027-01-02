@@ -2,7 +2,7 @@
 export const paths = {
   home: '/',
   destinations: '/destinations',
-  plans: '/trip-planner',
+  plans: '/trip-plans',
   budget: '/budget-calculator',
   food: '/food-finder',
   facilities: '/travel-facilities',
