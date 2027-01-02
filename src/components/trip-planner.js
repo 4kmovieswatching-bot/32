@@ -43,7 +43,7 @@ const COPY = {
   addOneMore: { en: 'Choose one more place to create a route.', gu: 'રૂટ બનાવવા એક વધુ સ્થળ પસંદ કરો.' },
   clear: { en: 'Clear', gu: 'સાફ કરો' },
   openMap: { en: 'Open route in Google Maps', gu: 'Google Maps માં રૂટ ખોલો' },
-  fullPlanner: { en: 'Customize this trip', gu: 'આ પ્રવાસ ગોઠવો' },
+  fullPlanner: { en: 'Open in Trip Planner', gu: 'ટ્રિપ પ્લાનરમાં ખોલો' },
   day: { en: 'Day', gu: 'દિવસ' },
   noResults: { en: 'No matching routes. Try another search or region.', gu: 'આ શોધમાં રૂટ મળ્યો નથી. બીજી શોધ અથવા વિસ્તાર અજમાવો.' },
   viewPlan: { en: 'View itinerary', gu: 'પ્રવાસની વિગત' },
@@ -121,8 +121,8 @@ export function TripPlannerPage() {
     return !q || [d.name.en, d.name.gu, d.district.en, d.district.gu].join(' ').toLowerCase().includes(q);
   }), [placeQuery]);
   const chosenPlaces = selected.map((slug) => destinationBySlug.get(slug)).filter(Boolean);
-  const dayGroups = Array.from({ length: Math.min(days, Math.max(1, chosenPlaces.length)) }, (_, i) => []);
-  chosenPlaces.forEach((place, i) => dayGroups[Math.min(dayGroups.length - 1, Math.floor(i * dayGroups.length / chosenPlaces.length))].push(place));
+  const dayGroups = Array.from({ length: days }, () => []);
+  chosenPlaces.forEach((place, i) => dayGroups[Math.min(days - 1, Math.floor(i * days / chosenPlaces.length))].push(place));
   const chosenMap = routeUrl(chosenPlaces.map((d) => d.mapsQuery));
   const togglePlace = (slug) => setSelected((current) => {
     if (current.includes(slug)) return current.filter((x) => x !== slug);
@@ -192,6 +192,39 @@ export function TripPlannerPage() {
           {visibleTrips.length === 0 ? <p className="tp-empty">{tx(COPY.noResults)}</p> : null}
         </section>
 
+        <section className="tp-build-section" id="tp-build">
+          <div className="tp-build-intro">
+            <div className="tp-kicker">{tx(COPY.custom)}</div>
+            <h2>{tx(COPY.customTitle)}</h2>
+            <p>{tx(COPY.customSub)}</p>
+            <div className="tp-build-note"><Sparkles size={17}/><span>{lang === 'gu' ? 'પસંદગી બદલશો તો પ્રવાસનો ક્રમ તરત અપડેટ થશે.' : 'Your outline updates as you choose places.'}</span></div>
+          </div>
+          <div className="tp-builder">
+            <div className="tp-builder-top"><div><span>01 / SELECT</span><h3>{tx(COPY.choose)}</h3></div><b>{selected.length.toString().padStart(2, '0')} <small>{lang === 'gu' ? tx(COPY.selected) : `${placeWord(selected.length, lang)} selected`}</small></b></div>
+            <div className="tp-place-search"><Search size={17}/><input value={placeQuery} onChange={(e) => setPlaceQuery(e.target.value)} placeholder={lang === 'gu' ? 'ગુજરાતનાં 61 સ્થળોમાં શોધો...' : 'Search across 61 Gujarat destinations...'} /></div>
+            <div className="tp-place-list">
+              {placeList.map((d) => {
+                const active = selected.includes(d.slug);
+                const image = IMG[CARD_IMG[d.slug] || d.slug] || d.image;
+                return <button type="button" key={d.slug} className={'tp-place-option ' + (active ? 'selected' : '')} onClick={() => togglePlace(d.slug)}>
+                  <span className="tp-place-thumb" style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}/>
+                  <span className="tp-place-name"><b>{d.name[lang]}</b><small>{d.district[lang]}</small></span>
+                  <span className="tp-place-check">{active ? <Check size={15}/> : <span>+</span>}</span>
+                </button>;
+              })}
+            </div>
+            <div className="tp-builder-controls">
+              <label>{tx(COPY.days)}<select value={days} onChange={(e) => setDays(Number(e.target.value))}>{[1,2,3,4,5,6,7].map((n) => <option key={n} value={n}>{n} {tx(COPY.daysWord)}</option>)}</select></label>
+              <button type="button" className="tp-clear" onClick={() => setSelected([])}><X size={15}/>{tx(COPY.clear)}</button>
+            </div>
+            {selected.length > 0 ? <div className="tp-generated">
+              <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {placeWord(selected.length, lang)} · {days} {tx(COPY.daysWord)}</b></div>
+              <p className="tp-selection-hint">{selected.length >= 10 ? tx(COPY.maxReached) : selected.length === 1 ? tx(COPY.addOneMore) : tx(COPY.selectionHint)}</p>
+              {dayGroups.map((group, i) => group.length ? <div className="tp-generated-day" key={i}><span className="tp-day-label">{tx(COPY.day)} {i + 1}</span><div>{group.map((d) => <span className="tp-generated-stop" key={d.slug}><MapPin size={13}/>{d.name[lang]}</span>)}</div></div> : null)}
+              {selected.length > 0 ? <div className="tp-builder-cta">{selected.length >= 2 ? <a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a> : null}<Link className="tp-button tp-button-outline" href={lp('/trip-planner/build?places='+encodeURIComponent(selected.join(','))+'&days='+days)}>{tx(COPY.fullPlanner)} <ArrowUpRight size={16}/></Link></div> : null}
+            </div> : <div className="tp-builder-empty"><MapPinned size={25}/><b>{lang === 'gu' ? 'તમારી સફર અહીંથી શરૂ થાય છે' : 'Your journey starts here'}</b><span>{lang === 'gu' ? 'ઉપરથી ઓછામાં ઓછાં 2 સ્થળો પસંદ કરો.' : 'Choose places above to see your trip take shape.'}</span></div>}
+          </div>
+        </section>
         <section className="tp-route-section">
           <div className="tp-section-heading tp-route-heading">
             <div><div className="tp-kicker">{tx(COPY.routes)}</div><h2>{lang === 'gu' ? `${tx(COPY.routesTitle)} ફરવાની ${routeCount} રીતો.` : `${tx(COPY.routesTitle)} ${routeCount} ways to explore.`}</h2><p>{tx(COPY.routesSub)}</p></div>
@@ -239,39 +272,7 @@ export function TripPlannerPage() {
           {visibleRoutes.length > 9 ? <button type="button" className="tp-view-more-routes" onClick={() => setShowAllRoutes((v) => !v)}>{showAllRoutes ? tx(COPY.viewNineRoutes) : `${tx(COPY.viewAllRoutes)} ${visibleRoutes.length} ${lang === 'gu' ? 'રૂટ્સ' : 'routes'}`} <ArrowUpRight size={15}/></button> : null}
         </section>
 
-        <section className="tp-build-section" id="tp-build">
-          <div className="tp-build-intro">
-            <div className="tp-kicker">{tx(COPY.custom)}</div>
-            <h2>{tx(COPY.customTitle)}</h2>
-            <p>{tx(COPY.customSub)}</p>
-            <div className="tp-build-note"><Sparkles size={17}/><span>{lang === 'gu' ? 'પસંદગી બદલશો તો પ્રવાસનો ક્રમ તરત અપડેટ થશે.' : 'Your outline updates as you choose places.'}</span></div>
-          </div>
-          <div className="tp-builder">
-            <div className="tp-builder-top"><div><span>01 / SELECT</span><h3>{tx(COPY.choose)}</h3></div><b>{selected.length.toString().padStart(2, '0')} <small>{lang === 'gu' ? tx(COPY.selected) : `${placeWord(selected.length, lang)} selected`}</small></b></div>
-            <div className="tp-place-search"><Search size={17}/><input value={placeQuery} onChange={(e) => setPlaceQuery(e.target.value)} placeholder={lang === 'gu' ? 'ગુજરાતનાં 61 સ્થળોમાં શોધો...' : 'Search across 61 Gujarat destinations...'} /></div>
-            <div className="tp-place-list">
-              {placeList.map((d) => {
-                const active = selected.includes(d.slug);
-                const image = IMG[CARD_IMG[d.slug] || d.slug] || d.image;
-                return <button type="button" key={d.slug} className={'tp-place-option ' + (active ? 'selected' : '')} onClick={() => togglePlace(d.slug)}>
-                  <span className="tp-place-thumb" style={image ? { backgroundImage: 'url("' + thumb(image) + '")' } : undefined}/>
-                  <span className="tp-place-name"><b>{d.name[lang]}</b><small>{d.district[lang]}</small></span>
-                  <span className="tp-place-check">{active ? <Check size={15}/> : <span>+</span>}</span>
-                </button>;
-              })}
-            </div>
-            <div className="tp-builder-controls">
-              <label>{tx(COPY.days)}<select value={days} onChange={(e) => setDays(Number(e.target.value))}>{[1,2,3,4,5,6,7].map((n) => <option key={n} value={n}>{n} {tx(COPY.daysWord)}</option>)}</select></label>
-              <button type="button" className="tp-clear" onClick={() => setSelected([])}><X size={15}/>{tx(COPY.clear)}</button>
-            </div>
-            {selected.length > 0 ? <div className="tp-generated">
-              <div className="tp-generated-heading"><span>YOUR JOURNEY</span><b>{selected.length} {placeWord(selected.length, lang)} · {Math.min(days, selected.length)} {tx(COPY.daysWord)}</b></div>
-              <p className="tp-selection-hint">{selected.length >= 10 ? tx(COPY.maxReached) : selected.length === 1 ? tx(COPY.addOneMore) : tx(COPY.selectionHint)}</p>
-              {dayGroups.map((group, i) => group.length ? <div className="tp-generated-day" key={i}><span className="tp-day-label">{tx(COPY.day)} {i + 1}</span><div>{group.map((d) => <span className="tp-generated-stop" key={d.slug}><MapPin size={13}/>{d.name[lang]}</span>)}</div></div> : null)}
-              {selected.length >= 2 ? <div className="tp-builder-cta"><a className="tp-button tp-button-navy" href={chosenMap} target="_blank" rel="noreferrer">{tx(COPY.openMap)} <ArrowUpRight size={16}/></a><Link className="tp-button tp-button-outline" href={lp('/trip-planner/build?places='+encodeURIComponent(selected.join(','))+'&days='+days)}>{tx(COPY.fullPlanner)} <ArrowUpRight size={16}/></Link></div> : null}
-            </div> : <div className="tp-builder-empty"><MapPinned size={25}/><b>{lang === 'gu' ? 'તમારી સફર અહીંથી શરૂ થાય છે' : 'Your journey starts here'}</b><span>{lang === 'gu' ? 'ઉપરથી ઓછામાં ઓછાં 2 સ્થળો પસંદ કરો.' : 'Choose places above to see your trip take shape.'}</span></div>}
-          </div>
-        </section>
+
         <section className="tp-bottom-cta"><div><span>PLAN LESS. DISCOVER MORE.</span><h2>{tx(COPY.footerLine)}</h2></div><a href="#tp-ready" className="tp-button tp-button-light">{tx(COPY.start)} <ArrowRight size={17}/></a></section>
       </div>
     </main>

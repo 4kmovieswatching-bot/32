@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, Copy, Download, GripVertical, MapPin, MapPinned, MessageCircle, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CalendarDays, Check, ChevronDown, ChevronUp, ClipboardList, FileDown, GripVertical, MapPin, MapPinned, Plus, Printer, Save, Trash2, Wallet, X } from 'lucide-react';
 import { useLang } from '../lib/i18n';
 import { useTrip } from '../lib/trip';
 import { destinations } from '../data/destinations';
@@ -34,7 +34,7 @@ const TEXT = {
   search:{en:'Search all 61 destinations',gu:'બધા 61 સ્થળોમાં શોધો'},
   dragHint:{en:'Drag a place to another day or use the arrows to reorder.',gu:'સ્થળને બીજા દિવસમાં ખેંચો અથવા ક્રમ બદલવા તીરનો ઉપયોગ કરો.'},
   openMaps:{en:'Open live directions in Google Maps',gu:'Google Maps માં લાઇવ દિશા જુઓ'},
-  mapDisclaimer:{en:'The map previews the first stop in the selected view. The stop list follows your selected day; open Google Maps for the complete route and live distance and travel time.',gu:'નકશામાં પસંદ કરેલા દિવસનું પ્રથમ સ્થળ દેખાય છે અને બાજુની યાદીમાં તે દિવસનાં બધા સ્થળો છે. સંપૂર્ણ રૂટ, લાઇવ અંતર અને મુસાફરીનો સમય જોવા Google Maps ખોલો.'},
+  mapDisclaimer:{en:'Open Google Maps for the full route and travel time.',gu:'સંપૂર્ણ રૂટ અને મુસાફરીનો સમય જોવા Google Maps ખોલો.'},
   transport:{en:'Transport',gu:'મુસાફરી'},
   stay:{en:'Stay',gu:'રહેવાનું'},
   food:{en:'Food',gu:'જમવાનું'},
@@ -56,12 +56,35 @@ const TEXT = {
   packing:{en:'Packing & to-do list',gu:'સામાન અને કરવાનાં કામ'},
   addTask:{en:'Add checklist item',gu:'ચેકલિસ્ટમાં ઉમેરો'},
   taskPlaceholder:{en:'Add an item…',gu:'કોઈ વસ્તુ ઉમેરો…'},
-  save:{en:'Saved on this device',gu:'આ ડિવાઇસમાં સેવ થયું'},
-  saveHint:{en:'Your draft is stored in this browser. It is not uploaded to an account.',gu:'તમારો ડ્રાફ્ટ આ બ્રાઉઝરમાં જ સંગ્રહાય છે. કોઈ એકાઉન્ટમાં અપલોડ થતો નથી.'},
-  pdf:{en:'Print trip',gu:'ટ્રિપ પ્રિન્ટ કરો'},
-  export:{en:'Download trip details (.txt)',gu:'ટ્રિપની વિગતો ડાઉનલોડ કરો (.txt)'},
-  copyShare:{en:'Copy share text',gu:'શેર લખાણ કૉપી કરો'},
-  whatsapp:{en:'Share on WhatsApp',gu:'WhatsApp પર શેર કરો'},
+  save:{en:'Saved on this device only',gu:'ફક્ત આ ડિવાઇસમાં સેવ થયું'},
+  saveHint:{en:'Saving on this device…',gu:'આ ડિવાઇસમાં સેવ થઈ રહ્યું છે…'},
+  saveError:{en:'Could not save on this device. Check browser storage settings.',gu:'આ ડિવાઇસમાં સેવ થઈ શક્યું નથી. બ્રાઉઝરની સ્ટોરેજ સેટિંગ તપાસો.'},
+  summarySelected:{en:'Places selected',gu:'પસંદ કરેલ સ્થળો'},
+  summaryDays:{en:'Trip days',gu:'પ્રવાસના દિવસો'},
+  summaryRemaining:{en:'Places you can still add',gu:'હજુ ઉમેરી શકાય તેવા સ્થળો'},
+  plannedPlaces:{en:'places planned',gu:'સ્થળો ગોઠવ્યાં'},
+  previewTrip:{en:'Preview trip',gu:'પ્રવાસની ઝલક'},
+  hidePreview:{en:'Hide preview',gu:'ઝલક બંધ કરો'},
+  previewDateMissing:{en:'Date not set',gu:'તારીખ નક્કી નથી'},
+  addPlacesMobile:{en:'Add places',gu:'સ્થળો ઉમેરો'},
+  saveMyTrip:{en:'Save to My Trip',gu:'My Trip માં સેવ કરો'},
+  kicker:{en:'YOUR TRIP, BEAUTIFULLY ORGANISED',gu:'તમારી સફર, સુંદર રીતે ગોઠવેલી'},
+  sectionNav:{en:'Trip planning sections',gu:'પ્રવાસ આયોજન વિભાગો'},
+  routeKicker:{en:'01 / YOUR ROUTE',gu:'01 / તમારો રૂટ'},
+  budgetKicker:{en:'02 / COST PLANNING',gu:'02 / ખર્ચ આયોજન'},
+  bookingsKicker:{en:'03 / TRAVEL DETAILS',gu:'03 / પ્રવાસની વિગતો'},
+  checklistKicker:{en:'04 / GET READY',gu:'04 / તૈયારી કરો'},
+  close:{en:'Close',gu:'બંધ કરો'},
+  moveToDay:{en:'Move to day',gu:'દિવસમાં ખસેડો'},
+  moveUp:{en:'Move up',gu:'ઉપર ખસેડો'},
+  moveDown:{en:'Move down',gu:'નીચે ખસેડો'},
+  removePlace:{en:'Remove place',gu:'સ્થળ દૂર કરો'},
+  dragToReorder:{en:'Drag to reorder',gu:'ક્રમ બદલવા ખેંચો'},
+  removeBooking:{en:'Remove booking',gu:'બુકિંગ દૂર કરો'},
+  print:{en:'Print',gu:'પ્રિન્ટ'},
+  pdf:{en:'PDF',gu:'PDF'},
+  sharePlan:{en:'Share your plan',gu:'તમારો પ્લાન શેર કરો'},
+  whatsapp:{en:'WhatsApp',gu:'WhatsApp'},
   add:{en:'Add place',gu:'સ્થળ ઉમેરો'},
   added:{en:'Added',gu:'ઉમેર્યું'},
   remove:{en:'Remove',gu:'દૂર કરો'},
@@ -78,13 +101,15 @@ const TEXT = {
   clear:{en:'Clear trip',gu:'ટ્રિપ સાફ કરો'},
   noBudget:{en:'No budget entered yet',gu:'હજુ બજેટ દાખલ કર્યું નથી'},
   copied:{en:'Share link copied',gu:'શેર લિંક કૉપી થઈ'},
-  addToMyTrip:{en:'Add places to My Trip',gu:'સ્થળો My Trip માં ઉમેરો'},
+  addToMyTrip:{en:'Save to My Trip',gu:'My Trip માં સેવ કરો'},
   addedToMyTrip:{en:'Places added to My Trip.',gu:'સ્થળો My Trip માં ઉમેરાઈ ગયાં.'},
   myTrip:{en:'Open My Trip',gu:'My Trip ખોલો'},
   budgetCalculator:{en:'Detailed Budget Calculator',gu:'વિગતવાર બજેટ કેલ્ક્યુલેટર'},
 };
 const t = (obj,lang) => obj[lang] || obj.en;
 const currency = (value) => '₹' + Math.round(Number(value || 0)).toLocaleString('en-IN');
+const formatDate = (value) => { if (!value) return ''; const [year,month,day] = value.split('-'); return year && month && day ? `${day}/${month}/${year}` : value; };
+function WhatsAppBrandIcon() { return <svg aria-hidden="true" viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.066 7.926c0 1.399.366 2.765 1.063 3.965L0 16l4.204-1.102a7.94 7.94 0 0 0 3.79.965h.003c4.367 0 7.926-3.558 7.928-7.926a7.88 7.88 0 0 0-2.324-5.611zM7.997 14.52a6.6 6.6 0 0 1-3.36-.92l-.24-.144-2.495.654.666-2.433-.157-.25a6.58 6.58 0 0 1-1.01-3.5c0-3.64 2.963-6.602 6.604-6.602a6.56 6.56 0 0 1 4.67 1.936 6.56 6.56 0 0 1 1.932 4.672c-.002 3.64-2.964 6.603-6.61 6.603zm3.62-4.946c-.198-.1-1.17-.577-1.352-.643-.181-.066-.313-.1-.445.1-.132.198-.511.643-.627.775-.115.132-.23.149-.428.05-.198-.1-.836-.308-1.592-.982-.588-.524-.985-1.17-1.1-1.368-.116-.198-.012-.305.087-.404.09-.09.198-.231.297-.347.099-.115.132-.198.198-.33.066-.132.033-.248-.017-.347-.05-.099-.445-1.073-.61-1.47-.16-.385-.323-.333-.445-.34l-.38-.007a.73.73 0 0 0-.528.248c-.182.198-.693.677-.693 1.65 0 .974.71 1.915.809 2.047.099.132 1.397 2.133 3.384 2.99.473.204.842.326 1.13.417.474.151.905.13 1.246.079.38-.057 1.17-.479 1.335-.941.165-.462.165-.858.115-.941-.05-.083-.182-.132-.38-.231z"/></svg>; }
 const factText = (fact,lang) => {
   if (!fact) return '';
   const value = fact.text?.[lang] ?? fact.text?.en ?? fact.items?.[lang] ?? fact.items?.en ?? '';
@@ -131,12 +156,13 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   const [newTask,setNewTask] = useState('');
   const [dragging,setDragging] = useState(null);
   const [hydrated,setHydrated] = useState(false);
-  const [saved,setSaved] = useState(false);
+  const [saveState,setSaveState] = useState('saving');
+  const [showTripPreview,setShowTripPreview] = useState(false);
   const [shareStatus,setShareStatus] = useState('');
   const [addedToMyTrip,setAddedToMyTrip] = useState(false);
   const [mapOpen,setMapOpen] = useState(false);
   const [mapDay,setMapDay] = useState('all');
-  const storageKey = 'gujarat-trip-planner-v2-' + (initialPlanSlug || (initialStops.length ? initialStops.map((s)=>s.slug).join('-') : 'custom'));
+  const storageKey = 'gujarat-trip-planner-v2-' + (initialPlanSlug || (initialStops.length ? initialStops.map((s)=>s.slug+'-'+s.day).join('-')+'-'+initialDays : 'custom'));
   const bySlug = useMemo(() => new Map(destinations.map((d) => [d.slug,d])),[]);
   const orderedPlaces = stops.map((s) => bySlug.get(s.slug)).filter(Boolean);
   const query = placeQuery.trim().toLowerCase();
@@ -176,10 +202,16 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
   useEffect(() => {
     if (!hydrated) return;
     const data = {stops,days,tripName,startDate,travellers,mode,budget,bookings,notes,emergencyName,emergencyPhone,tasks};
-    try {
-      window.localStorage.setItem(storageKey,JSON.stringify(data));
-      setSaved(true);
-    } catch { setSaved(false); }
+    setSaveState('saving');
+    const timer = window.setTimeout(() => {
+      try {
+        window.localStorage.setItem(storageKey,JSON.stringify(data));
+        setSaveState('saved');
+      } catch {
+        setSaveState('error');
+      }
+    },180);
+    return () => window.clearTimeout(timer);
   },[hydrated,storageKey,stops,days,tripName,startDate,travellers,mode,budget,bookings,notes,emergencyName,emergencyPhone,tasks]);
 
   const changeDays = (next) => {
@@ -218,6 +250,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
     const next=[...current]; [next[i],next[j]]=[next[j],next[i]]; return next;
   });
   const dayMap = (dayIndex) => mapUrl(grouped[dayIndex].map((s) => bySlug.get(s.slug)?.mapsQuery),mode);
+  const dayDateLabel = (dayIndex) => {
+    if (!startDate) return tx(TEXT.previewDateMissing);
+    const date = new Date(startDate + 'T00:00:00Z');
+    date.setUTCDate(date.getUTCDate() + dayIndex);
+    return formatDate(date.toISOString().slice(0,10));
+  };
   const addBooking = () => setBookings((current) => [...current,{id:String(Date.now()),name:'',reference:'',date:'',contact:''}]);
   const updateBooking = (id,key,value) => setBookings((current) => current.map((b) => b.id===id ? {...b,[key]:value} : b));
   const addTask = () => { if (!newTask.trim()) return; setTasks((current) => [...current,{id:'custom-'+Date.now(),label:{en:newTask,gu:newTask},done:false}]); setNewTask(''); };
@@ -226,7 +264,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
     const gu = lang === 'gu';
     const lines = [
       tripName,
-      startDate ? (gu ? 'તારીખ: ' : 'Start date: ') + startDate : '',
+      startDate ? (gu ? 'તારીખ: ' : 'Start date: ') + formatDate(startDate) : '',
       (gu ? 'પ્રવાસીઓ: ' : 'Travellers: ') + travellers,
       ...grouped.map((group,i) => (gu ? 'દિવસ ' : 'Day ') + (i+1) + ': ' + group.map((s) => bySlug.get(s.slug)?.name[lang] || s.slug).join(', ')).filter((line) => line.split(': ')[1]),
       gu ? 'બજેટની વિગત:' : 'Budget breakdown:',
@@ -240,61 +278,16 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
     ];
     return lines.filter(Boolean).join('\n');
   };
-  const copyShareText = async () => {
-    const text = shareText();
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(text);
-      } else {
-        const field = document.createElement('textarea');
-        field.value = text;
-        field.setAttribute('readonly', '');
-        field.style.position = 'fixed';
-        field.style.opacity = '0';
-        document.body.appendChild(field);
-        field.select();
-        const copied = document.execCommand('copy');
-        field.remove();
-        if (!copied) throw new Error('Clipboard unavailable');
-      }
-      setShareStatus('copied');
-    } catch {
-      setShareStatus('failed');
-    }
-  };
   const shareWhatsApp = () => {
+    if (!stops.length) return;
     const url = 'https://wa.me/?text=' + encodeURIComponent(shareText());
     const popup = window.open(url, '_blank');
-    if (popup) {
-      popup.opener = null;
-      setShareStatus('opened');
-    } else {
-      copyShareText();
-    }
+    if (popup) { popup.opener = null; setShareStatus('opened'); }
+    else setShareStatus('blocked');
   };
-  const exportTrip = () => {
-    const checklist = tasks.map((task) => (task.done ? '[x] ' : '[ ] ') + (typeof task.label === 'string' ? task.label : tx(task.label)));
-    const emergency = [emergencyName, emergencyPhone].filter(Boolean).join(' · ');
-    const content = [
-      shareText(),
-      '',
-      tx(TEXT.emergency) + ': ' + (emergency || '—'),
-      '',
-      tx(TEXT.checklist) + ':',
-      ...(checklist.length ? checklist : ['—']),
-    ].join('\n');
-    const blob = new Blob(['﻿', content], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const anchor = document.createElement('a');
-    const safeName = (tripName || 'gujarat-trip').trim().replace(/[^a-z0-9-]+/gi, '-').replace(/^-+|-+$/g, '') || 'gujarat-trip';
-    anchor.href = url;
-    anchor.download = safeName + '.txt';
-    document.body.appendChild(anchor);
-    anchor.click();
-    anchor.remove();
-    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-  };
-  const printTrip = () => window.print();
+  const printTrip = () => { if (stops.length) window.print(); };
+  // Browsers can create a real PDF from the print dialog (Save as PDF).
+  const exportPdf = () => { if (stops.length) window.print(); };
 
   const addToMyTrip = () => {
     const slugs = Array.from(new Set(stops.map((stop) => stop.slug)));
@@ -310,18 +303,18 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
         <div className="tp-workbench-shell">
           <Link href={lp('/trip-planner')} className="tp-workbench-back"><ArrowLeft size={16}/>{tx(TEXT.back)}</Link>
           <div className="tp-workbench-title-row">
-            <div><span className="tp-workbench-kicker">YOUR TRIP, BEAUTIFULLY ORGANISED</span><h1>{tx(TEXT.title)}</h1><p>{tx(TEXT.intro)}</p></div>
-            <div className="tp-save-status"><Save size={16}/><span>{saved ? tx(TEXT.save) : tx(TEXT.saveHint)}</span></div>
+            <div><span className="tp-workbench-kicker">{tx(TEXT.kicker)}</span><h1>{tx(TEXT.title)}</h1><p>{tx(TEXT.intro)}</p></div>
+            <div className={'tp-save-status tp-save-status-'+saveState} role="status" aria-live="polite"><Save size={16}/><span>{saveState==='saved' ? tx(TEXT.save) : saveState==='error' ? tx(TEXT.saveError) : tx(TEXT.saveHint)}</span></div>
           </div>
           <div className="tp-trip-meta-form">
             <label>{tx(TEXT.tripName)}<input value={tripName} onChange={(e)=>setTripName(e.target.value)} /></label>
-            <label><span><CalendarDays size={14}/>{tx(TEXT.startDate)}</span><input type="date" value={startDate} onChange={(e)=>setStartDate(e.target.value)} /></label>
+            <label><span><CalendarDays size={14}/>{tx(TEXT.startDate)}</span><input type="date" lang="en-GB" value={startDate} onChange={(e)=>setStartDate(e.target.value)} /><small className="tp-date-format">{startDate ? formatDate(startDate) : 'dd/mm/yyyy'}</small></label>
             <label>{tx(TEXT.travellers)}<input type="number" min="1" max="50" value={travellers} onChange={(e)=>setTravellers(Math.max(1,Math.min(50,Number(e.target.value)||1)))} /></label>
             <label>{tx(TEXT.days)}<select value={days} onChange={(e)=>changeDays(e.target.value)}>{Array.from({length:14},(_,i)=>i+1).map((n)=><option key={n} value={n}>{n} {tx(TEXT.daysCount)}</option>)}</select></label>
             <label>{tx(TEXT.mode)}<select value={mode} onChange={(e)=>setMode(e.target.value)}><option value="driving">{tx(TEXT.driving)}</option><option value="transit">{tx(TEXT.transit)}</option><option value="walking">{tx(TEXT.walking)}</option><option value="bicycling">{tx(TEXT.bicycling)}</option></select></label>
           </div>
           <div className="tp-workbench-integrations">
-            <button type="button" className="tp-outline-button" onClick={addToMyTrip} disabled={!stops.length}>{tx(TEXT.addToMyTrip)}</button>
+            <button type="button" className="tp-outline-button tp-save-to-my-trip" onClick={addToMyTrip} disabled={!stops.length}>{tx(TEXT.addToMyTrip)}</button>
             <Link className="tp-outline-button" href={lp('/my-trip')}>{tx(TEXT.myTrip)} <ArrowUpRight size={14}/></Link>
             <Link className="tp-outline-button" href={lp('/budget-calculator')}>{tx(TEXT.budgetCalculator)} <ArrowUpRight size={14}/></Link>
             {addedToMyTrip ? <span role="status">{tx(TEXT.addedToMyTrip)}</span> : null}
@@ -331,15 +324,20 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
 
       <div className="tp-workbench-shell tp-workbench-layout">
         <section className="tp-workbench-main">
-          <nav className="tp-workbench-tabs" aria-label="Trip planning sections">
+          <nav className="tp-workbench-tabs" aria-label={tx(TEXT.sectionNav)}>
             {['itinerary','budget','bookings','checklist'].map((id)=> <button key={id} type="button" className={tab===id?'active':''} onClick={()=>setTab(id)}>{tx(TEXT[id])}</button>)}
           </nav>
 
           {tab==='itinerary' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>01 / YOUR ROUTE</span><h2>{tx(TEXT.itinerary)}</h2></div><button type="button" className="tp-outline-button" onClick={()=>setShowPlaces((v)=>!v)}><Plus size={15}/>{tx(TEXT.addPlaces)}</button></div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.routeKicker)}</span><h2>{tx(TEXT.itinerary)}</h2></div>{stops.length ? <button type="button" className="tp-outline-button" onClick={()=>setShowPlaces((v)=>!v)}><Plus size={15}/>{tx(TEXT.addPlaces)}</button> : null}</div>
             <p className="tp-workbench-hint">{tx(TEXT.dragHint)}</p>
+            <div className="tp-trip-summary" aria-label={lang==='gu'?'પ્રવાસનો સારાંશ':'Trip summary'}>
+              <div><b>{stops.length}</b><span>{tx(TEXT.summarySelected)}</span></div>
+              <div><b>{days}</b><span>{tx(TEXT.summaryDays)}</span></div>
+              <div><b>{Math.max(0,10-stops.length)}</b><span>{tx(TEXT.summaryRemaining)}</span></div>
+            </div>
             {grouped.map((group,dayIndex)=> <section className="tp-workbench-day" key={dayIndex} onDragOver={(e)=>e.preventDefault()} onDrop={(e)=>{e.preventDefault();if(dragging)movePlace(dragging,dayIndex);setDragging(null);}}>
-              <div className="tp-workbench-day-head"><div><span>{tx(TEXT.day)} {String(dayIndex+1).padStart(2,'0')}</span><h3>{lang==='gu'?'દિવસ '+(dayIndex+1):'Day '+(dayIndex+1)}</h3></div><a href={dayMap(dayIndex)} target="_blank" rel="noreferrer"><MapPinned size={14}/>{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a></div>
+              <div className="tp-workbench-day-head"><div><span>{tx(TEXT.day)} {String(dayIndex+1).padStart(2,'0')}</span><h3>{lang==='gu'?'દિવસ '+(dayIndex+1):'Day '+(dayIndex+1)}</h3></div><div className="tp-day-progress"><b>{group.length} {tx(TEXT.plannedPlaces)}</b><span className="tp-day-progress-track"><i style={{width:(stops.length ? (group.length/stops.length)*100 : 0)+'%'}} /></span></div><a className={!group.length?'is-disabled':''} href={group.length ? dayMap(dayIndex) : undefined} aria-disabled={!group.length} tabIndex={group.length ? 0 : -1} onClick={(e)=>{if(!group.length)e.preventDefault();}} target="_blank" rel="noreferrer"><MapPinned size={14}/>{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a></div>
               {startDate ? (() => { const dayDate = new Date(startDate + 'T00:00:00Z'); dayDate.setUTCDate(dayDate.getUTCDate() + dayIndex); const weekday = dayDate.getUTCDay(); const md = (dayDate.getUTCMonth()+1)*100+dayDate.getUTCDate(); const slugs = new Set(group.map((item)=>item.slug)); const warnings = []; if(slugs.has('statue-of-unity') && weekday===1) warnings.push(lang==='gu'?'સ્ટેચ્યુ ઓફ યુનિટી સોમવારે બંધ રહે છે.':'The Statue of Unity is closed on Mondays.'); if(slugs.has('gir-national-park') && md>=616 && md<=1015) warnings.push(lang==='gu'?'ગીર જંગલ સફારી 16 જૂનથી 15 ઓક્ટોબર સુધી બંધ છે.':'Gir Jungle Safari is closed 16 June–15 October.'); if(slugs.has('gir-national-park') && weekday===3) warnings.push(lang==='gu'?'દેવળિયા સફારી પાર્ક દર બુધવારે બંધ છે; ગીર જંગલ સફારીની ઉપલબ્ધતા અલગથી સત્તાવાર પોર્ટલ પર તપાસો.':'Devalia Safari Park is closed every Wednesday; check Gir Jungle Safari availability separately on the official portal.'); if(slugs.has('ambardi-safari-park') && weekday===2) warnings.push(lang==='gu'?'આંબરડી સફારી પાર્ક દર મંગળવારે બંધ છે.':'Ambardi Safari Park is closed every Tuesday.'); if(slugs.has('surat-city') && weekday===1) warnings.push(lang==='gu'?'સુરતનો કિલ્લો અને સાયન્સ સેન્ટર સોમવારે બંધ રહે છે; કિલ્લો કેટલીક જાહેર રજાઓએ પણ બંધ હોઈ શકે છે.':'Surat Fort and Science Centre are closed on Mondays; the Fort may also close on some public holidays.'); if(slugs.has('ahmedabad') && weekday===1) warnings.push(lang==='gu'?'કાંકરિયા લેકફ્રન્ટ અને કમલા નેહરુ ઝૂ સોમવારે બંધ રહે છે.':'Kankaria Lakefront and Kamla Nehru Zoo are closed on Mondays.'); if(slugs.has('vadodara') && weekday===1) warnings.push(lang==='gu'?'લક્ષ્મી વિલાસ પેલેસ સોમવારે બંધ રહે છે.':'Laxmi Vilas Palace is closed on Mondays.'); if(slugs.has('prabhas-patan-museum') && (weekday===3 || (weekday===6 && [2,4].includes(Math.ceil(dayDate.getUTCDate()/7)))) ) warnings.push(lang==='gu'?'પ્રભાસ પાટણ મ્યુઝિયમ દર બુધવારે અને મહિનાના બીજા તથા ચોથા શનિવારે બંધ રહે છે.':'Prabhas Patan Museum is closed every Wednesday and on the second and fourth Saturday of each month.'); if(slugs.has('junagadh-girnar') && md>=616 && md<=1015) warnings.push(lang==='gu'?'ગિરનાર નેચર સફારી 16 જૂનથી 15 ઑક્ટોબર સુધી બંધ રહે છે; ગિરનાર ટેકરી/મંદિરોના નિયમો અલગ છે.':'Girnar Nature Safari is closed 16 June–15 October; Girnar Hill and temple access have separate rules.'); if(slugs.has('watson-museum') && (weekday===3 || (weekday===6 && [2,4].includes(Math.ceil(dayDate.getUTCDate()/7)))) ) warnings.push(lang==='gu'?'વૉટસન મ્યુઝિયમ દર બુધવારે અને મહિનાના બીજા તથા ચોથા શનિવારે બંધ રહે છે.':'Watson Museum is closed every Wednesday and on the second and fourth Saturday of each month.'); if(slugs.has('little-rann-wild-ass-sanctuary') && md>=616 && md<=1015) warnings.push(lang==='gu'?'નાનું રણ જંગલી ગધેડા અભયારણ્ય માટે સાઇટની માહિતી મુજબ મુલાકાતની ઋતુ 16 ઑક્ટોબરથી 15 જૂન છે; 16 જૂનથી 15 ઑક્ટોબર માટે સ્થાનિક વન વિભાગ પાસે પ્રવેશની પુષ્ટિ કરો.':'The site lists the Little Rann Wild Ass Sanctuary visiting season as 16 October–15 June; confirm access with the Forest Department for 16 June–15 October.'); if(slugs.has('lothal')) warnings.push(lang==='gu'?'લોથલ મ્યુઝિયમની હાલની સ્થિતિની પુષ્ટિ જરૂરી છે: ASIના 11 જૂન 2024ના આદેશમાં જૂના મ્યુઝિયમ ભવનને ખાલી કરવાનો નિર્દેશ હતો. ગુજરાત ટુરિઝમની યાદી શુક્રવારે બંધ બતાવે છે; મુલાકાત પહેલાં હાલનું સ્થળ, સમય અને ફી ASI/સ્થાનિક અધિકારી પાસેથી તપાસો.':'Lothal museum status needs confirmation: an ASI order dated 11 June 2024 directed the old museum building to be vacated. Gujarat Tourism lists Friday closure; confirm the current location, hours and fee with ASI/local authorities before visiting.'); return warnings.length ? <div className="tp-workbench-day-warning" role="alert">{warnings.map((w)=><p key={w}>{w}</p>)}</div> : null; })() : null}
               {group.length ? group.map((stop,index)=>{
                 const place=bySlug.get(stop.slug);
@@ -350,21 +348,36 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
                   {label:lang==='gu'?'સલામતી':'Safety',value:factText(place.facts?.safety,lang)},
                 ].filter((item)=>item.value);
                 return <article className={'tp-workbench-stop '+(dragging===stop.slug?'dragging':'')} key={stop.id} draggable onDragStart={()=>setDragging(stop.slug)} onDragEnd={()=>setDragging(null)} onDragOver={(e)=>e.preventDefault()} onDrop={(e)=>{e.preventDefault();e.stopPropagation();if(dragging)movePlace(dragging,dayIndex,stop.slug);setDragging(null);}}>
-                  <span className="tp-stop-grip" aria-label="Drag to reorder"><GripVertical size={16}/></span>
+                  <span className="tp-stop-grip" aria-label={tx(TEXT.dragToReorder)}><GripVertical size={16}/></span>
                   <div className="tp-stop-number">{index+1}</div>
                   <div className="tp-stop-copy"><b>{place.name[lang]}</b><small>{place.district[lang]}</small><Link href={lp(destPath(place.slug))}>{lang==='gu'?'સ્થળની વિગત જુઓ':'Explore destination'} <ArrowUpRight size={12}/></Link>{visitNotes.length ? <details className="tp-stop-visit-tips"><summary>{lang==='gu'?'મુલાકાત પહેલાંની માહિતી':'Timing, season & safety notes'}</summary>{visitNotes.map((note)=><p key={note.label}><b>{note.label}:</b> {note.value}</p>)}</details> : null}</div>
-                  <div className="tp-stop-actions"><select className="tp-stop-day-select" aria-label="Move to day" value={stop.day} onChange={(e)=>movePlace(stop.slug,Number(e.target.value))}>{Array.from({length:days},(_,dayIndex)=><option key={dayIndex} value={dayIndex}>{tx(TEXT.day)} {dayIndex+1}</option>)}</select><button type="button" aria-label="Move up" onClick={()=>shiftPlace(stop.slug,-1)}><ChevronUp size={15}/></button><button type="button" aria-label="Move down" onClick={()=>shiftPlace(stop.slug,1)}><ChevronDown size={15}/></button><button type="button" aria-label="Remove place" onClick={()=>removePlace(stop.slug)}><X size={15}/></button></div>
+                  <div className="tp-stop-actions"><select className="tp-stop-day-select" aria-label={tx(TEXT.moveToDay)} value={stop.day} onChange={(e)=>movePlace(stop.slug,Number(e.target.value))}>{Array.from({length:days},(_,dayIndex)=><option key={dayIndex} value={dayIndex}>{tx(TEXT.day)} {dayIndex+1}</option>)}</select><button type="button" aria-label={tx(TEXT.moveUp)} onClick={()=>shiftPlace(stop.slug,-1)}><ChevronUp size={15}/></button><button type="button" aria-label={tx(TEXT.moveDown)} onClick={()=>shiftPlace(stop.slug,1)}><ChevronDown size={15}/></button><button type="button" aria-label={tx(TEXT.removePlace)} onClick={()=>removePlace(stop.slug)}><X size={15}/></button></div>
                 </article>;
               }) : <div className="tp-workbench-day-empty">{tx(TEXT.dayEmpty)}</div>}
             </section>)}
-            {stops.length===0 ? <div className="tp-workbench-empty"><MapPin size={24}/><b>{tx(TEXT.empty)}</b></div> : null}
+            {stops.length===0 ? <div className="tp-workbench-empty"><button type="button" className="tp-add-places-primary" onClick={()=>setShowPlaces(true)}><Plus size={22}/><span>{tx(TEXT.addPlaces)}</span></button></div> : null}
             {days<14 ? <button type="button" className="tp-add-day" onClick={()=>changeDays(days+1)}><Plus size={15}/>{tx(TEXT.addDay)}</button> : null}
             {stops.length>=10 ? <p className="tp-workbench-hint">{tx(TEXT.max)}</p> : null}
-            {showPlaces ? <div className="tp-place-picker"><div className="tp-picker-head"><b>{tx(TEXT.addPlaces)}</b><button type="button" onClick={()=>setShowPlaces(false)} aria-label="Close"><X size={17}/></button></div><div className="tp-picker-search"><MapPin size={16}/><input value={placeQuery} onChange={(e)=>setPlaceQuery(e.target.value)} placeholder={tx(TEXT.search)}/></div><div className="tp-picker-grid">{availablePlaces.map((place)=><button type="button" key={place.slug} onClick={()=>addPlace(place.slug)} disabled={stops.length>=10}><span><b>{place.name[lang]}</b><small>{place.district[lang]}</small></span><Plus size={16}/></button>)}</div>{availablePlaces.length===0?<p>{tx(TEXT.noPlaces)}</p>:null}<small>{tx(TEXT.max)}</small></div>:null}
+            {showPlaces ? <div className="tp-place-picker"><div className="tp-picker-head"><b>{tx(TEXT.addPlaces)}</b><button type="button" onClick={()=>setShowPlaces(false)} aria-label={tx(TEXT.close)}><X size={17}/></button></div><div className="tp-picker-search"><MapPin size={16}/><input value={placeQuery} onChange={(e)=>setPlaceQuery(e.target.value)} placeholder={tx(TEXT.search)}/></div><div className="tp-picker-grid">{availablePlaces.map((place)=><button type="button" key={place.slug} onClick={()=>addPlace(place.slug)} disabled={stops.length>=10}><span><b>{place.name[lang]}</b><small>{place.district[lang]}</small></span><Plus size={16}/></button>)}</div>{availablePlaces.length===0?<p>{tx(TEXT.noPlaces)}</p>:null}<small>{tx(TEXT.max)}</small></div>:null}
+            <div className="tp-trip-preview-control"><button type="button" disabled={!stops.length} onClick={()=>setShowTripPreview((value)=>!value)}>{showTripPreview ? tx(TEXT.hidePreview) : tx(TEXT.previewTrip)} <ChevronDown size={16}/></button></div>
+            {showTripPreview && stops.length ? <section className="tp-trip-preview" aria-label={tx(TEXT.previewTrip)}>
+              <div className="tp-trip-preview-top"><div><span>{tx(TEXT.previewTrip)}</span><h3>{tripName}</h3><p>{startDate ? formatDate(startDate) : tx(TEXT.previewDateMissing)} · {travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p></div><b>{stops.length} {tx(TEXT.placesCount)}</b></div>
+              {grouped.map((group,index)=><div className="tp-preview-day" key={index}><div><b>{tx(TEXT.day)} {index+1}</b><span>{dayDateLabel(index)}</span></div>{group.length ? <ol>{group.map((stop)=><li key={stop.id}>{bySlug.get(stop.slug)?.name[lang] || stop.slug}</li>)}</ol> : <p>{tx(TEXT.dayEmpty)}</p>}{group.length ? <a href={dayMap(index)} target="_blank" rel="noreferrer">{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a> : null}</div>)}
+              <a className="tp-preview-full-map" href={allMapUrl} target="_blank" rel="noreferrer"><MapPinned size={15}/>{tx(TEXT.openMaps)} <ArrowUpRight size={13}/></a>
+            </section> : null}
+            <div className="tp-share-plan">
+              <b>{tx(TEXT.sharePlan)}</b>
+              <div className="tp-share-plan-actions">
+                <button type="button" className="tp-share-print" onClick={printTrip} disabled={!stops.length}><Printer size={18}/><span>{tx(TEXT.print)}</span></button>
+                <button type="button" className="tp-share-pdf" onClick={exportPdf} disabled={!stops.length}><FileDown size={18}/><span>{tx(TEXT.pdf)}</span></button>
+                <button type="button" className="tp-share-whatsapp" onClick={shareWhatsApp} disabled={!stops.length}><WhatsAppBrandIcon/><span>{tx(TEXT.whatsapp)}</span></button>
+              </div>
+            </div>
+            {shareStatus ? <p className={'tp-share-status '+(shareStatus==='opened'?'is-success':'is-error')} role="status" aria-live="polite">{shareStatus==='opened' ? (lang==='gu'?'WhatsApp ખોલવામાં આવ્યું.':'WhatsApp opened.') : (lang==='gu'?'WhatsApp ખોલી શકાયું નથી. ફરી પ્રયાસ કરો.':'WhatsApp could not be opened. Please try again.')}</p> : null}
           </section> : null}
 
           {tab==='budget' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>02 / COST PLANNING</span><h2>{tx(TEXT.budget)}</h2></div><Wallet size={22}/></div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.budgetKicker)}</span><h2>{tx(TEXT.budget)}</h2></div><Wallet size={22}/></div>
             <p className="tp-workbench-hint">{tx(TEXT.budgetNote)}</p>
             <div className="tp-budget-grid">
               {Object.keys(blankBudget).map((key)=><label key={key}>{tx(TEXT[key])}<div className="tp-money-input"><span>₹</span><input type="number" min="0" step="100" value={budget[key]} onChange={(e)=>setBudget((b)=>({...b,[key]:e.target.value}))} placeholder="0"/></div></label>)}
@@ -374,9 +387,9 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           </section>:null}
 
           {tab==='bookings' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>03 / TRAVEL DETAILS</span><h2>{tx(TEXT.bookings)}</h2></div><ClipboardList size={22}/></div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.bookingsKicker)}</span><h2>{tx(TEXT.bookings)}</h2></div><ClipboardList size={22}/></div>
             {bookings.map((booking)=><div className="tp-booking-card" key={booking.id}>
-              <div className="tp-booking-card-head"><b>{booking.name || (lang==='gu'?'નવું બુકિંગ':'New booking')}</b><button type="button" onClick={()=>setBookings((b)=>b.filter((x)=>x.id!==booking.id))} aria-label="Remove booking"><Trash2 size={15}/></button></div>
+              <div className="tp-booking-card-head"><b>{booking.name || (lang==='gu'?'નવું બુકિંગ':'New booking')}</b><button type="button" onClick={()=>setBookings((b)=>b.filter((x)=>x.id!==booking.id))} aria-label={tx(TEXT.removeBooking)}><Trash2 size={15}/></button></div>
               <label>{tx(TEXT.bookingName)}<input value={booking.name} onChange={(e)=>updateBooking(booking.id,'name',e.target.value)}/></label>
               <div className="tp-booking-fields"><label>{tx(TEXT.confirmation)}<input value={booking.reference} onChange={(e)=>updateBooking(booking.id,'reference',e.target.value)}/></label><label>{tx(TEXT.bookingDate)}<input value={booking.date} onChange={(e)=>updateBooking(booking.id,'date',e.target.value)}/></label></div>
               <label>{tx(TEXT.bookingContact)}<input value={booking.contact} onChange={(e)=>updateBooking(booking.id,'contact',e.target.value)}/></label>
@@ -387,19 +400,12 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
           </section>:null}
 
           {tab==='checklist' ? <section className="tp-workbench-panel">
-            <div className="tp-panel-heading"><div><span>04 / GET READY</span><h2>{tx(TEXT.checklist)}</h2></div><Check size={22}/></div>
+            <div className="tp-panel-heading"><div><span>{tx(TEXT.checklistKicker)}</span><h2>{tx(TEXT.checklist)}</h2></div><Check size={22}/></div>
             <div className="tp-checklist">{tasks.map((task)=><label key={task.id} className={task.done?'done':''}><input type="checkbox" checked={!!task.done} onChange={()=>toggleTask(task.id)}/><span>{typeof task.label==='string'?task.label:tx(task.label)}</span></label>)}</div>
             <div className="tp-add-task"><input value={newTask} onChange={(e)=>setNewTask(e.target.value)} placeholder={tx(TEXT.taskPlaceholder)} onKeyDown={(e)=>{if(e.key==='Enter'){e.preventDefault();addTask();}}}/><button type="button" onClick={addTask}><Plus size={15}/>{tx(TEXT.addTask)}</button></div>
           </section>:null}
 
-          <div className="tp-workbench-actions">
-            <button type="button" className="tp-action-print" onClick={printTrip}><Printer size={16}/>{tx(TEXT.pdf)}</button>
-            <button type="button" className="tp-action-pdf" onClick={exportTrip}><Download size={16}/>{tx(TEXT.export)}</button>
-            <button type="button" className="tp-action-whatsapp" onClick={shareWhatsApp}><MessageCircle size={16}/>{tx(TEXT.whatsapp)}</button>
-            <button type="button" className="tp-action-copy" onClick={copyShareText}><Copy size={16}/>{tx(TEXT.copyShare)}</button>
-          </div>
-          {shareStatus ? <p className="tp-share-status" role="status" aria-live="polite">{shareStatus==='copied' ? (lang==='gu'?'શેર લખાણ કૉપી થયું.':'Share text copied.') : shareStatus==='opened' ? (lang==='gu'?'WhatsApp ખોલવામાં આવ્યું.':'WhatsApp opened.') : (lang==='gu'?'કૉપી થઈ શક્યું નથી. કૃપા કરીને ફરી પ્રયાસ કરો.':'Could not copy the share text. Please try again.')}</p> : null}
-          <p className="tp-workbench-privacy"><Save size={13}/>{tx(TEXT.saveHint)}</p>
+
         </section>
 
         <aside className={'tp-workbench-map '+(mapOpen?'mobile-open':'')}>
@@ -408,7 +414,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             <label className="tp-map-day-control"><span>{tx(TEXT.mapDay)}</span><select value={mapDay} onChange={(e)=>setMapDay(e.target.value)}><option value="all">{tx(TEXT.allDays)}</option>{grouped.map((group,index)=><option key={index} value={String(index)}>{tx(TEXT.day)} {index+1}</option>)}</select></label>
             <div className="tp-map-frame"><iframe title={lang==='gu'?'ગુજરાત પ્રવાસનો રૂટ નકશો':'Gujarat trip route map'} src={mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade"/></div>
             {mapStops.length ? <div className="tp-map-place-list">{mapStops.map((place,index)=><div key={place.slug}><span>{index+1}</span><b>{place.name[lang]}</b></div>)}</div> : <div className="tp-map-empty">{tx(TEXT.mapEmpty)}</div>}
-            <a className="tp-map-open" href={visibleMapUrl} target="_blank" rel="noreferrer"><MapPinned size={16}/>{tx(TEXT.openMaps)} <ArrowUpRight size={14}/></a>
+            <a className={'tp-map-open '+(!mapStops.length?'is-disabled':'')} href={mapStops.length ? visibleMapUrl : undefined} aria-disabled={!mapStops.length} tabIndex={mapStops.length ? 0 : -1} onClick={(e)=>{if(!mapStops.length)e.preventDefault();}} target="_blank" rel="noreferrer"><MapPinned size={16}/>{tx(TEXT.openMaps)} <ArrowUpRight size={14}/></a>
             <p>{tx(TEXT.mapDisclaimer)}</p>
           </div>
         </aside>
@@ -416,7 +422,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       <button type="button" className="tp-mobile-map-toggle" onClick={()=>setMapOpen((v)=>!v)}>{mapOpen?<X size={16}/>:<MapPinned size={16}/>} {tx(TEXT.map)}</button>
       <div className="tp-print-only">
         <h1>{tripName}</h1>
-        <p>{startDate ? startDate + ' · ' : ''}{travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p>
+        <p>{startDate ? formatDate(startDate) + ' · ' : ''}{travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p>
         <h2>{tx(TEXT.itinerary)}</h2>
         {grouped.map((group,i)=><section key={i}><h3>{tx(TEXT.day)} {i+1}</h3><ol>{group.map((s)=><li key={s.id}>{bySlug.get(s.slug)?.name[lang] || s.slug}</li>)}</ol></section>)}
         {totalBudget>0 ? <section className="tp-print-budget"><h2>{tx(TEXT.budget)}</h2><ul>{Object.keys(blankBudget).filter((key)=>Number(budget[key])>0).map((key)=><li key={key}>{tx(TEXT[key])}: {currency(budget[key])}</li>)}</ul><p><b>{tx(TEXT.total)}:</b> {currency(totalBudget)} · <b>{tx(TEXT.perPerson)}:</b> {currency(perPerson)}</p></section> : null}
@@ -427,7 +433,11 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
         <h2>{tx(TEXT.checklist)}</h2><ul>{tasks.map((task)=><li key={task.id}>{task.done?'☑ ':'☐ '}{typeof task.label==='string'?task.label:tx(task.label)}</li>)}</ul>
         <p className="tp-print-map-url">{allMapUrl}</p>
       </div>
-      <div className="tp-workbench-footer"><div><Save size={15}/>{tx(TEXT.saved)}</div><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
+      <div className="tp-workbench-footer"><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
+      <div className="tp-mobile-actions" role="group" aria-label={lang==='gu'?'પ્રવાસના ઝડપી વિકલ્પો':'Quick trip actions'}>
+        <button type="button" onClick={()=>{setTab('itinerary');setShowPlaces(true);document.querySelector('.tp-workbench-main')?.scrollIntoView({behavior:'smooth',block:'start'});}}><Plus size={17}/>{tx(TEXT.addPlacesMobile)}</button>
+        <button type="button" onClick={addToMyTrip} disabled={!stops.length}><Save size={17}/>{tx(TEXT.saveMyTrip)}</button>
+      </div>
     </main>
   );
 }
