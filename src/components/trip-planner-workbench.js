@@ -177,7 +177,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
     try {
       const raw = window.localStorage.getItem(storageKey);
       const data = raw ? JSON.parse(raw) : null;
-      const storedDays = Number.isFinite(Number(data?.days)) ? Math.max(1,Math.min(14,Number(data.days))) : Math.max(1,Math.min(14,Number(initialDays)||2);
+      const storedDays = Number.isFinite(Number(data?.days)) ? Math.max(1,Math.min(14,Number(data.days))) : Math.max(1,Math.min(14,Number(initialDays)||2));
       let restoredStops = Array.isArray(data?.stops)
         ? data.stops.filter((s) => s && bySlug.has(s.slug)).map((s,i) => ({slug:s.slug,day:Math.max(0,Math.min(storedDays-1,Number(s.day)||0)),id:s.id || s.slug+'-'+i}))
         : validInitial.map((s,i) => ({slug:s.slug,day:Math.max(0,Math.min(storedDays-1,Number(s.day)||0)),id:s.slug+'-'+i}));
