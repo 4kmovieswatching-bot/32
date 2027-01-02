@@ -142,6 +142,13 @@ export default function HomePage() {
     setTodayKey(`${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`);
   }, []);
   const activeEvents = HOME_EVENTS.filter((event) => todayKey && todayKey <= event.ends);
+  const usedPopularImages = new Set();
+  const popularImages = new Map(cards.map((card) => {
+    const image = thumb(IMG[CARD_IMG[card.slug] || card.img]);
+    if (!image || usedPopularImages.has(image)) return [card.slug, null];
+    usedPopularImages.add(image);
+    return [card.slug, image];
+  }));
   return (
     <>
       <Hero />
@@ -221,7 +228,7 @@ export default function HomePage() {
             {[0, 1].map((copy) => (
               <div className="category-set" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
                 {cards.map((c) => {
-                  const im = thumb(IMG[CARD_IMG[c.slug] || c.img]);
+                  const im = popularImages.get(c.slug);
                   return (
                     <Link key={c.slug} className={'tile' + (im ? '' : ' noimg')} href={destPath(c.slug)} tabIndex={copy === 1 ? -1 : undefined}>
                       <div className="im" style={im ? { backgroundImage: `url(${im})`, ...CARD_STYLE[c.slug] } : undefined}>{im ? '' : tp(tx(c.name))}</div>
