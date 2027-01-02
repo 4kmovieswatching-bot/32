@@ -293,7 +293,7 @@
 }
 @media(prefers-reduced-motion:reduce){.tp-card-image,.tp-route-image{transition:none}}
 
-@media(max-width:620px){.tp-route-grid:not(.tp-routes-expanded) .tp-route-card:nth-child(n+7){display:flex}}
+@media(max-width:620px){.tp-route-grid:not(.tp-routes-expanded) .tp-route-card:nth-child(n+10){display:none}}
 
 
 /* Clear fallback for route cards without a verified, place-matched image. */
@@ -306,3 +306,17 @@
 .tp-card-image-empty{display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(135deg,#0b2350,#3b6595)}
 .tp-card-image-empty strong{max-width:85%;color:#fff;text-align:center;font:600 22px/1.3 Georgia,serif;text-shadow:0 2px 10px rgba(0,0,0,.25)}
 @media(max-width:620px){.tp-card-image-empty strong{font-size:19px}}
+
+
+/* Final consistency pass: shared site type scale and accessible microcopy. */
+.tp-experience{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif}
+.tp-experience :is(.tp-hero-foot,.tp-hero-stamp,.tp-search-field label,.tp-search-meta span,
+.tp-card-tag,.tp-card-meta,.tp-card-footer,.tp-route-count span,.tp-route-image>span,
+.tp-route-type,.tp-route-body>p,.tp-route-links>span,.tp-build-note,
+.tp-builder-top>div>span,.tp-generated-heading>span,.tp-place-name small,
+.tp-builder-controls label,.tp-clear,.tp-generated-heading,.tp-generated-heading b,
+.tp-generated-stop,.tp-builder-empty span,.tp-bottom-cta>div>span,.tp-selection-hint){font-size:12px}
+.tp-experience :is(.tp-trip-card-body>p,.tp-route-body>p){font-size:15px;line-height:1.65}
+.tp-experience :is(.tp-card-footer a,.tp-route-links>a,.tp-text-button,.tp-region-filters button,.tp-result-count){font-size:14px}
+.tp-experience :is(.tp-search-field input,.tp-place-search input,.tp-builder-controls select){font-size:15px}
+@media(max-width:620px){.tp-route-grid:not(.tp-routes-expanded) .tp-route-card:nth-child(n+10){display:none}}
