@@ -166,6 +166,8 @@ if (cityDataFiles.length !== 30) fail('Expected 30 City Explorer data files, fou
 if (/myTrip:\s*\{[^}]*My Trip|myTripModalTitle:\s*\{[^}]*My Trip|addAll:\s*\{[^}]*My Trip|toastSaved:\s*\{[^}]*My Trip|toastRemoved:\s*\{[^}]*My Trip|toastAddedAll:\s*\{[^}]*My Trip|toastCleared:\s*\{[^}]*My Trip|મારી ટ્રિપ/i.test(cityDataCopy)) fail('City Explorer saved-stop copy must not refer to the removed My Trip experience');
 if (!facilityData.includes('Unified national emergency number') || !facilityData.includes('Emergency ambulance') || !facilityData.includes('Basic patient-transport ambulance') || facilityData.includes('"number": "1091"') || !facilityData.includes('wcd.gov.in/public/child/child-helpline') || !facilityData.includes('nhai.gov.in')) fail('Emergency numbers need verified bilingual descriptions and official source links; remove unverified numbers');
 if (safetyTools.includes("n: '1091'") || safetyTools.includes('women helplines 1091') || !safetyTools.includes('emergencyNumbers') || !safetyTools.includes('Official source')) fail('Travel Safety quick contacts must use verified numbers and official source links');
+const globalCss = await readFile(path.join(root, 'src/app/globals.css'), 'utf8');
+if (globalCss.includes('.em li{display:flex}') || !globalCss.includes('.em .em-source')) fail('Emergency contact source links must wrap safely on narrow screens');
 if (cityChrome.includes("t('nPlanner')") || !cityChrome.includes('Custom Trip Builder')) fail('City Explorer must show the bilingual Custom Trip Builder link, not a raw translation key');
 say('Trip Planner: ' + plannerSlugs.length + ' curated plans; builder migration, redirects, privacy-safe sharing and emergency labels checked');
 

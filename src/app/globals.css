@@ -64,7 +64,8 @@ body:not(:has(.explorer-root)) label input,body:not(:has(.explorer-root)) label 
 .res dt{opacity:.8}.res dd{margin:0;font-weight:700}
 .tot{font-size:22px;color:var(--org);font-weight:700}
 .em{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));list-style:none;padding:0}
-.em li{display:flex}.em a{display:block;flex:1;background:#fee2e2;color:#7f1d1d;border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:700}
+.em li{display:block;min-width:0}.em a{display:block;flex:1;background:#fee2e2;color:#7f1d1d;border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:700}
+.em .em-source{display:block;flex:none;width:max-content;max-width:100%;background:transparent;color:#7f1d1d;padding:2px 4px;font-size:11px;font-weight:500;text-decoration:underline;box-sizing:border-box}
 .em small{display:block;font-weight:400}
 footer{background:var(--nav);color:rgba(255,255,255,.85);margin-top:30px;padding:28px 0;font-size:14px}
 footer a{color:#fff}
