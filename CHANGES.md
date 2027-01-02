@@ -261,7 +261,7 @@
 - Declined (no official source): 1073, e-permits via Gujarat Tourism, GSRTC female seats, tide schedules, phone ban in Somnath/Dwarka, 24/7 claims. UI redesign not applied by user choice.
 
 ## v121 (2026-12-22): Travel Safety UI (user approved)
-- Edited: src/components/tools.js (SafetyPage), src/app/globals.css (.ts-*). SOS bar 112/1091/181/1363 (numbers already on site from Incredible India), 8 equal-height cards in 2 columns with accent borders, back-to-top, note strip. Women safety card is generic advice only. Text claims from the doc without official source not used. Header helpline not changed (header has no helpline number).
+- Edited: src/components/tools.js (SafetyPage), src/app/globals.css (.ts-*). SOS bar uses 112, 108, 102, 181, 1098, 1363 and 1033, with official source links, 8 equal-height cards in 2 columns with accent borders, back-to-top, note strip. Women safety card is generic advice only. Text claims from the doc without official source not used. Header helpline not changed (header has no helpline number).
 
 ## v122 (2026-12-22): Blog page UI (user approved UI changes)
 - Edited: src/components/simple.js (BlogPage: search, category pills with counts, equal-height 4-column pastel cards, 4th section Food/culture/festivals, back-to-top), src/lib/paths.js (festivals), src/app/globals.css (.bl-*).

@@ -251,19 +251,21 @@ export function SafetyPage() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
-  const sos = [
-    { n: '112', label: tx({ gu: 'ઇમરજન્સી', en: 'Emergency' }), primary: true },
-    { n: '1091', label: tx({ gu: 'મહિલા સહાય', en: 'Women in distress' }) },
-    { n: '181', label: tx({ gu: 'અભયમ (ગુજરાત)', en: 'Abhayam (Gujarat)' }) },
-    { n: '1363', label: tx({ gu: 'ટૂરિસ્ટ હેલ્પલાઇન', en: 'Tourist helpline' }) },
-  ];
+  const sos = emergencyNumbers
+    .filter((entry) => !['100', '101'].includes(entry.number))
+    .map((entry) => ({
+      n: entry.number,
+      label: tx(entry.label),
+      source: entry.source,
+      primary: entry.number === '112',
+    }));
   const cards = [
     { id: 'general', bg: '#eff6ff', icon: '🛡️', accent: '#2563eb', title: t('generalSafety'), items: txs(safety.general) },
     {
       id: 'women', bg: '#fff1f2', icon: '👩', accent: '#e11d48', title: tx({ gu: 'મહિલા સુરક્ષા', en: 'Women safety' }),
       items: tx({
-        gu: ['મહિલા સહાય 1091 અને અભયમ 181 નંબર ફોનમાં સેવ રાખો.', 'રાત્રે સલામત, અજવાળાવાળી અને લોકોની અવરજવરવાળી જગ્યાએ રહો.', 'એકલા પ્રવાસમાં તમારું લાઇવ લોકેશન પરિવાર કે વિશ્વાસુ વ્યક્તિ સાથે શેર કરો.'],
-        en: ['Save the women helplines 1091 and Abhayam 181 on your phone.', 'At night, stay in safe, well-lit places with people around.', 'When travelling alone, share your live location with family or a trusted person.'],
+        gu: ['112 અને અભયમ 181 નંબર ફોનમાં સેવ રાખો.', 'રાત્રે સલામત, અજવાળાવાળી અને લોકોની અવરજવરવાળી જગ્યાએ રહો.', 'એકલા પ્રવાસમાં તમારું લાઇવ લોકેશન પરિવાર કે વિશ્વાસુ વ્યક્તિ સાથે શેર કરો.'],
+        en: ['Save 112 and Abhayam 181 on your phone.', 'At night, stay in safe, well-lit places with people around.', 'When travelling alone, share your live location with family or a trusted person.'],
       }),
     },
     { id: 'beach', bg: '#ecfeff', icon: '🏖️', accent: '#0891b2', title: tx({ gu: 'દરિયાકિનારે', en: 'At the beach' }), items: txs(safety.beach) },
@@ -281,9 +283,16 @@ export function SafetyPage() {
           <div className="ts-sos-t">🚨 {tx({ gu: 'ઝડપી ઇમરજન્સી સંપર્ક (ટેપ કરીને કૉલ કરો)', en: 'Quick emergency contacts (tap to call)' })}</div>
           <div className="ts-sos-b">
             {sos.map((c) => (
-              <a key={c.n} href={'tel:' + c.n} className={'ts-sos-btn' + (c.primary ? ' primary' : '')}>
-                📞 <strong>{c.n}</strong> · {c.label}
-              </a>
+              <div key={c.n} style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+                <a href={'tel:' + c.n} className={'ts-sos-btn' + (c.primary ? ' primary' : '')}>
+                  📞 <strong>{c.n}</strong> · {c.label}
+                </a>
+                {c.source ? (
+                  <a href={c.source} target="_blank" rel="noopener noreferrer" style={{ display: 'block', fontSize: 11, textDecoration: 'underline', paddingInline: 8 }}>
+                    {tx({ gu: 'સત્તાવાર સ્ત્રોત', en: 'Official source' })}
+                  </a>
+                ) : null}
+              </div>
             ))}
           </div>
         </div>
@@ -299,7 +308,7 @@ export function SafetyPage() {
             </section>
           ))}
         </div>
-        <p className="ts-note">⚠️ {t('safetyNote')} {tx({ gu: 'તબીબી કટોકટીમાં તરત', en: 'In a medical emergency dial' })} <a href="tel:112">112</a> / <a href="tel:102">102</a>.</p>
+        <p className="ts-note">⚠️ {t('safetyNote')} {tx({ gu: 'તાત્કાલિક તબીબી ઇમરજન્સીમાં', en: 'For urgent medical emergencies call' })} <a href="tel:112">112</a> / <a href="tel:108">108</a>; {tx({ gu: 'દર્દી પરિવહન માટે જ્યાં લાગુ પડે ત્યાં', en: 'use' })} <a href="tel:102">102</a> {tx({ gu: 'વાપરો.', en: 'for patient transport where applicable.' })}</p>
         {showTop ? (
           <button type="button" className="tf-top" aria-label={tx({ gu: 'ઉપર જાઓ', en: 'Back to top' })} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>↑</button>
         ) : null}
