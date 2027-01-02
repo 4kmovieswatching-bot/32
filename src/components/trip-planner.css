@@ -259,3 +259,36 @@
 
 /* Keep mobile Trip Planner links and controls comfortably tappable. */
 @media(max-width:620px){.tp-experience a,.tp-experience button{min-height:36px}}
+
+
+/* Homepage / Trip Planner polish: readable copy, balanced cards and subtle photo motion. */
+.tp-hero-shade{background:linear-gradient(90deg,rgba(7,18,32,.96) 0%,rgba(9,23,40,.86) 42%,rgba(9,23,40,.34) 76%,rgba(9,23,40,.12) 100%),linear-gradient(0deg,rgba(7,17,30,.52),transparent 52%)}
+.tp-search-field label,.tp-search-meta span{font-size:11px;color:#596779;font-weight:700;letter-spacing:.08em}
+.tp-search-meta b{font-size:28px}
+.tp-trip-grid,.tp-route-grid{align-items:stretch}
+.tp-trip-card,.tp-route-card{display:flex;flex-direction:column;height:100%;overflow:hidden}
+.tp-trip-card-body,.tp-route-body{display:flex;flex:1;flex-direction:column}
+.tp-trip-card-body>p{min-height:4.8em;font-size:14px;line-height:1.6;color:#48576a;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.tp-card-meta{font-size:12px;color:#526176}
+.tp-card-footer{margin-top:auto;padding-top:14px;font-size:12px;color:#526176}
+.tp-ready-plan-label{display:inline-flex;align-self:flex-start;margin-bottom:9px;padding:5px 9px;background:#fff1dc;color:#8b4b08;font-size:10px;font-weight:800;letter-spacing:.1em}
+.tp-route-body h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:2.6em;font-size:20px;color:#172b45}
+.tp-route-body>p{font-size:13px;color:#4e5d70}
+.tp-route-stops{margin-top:8px;min-height:3.2em;font-size:12px;line-height:1.6;color:#4e5d70}
+.tp-route-stops b{color:#243951}
+.tp-route-links{margin-top:auto;padding-top:14px}
+.tp-route-links>a{font-size:13px}
+.tp-card-image,.tp-route-image{background-size:cover;transition:background-size .55s ease,filter .4s ease}
+.tp-trip-card:hover .tp-card-image,.tp-card-image-link:hover .tp-card-image,.tp-route-card:hover .tp-route-image{background-size:112% auto;filter:saturate(1.06)}
+.tp-bottom-cta h2{font-size:clamp(32px,4.2vw,44px);line-height:1.12;color:#fff!important;font-weight:700}
+.tp-bottom-cta>div>span{font-size:11px;letter-spacing:.16em}
+.tp-view-more-routes{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin:24px auto 0;padding:11px 22px;border:1px solid #c9b99e;background:#fff;color:#172b45;font-size:14px;font-weight:700;cursor:pointer}
+@media(max-width:620px){
+  .tp-search-meta{min-width:0}
+  .tp-search-meta span{font-size:10px}
+  .tp-trip-card-body>p{min-height:0}
+  .tp-route-body h3{min-height:0}
+  .tp-route-stops{min-height:0}
+  .tp-bottom-cta h2{font-size:30px}
+}
+@media(prefers-reduced-motion:reduce){.tp-card-image,.tp-route-image{transition:none}}
