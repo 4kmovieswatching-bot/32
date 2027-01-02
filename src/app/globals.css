@@ -1137,3 +1137,21 @@ footer#ft .fcol h2{font-size:16px}
 
 .home-event-source{display:inline-flex;margin-top:8px;color:#0b4a80;font-size:13px;font-weight:750;text-decoration:underline;text-underline-offset:3px}
 .home-event-source:hover{color:#d9730a}
+
+
+/* Site-wide typography and contrast baseline: Poppins + Noto Sans Gujarati. */
+body{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif}
+nav.links>a,.nb,.menu a{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif}
+.home-events-copy h3{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif}
+.home-event-status{font-size:12px}
+.home-event-place,.home-event-date,.home-event-note{font-size:14px;color:#34455b;line-height:1.55}
+.sbar-stats{font-size:13px;color:#34455b}
+.trust .it{font-size:14px;color:#34455b;line-height:1.45}
+.tile .lb small{display:block;margin-top:3px;font-size:13px;line-height:1.4;color:#45556b}
+.ph-head p,.sub,.card p{color:var(--muted)}
+/* City Explorer uses the same global font files and white page canvas as destination pages. */
+.explorer-root{font-family:var(--font-poppins),var(--font-gujarati),system-ui,sans-serif;color:var(--fg)}
+.explorer-root>.min-h-screen{background-color:#fff}
+.explorer-root [class*="text-[10px]"],.explorer-root [class*="text-[11px]"]{font-size:12px!important;line-height:1.45}
+.explorer-root [class*="text-slate-500"],.explorer-root [class*="text-slate-600"]{color:#4b5b70!important}
+@media(max-width:760px){.home-event-place,.home-event-date,.home-event-note{font-size:13px}}
