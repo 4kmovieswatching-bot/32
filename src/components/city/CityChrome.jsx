@@ -64,9 +64,9 @@ export function CityHeader({ homeHref = '/', t, onToggleLang, onOpenFood, stayUr
           <a href="#budget-estimator" className={link}>{t('navBudget')}</a>
         </nav>
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <Link href="/trip-planner/build" aria-label={t('nPlanner')} className="inline-flex items-center gap-1.5 bg-navy-light hover:bg-navy border border-gold/40 text-xs font-semibold px-2 sm:px-3 py-1.5 rounded-lg transition">
+          <Link href="/trip-planner/build" aria-label={tx({ gu: 'કસ્ટમ ટ્રિપ બિલ્ડર', en: 'Custom Trip Builder' })} className="inline-flex items-center gap-1.5 bg-navy-light hover:bg-navy border border-gold/40 text-xs font-semibold px-2 sm:px-3 py-1.5 rounded-lg transition">
             <Compass className="w-3.5 h-3.5 text-gold" aria-hidden="true" />
-            <span>{t('nPlanner')}</span>
+            <span>{tx({ gu: 'કસ્ટમ ટ્રિપ બિલ્ડર', en: 'Custom Trip Builder' })}</span>
           </Link>
           <button type="button" onClick={onToggleLang} className="bg-gold hover:bg-gold-hover text-navy-deep font-bold text-xs px-2.5 sm:px-3 py-1.5 rounded-lg transition" aria-label="English / ગુજરાતી">
             {t('langBtn')}
