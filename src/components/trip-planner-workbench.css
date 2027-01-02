@@ -313,3 +313,35 @@
 }
 .tp-print-map-url{overflow-wrap:anywhere;word-break:break-word;white-space:normal}
 @media print{.tp-print-map-url{overflow-wrap:anywhere;word-break:break-all}.tp-print-budget{break-inside:avoid}}
+
+
+/* Custom Trip Builder-only refinements. */
+.tp-workbench-integrations{margin-bottom:22px}
+.tp-workbench-integrations .tp-save-to-my-trip{background:#f28c1b;border-color:#f28c1b;color:#0b2350;font-weight:750}
+.tp-workbench-integrations .tp-save-to-my-trip:hover{background:#e77d0b;border-color:#e77d0b}
+.tp-workbench-integrations .tp-save-to-my-trip:disabled{background:#e5e7eb;border-color:#d1d5db;color:#7b8491}
+.tp-workbench-tabs button{color:#34445b;font-weight:650}
+.tp-workbench-hint,.tp-workbench-day-empty,.tp-map-card>p,.tp-workbench-day-head a,.tp-stop-copy small{color:#46566b}
+.tp-date-format{display:block;margin-top:4px;color:#34445b;font-size:12px;font-weight:650}
+.tp-workbench-empty{border:0;padding:18px 0 10px;color:inherit}
+.tp-add-places-primary{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:76px;border:1px dashed #e3a04b;border-radius:12px;background:#fff7ed;color:#0b2350;font:700 18px/1.2 var(--font-poppins),var(--font-gujarati),sans-serif;cursor:pointer}
+.tp-add-places-primary:hover{background:#ffefd9;border-color:#f28c1b}
+.tp-share-plan{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px;padding-top:16px;border-top:1px solid #e8edf4}
+.tp-share-plan>b{color:#0b2350;font-size:15px}
+.tp-share-plan-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.tp-share-plan-actions button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:88px;min-height:44px;padding:9px 13px;border:1px solid #d7deea;border-radius:9px;background:#fff;color:#0b2350;font:600 14px/1.2 var(--font-poppins),var(--font-gujarati),sans-serif;cursor:pointer}
+.tp-share-plan-actions button:hover:not(:disabled){border-color:#f28c1b;background:#fff8ef}
+.tp-share-plan-actions button:disabled{background:#f1f2f4;border-color:#e1e4e8;color:#9aa1ab;opacity:1;cursor:not-allowed}
+.tp-share-plan-actions button:disabled svg{opacity:.55}
+.tp-share-plan-actions button:disabled span{color:#9aa1ab}
+.tp-share-status{margin:10px 0 0;text-align:right}
+.tp-workbench-day-head a.is-disabled,.tp-map-open.is-disabled{background:#eef0f3!important;color:#9aa1ab!important;border-color:#e1e4e8!important;opacity:1;cursor:not-allowed;pointer-events:auto}
+@media(max-width:700px){
+ .tp-workbench-integrations{margin-bottom:18px}
+ .tp-add-places-primary{min-height:68px;font-size:16px}
+ .tp-share-plan{align-items:stretch;flex-direction:column;gap:10px}
+ .tp-share-plan-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .tp-share-plan-actions button{min-width:0;min-height:48px;padding:8px 5px;flex-direction:column;gap:4px;font-size:12px}
+ .tp-share-status{text-align:left}
+}
+@media print{.tp-share-plan,.tp-share-status{display:none!important}}
