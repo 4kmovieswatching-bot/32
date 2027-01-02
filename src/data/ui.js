@@ -659,10 +659,6 @@ const extra = {
     "gu": "ટ્રિપ પ્લાન",
     "en": "Trip plans"
   },
-  "readyTripsRoutes": {
-    "gu": "તૈયાર પ્રવાસ અને રૂટ્સ",
-    "en": "Ready trips & routes"
-  },
   "nBudget": {
     "gu": "બજેટ કેલ્ક્યુલેટર",
     "en": "Budget calculator"
