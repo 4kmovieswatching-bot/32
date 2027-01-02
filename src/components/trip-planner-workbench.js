@@ -283,10 +283,10 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       tx(TEXT.checklist) + ':',
       ...(checklist.length ? checklist : ['—']),
     ].join('\n');
-    const blob = new Blob(['\\uFEFF', content], { type: 'text/plain;charset=utf-8' });
+    const blob = new Blob(['﻿', content], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement('a');
-    const safeName = (tripName || 'gujarat-trip').trim().replace(/[^a-z0-9\\u0A80-\\u0AFF-]+/gi, '-').replace(/^-+|-+$/g, '') || 'gujarat-trip';
+    const safeName = (tripName || 'gujarat-trip').trim().replace(/[^a-z0-9-]+/gi, '-').replace(/^-+|-+$/g, '') || 'gujarat-trip';
     anchor.href = url;
     anchor.download = safeName + '.txt';
     document.body.appendChild(anchor);
