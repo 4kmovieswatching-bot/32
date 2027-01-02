@@ -62,8 +62,8 @@ export function PrivacyPage() {
           en: 'These trip details are not sent to our server, and this site does not encrypt its localStorage data. Someone with access to your browser profile or device may be able to view it, so do not store passwords or payment-card details here.',
         },
         {
-          gu: 'બ્રાઉઝરનું site data સાફ કરવાથી આ ઉપકરણમાં સચવાયેલો પ્રવાસ ડેટા કાઢી શકાય છે. ડેટા બીજા ઉપકરણ સાથે આપમેળે sync કે cloud backup થતો નથી. અગાઉ My Trip માં સચવાયેલા સ્થળો Custom Trip Builder ખોલતાં ત્યાં ખસેડાય છે; City Explorer ના સ્ટોપ્સ સંબંધિત શહેરના પેજમાં જ રહે છે.',
-          en: 'Clearing this site’s browser data can remove trip information saved on this device. There is no automatic cross-device sync or cloud backup. Previously saved My Trip destinations are moved into the Custom Trip Builder when it is opened; City Explorer stops remain associated with their city pages.',
+          gu: 'બ્રાઉઝરનું site data સાફ કરવાથી આ ઉપકરણમાં સચવાયેલો પ્રવાસ ડેટા કાઢી શકાય છે. ડેટા બીજા ઉપકરણ સાથે આપમેળે sync કે cloud backup થતો નથી. અગાઉ અલગ યાદીમાં સચવાયેલા સ્થળો Custom Trip Builder ખોલતાં ત્યાં ખસેડાય છે; City Explorer ના સ્ટોપ્સ સંબંધિત શહેરના પેજમાં જ રહે છે.',
+          en: 'Clearing this site’s browser data can remove trip information saved on this device. There is no automatic cross-device sync or cloud backup. Previously saved destination selections are moved into the Custom Trip Builder when it is opened; City Explorer stops remain associated with their city pages.',
         },
       ],
     },
@@ -240,8 +240,8 @@ export function TermsPage() {
       h: { gu: 'યુઝર સામગ્રી', en: 'User content' },
       p: [
         {
-          gu: 'આ સાઇટ પર ખાતું, કોમેન્ટ કે યુઝર દ્વારા મૂકેલી સામગ્રી નથી. “My Trip” ની વિગતો ફક્ત તમારા બ્રાઉઝરમાં સચવાય છે (ગોપનીયતા નીતિ જુઓ).',
-          en: 'There are no accounts, comments or user-submitted content on this site. “My Trip” details are saved only in your own browser (see the Privacy Policy).',
+          gu: 'આ સાઇટ પર ખાતું, કોમેન્ટ કે યુઝર દ્વારા મૂકેલી સામગ્રી નથી. Custom Trip Builder ની વિગતો ફક્ત તમારા બ્રાઉઝરમાં સચવાય છે (ગોપનીયતા નીતિ જુઓ).',
+          en: 'There are no accounts, comments or user-submitted content on this site. Custom Trip Builder details are saved only in your own browser (see the Privacy Policy).',
         },
       ],
     },
