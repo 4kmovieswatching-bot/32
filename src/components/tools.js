@@ -177,6 +177,11 @@ export function FacilitiesPage() {
                 {e.number}
                 <small>{tx(e.label)}</small>
               </a>
+              {e.source ? (
+                <a href={e.source} target="_blank" rel="noopener noreferrer" style={{ display: 'block', fontSize: 11, marginTop: 4, textDecoration: 'underline' }}>
+                  {tx({ gu: 'સત્તાવાર સ્ત્રોત', en: 'Official source' })}
+                </a>
+              ) : null}
             </li>
           ))}
         </ul>

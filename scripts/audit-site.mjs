@@ -154,9 +154,9 @@ if (workbench.includes('toggleMyTrip') || workbench.includes("lp('/my-trip')") |
 if (!workbench.includes('legacyTrip') || !workbench.includes('legacyLoaded') || !workbench.includes('clearLegacyTrip')) fail('Legacy saved destination picks must migrate into Custom Trip Builder before being cleared');
 if (!workbench.includes('Print / Save as PDF') || !workbench.includes('sharePrivacyNote')) fail('Print/PDF behavior and WhatsApp privacy notice must be clearly labelled');
 if (!shareBlock || /bookings|notes|emergencyPhone|emergencyName|\.reference|\.contact/.test(shareBlock[1])) fail('WhatsApp share text must exclude booking references, contact details, notes and emergency contacts');
-if (!privacy.includes('booking references') || !privacy.includes('emergency contacts') || !privacy.includes('localStorage') || !privacy.includes('cloud backup')) fail('Privacy Policy must describe browser-stored trip details and private fields excluded from sharing');
+if (!/booking references/i.test(privacy) || !/emergency contacts/i.test(privacy) || !privacy.includes('localStorage') || !/cloud backup/i.test(privacy)) fail('Privacy Policy must describe browser-stored trip details and private fields excluded from sharing');
 if (!cityExplorer.includes('cityStops') || !cityExplorer.includes('cityToggle') || !cityChrome.includes('/trip-planner/build')) fail('City Explorer saved-stop functionality must remain available after My Trip page removal');
-if (!facilityData.includes('Unified national emergency number') || !facilityData.includes('Emergency ambulance') || !facilityData.includes('Basic patient-transport ambulance')) fail('Emergency numbers 112, 108 and 102 need the correct bilingual service descriptions');
+if (!facilityData.includes('Unified national emergency number') || !facilityData.includes('Emergency ambulance') || !facilityData.includes('Basic patient-transport ambulance') || facilityData.includes('"number": "1091"') || !facilityData.includes('wcd.gov.in/public/child/child-helpline') || !facilityData.includes('nhai.gov.in')) fail('Emergency numbers need verified bilingual descriptions and official source links; remove unverified numbers');
 say('Trip Planner: ' + plannerSlugs.length + ' curated plans; builder migration, redirects, privacy-safe sharing and emergency labels checked');
 
 // 7. AI Assistant must stay noindex and outside the sitemap.
