@@ -19,27 +19,8 @@ const LANGS = [
 ];
 
 export function TopBar() {
-  const { lang, setLang, t } = useLang();
-  return (
-    <>
-    <a className="skip" href="#app">{t('skipLink')}</a>
-    <div className="top">
-      <div className="wrap">
-        <span>📍 Gujarat, India</span>
-        <span role="group" aria-label={t('language')}>
-          {LANGS.map((l, i) => (
-            <span key={l.code}>
-              {i > 0 ? ' / ' : ''}
-              <button type="button" aria-pressed={lang === l.code} onClick={() => setLang(l.code)}>
-                {l.label}
-              </button>
-            </span>
-          ))}
-        </span>
-      </div>
-    </div>
-    </>
-  );
+  const { t } = useLang();
+  return <a className="skip" href="#app">{t('skipLink')}</a>;
 }
 
 function groupOf(pathname) {
@@ -80,12 +61,11 @@ export function buildNavItems(t, tx) {
         { label: t('nBlog'), href: paths.blog },
       ],
     },
-    { id: 'assistant', label: tx({ gu: 'AI સહાયક', en: 'AI Assistant' }), href: paths.assistant },
   ];
 }
 
 export function Header() {
-  const { t, tx } = useLang();
+  const { t, tx, lang, setLang } = useLang();
   const { tripCount } = useTrip();
   const pathname = stripGu(usePathname() || '/');
   const [open, setOpen] = useState(false);
@@ -140,6 +120,13 @@ export function Header() {
               </Link>
             ),
           )}
+          <div className="nav-language" role="group" aria-label={t('language')}>
+            {LANGS.map((item) => (
+              <button key={item.code} type="button" aria-pressed={lang === item.code} onClick={() => setLang(item.code)}>
+                {item.label}
+              </button>
+            ))}
+          </div>
         </nav>
         <Link className="btn cta" id="cta" href={paths.trip}>
           <CalIcon /> {t('plan')}
