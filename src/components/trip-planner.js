@@ -15,7 +15,7 @@ const COPY = {
   titleB: { en: 'of Gujarat.', gu: 'ગુજરાત સફર શોધો.' },
   intro: { en: 'Thoughtfully curated journeys, beautiful places and the freedom to make every mile your own.', gu: 'પસંદગીના તૈયાર પ્રવાસ, સુંદર સ્થળો અને તમારી રીતે દરેક સફર ગોઠવવાની સરળતા.' },
   explore: { en: 'Explore journeys', gu: 'પ્રવાસ જુઓ' },
-  build: { en: 'Build my trip', gu: 'મારી ટ્રિપ બનાવો' },
+  build: { en: 'Build a custom trip', gu: 'કસ્ટમ ટ્રિપ બનાવો' },
   ready: { en: 'READY WHEN YOU ARE', gu: 'તમારા માટે તૈયાર પ્રવાસ' },
   readyTitle: { en: 'Trips worth taking', gu: 'યાદગાર તૈયાર પ્રવાસ' },
   readySub: { en: 'Handpicked day-by-day journeys. Choose one, then make it yours.', gu: 'પહેલેથી ગોઠવેલા દિવસવાર પ્રવાસ. પસંદ કરો અને તમારી રીતે બદલો.' },
