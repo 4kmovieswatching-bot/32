@@ -346,7 +346,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
             {days<14 ? <button type="button" className="tp-add-day" onClick={()=>changeDays(days+1)}><Plus size={15}/>{tx(TEXT.addDay)}</button> : null}
             {stops.length>=10 ? <p className="tp-workbench-hint">{tx(TEXT.max)}</p> : null}
             {showPlaces ? <div className="tp-place-picker"><div className="tp-picker-head"><b>{tx(TEXT.addPlaces)}</b><button type="button" onClick={()=>setShowPlaces(false)} aria-label="Close"><X size={17}/></button></div><div className="tp-picker-search"><MapPin size={16}/><input value={placeQuery} onChange={(e)=>setPlaceQuery(e.target.value)} placeholder={tx(TEXT.search)}/></div><div className="tp-picker-grid">{availablePlaces.map((place)=><button type="button" key={place.slug} onClick={()=>addPlace(place.slug)} disabled={stops.length>=10}><span><b>{place.name[lang]}</b><small>{place.district[lang]}</small></span><Plus size={16}/></button>)}</div>{availablePlaces.length===0?<p>{tx(TEXT.noPlaces)}</p>:null}<small>{tx(TEXT.max)}</small></div>:null}
-            <div className="tp-trip-preview-control"><button type="button" onClick={()=>setShowTripPreview((value)=>!value)}>{showTripPreview ? tx(TEXT.hidePreview) : tx(TEXT.previewTrip)} <ChevronDown size={16}/></button></div>
+            <div className="tp-trip-preview-control"><button type="button" disabled={!stops.length} onClick={()=>setShowTripPreview((value)=>!value)}>{showTripPreview ? tx(TEXT.hidePreview) : tx(TEXT.previewTrip)} <ChevronDown size={16}/></button></div>
             {showTripPreview && stops.length ? <section className="tp-trip-preview" aria-label={tx(TEXT.previewTrip)}>
               <div className="tp-trip-preview-top"><div><span>{tx(TEXT.previewTrip)}</span><h3>{tripName}</h3><p>{startDate ? formatDate(startDate) : tx(TEXT.previewDateMissing)} · {travellers} {tx(TEXT.travellers)} · {days} {tx(TEXT.daysCount)}</p></div><b>{stops.length} {tx(TEXT.placesCount)}</b></div>
               {grouped.map((group,index)=><div className="tp-preview-day" key={index}><div><b>{tx(TEXT.day)} {index+1}</b><span>{dayDateLabel(index)}</span></div>{group.length ? <ol>{group.map((stop)=><li key={stop.id}>{bySlug.get(stop.slug)?.name[lang] || stop.slug}</li>)}</ol> : <p>{tx(TEXT.dayEmpty)}</p>}{group.length ? <a href={dayMap(index)} target="_blank" rel="noreferrer">{tx(TEXT.dayMap)} <ArrowUpRight size={13}/></a> : null}</div>)}
@@ -422,7 +422,7 @@ export function TripPlannerWorkbench({initialStops=[],initialDays=2,initialTitle
       </div>
       <div className="tp-workbench-footer"><Link href={lp('/trip-planner')}><ArrowLeft size={14}/>{tx(TEXT.back)}</Link></div>
       <div className="tp-mobile-actions" role="group" aria-label={lang==='gu'?'પ્રવાસના ઝડપી વિકલ્પો':'Quick trip actions'}>
-        <button type="button" onClick={()=>{setTab('itinerary');setShowPlaces(true);}}><Plus size={17}/>{tx(TEXT.addPlacesMobile)}</button>
+        <button type="button" onClick={()=>{setTab('itinerary');setShowPlaces(true);document.querySelector('.tp-workbench-main')?.scrollIntoView({behavior:'smooth',block:'start'});}}><Plus size={17}/>{tx(TEXT.addPlacesMobile)}</button>
         <button type="button" onClick={addToMyTrip} disabled={!stops.length}><Save size={17}/>{tx(TEXT.saveMyTrip)}</button>
       </div>
     </main>
