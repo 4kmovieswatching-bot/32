@@ -51,11 +51,11 @@ export default function CityExplorer({ city }) {
   const toggleSave = (id) => {
     const on = savedIds.includes(id);
     cityToggle(slug, id);
-    notify(on ? 'toastRemoved' : 'toastSaved');
+    notify(on ? 'ttoastRemoved' : 'ttoastSaved');
   };
   const addAll = () => {
     cityAdd(slug, ALL_STOPS.map((x) => x.id));
-    notify('toastAddedAll');
+    notify('ttoastAddedAll');
   };
 
   // ---- language ----
