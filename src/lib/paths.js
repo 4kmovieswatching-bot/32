@@ -11,7 +11,6 @@ export const paths = {
   festivals: '/festivals',
   about: '/about',
   contact: '/contact',
-  trip: '/my-trip',
   assistant: '/ai-assistant',
   privacy: '/privacy',
   disclaimer: '/disclaimer',

@@ -134,7 +134,7 @@ function PlanCard({ c }) {
             <MapPin size={15} aria-hidden="true" /> {tx({ gu: 'નકશો', en: 'Map' })}
           </a>
           <button type="button" className="btn out" onClick={addAll} disabled={allIn} aria-live="polite">
-            {allIn ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />} {allIn ? tx({ gu: 'ઉમેર્યું', en: 'Added' }) : tx({ gu: 'મારી ટ્રિપમાં ઉમેરો', en: 'Add to My Trip' })}
+            {allIn ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />} {allIn ? tx({ gu: 'ઉમેર્યું', en: 'Added' }) : tx({ gu: 'મારી ટ્રિપમાં ઉમેરો', en: 'Add to Custom Trip Builder' })}
           </button>
         </div>
         <button
@@ -682,11 +682,11 @@ export function PlanPage({ slug }) {
             </section>
             <section className="card">
               <button type="button" className={'btn' + (added ? ' on' : '')} onClick={addAll}>
-                {added ? tx({ gu: '✓ બધાં સ્થળો ઉમેર્યાં', en: '✓ All places added' }) : tx({ gu: '➕ બધાં સ્થળો My Trip માં ઉમેરો', en: '➕ Add all places to My Trip' })}
+                {added ? tx({ gu: '✓ બધાં સ્થળો ઉમેર્યાં', en: '✓ All places added' }) : tx({ gu: '➕ બધાં સ્થળો કસ્ટમ ટ્રિપમાં ઉમેરો', en: '➕ Add all places to My Trip' })}
               </button>
               {added ? (
-                <Link href={paths.trip}>
-                  <b>{tx({ gu: 'My Trip ખોલો', en: 'Open My Trip' })} →</b>
+                <Link href={'/trip-planner/build'}>
+                  <b>{tx({ gu: 'કસ્ટમ ટ્રિપ બિલ્ડર ખોલો', en: 'Open Custom Trip Builder' })} →</b>
                 </Link>
               ) : null}
               <button type="button" className="btn out" onClick={copyPlan}>

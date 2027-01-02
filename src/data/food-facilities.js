@@ -313,76 +313,16 @@ export const facilityTypes = [
 ];
 
 export const emergencyNumbers = [
-  {
-    "number": "112",
-    "label": {
-      "gu": "સર્વ-સામાન્ય ઇમરજન્સી",
-      "en": "All-in-one emergency"
-    }
-  },
-  {
-    "number": "100",
-    "label": {
-      "gu": "પોલીસ",
-      "en": "Police"
-    }
-  },
-  {
-    "number": "102",
-    "label": {
-      "gu": "એમ્બ્યુલન્સ (ઇન્ક્રેડિબલ ઇન્ડિયા)",
-      "en": "Ambulance (Incredible India)"
-    }
-  },
-  {
-    "number": "108",
-    "label": {
-      "gu": "આપત્તિ વ્યવસ્થાપન (ઇન્ક્રેડિબલ ઇન્ડિયા)",
-      "en": "Disaster management (Incredible India)"
-    }
-  },
-  {
-    "number": "101",
-    "label": {
-      "gu": "ફાયર બ્રિગેડ",
-      "en": "Fire brigade"
-    }
-  },
-  {
-    "number": "1363",
-    "label": {
-      "gu": "ટૂરિસ્ટ હેલ્પલાઇન (મિનિસ્ટ્રી ઑફ ટૂરિઝમ)",
-      "en": "Tourist helpline (Ministry of Tourism)"
-    }
-  },
-  {
-    "number": "1091",
-    "label": {
-      "gu": "મહિલા સહાય (સંકટમાં મહિલા)",
-      "en": "Women in distress"
-    }
-  },
-  {
-    "number": "181",
-    "label": {
-      "gu": "અભયમ મહિલા હેલ્પલાઇન (ગુજરાત)",
-      "en": "Abhayam women helpline (Gujarat)"
-    }
-  },
-  {
-    "number": "1098",
-    "label": {
-      "gu": "ચાઇલ્ડ હેલ્પલાઇન",
-      "en": "Child helpline"
-    }
-  },
-  {
-    "number": "1033",
-    "label": {
-      "gu": "નેશનલ હાઇવે હેલ્પલાઇન (NHAI)",
-      "en": "National Highway helpline (NHAI)"
-    }
-  }
+  { "number": "112", "label": { "gu": "એક જ રાષ્ટ્રીય ઇમરજન્સી નંબર (પોલીસ, આરોગ્ય, ફાયર અને અન્ય)", "en": "Unified national emergency number (police, health, fire and other emergencies)" }, "source": "https://www.mha.gov.in/emergency-response-support-system-erss/" },
+  { "number": "108", "label": { "gu": "ઇમરજન્સી એમ્બ્યુલન્સ (ગંભીર બીમારી, ટ્રોમા અને અકસ્માત)", "en": "Emergency ambulance (critical care, trauma and accidents)" }, "source": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=2&lid=189&sublinkid=1217" },
+  { "number": "102", "label": { "gu": "મૂળભૂત દર્દી પરિવહન એમ્બ્યુલન્સ (ખાસ કરીને ગર્ભવતી મહિલાઓ અને બાળકો)", "en": "Basic patient-transport ambulance (primarily pregnant women and children)" }, "source": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=2&lid=189&sublinkid=1217" },
+  { "number": "100", "label": { "gu": "પોલીસ", "en": "Police" } },
+  { "number": "101", "label": { "gu": "ફાયર બ્રિગેડ", "en": "Fire brigade" } },
+  { "number": "1363", "label": { "gu": "ટૂરિસ્ટ હેલ્પલાઇન (મિનિસ્ટ્રી ઑફ ટૂરિઝમ)", "en": "Tourist helpline (Ministry of Tourism)" } },
+  { "number": "1091", "label": { "gu": "મહિલા સહાય (સંકટમાં મહિલા)", "en": "Women in distress" } },
+  { "number": "181", "label": { "gu": "અભયમ મહિલા હેલ્પલાઇન (ગુજરાત)", "en": "Abhayam women helpline (Gujarat)" } },
+  { "number": "1098", "label": { "gu": "ચાઇલ્ડ હેલ્પલાઇન", "en": "Child helpline" } },
+  { "number": "1033", "label": { "gu": "નેશનલ હાઇવે હેલ્પલાઇન (NHAI)", "en": "National Highway helpline (NHAI)" } }
 ];
 
 export const restaurants = [];

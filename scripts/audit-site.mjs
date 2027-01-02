@@ -129,19 +129,35 @@ if (smallBlock) {
   fail('Could not parse HAS_SMALL image list');
 }
 
-// 6. Trip Planner routes, sitemap entries and My Trip hand-off must stay connected.
+// 6. Trip Planner, Custom Trip Builder, legacy redirects and local-data safeguards.
 const plannerData = await readFile(path.join(root, 'src/data/trip-planner-trips.js'), 'utf8');
 const plannerSlugs = [...plannerData.matchAll(/slug:\s*'([^']+)'/g)].map((match) => match[1]);
 const plannerSitemap = await readFile(path.join(root, 'src/app/sitemap.js'), 'utf8');
 const plannerPaths = await readFile(path.join(root, 'src/lib/paths.js'), 'utf8');
+const nextConfig = await readFile(path.join(root, 'next.config.mjs'), 'utf8');
 const builderEn = await readFile(path.join(root, 'src/app/(en)/trip-planner/build/page.js'), 'utf8');
 const builderGu = await readFile(path.join(root, 'src/app/(gu)/gu/trip-planner/build/page.js'), 'utf8');
 const workbench = await readFile(path.join(root, 'src/components/trip-planner-workbench.js'), 'utf8');
+const privacy = await readFile(path.join(root, 'src/components/extra-pages.js'), 'utf8');
+const cityExplorer = await readFile(path.join(root, 'src/components/city/CityExplorer.jsx'), 'utf8');
+const cityChrome = await readFile(path.join(root, 'src/components/city/CityChrome.jsx'), 'utf8');
+const facilityData = await readFile(path.join(root, 'src/data/food-facilities.js'), 'utf8');
+const shareBlock = workbench.match(/const shareText = \(\) => \{([\s\S]*?)\n  \};/);
 if (!plannerSitemap.includes('paths.plans') || !plannerPaths.includes("plans: '/trip-planner'")) fail('Trip Planner discovery page missing from sitemap');
 if (!plannerSitemap.includes("curatedTripPlans.map((p) => '/trip-planner/' + p.slug)")) fail('Ready-made Trip Planner details missing from sitemap');
+if (plannerSitemap.includes('paths.trip') || plannerSitemap.includes('/my-trip') || plannerSitemap.includes('/trip-plans')) fail('Obsolete My Trip / Trip Plans route must not be in the sitemap');
+if (plannerPaths.includes("trip: '/my-trip'")) fail('Obsolete My Trip path must not remain in the central route registry');
+if (!nextConfig.includes("source: '/my-trip', destination: '/trip-planner/build'") || !nextConfig.includes("source: '/gu/my-trip', destination: '/gu/trip-planner/build'")) fail('Legacy My Trip URLs must redirect to the Custom Trip Builder in both languages');
+if (!nextConfig.includes("source: '/trip-plans', destination: '/trip-planner'") || !nextConfig.includes("source: '/gu/trip-plans', destination: '/gu/trip-planner'")) fail('Legacy Trip Plans URLs must redirect to the current Trip Planner in both languages');
 if (!builderEn.includes('index: false') || !builderGu.includes('index: false')) fail('Custom Trip Builder should remain noindex');
-if (!workbench.includes('toggleMyTrip') || !workbench.includes("lp('/budget-calculator')")) fail('Trip Builder hand-off links to My Trip / Budget Calculator are missing');
-say('Trip Planner: ' + plannerSlugs.length + ' curated plans; sitemap and tool hand-offs checked');
+if (workbench.includes('toggleMyTrip') || workbench.includes("lp('/my-trip')") || workbench.includes('TEXT.myTrip')) fail('Custom Trip Builder must not link to a duplicate My Trip experience');
+if (!workbench.includes('legacyTrip') || !workbench.includes('legacyLoaded') || !workbench.includes('clearLegacyTrip')) fail('Legacy saved destination picks must migrate into Custom Trip Builder before being cleared');
+if (!workbench.includes('Print / Save as PDF') || !workbench.includes('sharePrivacyNote')) fail('Print/PDF behavior and WhatsApp privacy notice must be clearly labelled');
+if (!shareBlock || /bookings|notes|emergencyPhone|emergencyName|\.reference|\.contact/.test(shareBlock[1])) fail('WhatsApp share text must exclude booking references, contact details, notes and emergency contacts');
+if (!privacy.includes('booking references') || !privacy.includes('emergency contacts') || !privacy.includes('localStorage') || !privacy.includes('cloud backup')) fail('Privacy Policy must describe browser-stored trip details and private fields excluded from sharing');
+if (!cityExplorer.includes('cityStops') || !cityExplorer.includes('cityToggle') || !cityChrome.includes('/trip-planner/build')) fail('City Explorer saved-stop functionality must remain available after My Trip page removal');
+if (!facilityData.includes('Unified national emergency number') || !facilityData.includes('Emergency ambulance') || !facilityData.includes('Basic patient-transport ambulance')) fail('Emergency numbers 112, 108 and 102 need the correct bilingual service descriptions');
+say('Trip Planner: ' + plannerSlugs.length + ' curated plans; builder migration, redirects, privacy-safe sharing and emergency labels checked');
 
 // 7. AI Assistant must stay noindex and outside the sitemap.
 const enAssistant = await readFile(path.join(root, 'src/app/(en)/ai-assistant/page.js'), 'utf8');

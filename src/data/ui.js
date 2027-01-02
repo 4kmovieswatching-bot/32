@@ -841,12 +841,12 @@ const extra = {
     "en": "Entry / permit / other total (₹)"
   },
   "addTrip": {
-    "gu": "મારી ટ્રિપમાં ઉમેરો",
-    "en": "Add to my trip"
+    "gu": "કસ્ટમ ટ્રિપમાં ઉમેરો",
+    "en": "Add to custom trip"
   },
   "inTrip": {
-    "gu": "મારી ટ્રિપમાં છે",
-    "en": "In my trip"
+    "gu": "કસ્ટમ ટ્રિપમાં ઉમેર્યું",
+    "en": "In custom trip"
   },
   "removeTrip": {
     "gu": "કાઢો",

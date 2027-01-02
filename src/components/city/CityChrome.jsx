@@ -2,10 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { Bookmark, Compass, PlusCircle, Copy, Check, Share2, Menu, X, ChevronDown } from 'lucide-react';
+import { Compass, PlusCircle, Copy, Check, Share2, Menu, X, ChevronDown } from 'lucide-react';
 import Link from '../L';
 import { useLang } from '../../lib/i18n';
-import { paths } from '../../lib/paths';
 import { tp } from '../../lib/format';
 import { buildNavItems } from '../layout';
 import { IMG } from '../../lib/images';
@@ -18,9 +17,9 @@ import { KalolArt } from './arts';
 
 const ARTS = { surat: SuratArt, ahmedabad: AhmedabadArt, vadodara: VadodaraArt, jamnagar: JamnagarArt, bhavnagar: BhavnagarArt, gandhinagar: GandhinagarArt, somnath: SomnathArt, junagadh: JunagadhArt, anand: AnandArt, dwarka: DwarkaArt, bhuj: BhujArt, gandhidham: GandhidhamArt, bharuch: BharuchArt, godhra: GodhraArt, palanpur: PalanpurArt, amreli: AmreliArt, botad: BotadArt, gondal: GondalArt, kalol: KalolArt, vapi: VapiArt, jetpur: JetpurArt, valsad: ValsadArt, porbandar: PorbandarArt, mahesana: MahesanaArt, patan: PatanArt, surendranagar: SurendranagarArt };
 
-// Sticky dark navy header: brand, this city's section links, My Trip (with the shared count), EN / ગુજરાતી toggle,
+// Sticky dark navy header: brand, this city's section links, Trip Planner and EN / ગુજરાતી toggle,
 // and a menu button that opens the same main menu as the site header (so it also works on a phone).
-export function CityHeader({ homeHref = '/', t, tripCount, onToggleLang, onOpenFood, stayUrl, onStay }) {
+export function CityHeader({ homeHref = '/', t, onToggleLang, onOpenFood, stayUrl, onStay }) {
   const { t: st, tx } = useLang();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -65,10 +64,9 @@ export function CityHeader({ homeHref = '/', t, tripCount, onToggleLang, onOpenF
           <a href="#budget-estimator" className={link}>{t('navBudget')}</a>
         </nav>
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <Link href={paths.trip} aria-label={`${t('myTrip')} (${tripCount})`} className="inline-flex items-center gap-1.5 bg-navy-light hover:bg-navy border border-gold/40 text-xs font-semibold px-2 sm:px-3 py-1.5 rounded-lg transition">
-            <Bookmark className="w-3.5 h-3.5 text-gold" aria-hidden="true" />
-            <span className="hidden sm:inline">{t('myTrip')}</span>
-            <span aria-live="polite" className="min-w-[1ch] text-center">{tripCount}</span>
+          <Link href="/trip-planner/build" aria-label={t('nPlanner')} className="inline-flex items-center gap-1.5 bg-navy-light hover:bg-navy border border-gold/40 text-xs font-semibold px-2 sm:px-3 py-1.5 rounded-lg transition">
+            <Compass className="w-3.5 h-3.5 text-gold" aria-hidden="true" />
+            <span>{t('nPlanner')}</span>
           </Link>
           <button type="button" onClick={onToggleLang} className="bg-gold hover:bg-gold-hover text-navy-deep font-bold text-xs px-2.5 sm:px-3 py-1.5 rounded-lg transition" aria-label="English / ગુજરાતી">
             {t('langBtn')}

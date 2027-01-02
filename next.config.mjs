@@ -19,6 +19,9 @@ const nextConfig = {
       { source: '/gu/trip-plans/surat-tithal', destination: '/gu/trip-planner', permanent: true },
       { source: '/trip-plans/surat-wilson-hills', destination: '/trip-planner', permanent: true },
       { source: '/gu/trip-plans/surat-wilson-hills', destination: '/gu/trip-planner', permanent: true },
+      // Legacy My Trip URLs now open the single Custom Trip Builder.
+      { source: '/my-trip', destination: '/trip-planner/build', permanent: true },
+      { source: '/gu/my-trip', destination: '/gu/trip-planner/build', permanent: true },
       // Keep the current Trip Planner as the canonical route.
       { source: '/trip-plans/:slug', destination: '/trip-planner/:slug', permanent: true },
       { source: '/gu/trip-plans/:slug', destination: '/gu/trip-planner/:slug', permanent: true },

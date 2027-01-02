@@ -280,7 +280,7 @@ export default function DestinationPage({ slug }) {
   };
   const planNow = () => {
     toggle(d.slug, true);
-    router.push(lp(paths.trip));
+    router.push(lp('/trip-planner/build'));
   };
 
   return (
