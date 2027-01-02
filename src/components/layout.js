@@ -50,7 +50,7 @@ export function buildNavItems(t, tx) {
         { label: tx({ en: 'District', gu: 'જિલ્લો' }), href: '/districts' },
       ],
     },
-    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('tripPlannerHome'), href: '/trip-planner' }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
+    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('tripPlannerHome'), href: '/trip-planner' }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nBudget'), href: paths.budget }] },
     {
       id: 'guide',
       label: t('nGuide'),
@@ -128,7 +128,7 @@ export function Header() {
             ))}
           </div>
         </nav>
-        <Link className="btn cta" id="cta" href={paths.trip}>
+        <Link className="btn cta" id="cta" href="/trip-planner/build">
           <CalIcon /> {t('plan')}
           {tripCount ? ' (' + tripCount + ')' : ''}
         </Link>
@@ -164,7 +164,7 @@ export function Footer() {
               <img src={IMG.logo} alt="Gujarat Travel Assistant" />
             </Link>
             <p>{t('footerAbout')}</p>
-            <Link className="btn sm" href={paths.trip}>
+            <Link className="btn sm" href="/trip-planner/build">
               <CalIcon /> {t('plan')}
             </Link>
           </div>
@@ -177,7 +177,6 @@ export function Footer() {
           ])}
           {col(t('topDestinations'), [...cards, ...navExtra].map((c) => ({ label: tx(c.name), href: destPath(c.slug) })))}
           {col(t('moreLinks'), [
-            { label: t('myTrip'), href: paths.trip },
             { label: t('nSafety'), href: paths.safety },
             { label: t('nBlog'), href: paths.blog },
             { label: t('nAbout'), href: paths.about },
