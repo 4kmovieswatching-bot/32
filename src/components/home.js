@@ -209,7 +209,7 @@ export default function HomePage() {
         </div>
 
         {activeEvents.length ? <section className="home-events" aria-labelledby="home-events-title">
-          <div className="ph-head"><div><h2 id="home-events-title">{tx({ en: 'Happening now in Gujarat', gu: 'ગુજરાતમાં અત્યારે શું ચાલી રહ્યું છે' })}</h2><p>{tx({ en: 'Seasonal events with dates checked against official Gujarat Tourism information.', gu: 'સત્તાવાર ગુજરાત ટૂરિઝમ માહિતી મુજબ ચકાસેલી તારીખો સાથેના ઉત્સવો.' })}</p></div></div>
+          <div className="ph-head"><div><h2 id="home-events-title">{tx({ en: 'Now & upcoming in Gujarat', gu: 'ગુજરાતમાં અત્યારે અને આવનારા કાર્યક્રમો' })}</h2><p>{tx({ en: 'Seasonal events with dates checked against official Gujarat Tourism information.', gu: 'સત્તાવાર ગુજરાત ટૂરિઝમ માહિતી મુજબ ચકાસેલી તારીખો સાથેના ઉત્સવો.' })}</p></div></div>
           <div className="home-events-grid">
             {activeEvents.map((event) => <article className={'home-event-card ' + event.tone} key={event.id}>
               <div className="home-event-art" aria-hidden="true"><span>{event.id === 'rann-utsav' ? 'KUTCH' : 'GUJARAT'}</span></div>
