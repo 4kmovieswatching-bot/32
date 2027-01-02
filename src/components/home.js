@@ -172,7 +172,8 @@ export default function HomePage() {
             {[0, 1].map((copy) => (
               <div className="category-set" key={copy} aria-hidden={copy === 1 ? 'true' : undefined}>
                 {cats.map((c) => {
-                  const noImg = !c.img;
+                  const categoryImage = c.img && IMG[c.img] ? thumb(IMG[c.img]) : null;
+                  const noImg = !categoryImage;
                   return (
                     <Link
                       key={`${copy}-${c.id}`}
@@ -180,7 +181,7 @@ export default function HomePage() {
                       href={c.href}
                       tabIndex={copy === 1 ? -1 : undefined}
                     >
-                      <div className="im" style={c.img && IMG[c.img] ? { backgroundImage: `url(${thumb(IMG[c.img])})` } : undefined}>
+                      <div className="im" style={categoryImage ? { backgroundImage: `url(${categoryImage})` } : undefined}>
                         {noImg ? tp(tx(c.label)) : ''}
                       </div>
                       <span className="ic" aria-hidden="true">{c.icon}</span>
