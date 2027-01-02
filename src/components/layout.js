@@ -50,7 +50,7 @@ export function buildNavItems(t, tx) {
         { label: tx({ en: 'District', gu: 'જિલ્લો' }), href: '/districts' },
       ],
     },
-    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('tripPlannerHome'), href: '/trip-planner' }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nPlans'), href: paths.plans }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
+    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('tripPlannerHome'), href: '/trip-planner' }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
     {
       id: 'guide',
       label: t('nGuide'),
@@ -170,7 +170,6 @@ export function Footer() {
           </div>
           {col(t('fExplore'), [
             { label: t('nDest'), href: paths.destinations },
-            { label: t('nPlans'), href: paths.plans },
             { label: tx({ en: 'Explore by City', gu: 'શહેર પ્રમાણે એક્સપ્લોર' }), href: '/cities' },
             { label: t('nBudget'), href: paths.budget },
             { label: t('nFood'), href: paths.food },
