@@ -50,7 +50,7 @@ export function buildNavItems(t, tx) {
         { label: tx({ en: 'District', gu: 'જિલ્લો' }), href: '/districts' },
       ],
     },
-    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('readyTripsRoutes'), href: paths.plans }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
+    { id: 'plans', label: t('nPlanner'), kids: [{ label: t('tripPlannerHome'), href: '/trip-planner' }, { label: t('customTripBuilder'), href: '/trip-planner/build' }, { label: t('nPlans'), href: paths.plans }, { label: t('nBudget'), href: paths.budget }, { label: t('myTrip'), href: paths.trip }] },
     {
       id: 'guide',
       label: t('nGuide'),
